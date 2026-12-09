@@ -2,15 +2,15 @@
   "format": "rzl-oefenplatform",
   "version": 1,
   "chapter": {
-    "id": "h08",
-    "number": 8,
+    "id": "les07",
+    "number": 7,
     "title": "Godsgeloof",
     "description": "De goede wil bij Augustinus en Thomas, levensbeschouwing en religie, verlies van transcendentie, kritiek op het theïstische godsbeeld, religiekritiek in het monotheïsme en godsgeloof als antwoord op de gegevenheid.",
     "language": "nl"
   },
   "questions": [
     {
-      "id": "h08-q001",
+      "id": "les07-q001",
       "type": "single",
       "question": "Wat ontbreekt volgens de les in de **klassieke** deugdethiek (bv. Aristoteles) om echt van een goed mens te spreken?",
       "options": [
@@ -48,7 +48,7 @@
       "source": "Les 7, dia 2; cursusnota's Les 7"
     },
     {
-      "id": "h08-q002",
+      "id": "les07-q002",
       "type": "single",
       "question": "Hoe verklaart de **klassieke oudheid** volgens de les het kwade handelen van een mens?",
       "options": [
@@ -86,7 +86,7 @@
       "source": "Les 7, dia 3; cursusnota's Les 7"
     },
     {
-      "id": "h08-q003",
+      "id": "les07-q003",
       "type": "single",
       "question": "Wat is volgens **Augustinus** de meest adequate verklaring voor kwaad handelen?",
       "options": [
@@ -125,7 +125,7 @@
       "source": "Les 7, dia 3; voorbeeldvraag 2026"
     },
     {
-      "id": "h08-q004",
+      "id": "les07-q004",
       "type": "multiple",
       "question": "Welke uitspraken over Augustinus' visie op de **vrije wil** zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -168,7 +168,7 @@
       "source": "Les 7, dia 3; cursusnota's Les 7"
     },
     {
-      "id": "h08-q005",
+      "id": "les07-q005",
       "type": "truefalse",
       "question": "Volgens Augustinus is de goede wil het enige dat echt goed is, omdat alle andere vermogens (zoals verstand of talent) misbruikt kunnen worden.",
       "correct": [
@@ -183,7 +183,7 @@
       "source": "Les 7, dia 4; cursusnota's Les 7"
     },
     {
-      "id": "h08-q006",
+      "id": "les07-q006",
       "type": "single",
       "question": "Hoe ontstaat volgens Augustinus een **goede wil**?",
       "options": [
@@ -222,7 +222,7 @@
       "source": "Les 7, dia 4; cursusnota's Les 7"
     },
     {
-      "id": "h08-q007",
+      "id": "les07-q007",
       "type": "multiple",
       "question": "Welke uitspraken passen bij **Thomas van Aquino** zoals hij in de les besproken wordt? Duid alle juiste antwoorden aan.",
       "options": [
@@ -266,7 +266,7 @@
       "source": "Les 7, dia 4; cursusnota's Les 7"
     },
     {
-      "id": "h08-q008",
+      "id": "les07-q008",
       "type": "single",
       "question": "De docent illustreert Thomas' visie met het **verkeersreglement**. Wat wil dat voorbeeld duidelijk maken?",
       "options": [
@@ -304,7 +304,7 @@
       "source": "transcriptie Les 7; cursusnota's Les 7"
     },
     {
-      "id": "h08-q009",
+      "id": "les07-q009",
       "type": "multiple",
       "question": "Waarin verschillen **Augustinus** en **Thomas van Aquino** volgens de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -342,7 +342,7 @@
       "source": "Les 7, dia 3-4; cursusnota's Les 7"
     },
     {
-      "id": "h08-q010",
+      "id": "les07-q010",
       "type": "truefalse",
       "question": "Volgens de les bewijst het feit dat mensen vaak tegen beter weten in handelen, dat kennis en streven alleen niet volstaan om goed te handelen.",
       "correct": [
@@ -356,7 +356,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q011",
+      "id": "les07-q011",
       "type": "single",
       "question": "Een student weet dat spieken oneerlijk is, beseft dat het hem op termijn niets oplevert en doet het toch. Welke interpretatie sluit het best aan bij **Augustinus**?",
       "options": [
@@ -394,7 +394,7 @@
       "source": "Les 7, dia 3"
     },
     {
-      "id": "h08-q012",
+      "id": "les07-q012",
       "type": "single",
       "question": "Welke rol speelt de **leer van de erfzonde** volgens de cursusnota's in Augustinus' denken?",
       "options": [
@@ -432,7 +432,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q013",
+      "id": "les07-q013",
       "type": "multiple",
       "question": "Welke elementen behoren tot een **levensbeschouwing** zoals de les die definieert? Duid alle juiste antwoorden aan.",
       "options": [
@@ -474,7 +474,7 @@
       "source": "Les 7, dia 5; cursusnota's Les 7"
     },
     {
-      "id": "h08-q014",
+      "id": "les07-q014",
       "type": "single",
       "question": "Waarom noemt de les levensbeschouwing de **grondslag van ethiek**?",
       "options": [
@@ -512,7 +512,7 @@
       "source": "Les 7, dia 5; cursusnota's Les 7"
     },
     {
-      "id": "h08-q015",
+      "id": "les07-q015",
       "type": "single",
       "question": "De docent gebruikt **euthanasie** als voorbeeld. Wat illustreert dat voorbeeld?",
       "options": [
@@ -551,7 +551,7 @@
       "source": "cursusnota's Les 7; transcriptie Les 7"
     },
     {
-      "id": "h08-q016",
+      "id": "les07-q016",
       "type": "single",
       "question": "Wat onderscheidt een **religie** van andere levensbeschouwingen?",
       "options": [
@@ -589,7 +589,7 @@
       "source": "Les 7, dia 6; cursusnota's Les 7"
     },
     {
-      "id": "h08-q017",
+      "id": "les07-q017",
       "type": "multiple",
       "question": "Welke kenmerken heeft een religie volgens de les doorgaans **sterker** dan een niet-religieuze levensbeschouwing? Duid alle juiste antwoorden aan.",
       "options": [
@@ -631,7 +631,7 @@
       "source": "Les 7, dia 6"
     },
     {
-      "id": "h08-q018",
+      "id": "les07-q018",
       "type": "multiple",
       "question": "Welke uitspraken over levensbeschouwing en religie zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -674,7 +674,7 @@
       "source": "Les 7, dia 5-6; cursusnota's Les 7"
     },
     {
-      "id": "h08-q019",
+      "id": "les07-q019",
       "type": "truefalse",
       "question": "Volgens de cursusnota's is lid zijn van een religieuze gemeenschap in de huidige westerse context eerder een bewuste keuze geworden dan iets vanzelfsprekends.",
       "correct": [
@@ -689,7 +689,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q020",
+      "id": "les07-q020",
       "type": "single",
       "question": "Wat betekent **transcendentie** in de context van deze les?",
       "options": [
@@ -727,7 +727,7 @@
       "source": "Les 7, dia 6; cursusnota's Les 7"
     },
     {
-      "id": "h08-q021",
+      "id": "les07-q021",
       "type": "single",
       "question": "Wat is volgens de les de voornaamste oorzaak van het **verlies van transcendentie** vandaag?",
       "options": [
@@ -765,7 +765,7 @@
       "source": "Les 7, dia 7; transcriptie Les 7"
     },
     {
-      "id": "h08-q022",
+      "id": "les07-q022",
       "type": "truefalse",
       "question": "Het verlies van transcendentie is volgens de les vooral het gevolg van een opstand van de mens die autonoom wilde zijn tegenover God.",
       "correct": [
@@ -779,7 +779,7 @@
       "source": "Les 7, dia 7; transcriptie Les 7"
     },
     {
-      "id": "h08-q023",
+      "id": "les07-q023",
       "type": "single",
       "question": "Wat bedoelt de les met de natuur als **\"warehouse\"**?",
       "options": [
@@ -817,7 +817,7 @@
       "source": "Les 7, dia 7; transcriptie Les 7"
     },
     {
-      "id": "h08-q024",
+      "id": "les07-q024",
       "type": "multiple",
       "question": "Welke elementen horen volgens de les bij de nieuwe, moderne benadering van de werkelijkheid? Duid alle juiste antwoorden aan.",
       "options": [
@@ -861,7 +861,7 @@
       "source": "Les 7, dia 7; cursusnota's Les 7"
     },
     {
-      "id": "h08-q025",
+      "id": "les07-q025",
       "type": "single",
       "question": "Betekent secularisatie volgens de les dat het leven **zinloos** is geworden?",
       "options": [
@@ -899,7 +899,7 @@
       "source": "Les 7, dia 7; cursusnota's Les 7"
     },
     {
-      "id": "h08-q026",
+      "id": "les07-q026",
       "type": "multiple",
       "question": "Welke factoren noemt de les als redenen voor de **teloorgang van de traditionele godsvoorstelling**? Duid alle juiste antwoorden aan.",
       "options": [
@@ -942,7 +942,7 @@
       "source": "Les 7, dia 7; cursusnota's Les 7"
     },
     {
-      "id": "h08-q027",
+      "id": "les07-q027",
       "type": "single",
       "question": "Waarom maakt het **probleem van het lijden** de traditionele godsvoorstelling moeilijk houdbaar?",
       "options": [
@@ -980,7 +980,7 @@
       "source": "Les 7, dia 7; cursusnota's Les 7"
     },
     {
-      "id": "h08-q028",
+      "id": "les07-q028",
       "type": "truefalse",
       "question": "Volgens de docent is er op zich niets verkeerd met de empirische, rationele omgang met de werkelijkheid; ze maakt ons werk als ingenieur net mogelijk.",
       "correct": [
@@ -995,7 +995,7 @@
       "source": "transcriptie Les 7"
     },
     {
-      "id": "h08-q029",
+      "id": "les07-q029",
       "type": "single",
       "question": "Wat betekent **desacralisering** van de wereld?",
       "options": [
@@ -1032,7 +1032,7 @@
       "source": "Les 7, dia 7; cursusnota's Les 7"
     },
     {
-      "id": "h08-q030",
+      "id": "les07-q030",
       "type": "multiple",
       "question": "Welke uitspraken over de **traditionele (theïstische) godsvoorstelling** zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1075,7 +1075,7 @@
       "source": "Les 7, dia 8; cursusnota's Les 7"
     },
     {
-      "id": "h08-q031",
+      "id": "les07-q031",
       "type": "single",
       "question": "Waarom spreekt de les van een **verschraald godsbeeld**?",
       "options": [
@@ -1113,7 +1113,7 @@
       "source": "Les 7, dia 8; transcriptie Les 7"
     },
     {
-      "id": "h08-q032",
+      "id": "les07-q032",
       "type": "single",
       "question": "Wat drukt de metafoor van God als **horlogemaker** uit?",
       "options": [
@@ -1151,7 +1151,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q033",
+      "id": "les07-q033",
       "type": "single",
       "question": "Wat is de kern van de kritiek op de voorstelling van God als **horlogemaker**?",
       "options": [
@@ -1189,7 +1189,7 @@
       "source": "Les 7, dia 9; voorbeeldvraag 2026"
     },
     {
-      "id": "h08-q034",
+      "id": "les07-q034",
       "type": "single",
       "question": "Volgens de les begon de abstrahering van het godsbeeld al bij de **kerkvaders** in de laatantieke periode. Wat probeerden zij te doen?",
       "options": [
@@ -1227,7 +1227,7 @@
       "source": "Les 7, dia 8; cursusnota's Les 7"
     },
     {
-      "id": "h08-q035",
+      "id": "les07-q035",
       "type": "multiple",
       "question": "Wat was volgens de les het **gevolg** van de synthese die de kerkvaders maakten? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1270,7 +1270,7 @@
       "source": "Les 7, dia 8; transcriptie Les 7"
     },
     {
-      "id": "h08-q036",
+      "id": "les07-q036",
       "type": "single",
       "question": "Hoe wordt God in de **bijbelse verhalen** volgens de les voorgesteld, in tegenstelling tot het theïsme?",
       "options": [
@@ -1308,7 +1308,7 @@
       "source": "Les 7, dia 8; transcriptie Les 7"
     },
     {
-      "id": "h08-q037",
+      "id": "les07-q037",
       "type": "truefalse",
       "question": "De traditionele godsvoorstelling die vandaag onder druk staat, is volgens de les in de geschiedenis van het denken een relatief recente constructie van de laatste twee à drie eeuwen.",
       "correct": [
@@ -1323,7 +1323,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q038",
+      "id": "les07-q038",
       "type": "multiple",
       "question": "Welke filosofen noemen de cursusnota's als mede-vormgevers van het **empirisch en rationeel wereldbeeld** van de moderniteit? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1365,7 +1365,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q039",
+      "id": "les07-q039",
       "type": "single",
       "question": "Hoe verhoudt het theïsme zich tot **causaliteit**?",
       "options": [
@@ -1403,7 +1403,7 @@
       "source": "cursusnota's Les 7; transcriptie Les 7"
     },
     {
-      "id": "h08-q040",
+      "id": "les07-q040",
       "type": "multiple",
       "question": "De les noemt twee soorten kritiek op het abstracte godsbeeld. Welke zijn dat? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1441,7 +1441,7 @@
       "source": "Les 7, dia 9; cursusnota's Les 7"
     },
     {
-      "id": "h08-q041",
+      "id": "les07-q041",
       "type": "single",
       "question": "Waarom verliest God volgens de theologische kritiek net zijn **transcendentie** wanneer hij als verklarende grond wordt gezien?",
       "options": [
@@ -1479,7 +1479,7 @@
       "source": "Les 7, dia 9; cursusnota's Les 7"
     },
     {
-      "id": "h08-q042",
+      "id": "les07-q042",
       "type": "single",
       "question": "Wat gebeurt er volgens de les met een God die gezien wordt als verklaring van wat (nog) niet verklaard kan worden, naarmate de wetenschap vordert?",
       "options": [
@@ -1517,7 +1517,7 @@
       "source": "cursusnota's Les 7; transcriptie Les 7"
     },
     {
-      "id": "h08-q043",
+      "id": "les07-q043",
       "type": "single",
       "question": "Een astronome die onderzoek doet naar exoplaneten noemt zich gelovig, maar zegt dat God geen rol speelt in haar wetenschappelijk werk. Hoe interpreteert de les dit?",
       "options": [
@@ -1556,7 +1556,7 @@
       "source": "cursusnota's Les 7; transcriptie Les 7"
     },
     {
-      "id": "h08-q044",
+      "id": "les07-q044",
       "type": "truefalse",
       "question": "Volgens de les besluit de theologische kritiek dat er in een wetenschappelijk wereldbeeld geen ruimte meer is voor transcendentie.",
       "correct": [
@@ -1571,7 +1571,7 @@
       "source": "Les 7, dia 9"
     },
     {
-      "id": "h08-q045",
+      "id": "les07-q045",
       "type": "multiple",
       "question": "Welke uitspraken geven correct weer wat de les besluit na de kritiek op het theïstische godsbeeld? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1614,7 +1614,7 @@
       "source": "Les 7, dia 9; cursusnota's Les 7"
     },
     {
-      "id": "h08-q046",
+      "id": "les07-q046",
       "type": "multiple",
       "question": "Wat kenmerkt volgens de les **niet-monotheïstische** (polytheïstische) religies? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1657,7 +1657,7 @@
       "source": "Les 7, dia 10; cursusnota's Les 7"
     },
     {
-      "id": "h08-q047",
+      "id": "les07-q047",
       "type": "single",
       "question": "In welke volgorde verloopt volgens de les de historische evolutie naar het monotheïsme?",
       "options": [
@@ -1695,7 +1695,7 @@
       "source": "Les 7, dia 10; cursusnota's Les 7"
     },
     {
-      "id": "h08-q048",
+      "id": "les07-q048",
       "type": "single",
       "question": "Wat betekent **monolatrie**?",
       "options": [
@@ -1732,7 +1732,7 @@
       "source": "Les 7, dia 10; transcriptie Les 7"
     },
     {
-      "id": "h08-q049",
+      "id": "les07-q049",
       "type": "single",
       "question": "Welk **nieuw element** brengt het monotheïsme volgens de les binnen ten opzichte van polytheïstische religies?",
       "options": [
@@ -1770,7 +1770,7 @@
       "source": "Les 7, dia 10; cursusnota's Les 7"
     },
     {
-      "id": "h08-q050",
+      "id": "les07-q050",
       "type": "multiple",
       "question": "Welke vormen van kritiek volgen volgens de les uit het monotheïsme? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1813,7 +1813,7 @@
       "source": "Les 7, dia 10; cursusnota's Les 7"
     },
     {
-      "id": "h08-q051",
+      "id": "les07-q051",
       "type": "single",
       "question": "Waarom is religiekritiek volgens de les **inherent** aan het monotheïsme?",
       "options": [
@@ -1851,7 +1851,7 @@
       "source": "Les 7, dia 10; cursusnota's Les 7"
     },
     {
-      "id": "h08-q052",
+      "id": "les07-q052",
       "type": "single",
       "question": "Wat houdt **negatieve theologie** in?",
       "options": [
@@ -1888,7 +1888,7 @@
       "source": "cursusnota's Les 7; transcriptie Les 7"
     },
     {
-      "id": "h08-q053",
+      "id": "les07-q053",
       "type": "single",
       "question": "Wat is volgens de cursusnota's het gevaar wanneer een godsbeeld niet langer bekritiseerd wordt?",
       "options": [
@@ -1926,7 +1926,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q054",
+      "id": "les07-q054",
       "type": "truefalse",
       "question": "Volgens sommige denkers zou de kritische houding binnen het monotheïsme hebben bijgedragen aan de ontwikkeling van kritisch, wetenschappelijk en academisch denken.",
       "correct": [
@@ -1941,7 +1941,7 @@
       "source": "cursusnota's Les 7; transcriptie Les 7"
     },
     {
-      "id": "h08-q055",
+      "id": "les07-q055",
       "type": "truefalse",
       "question": "Het idee dat religie in de eerste plaats bestaat uit het als waar aannemen van proposities, is volgens de cursusnota's een relatief moderne interpretatie van geloof.",
       "correct": [
@@ -1956,7 +1956,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q056",
+      "id": "les07-q056",
       "type": "multiple",
       "question": "Iemand zegt: \"Religie is gewoon blind dogma's volgen; gelovigen stellen nooit iets in vraag.\" Welke elementen uit de les spreken dit tegen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1999,7 +1999,7 @@
       "source": "Les 7, dia 10-13; cursusnota's Les 7"
     },
     {
-      "id": "h08-q057",
+      "id": "les07-q057",
       "type": "multiple",
       "question": "Welke bijbelse voorbeelden van **(zelf)kritiek** worden in de les besproken? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2042,7 +2042,7 @@
       "source": "Les 7, dia 11-13"
     },
     {
-      "id": "h08-q058",
+      "id": "les07-q058",
       "type": "single",
       "question": "Wat is de kern van de kritiek van de profeet **Jesaja** (Jesaja 1,10-17)?",
       "options": [
@@ -2081,7 +2081,7 @@
       "source": "Les 7, dia 11; cursusnota's Les 7"
     },
     {
-      "id": "h08-q059",
+      "id": "les07-q059",
       "type": "single",
       "question": "Wat illustreert het verhaal van **Natan en koning David** (2 Samuël 12) volgens de les?",
       "options": [
@@ -2120,7 +2120,7 @@
       "source": "Les 7, dia 12; cursusnota's Les 7"
     },
     {
-      "id": "h08-q060",
+      "id": "les07-q060",
       "type": "single",
       "question": "Waartegen reageert het boek **Job** volgens de les?",
       "options": [
@@ -2158,7 +2158,7 @@
       "source": "Les 7, dia 13; cursusnota's Les 7"
     },
     {
-      "id": "h08-q061",
+      "id": "les07-q061",
       "type": "truefalse",
       "question": "Het boek Job leert volgens de les dat de relatie tussen mens en God transactioneel is: wie goed doet, krijgt goed terug.",
       "correct": [
@@ -2173,7 +2173,7 @@
       "source": "Les 7, dia 13"
     },
     {
-      "id": "h08-q062",
+      "id": "les07-q062",
       "type": "single",
       "question": "Paulus schrijft in Romeinen 7: *\"Ik wíl het goede wel, maar het goede doen kan ik niet.\"* Met welk eerder thema van de les sluit dit aan?",
       "options": [
@@ -2212,7 +2212,7 @@
       "source": "Les 7, dia 13; cursusnota's Les 7"
     },
     {
-      "id": "h08-q063",
+      "id": "les07-q063",
       "type": "multiple",
       "question": "Welke uitspraken over de bijbelse voorbeelden van zelfkritiek zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2255,7 +2255,7 @@
       "source": "Les 7, dia 11-13; cursusnota's Les 7"
     },
     {
-      "id": "h08-q064",
+      "id": "les07-q064",
       "type": "single",
       "question": "Wat is volgens de cursusnota's de **centrale conclusie** uit de traditie van religieuze zelfkritiek?",
       "options": [
@@ -2292,7 +2292,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q065",
+      "id": "les07-q065",
       "type": "single",
       "question": "Wat is het uitgangspunt van het nieuwe denken over transcendentie in de les?",
       "options": [
@@ -2330,7 +2330,7 @@
       "source": "Les 7, dia 14; cursusnota's Les 7"
     },
     {
-      "id": "h08-q066",
+      "id": "les07-q066",
       "type": "single",
       "question": "Op het werk van welke denker baseert de docent zich voor het nieuwe denken over transcendentie (\"Wat bedoelen wij wanneer wij 'God' zeggen?\")?",
       "options": [
@@ -2368,7 +2368,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q067",
+      "id": "les07-q067",
       "type": "multiple",
       "question": "Hoe kan men volgens de les de **gegevenheid** van de werkelijkheid lezen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2405,7 +2405,7 @@
       "source": "Les 7, dia 14; transcriptie Les 7"
     },
     {
-      "id": "h08-q068",
+      "id": "les07-q068",
       "type": "single",
       "question": "Op welke basis kiest iemand volgens de les hoe hij de gegevenheid van de werkelijkheid leest?",
       "options": [
@@ -2443,7 +2443,7 @@
       "source": "Les 7, dia 14; cursusnota's Les 7"
     },
     {
-      "id": "h08-q069",
+      "id": "les07-q069",
       "type": "single",
       "question": "Wat is **godsgeloof** in essentie volgens de les?",
       "options": [
@@ -2481,7 +2481,7 @@
       "source": "Les 7, dia 15; cursusnota's Les 7"
     },
     {
-      "id": "h08-q070",
+      "id": "les07-q070",
       "type": "multiple",
       "question": "Waarom mag God volgens de les **niet** opgevat worden als een verklaring van al wat is? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2519,7 +2519,7 @@
       "source": "Les 7, dia 15; transcriptie Les 7"
     },
     {
-      "id": "h08-q071",
+      "id": "les07-q071",
       "type": "multiple",
       "question": "Welke uitspraken over godsgeloof zoals de les het voorstelt zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2561,7 +2561,7 @@
       "source": "Les 7, dia 15; transcriptie Les 7"
     },
     {
-      "id": "h08-q072",
+      "id": "les07-q072",
       "type": "single",
       "question": "Waarom wordt God in het monotheïsme volgens de cursusnota's als een **persoon** gedacht en niet als een abstracte kracht of energie?",
       "options": [
@@ -2599,7 +2599,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q073",
+      "id": "les07-q073",
       "type": "multiple",
       "question": "Welke **gevolgen** van godsgeloof als antwoord op de gegevenheid noemt de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2642,7 +2642,7 @@
       "source": "Les 7, dia 16; cursusnota's Les 7"
     },
     {
-      "id": "h08-q074",
+      "id": "les07-q074",
       "type": "single",
       "question": "Wat bedoelt de les met \"**de gave wordt ook opgave**\"?",
       "options": [
@@ -2679,7 +2679,7 @@
       "source": "Les 7, dia 16; transcriptie Les 7"
     },
     {
-      "id": "h08-q075",
+      "id": "les07-q075",
       "type": "truefalse",
       "question": "Volgens de les is godsgeloof een beperking van de menselijke vrijheid, omdat men zich onderwerpt aan iets wat ons overstijgt.",
       "correct": [
@@ -2694,7 +2694,7 @@
       "source": "Les 7, dia 16"
     },
     {
-      "id": "h08-q076",
+      "id": "les07-q076",
       "type": "single",
       "question": "Waarom leidt godsgeloof volgens de les tot een **blijvend verlangen**?",
       "options": [
@@ -2732,7 +2732,7 @@
       "source": "Les 7, dia 16; cursusnota's Les 7"
     },
     {
-      "id": "h08-q077",
+      "id": "les07-q077",
       "type": "single",
       "question": "Iemand zegt: \"Ik heb mijn leven niet gekozen en ik zie geen reden om er dankbaar voor te zijn.\" Hoe zou de docent hierop reageren, in de lijn van de les?",
       "options": [
@@ -2770,7 +2770,7 @@
       "source": "Les 7, dia 14; transcriptie Les 7"
     },
     {
-      "id": "h08-q078",
+      "id": "les07-q078",
       "type": "single",
       "question": "Welke uitspraak past **niet** bij godsgeloof zoals Verhack het in de les voorstelt?",
       "options": [
@@ -2808,7 +2808,7 @@
       "source": "Les 7, dia 15-16"
     },
     {
-      "id": "h08-q079",
+      "id": "les07-q079",
       "type": "truefalse",
       "question": "Volgens de les kunnen zowel de lezing van de werkelijkheid als toeval als de lezing als geschenk rationeel verdedigd worden, maar geen van beide kan dwingend worden aangetoond.",
       "correct": [
@@ -2823,7 +2823,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q080",
+      "id": "les07-q080",
       "type": "single",
       "question": "Hoe verandert volgens de les de verhouding tot de natuur wanneer men de werkelijkheid als **gave** leest?",
       "options": [
@@ -2861,7 +2861,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q081",
+      "id": "les07-q081",
       "type": "multiple",
       "question": "Hoe koppelt de les het godsgeloof terug aan de **deugdethiek**? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2904,7 +2904,7 @@
       "source": "Les 7, dia 17; cursusnota's Les 7"
     },
     {
-      "id": "h08-q082",
+      "id": "les07-q082",
       "type": "single",
       "question": "Wat betekent de verschuiving **van zin-geving naar zin-ontvangen**?",
       "options": [
@@ -2942,7 +2942,7 @@
       "source": "Les 7, dia 17"
     },
     {
-      "id": "h08-q083",
+      "id": "les07-q083",
       "type": "truefalse",
       "question": "Volgens de les is de theologische kijk op deugd (deugd als \"ontvangen\") een wetenschappelijk verklarend model van hoe ethisch handelen werkt.",
       "correct": [
@@ -2956,7 +2956,7 @@
       "source": "Les 7, dia 17"
     },
     {
-      "id": "h08-q084",
+      "id": "les07-q084",
       "type": "single",
       "question": "Welke lijn verbindt het begin en het einde van deze les?",
       "options": [
@@ -2995,7 +2995,7 @@
       "source": "Les 7, dia 4, 17"
     },
     {
-      "id": "h08-q085",
+      "id": "les07-q085",
       "type": "multiple",
       "question": "Koppel de begrippen correct. Welke combinaties zijn juist? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3037,7 +3037,7 @@
       "source": "Les 7, dia 7-10; cursusnota's Les 7"
     },
     {
-      "id": "h08-q086",
+      "id": "les07-q086",
       "type": "single",
       "question": "Een ingenieur zegt: \"Ik geloof in God omdat de wetenschap nog niet kan verklaren hoe de oerknal begon.\" Hoe beoordeelt de les deze redenering?",
       "options": [
@@ -3076,7 +3076,7 @@
       "source": "Les 7, dia 9, 15"
     },
     {
-      "id": "h08-q087",
+      "id": "les07-q087",
       "type": "multiple",
       "question": "Welke uitspraken geven correct weer hoe de les staat tegenover de **wetenschap**? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3119,7 +3119,7 @@
       "source": "cursusnota's Les 7; transcriptie Les 7"
     },
     {
-      "id": "h08-q088",
+      "id": "les07-q088",
       "type": "truefalse",
       "question": "Volgens de les beschouwt de moderne mens zich, door zijn empirie en rationaliteit, als beheerser van de werkelijkheid, wat ons vandaag ook tegen grenzen doet botsen.",
       "correct": [
@@ -3134,7 +3134,7 @@
       "source": "Les 7, dia 7; transcriptie Les 7"
     },
     {
-      "id": "h08-q089",
+      "id": "les07-q089",
       "type": "single",
       "question": "Welke uitspraak over **transcendentie** past het best bij de theologische kritiek in de les?",
       "options": [
@@ -3172,7 +3172,7 @@
       "source": "cursusnota's Les 7"
     },
     {
-      "id": "h08-q090",
+      "id": "les07-q090",
       "type": "multiple",
       "question": "Plaats deze godsvoorstellingen in de juiste historische lijn zoals de les ze beschrijft. Welke uitspraken kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3215,7 +3215,7 @@
       "source": "Les 7, dia 8-15"
     },
     {
-      "id": "h08-q091",
+      "id": "les07-q091",
       "type": "multiple",
       "question": "Welke uitspraken zijn voorbeelden van een **theïstisch** (verklarend) godsbeeld zoals de les het bekritiseert? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3258,7 +3258,7 @@
       "source": "Les 7, dia 8-10, 15"
     },
     {
-      "id": "h08-q092",
+      "id": "les07-q092",
       "type": "multiple",
       "question": "Welke uitspraken tonen een houding die de les koppelt aan het lezen van de werkelijkheid als **gave**? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3301,7 +3301,7 @@
       "source": "Les 7, dia 14-16"
     },
     {
-      "id": "h08-q093",
+      "id": "les07-q093",
       "type": "multiple",
       "question": "Welke uitspraken over **monotheïsme en polytheïsme** zijn correct volgens de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3344,7 +3344,7 @@
       "source": "Les 7, dia 10; cursusnota's Les 7"
     },
     {
-      "id": "h08-q094",
+      "id": "les07-q094",
       "type": "multiple",
       "question": "Welke uitspraken over de **wil** bij Augustinus en Thomas zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3388,7 +3388,7 @@
       "source": "Les 7, dia 3-4; cursusnota's Les 7"
     },
     {
-      "id": "h08-q095",
+      "id": "les07-q095",
       "type": "multiple",
       "question": "Welke uitspraken zijn in de lijn van de les **onjuist**? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3430,7 +3430,7 @@
       "source": "Les 7, dia 6-10, 15"
     },
     {
-      "id": "h08-q096",
+      "id": "les07-q096",
       "type": "multiple",
       "question": "Een vriendin zegt: \"Ik ben niet religieus, maar ik wil mijn leven wijden aan klimaattechnologie omdat ik geloof dat de wereld beter kan.\" Welke uitspraken passen bij de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3474,7 +3474,7 @@
       "source": "Les 7, dia 5, 7; cursusnota's Les 7"
     },
     {
-      "id": "h08-q097",
+      "id": "les07-q097",
       "type": "multiple",
       "question": "Welke uitspraken geven correct weer waarom de les aandacht besteedt aan **bijbelse teksten** als Jesaja, 2 Samuël 12, Job en Romeinen 7? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3517,7 +3517,7 @@
       "source": "Les 7, dia 10-13; cursusnota's Les 7"
     },
     {
-      "id": "h08-q098",
+      "id": "les07-q098",
       "type": "multiple",
       "question": "Welke uitspraken over **godsgeloof en verklaring** zijn correct? Duid alle juiste antwoorden aan.",
       "options": [

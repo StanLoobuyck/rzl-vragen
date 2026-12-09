@@ -2,15 +2,15 @@
   "format": "rzl-oefenplatform",
   "version": 1,
   "chapter": {
-    "id": "h07",
-    "number": 7,
-    "title": "Deugdethiek (3)",
+    "id": "les06",
+    "number": 6,
+    "title": "Kardinale en theologale deugden",
     "description": "De deugd als houding, het midden en verstandigheid, de kardinale deugden, Augustinus en de goede wil, Thomas van Aquino en de theologale deugden.",
     "language": "nl"
   },
   "questions": [
     {
-      "id": "h07-q001",
+      "id": "les06-q001",
       "type": "single",
       "question": "Welke vraag staat centraal in de deugdethiek?",
       "options": [
@@ -48,7 +48,7 @@
       "source": "Les 6, dia 4"
     },
     {
-      "id": "h07-q002",
+      "id": "les06-q002",
       "type": "single",
       "question": "Wat is het meest fundamentele verschil tussen de deugdethiek en de andere ethische benaderingen uit de cursus?",
       "options": [
@@ -87,7 +87,7 @@
       "source": "Les 6, dia 4; voorbeeldvragen 2026"
     },
     {
-      "id": "h07-q003",
+      "id": "les06-q003",
       "type": "single",
       "question": "Wat kenmerkt **poiesis** volgens het Griekse onderscheid in het menselijk handelen?",
       "options": [
@@ -125,7 +125,7 @@
       "source": "Les 6, dia 4"
     },
     {
-      "id": "h07-q004",
+      "id": "les06-q004",
       "type": "single",
       "question": "Wat kenmerkt **praxis**?",
       "options": [
@@ -163,7 +163,7 @@
       "source": "Les 6, dia 4"
     },
     {
-      "id": "h07-q005",
+      "id": "les06-q005",
       "type": "multiple",
       "question": "Welke uitspraken over poiesis en praxis kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -201,7 +201,7 @@
       "source": "Les 6, dia 4; transcript les 6"
     },
     {
-      "id": "h07-q006",
+      "id": "les06-q006",
       "type": "multiple",
       "question": "Welke uitspraken beschrijven correct de relatie tussen deugd en praxis? Duid alle juiste antwoorden aan.",
       "options": [
@@ -239,7 +239,7 @@
       "source": "Les 6, dia 4; voorbeeldvragen 2026"
     },
     {
-      "id": "h07-q007",
+      "id": "les06-q007",
       "type": "single",
       "question": "Waarom noemt de deugdethiek het leven zelf \"de praxis bij uitstek\"?",
       "options": [
@@ -277,7 +277,7 @@
       "source": "Les 6, dia 4; transcript les 6"
     },
     {
-      "id": "h07-q008",
+      "id": "les06-q008",
       "type": "truefalse",
       "question": "Volgens de deugdethiek stelt de ethiek zich de vraag hoe je een doelgerichte, technische handeling zo efficiënt mogelijk uitvoert.",
       "correct": [
@@ -292,7 +292,7 @@
       "source": "Transcript les 6"
     },
     {
-      "id": "h07-q009",
+      "id": "les06-q009",
       "type": "multiple",
       "question": "De deugdethiek richt zich op de praxis van het persoonlijke leven. Welke uitspraken hierover kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -330,7 +330,7 @@
       "source": "Transcript les 6"
     },
     {
-      "id": "h07-q010",
+      "id": "les06-q010",
       "type": "truefalse",
       "question": "Omdat de deugdethiek vertrekt van mijn eigen zinvolle leven, is ze een egoïstische ethiek.",
       "correct": [
@@ -345,7 +345,7 @@
       "source": "Transcript les 6"
     },
     {
-      "id": "h07-q011",
+      "id": "les06-q011",
       "type": "single",
       "question": "Welke koppeling tussen de drie grote filosofische vragen en hun domein is correct?",
       "options": [
@@ -383,7 +383,7 @@
       "source": "Les 6, dia 5"
     },
     {
-      "id": "h07-q012",
+      "id": "les06-q012",
       "type": "multiple",
       "question": "Welke uitspraken over de plaats van ethiek in filosofie en theologie kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -421,7 +421,7 @@
       "source": "Les 6, dia 5"
     },
     {
-      "id": "h07-q013",
+      "id": "les06-q013",
       "type": "single",
       "question": "Waarom moet een deugd volgens Van Tongeren zowel iets **algemeens** als iets **specifieks** hebben?",
       "options": [
@@ -459,7 +459,7 @@
       "source": "Les 6, dia 7; Van Tongeren, Deugdelijk leven, H4, p. 55-56"
     },
     {
-      "id": "h07-q014",
+      "id": "les06-q014",
       "type": "truefalse",
       "question": "Iemand die enkel in voorspoed goed functioneert, noemen we volgens Van Tongeren nog geen deugdzaam mens.",
       "correct": [
@@ -474,7 +474,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 56"
     },
     {
-      "id": "h07-q015",
+      "id": "les06-q015",
       "type": "multiple",
       "question": "Wat zegt de cursus over hoe Aristoteles de deugd behandelt? Duid alle juiste antwoorden aan.",
       "options": [
@@ -513,7 +513,7 @@
       "source": "Les 6, dia 7; Van Tongeren, Deugdelijk leven, H4, p. 56"
     },
     {
-      "id": "h07-q016",
+      "id": "les06-q016",
       "type": "single",
       "question": "Volgens de definitie uit Aristoteles' *Ethica Nicomachea* (boek II) is deugd een houding die het midden houdt \"in relatie tot ons\". Wie bepaalt dat midden?",
       "options": [
@@ -552,7 +552,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 57"
     },
     {
-      "id": "h07-q017",
+      "id": "les06-q017",
       "type": "multiple",
       "question": "Welke uitspraken over de deugd als houding kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -590,7 +590,7 @@
       "source": "Les 6, dia 8"
     },
     {
-      "id": "h07-q018",
+      "id": "les06-q018",
       "type": "single",
       "question": "Welke vraag stelt de deugdethiek volgens dia 8 in plaats van \"mag ik iets wel of niet doen?\"",
       "options": [
@@ -628,7 +628,7 @@
       "source": "Les 6, dia 8"
     },
     {
-      "id": "h07-q019",
+      "id": "les06-q019",
       "type": "single",
       "question": "Wanneer is een handeling volgens de (provocatief geformuleerde) stelling van de deugdethiek \"juist\"?",
       "options": [
@@ -666,7 +666,7 @@
       "source": "Les 6, dia 8; Van Tongeren, Deugdelijk leven, H4, p. 63"
     },
     {
-      "id": "h07-q020",
+      "id": "les06-q020",
       "type": "single",
       "question": "Van Tongeren vergelijkt het vormen van een deugd met de conditionering van de hond van Pavlov. Wat is het belangrijkste verschil?",
       "options": [
@@ -704,7 +704,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 58"
     },
     {
-      "id": "h07-q021",
+      "id": "les06-q021",
       "type": "truefalse",
       "question": "Volgens Van Tongeren gaat het de deugdethiek niet alleen om het verbeteren van het handelen, maar ook om de vorming van het gevoel.",
       "correct": [
@@ -719,7 +719,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 59"
     },
     {
-      "id": "h07-q022",
+      "id": "les06-q022",
       "type": "single",
       "question": "De docent herinnert eraan dat het woord \"ethiek\" verwant is met een bepaald begrip. Hoe sluit dat aan bij de deugd als houding?",
       "options": [
@@ -757,7 +757,7 @@
       "source": "Transcript les 6"
     },
     {
-      "id": "h07-q023",
+      "id": "les06-q023",
       "type": "multiple",
       "question": "Welke uitspraken over \"het juiste midden\" bij Aristoteles kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -795,7 +795,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 59-60"
     },
     {
-      "id": "h07-q024",
+      "id": "les06-q024",
       "type": "single",
       "question": "Van Tongeren past de leer van het midden toe op het kweken en klonen van menselijke embryo's. Wat doet een deugdethische analyse hier eerst?",
       "options": [
@@ -834,7 +834,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 60-61"
     },
     {
-      "id": "h07-q025",
+      "id": "les06-q025",
       "type": "multiple",
       "question": "Om het midden fijner te bepalen, kijkt Aristoteles volgens Van Tongeren naar verschillende aspecten van een situatie. Welke aspecten worden genoemd? Duid alle juiste antwoorden aan.",
       "options": [
@@ -872,7 +872,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 61-62"
     },
     {
-      "id": "h07-q026",
+      "id": "les06-q026",
       "type": "single",
       "question": "Volgens Van Tongeren blijft de vraag \"Mag men dit wel of niet doen?\" nog op een ander soort ethiek georiënteerd. Waar gaat het in de deugdethiek wél om?",
       "options": [
@@ -910,7 +910,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 62"
     },
     {
-      "id": "h07-q027",
+      "id": "les06-q027",
       "type": "multiple",
       "question": "Een deugdethische bespreking van een maatschappelijke kwestie (zoals embryo-onderzoek) zou volgens Van Tongeren... Duid alle juiste antwoorden aan.",
       "options": [
@@ -948,7 +948,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 62-63"
     },
     {
-      "id": "h07-q028",
+      "id": "les06-q028",
       "type": "single",
       "question": "Aristoteles ziet dat het midden niet voor iedereen en in elke situatie hetzelfde is. Waarom is hij volgens Van Tongeren toch geen relativist?",
       "options": [
@@ -987,7 +987,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 63"
     },
     {
-      "id": "h07-q029",
+      "id": "les06-q029",
       "type": "multiple",
       "question": "Hoe leer je volgens de (aristotelische) deugdethiek goed handelen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1025,7 +1025,7 @@
       "source": "Les 6, dia 7 en 11; Van Tongeren, Deugdelijk leven, H4, p. 63-64"
     },
     {
-      "id": "h07-q030",
+      "id": "les06-q030",
       "type": "truefalse",
       "question": "Volgens Van Tongeren is ethisch vragen paradoxaal: je vraagt naar het goede omdat je het nog niet weet, maar je kunt het alleen zinvol vragen omdat je het in zekere zin al weet.",
       "correct": [
@@ -1040,7 +1040,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 63"
     },
     {
-      "id": "h07-q031",
+      "id": "les06-q031",
       "type": "single",
       "question": "Wat betekent het volgens Van Tongeren als we het moeilijk vinden om het midden te bepalen?",
       "options": [
@@ -1078,7 +1078,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 63"
     },
     {
-      "id": "h07-q032",
+      "id": "les06-q032",
       "type": "multiple",
       "question": "Welke uitspraken over verstandigheid (phronesis) als centrale deugd kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1116,7 +1116,7 @@
       "source": "Les 6, dia 9; quiz H7"
     },
     {
-      "id": "h07-q033",
+      "id": "les06-q033",
       "type": "single",
       "question": "Hoe heet de deugd van de verstandigheid in het Grieks en in het Latijn?",
       "options": [
@@ -1154,7 +1154,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 65; H5, p. 71"
     },
     {
-      "id": "h07-q034",
+      "id": "les06-q034",
       "type": "single",
       "question": "Aristoteles onderscheidt twee manieren van denken. Waarop is de perfectie van het **eerste**, theoretische denken (kennis, inzicht, wijsheid) uiteindelijk gericht?",
       "options": [
@@ -1192,7 +1192,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 65"
     },
     {
-      "id": "h07-q035",
+      "id": "les06-q035",
       "type": "single",
       "question": "Aristoteles' favoriete voorbeeld voor de verstandige mens is de boogschutter. Wat weet een goede boogschutter?",
       "options": [
@@ -1230,7 +1230,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 65-66"
     },
     {
-      "id": "h07-q036",
+      "id": "les06-q036",
       "type": "single",
       "question": "Iemand ziet een drenkeling en springt meteen in het water om hem te redden, zonder te beseffen dat hij zelf niet kan zwemmen en zonder de reddingsboei op te merken die klaar hing. Hoe beoordeelt Van Tongeren dit?",
       "options": [
@@ -1268,7 +1268,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 66"
     },
     {
-      "id": "h07-q037",
+      "id": "les06-q037",
       "type": "multiple",
       "question": "Welke uitspraken over de verhouding tussen verstandigheid en de karakterdeugden kloppen volgens Van Tongeren? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1306,7 +1306,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 66"
     },
     {
-      "id": "h07-q038",
+      "id": "les06-q038",
       "type": "truefalse",
       "question": "Van Tongeren is het eens met Socrates en de Stoïcijnen dat de deugd uiteindelijk alleen een kwestie van weten is.",
       "correct": [
@@ -1321,7 +1321,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 64-65"
     },
     {
-      "id": "h07-q039",
+      "id": "les06-q039",
       "type": "single",
       "question": "Van Tongeren noemt de houding van de deugdzame een \"weten te\". Welk voorbeeld gebruikt hij?",
       "options": [
@@ -1359,7 +1359,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H4, p. 64"
     },
     {
-      "id": "h07-q040",
+      "id": "les06-q040",
       "type": "multiple",
       "question": "Hoe kom je volgens Aristoteles (en Van Tongeren) te weten welke deugden er zijn? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1397,7 +1397,7 @@
       "source": "Les 6, dia 11; Van Tongeren, Deugdelijk leven, H5, p. 67-68"
     },
     {
-      "id": "h07-q041",
+      "id": "les06-q041",
       "type": "single",
       "question": "Welk paar geeft dia 11 als voorbeeld van **actuele** deugden (naast \"tijdloze\" zoals rechtvaardigheid en moed)?",
       "options": [
@@ -1435,7 +1435,7 @@
       "source": "Les 6, dia 11"
     },
     {
-      "id": "h07-q042",
+      "id": "les06-q042",
       "type": "single",
       "question": "Volgens Van Tongeren dachten verschillende auteurs bij \"moed\" aan verschillende figuren. Welke koppeling klopt?",
       "options": [
@@ -1473,7 +1473,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 68-69"
     },
     {
-      "id": "h07-q043",
+      "id": "les06-q043",
       "type": "multiple",
       "question": "Aristoteles beschrijft karakterdeugden als een midden tussen twee uitersten. Welke koppelingen zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1512,7 +1512,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 69-70"
     },
     {
-      "id": "h07-q044",
+      "id": "les06-q044",
       "type": "single",
       "question": "Aristoteles noemt **nemesis** als deugd. Wat bedoelt hij daarmee?",
       "options": [
@@ -1550,7 +1550,7 @@
       "source": "Les 6, dia 11; Van Tongeren, Deugdelijk leven, H5, p. 70"
     },
     {
-      "id": "h07-q045",
+      "id": "les06-q045",
       "type": "truefalse",
       "question": "Aristoteles geeft een vaste, afgesloten lijst van deugden die voor alle tijden geldt.",
       "correct": [
@@ -1565,7 +1565,7 @@
       "source": "Les 6, dia 11"
     },
     {
-      "id": "h07-q046",
+      "id": "les06-q046",
       "type": "multiple",
       "question": "Welke deugden behoren tot de vier kardinale deugden? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1607,7 +1607,7 @@
       "source": "Les 6, dia 12; quiz H7"
     },
     {
-      "id": "h07-q047",
+      "id": "les06-q047",
       "type": "single",
       "question": "Wie noemde de vier kardinale deugden voor het eerst als groep, en wie gaf ze de naam \"kardinaal\"?",
       "options": [
@@ -1646,7 +1646,7 @@
       "source": "Les 6, dia 12; Van Tongeren, Deugdelijk leven, H5, p. 71"
     },
     {
-      "id": "h07-q048",
+      "id": "les06-q048",
       "type": "single",
       "question": "Waar verwijst de term \"kardinaal\" (van het Latijnse *cardo*) naar?",
       "options": [
@@ -1684,7 +1684,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 71; transcript les 6"
     },
     {
-      "id": "h07-q049",
+      "id": "les06-q049",
       "type": "multiple",
       "question": "De kardinale deugden spreken vier niveaus van het menszijn aan. Welke koppelingen zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1723,7 +1723,7 @@
       "source": "Les 6, dia 13; quiz H7"
     },
     {
-      "id": "h07-q050",
+      "id": "les06-q050",
       "type": "single",
       "question": "Volgens Plato is er een parallel tussen de structuur van de samenleving en die van de mens. Wanneer is een mens volgens deze visie rechtvaardig?",
       "options": [
@@ -1762,7 +1762,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 72-73"
     },
     {
-      "id": "h07-q051",
+      "id": "les06-q051",
       "type": "single",
       "question": "Bij Plato worden de lagen van de mens symbolisch gelokaliseerd. Welke koppeling is correct?",
       "options": [
@@ -1800,7 +1800,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 73"
     },
     {
-      "id": "h07-q052",
+      "id": "les06-q052",
       "type": "truefalse",
       "question": "Rechtvaardigheid wordt de hoogste deugd genoemd omdat zij ervoor zorgt dat alle onderdelen hun juiste plaats hebben.",
       "correct": [
@@ -1815,7 +1815,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 72-73"
     },
     {
-      "id": "h07-q053",
+      "id": "les06-q053",
       "type": "multiple",
       "question": "Welke uitspraken over de matigheid (temperantia) kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1852,7 +1852,7 @@
       "source": "Les 6, dia 13; Van Tongeren, Deugdelijk leven, H5, p. 71; transcript les 6"
     },
     {
-      "id": "h07-q054",
+      "id": "les06-q054",
       "type": "single",
       "question": "Welke beschrijving van moed sluit het best aan bij de cursus?",
       "options": [
@@ -1890,7 +1890,7 @@
       "source": "Transcript les 6; Van Tongeren, Deugdelijk leven, H5, p. 70"
     },
     {
-      "id": "h07-q055",
+      "id": "les06-q055",
       "type": "multiple",
       "question": "Welke uitspraken over rechtvaardigheid als kardinale deugd kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1929,7 +1929,7 @@
       "source": "Les 6, dia 12; quiz H7"
     },
     {
-      "id": "h07-q056",
+      "id": "les06-q056",
       "type": "single",
       "question": "Een bedrijf vraagt zich af hoeveel meer een ingenieur mag verdienen dan een lid van het onderhoudspersoneel. Over welke vorm van rechtvaardigheid gaat deze vraag?",
       "options": [
@@ -1967,7 +1967,7 @@
       "source": "Les 6, dia 12; transcript les 6"
     },
     {
-      "id": "h07-q057",
+      "id": "les06-q057",
       "type": "single",
       "question": "Iemand steelt je fiets. Volgens de retributieve (correctieve) rechtvaardigheid wordt het onrecht hersteld wanneer...",
       "options": [
@@ -2005,7 +2005,7 @@
       "source": "Les 6, dia 12; Van Tongeren, Deugdelijk leven, H5, p. 72"
     },
     {
-      "id": "h07-q058",
+      "id": "les06-q058",
       "type": "truefalse",
       "question": "Bij distributieve rechtvaardigheid is de gelijkheid volgens Van Tongeren mathematisch: iedereen krijgt exact hetzelfde.",
       "correct": [
@@ -2020,7 +2020,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 72"
     },
     {
-      "id": "h07-q059",
+      "id": "les06-q059",
       "type": "multiple",
       "question": "Waarom noemt Van Tongeren rechtvaardigheid \"misschien wel de meest gecompliceerde deugd\"? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2057,7 +2057,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 71-72"
     },
     {
-      "id": "h07-q060",
+      "id": "les06-q060",
       "type": "single",
       "question": "Welke Latijnse benaming hoort bij de matigheid?",
       "options": [
@@ -2095,7 +2095,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 71"
     },
     {
-      "id": "h07-q061",
+      "id": "les06-q061",
       "type": "single",
       "question": "Thomas van Aquino werkt de vier kardinale deugden in de *Summa Theologiae* uit tot een netwerk van tientallen deugden. Hoe doet hij dat?",
       "options": [
@@ -2133,7 +2133,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 74"
     },
     {
-      "id": "h07-q062",
+      "id": "les06-q062",
       "type": "multiple",
       "question": "Wat zegt Thomas van Aquino over de onderverdeling van de rechtvaardigheid? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2171,7 +2171,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 75"
     },
     {
-      "id": "h07-q063",
+      "id": "les06-q063",
       "type": "single",
       "question": "Waarom behandelt Thomas van Aquino de verstandigheid als eerste van de kardinale deugden?",
       "options": [
@@ -2209,7 +2209,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 75"
     },
     {
-      "id": "h07-q064",
+      "id": "les06-q064",
       "type": "single",
       "question": "Welke auteur publiceerde in 1995 een bestseller over een twintigtal deugden, waaronder compassie, barmhartigheid en de liefde als agapè?",
       "options": [
@@ -2247,7 +2247,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 76-77"
     },
     {
-      "id": "h07-q065",
+      "id": "les06-q065",
       "type": "single",
       "question": "Wat ontbreekt volgens dia 14 in de klassieke beschrijving van de goede mens, die \"goed weet te denken\" en \"het goede weet na te streven\"?",
       "options": [
@@ -2285,7 +2285,7 @@
       "source": "Les 6, dia 14"
     },
     {
-      "id": "h07-q066",
+      "id": "les06-q066",
       "type": "multiple",
       "question": "Welke uitspraken over de wil en de klassieke (Griekse) ethiek kloppen volgens Van Tongeren? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2323,7 +2323,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 77-78"
     },
     {
-      "id": "h07-q067",
+      "id": "les06-q067",
       "type": "truefalse",
       "question": "Volgens de klassieke oudheid is kwaad doen in essentie een gebrek aan inzicht of een vergissing.",
       "correct": [
@@ -2338,7 +2338,7 @@
       "source": "Les 6, dia 14-15"
     },
     {
-      "id": "h07-q068",
+      "id": "les06-q068",
       "type": "single",
       "question": "Wat is volgens Augustinus de meest adequate verklaring voor het bestaan van kwaad handelen?",
       "options": [
@@ -2376,7 +2376,7 @@
       "source": "Les 6, dia 15; voorbeeldvragen 2026"
     },
     {
-      "id": "h07-q069",
+      "id": "les06-q069",
       "type": "multiple",
       "question": "Welke uitspraken over Augustinus kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2414,7 +2414,7 @@
       "source": "Les 6, dia 15; transcript les 6"
     },
     {
-      "id": "h07-q070",
+      "id": "les06-q070",
       "type": "multiple",
       "question": "Augustinus besluit dat het echte kwaad een eigen oorsprong moet hebben: de wil. Welke redeneringen ondersteunen dat? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2453,7 +2453,7 @@
       "source": "Les 6, dia 15; Van Tongeren, Deugdelijk leven, H5, p. 78"
     },
     {
-      "id": "h07-q071",
+      "id": "les06-q071",
       "type": "single",
       "question": "Hoe wordt het kwaad in religieuze, christelijke taal volgens Van Tongeren omschreven?",
       "options": [
@@ -2491,7 +2491,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 78"
     },
     {
-      "id": "h07-q072",
+      "id": "les06-q072",
       "type": "multiple",
       "question": "Volgens Augustinus is de goede wil \"het enige dat echt goed is\". Welke uitspraken hierover kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2529,7 +2529,7 @@
       "source": "Les 6, dia 16; quiz H7"
     },
     {
-      "id": "h07-q073",
+      "id": "les06-q073",
       "type": "single",
       "question": "Welk voorbeeld illustreert volgens Van Tongeren het best dat goede kwaliteiten slecht gebruikt kunnen worden, wat de goede wil niet kan?",
       "options": [
@@ -2567,7 +2567,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 79"
     },
     {
-      "id": "h07-q074",
+      "id": "les06-q074",
       "type": "single",
       "question": "Hoe kun je volgens Augustinus en Van Tongeren de wil zo vormen dat hij het goede wil?",
       "options": [
@@ -2605,7 +2605,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 79-80"
     },
     {
-      "id": "h07-q075",
+      "id": "les06-q075",
       "type": "single",
       "question": "Petrus Lombardus stelde uit citaten van Augustinus een definitie van de deugd samen. Welk element van die definitie is volgens Van Tongeren het belangrijkste?",
       "options": [
@@ -2644,7 +2644,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 80"
     },
     {
-      "id": "h07-q076",
+      "id": "les06-q076",
       "type": "single",
       "question": "Hoe verschilt de visie van Augustinus op het verwerven van het goede van die van Aristoteles?",
       "options": [
@@ -2683,7 +2683,7 @@
       "source": "Transcript les 6"
     },
     {
-      "id": "h07-q077",
+      "id": "les06-q077",
       "type": "multiple",
       "question": "Welke uitspraken over Thomas van Aquino (1225-1274) kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2722,7 +2722,7 @@
       "source": "Les 6, dia 16; transcript les 6"
     },
     {
-      "id": "h07-q078",
+      "id": "les06-q078",
       "type": "single",
       "question": "Iedereen weet dat veilig rijden belangrijk is, en wil dat ook. Toch zijn er snelheidslimieten. Hoe zou Thomas van Aquino de rol van zo'n verkeersregel zien?",
       "options": [
@@ -2761,7 +2761,7 @@
       "source": "Transcript les 6"
     },
     {
-      "id": "h07-q079",
+      "id": "les06-q079",
       "type": "single",
       "question": "Waarom heeft de wil volgens Thomas de autoriteit en de dwang van de wet nodig om de stap naar de rechtvaardigheid te zetten?",
       "options": [
@@ -2800,7 +2800,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 80"
     },
     {
-      "id": "h07-q080",
+      "id": "les06-q080",
       "type": "multiple",
       "question": "Welke deugden zijn de drie theologale deugden? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2842,7 +2842,7 @@
       "source": "Les 6, dia 17"
     },
     {
-      "id": "h07-q081",
+      "id": "les06-q081",
       "type": "single",
       "question": "Welke koppeling van de theologale deugden aan hun omschrijving is correct?",
       "options": [
@@ -2879,7 +2879,7 @@
       "source": "Les 6, dia 17"
     },
     {
-      "id": "h07-q082",
+      "id": "les06-q082",
       "type": "truefalse",
       "question": "Volgens Thomas van Aquino worden de theologale deugden niet verworven door oefening, maar ontvangen.",
       "correct": [
@@ -2894,7 +2894,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 80-81"
     },
     {
-      "id": "h07-q083",
+      "id": "les06-q083",
       "type": "multiple",
       "question": "Thomas onderscheidt drie soorten deugden. Welke uitspraken hierover kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2932,7 +2932,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 80"
     },
     {
-      "id": "h07-q084",
+      "id": "les06-q084",
       "type": "truefalse",
       "question": "Van Tongeren vermoedt dat de theologale deugden ook in een seculiere wereld niet zonder betekenis zijn.",
       "correct": [
@@ -2947,7 +2947,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 81"
     },
     {
-      "id": "h07-q085",
+      "id": "les06-q085",
       "type": "single",
       "question": "Comte-Sponville onderscheidt drie soorten liefde. Welke vorm is de liefde die zichzelf vergeet, niet nuttig of rationeel is, en zich toont in naastenliefde, barmhartigheid en vergeving?",
       "options": [
@@ -2985,7 +2985,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 81"
     },
     {
-      "id": "h07-q086",
+      "id": "les06-q086",
       "type": "single",
       "question": "Ook Descartes en Kant geven de wil een centrale plaats (Kant: \"niets kan zonder restrictie voor goed gehouden worden, behalve een goede wil\"). Wat is het grote verschil met Augustinus en Thomas?",
       "options": [
@@ -3024,7 +3024,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 81-83"
     },
     {
-      "id": "h07-q087",
+      "id": "les06-q087",
       "type": "single",
       "question": "Wat is bij Descartes de centrale deugd, waaruit hij de andere deugden afleidt?",
       "options": [
@@ -3062,7 +3062,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 82"
     },
     {
-      "id": "h07-q088",
+      "id": "les06-q088",
       "type": "truefalse",
       "question": "In de ethiek van Kant staat niet de deugd maar de plicht centraal, omdat het in de moraal volgens hem niet om het geluk mag gaan.",
       "correct": [
@@ -3077,7 +3077,7 @@
       "source": "Van Tongeren, Deugdelijk leven, H5, p. 83"
     },
     {
-      "id": "h07-q089",
+      "id": "les06-q089",
       "type": "single",
       "question": "Welke twee antwoorden geeft de cursus op het menselijke onvermogen om het goede te doen?",
       "options": [
@@ -3116,7 +3116,7 @@
       "source": "Les 6, dia 17; quiz H7"
     },
     {
-      "id": "h07-q090",
+      "id": "les06-q090",
       "type": "multiple",
       "question": "Welke uitspraken over de twee antwoorden op ons onvermogen om het goede te doen kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3155,7 +3155,7 @@
       "source": "Les 6, dia 17; transcript les 6"
     },
     {
-      "id": "h07-q091",
+      "id": "les06-q091",
       "type": "single",
       "question": "Ford besloot een ontwerpfout aan de Pinto niet te corrigeren omdat de aanpassing duurder werd ingeschat dan de verwachte schadeclaims. Welke interpretatie sluit het best aan bij een deugdethische benadering?",
       "options": [
@@ -3194,7 +3194,7 @@
       "source": "Voorbeeldvragen 2026; Les 6, dia 8"
     },
     {
-      "id": "h07-q092",
+      "id": "les06-q092",
       "type": "multiple",
       "question": "Welke van de volgende uitspraken passen het best bij een **deugdethische** redenering? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3238,7 +3238,7 @@
       "source": "Examen 2023-2024 (reconstructies); Les 6, dia 8"
     },
     {
-      "id": "h07-q093",
+      "id": "les06-q093",
       "type": "single",
       "question": "Twee ingenieurs melden allebei een veiligheidsprobleem. Ingenieur A doet het enkel uit angst voor een boete; ingenieur B doet het omdat zorg voor veiligheid een vast deel van haar houding is geworden. Hoe beoordeelt de deugdethiek dit?",
       "options": [
@@ -3277,7 +3277,7 @@
       "source": "Les 6, dia 8-9"
     },
     {
-      "id": "h07-q094",
+      "id": "les06-q094",
       "type": "truefalse",
       "question": "De docent geeft toe dat de juiste houding niet meetbaar is, maar stelt dat je via gevolgen of regels alleen toch niet alles vat.",
       "correct": [

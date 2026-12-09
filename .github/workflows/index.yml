@@ -18,8 +18,12 @@ jobs:
         run: |
           node -e '
             const fs = require("fs");
+            let lessons;
+            try { lessons = JSON.parse(fs.readFileSync("chapters/index.json", "utf8")).lessons; } catch {}
             const chapters = fs.readdirSync("chapters").filter(f => f.toLowerCase().endsWith(".json") && f !== "index.json").sort();
-            fs.writeFileSync("chapters/index.json", JSON.stringify({ format: "rzl-oefenplatform-index", version: 1, chapters }, null, 2) + "\n");
+            const index = { format: "rzl-oefenplatform-index", version: 1, chapters };
+            if (Array.isArray(lessons)) index.lessons = lessons;
+            fs.writeFileSync("chapters/index.json", JSON.stringify(index, null, 2) + "\n");
             console.log(chapters.length + " hoofdstukken");
           '
       - name: Committen als er iets veranderd is

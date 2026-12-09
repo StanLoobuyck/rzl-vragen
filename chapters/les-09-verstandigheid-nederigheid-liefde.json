@@ -2,15 +2,15 @@
   "format": "rzl-oefenplatform",
   "version": 1,
   "chapter": {
-    "id": "h10",
-    "number": 10,
+    "id": "les09",
+    "number": 9,
     "title": "Verstandigheid, nederigheid en liefde",
     "description": "Handelen in onzekerheid, engineering als normatieve praktijk, prudentia, nederigheid en caritas, en wat als het misgaat (Job en vergeving).",
     "language": "nl"
   },
   "questions": [
     {
-      "id": "h10-q001",
+      "id": "les09-q001",
       "type": "single",
       "question": "Op welk artikel steunt de les over handelen in onzekerheid?",
       "options": [
@@ -48,7 +48,7 @@
       "source": "Les 9, dia 2; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q002",
+      "id": "les09-q002",
       "type": "multiple",
       "question": "Welke bronnen van morele handelingsonzekerheid voor ingenieurs noemen Bergen en Robaey? Duid alle juiste antwoorden aan.",
       "options": [
@@ -91,7 +91,7 @@
       "source": "Les 9, dia 3"
     },
     {
-      "id": "h10-q003",
+      "id": "les09-q003",
       "type": "single",
       "question": "Wat bedoelt men met 'onbekende onbekenden'?",
       "options": [
@@ -129,7 +129,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q004",
+      "id": "les09-q004",
       "type": "single",
       "question": "Welk voorbeeld illustreert in de les vooral dat het onbepaald is hoe actoren later met een technologie zullen omgaan?",
       "options": [
@@ -167,7 +167,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q005",
+      "id": "les09-q005",
       "type": "multiple",
       "question": "Welke voorbeelden worden in de les gebruikt om te tonen dat technologie gebruikt wordt op manieren die de ontwikkelaars niet voorzagen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -205,7 +205,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q006",
+      "id": "les09-q006",
       "type": "single",
       "question": "Naast epistemische onzekerheid is er volgens de les ook morele onzekerheid. Wat houdt die in?",
       "options": [
@@ -243,7 +243,7 @@
       "source": "Les 9, dia 3; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q007",
+      "id": "les09-q007",
       "type": "truefalse",
       "question": "Volgens Bergen en Robaey is niet handelen in onzekere situaties de veiligste, moreel neutrale keuze.",
       "correct": [
@@ -258,7 +258,7 @@
       "source": "Les 9, dia 3"
     },
     {
-      "id": "h10-q008",
+      "id": "les09-q008",
       "type": "truefalse",
       "question": "Dat waardeoordelen veranderen in de tijd (bv. risicotolerantie) is een van de redenen waarom ingenieurs moreel onzeker handelen.",
       "correct": [
@@ -273,7 +273,7 @@
       "source": "Les 9, dia 3"
     },
     {
-      "id": "h10-q009",
+      "id": "les09-q009",
       "type": "single",
       "question": "Een team ontwerpt een nieuwe medische sensor. Pas tijdens de eerste testen blijkt het materiaal zich anders te gedragen dan de berekeningen voorspelden. Welke bron van onzekerheid uit de les illustreert dit het best?",
       "options": [
@@ -311,7 +311,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q010",
+      "id": "les09-q010",
       "type": "single",
       "question": "Van wie komt de term 'normatieve praktijk' waarmee Bergen en Robaey engineering typeren?",
       "options": [
@@ -349,7 +349,7 @@
       "source": "Les 9, dia 4"
     },
     {
-      "id": "h10-q011",
+      "id": "les09-q011",
       "type": "single",
       "question": "Waarom is engineering volgens de les een *normatieve* praktijk?",
       "options": [
@@ -386,7 +386,7 @@
       "source": "Les 9, dia 4; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q012",
+      "id": "les09-q012",
       "type": "multiple",
       "question": "Welke voorbeelden zijn volgens de les *interne* goederen van engineering? Duid alle juiste antwoorden aan.",
       "options": [
@@ -429,7 +429,7 @@
       "source": "Les 9, dia 4"
     },
     {
-      "id": "h10-q013",
+      "id": "les09-q013",
       "type": "multiple",
       "question": "Welke uitspraken over de verhouding tussen praktijken en instituties kloppen volgens de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -472,7 +472,7 @@
       "source": "Les 9, dia 4; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q014",
+      "id": "les09-q014",
       "type": "single",
       "question": "Welke rol krijgen deugden in het verhaal van interne en externe goederen?",
       "options": [
@@ -510,7 +510,7 @@
       "source": "Les 9, dia 4"
     },
     {
-      "id": "h10-q015",
+      "id": "les09-q015",
       "type": "single",
       "question": "Welk voorbeeld gebruikte de docent om de spanning tussen interne en externe goederen te illustreren?",
       "options": [
@@ -548,7 +548,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q016",
+      "id": "les09-q016",
       "type": "truefalse",
       "question": "De spanning tussen interne en externe goederen is volgens de les een uitzonderlijk probleem dat alleen in slecht geleide bedrijven voorkomt.",
       "correct": [
@@ -563,7 +563,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q017",
+      "id": "les09-q017",
       "type": "single",
       "question": "Een ingenieur in een start-up merkt dat de directie een veiligheidstest wil schrappen om een lancering met een grote investeerder te halen. In de termen van MacIntyre gaat het hier om ...",
       "options": [
@@ -601,7 +601,7 @@
       "source": "Les 9, dia 4"
     },
     {
-      "id": "h10-q018",
+      "id": "les09-q018",
       "type": "multiple",
       "question": "Waarom past deugdethiek volgens de les goed bij engineering? Duid alle juiste antwoorden aan.",
       "options": [
@@ -643,7 +643,7 @@
       "source": "Les 9, dia 5"
     },
     {
-      "id": "h10-q019",
+      "id": "les09-q019",
       "type": "single",
       "question": "Waarop steunt volgens de les het oordeelsvermogen van de ingenieur in onzekere situaties?",
       "options": [
@@ -681,7 +681,7 @@
       "source": "Les 9, dia 5"
     },
     {
-      "id": "h10-q020",
+      "id": "les09-q020",
       "type": "multiple",
       "question": "Waarom is de ontwikkeling van mRNA-vaccins tijdens COVID-19 paradigmatisch voor ontwikkeling in onzekerheid? Duid alle juiste antwoorden aan.",
       "options": [
@@ -724,7 +724,7 @@
       "source": "Les 9, dia 6"
     },
     {
-      "id": "h10-q021",
+      "id": "les09-q021",
       "type": "multiple",
       "question": "Waarom schoten de klassieke ethische benaderingen tekort in de vaccincasus? Duid alle juiste antwoorden aan.",
       "options": [
@@ -762,7 +762,7 @@
       "source": "Les 9, dia 6; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q022",
+      "id": "les09-q022",
       "type": "single",
       "question": "Wat vroeg de vaccincasus volgens Bergen en Robaey uiteindelijk van experten?",
       "options": [
@@ -800,7 +800,7 @@
       "source": "Les 9, dia 6"
     },
     {
-      "id": "h10-q023",
+      "id": "les09-q023",
       "type": "truefalse",
       "question": "In de vaccincasus kon afwijken van de gevestigde testprotocollen een rationele en moreel verantwoorde beslissing zijn.",
       "correct": [
@@ -815,7 +815,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q024",
+      "id": "les09-q024",
       "type": "truefalse",
       "question": "De onzekerheid in de vaccincasus was symmetrisch: niet alleen de langetermijneffecten van de vaccins, ook die van het virus zelf (bv. long COVID) waren onbekend.",
       "correct": [
@@ -830,7 +830,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q025",
+      "id": "les09-q025",
       "type": "single",
       "question": "Wat bedoelt de les met 'normatieve ambiguïteit' in de vaccincasus?",
       "options": [
@@ -868,7 +868,7 @@
       "source": "Les 9, dia 6"
     },
     {
-      "id": "h10-q026",
+      "id": "les09-q026",
       "type": "single",
       "question": "Een overheid moet beslissen over een nieuw beschermingsmiddel tegen een snel verspreidende ziekte. Er zijn geen langetermijngegevens en de regels zeggen niets over uitzonderlijke omstandigheden. Welke houding sluit het best aan bij de les?",
       "options": [
@@ -907,7 +907,7 @@
       "source": "Les 9, dia 6; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q027",
+      "id": "les09-q027",
       "type": "single",
       "question": "Hoe definieert Thomas van Aquino prudentia?",
       "options": [
@@ -945,7 +945,7 @@
       "source": "Les 9, dia 7"
     },
     {
-      "id": "h10-q028",
+      "id": "les09-q028",
       "type": "single",
       "question": "Welke begrippen verwijzen naar dezelfde deugd?",
       "options": [
@@ -983,7 +983,7 @@
       "source": "Les 9, dia 5 en 7"
     },
     {
-      "id": "h10-q029",
+      "id": "les09-q029",
       "type": "multiple",
       "question": "Welke uitspraken over prudentia kloppen volgens Thomas van Aquino? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1026,7 +1026,7 @@
       "source": "Les 9, dia 7"
     },
     {
-      "id": "h10-q030",
+      "id": "les09-q030",
       "type": "single",
       "question": "Waarom noemt men prudentia het 'structurele centrum' van de deugden?",
       "options": [
@@ -1064,7 +1064,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q031",
+      "id": "les09-q031",
       "type": "single",
       "question": "Wat is het fundamentele verschil tussen prudentia en astutia (sluwheid)?",
       "options": [
@@ -1102,7 +1102,7 @@
       "source": "Les 9, dia 7"
     },
     {
-      "id": "h10-q032",
+      "id": "les09-q032",
       "type": "single",
       "question": "Een manager vindt een slimme juridische constructie om een milieuregel te omzeilen en zo veel kosten te besparen. Hoe beoordeel je dit volgens Thomas?",
       "options": [
@@ -1140,7 +1140,7 @@
       "source": "Les 9, dia 7; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q033",
+      "id": "les09-q033",
       "type": "single",
       "question": "Tussen welke twee uitersten ligt verstandigheid volgens de les?",
       "options": [
@@ -1178,7 +1178,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q034",
+      "id": "les09-q034",
       "type": "truefalse",
       "question": "De Latijnse term prudentia betekent in deze les vooral voorzichtigheid in de zin van liever niets ondernemen wanneer het onzeker is.",
       "correct": [
@@ -1193,7 +1193,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q035",
+      "id": "les09-q035",
       "type": "truefalse",
       "question": "Volgens Thomas van Aquino is prudentia in wezen aangeleerd: ze groeit door oefening en ervaring, zoals een habitus.",
       "correct": [
@@ -1208,7 +1208,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q036",
+      "id": "les09-q036",
       "type": "multiple",
       "question": "Waarom is prudentia volgens dia 'Prudentia in context' niet voldoende op zichzelf? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1251,7 +1251,7 @@
       "source": "Les 9, dia 8"
     },
     {
-      "id": "h10-q037",
+      "id": "les09-q037",
       "type": "single",
       "question": "Welke uitspraak vat de wederzijdse afhankelijkheid tussen prudentia en de andere deugden het best samen?",
       "options": [
@@ -1289,7 +1289,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q038",
+      "id": "les09-q038",
       "type": "multiple",
       "question": "Welke bestanddelen veronderstelt prudentia volgens de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1333,7 +1333,7 @@
       "source": "Les 9, dia 8"
     },
     {
-      "id": "h10-q039",
+      "id": "les09-q039",
       "type": "single",
       "question": "Wat betekent docilitas als bestanddeel van prudentia?",
       "options": [
@@ -1370,7 +1370,7 @@
       "source": "Les 9, dia 8; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q040",
+      "id": "les09-q040",
       "type": "single",
       "question": "Wat betekent memoria als bestanddeel van prudentia?",
       "options": [
@@ -1407,7 +1407,7 @@
       "source": "Les 9, dia 8; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q041",
+      "id": "les09-q041",
       "type": "single",
       "question": "Een ervaren ingenieur raadpleegt voor een nieuw brugontwerp de rapporten over eerdere instortingen elders in de wereld. Welk bestanddeel van prudentia toont hij vooral?",
       "options": [
@@ -1445,7 +1445,7 @@
       "source": "Les 9, dia 8"
     },
     {
-      "id": "h10-q042",
+      "id": "les09-q042",
       "type": "truefalse",
       "question": "Epistemische nederigheid ligt volgens de les ook aan de basis van de wetenschappelijke praktijk, waarin hypotheses getoetst en bijgestuurd worden.",
       "correct": [
@@ -1460,7 +1460,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q043",
+      "id": "les09-q043",
       "type": "multiple",
       "question": "Wat is nederigheid volgens de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1502,7 +1502,7 @@
       "source": "Les 9, dia 9"
     },
     {
-      "id": "h10-q044",
+      "id": "les09-q044",
       "type": "single",
       "question": "Wat is volgens de les het omgekeerde van epistemische nederigheid?",
       "options": [
@@ -1540,7 +1540,7 @@
       "source": "Les 9, dia 9"
     },
     {
-      "id": "h10-q045",
+      "id": "les09-q045",
       "type": "multiple",
       "question": "Welke uitspraken over epistemische hoogmoed kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1582,7 +1582,7 @@
       "source": "Les 9, dia 9; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q046",
+      "id": "les09-q046",
       "type": "single",
       "question": "Waarom maakt nederigheid volgens de les een juiste waarneming mogelijk?",
       "options": [
@@ -1620,7 +1620,7 @@
       "source": "Les 9, dia 9; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q047",
+      "id": "les09-q047",
       "type": "truefalse",
       "question": "Nederigheid houdt volgens de les ook in dat men erkent niet zelf de oorsprong te zijn van wat men weet en kan.",
       "correct": [
@@ -1635,7 +1635,7 @@
       "source": "Les 9, dia 9"
     },
     {
-      "id": "h10-q048",
+      "id": "les09-q048",
       "type": "single",
       "question": "Welk voorbeeld gaf de docent van epistemische hoogmoed?",
       "options": [
@@ -1673,7 +1673,7 @@
       "source": "Les 9 (lesvoorbeeld, samenvatting Van Hecke)"
     },
     {
-      "id": "h10-q049",
+      "id": "les09-q049",
       "type": "multiple",
       "question": "Waarom is het volgens de les in de praktijk vaak moeilijk om fouten toe te geven? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1716,7 +1716,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q050",
+      "id": "les09-q050",
       "type": "single",
       "question": "Een junior ingenieur wijst tijdens een vergadering op een mogelijke fout in het ontwerp van de projectleider. Welke reactie toont de deugd van nederigheid?",
       "options": [
@@ -1754,7 +1754,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q051",
+      "id": "les09-q051",
       "type": "truefalse",
       "question": "Nederigheid is volgens de les een noodzakelijke voorwaarde voor verstandigheid.",
       "correct": [
@@ -1769,7 +1769,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q052",
+      "id": "les09-q052",
       "type": "single",
       "question": "Waarom is nederigheid volgens de les bijzonder belangrijk voor ingenieurs?",
       "options": [
@@ -1807,7 +1807,7 @@
       "source": "Les 9, dia 9; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q053",
+      "id": "les09-q053",
       "type": "multiple",
       "question": "Welke uitspraken over caritas (liefde) bij Thomas van Aquino kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1850,7 +1850,7 @@
       "source": "Les 9, dia 10"
     },
     {
-      "id": "h10-q054",
+      "id": "les09-q054",
       "type": "single",
       "question": "Hoe verhouden prudentia en caritas zich tot elkaar?",
       "options": [
@@ -1888,7 +1888,7 @@
       "source": "Les 9, dia 10"
     },
     {
-      "id": "h10-q055",
+      "id": "les09-q055",
       "type": "single",
       "question": "Wat bedoelt Thomas met 'caritas est forma virtutum'?",
       "options": [
@@ -1926,7 +1926,7 @@
       "source": "Les 9, dia 10"
     },
     {
-      "id": "h10-q056",
+      "id": "les09-q056",
       "type": "truefalse",
       "question": "Caritas, zoals Thomas het bedoelt, is een gevoel van sympathie of voorkeur voor bepaalde mensen.",
       "correct": [
@@ -1941,7 +1941,7 @@
       "source": "Les 9, dia 10"
     },
     {
-      "id": "h10-q057",
+      "id": "les09-q057",
       "type": "multiple",
       "question": "Welke kenmerken van caritas noemt dia 11? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1983,7 +1983,7 @@
       "source": "Les 9, dia 11"
     },
     {
-      "id": "h10-q058",
+      "id": "les09-q058",
       "type": "single",
       "question": "Wat betekent het dat caritas 'universeel in bereik, maar niet egalitair' is?",
       "options": [
@@ -2021,7 +2021,7 @@
       "source": "Les 9, dia 11; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q059",
+      "id": "les09-q059",
       "type": "multiple",
       "question": "Voor wie moet caritas zich volgens de les in het bijzonder uiten in daden van zorg? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2059,7 +2059,7 @@
       "source": "Les 9, dia 11"
     },
     {
-      "id": "h10-q060",
+      "id": "les09-q060",
       "type": "single",
       "question": "Hoe verbindt de les caritas met milieuzorg?",
       "options": [
@@ -2097,7 +2097,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q061",
+      "id": "les09-q061",
       "type": "single",
       "question": "Waar komt caritas volgens Thomas vandaan?",
       "options": [
@@ -2135,7 +2135,7 @@
       "source": "Les 9, dia 11; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q062",
+      "id": "les09-q062",
       "type": "truefalse",
       "question": "Volgens de les kan de ervaring van gegevenheid waarop caritas antwoordt ook op een niet-religieuze manier verwoord worden: de werkelijkheid verschijnt als een gave.",
       "correct": [
@@ -2150,7 +2150,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q063",
+      "id": "les09-q063",
       "type": "multiple",
       "question": "Welke dimensies vallen volgens de les onder het brede begrip caritas? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2192,7 +2192,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q064",
+      "id": "les09-q064",
       "type": "single",
       "question": "De docent zei dat zijn diepste motivatie om les te geven 'liefde voor zijn studenten' is. Welk punt uit de les illustreert dat?",
       "options": [
@@ -2230,7 +2230,7 @@
       "source": "Les 9, dia 11 (lesvoorbeeld, samenvatting Van Hecke)"
     },
     {
-      "id": "h10-q065",
+      "id": "les09-q065",
       "type": "multiple",
       "question": "Een ingenieur ontwerpt een waterzuiveringsinstallatie voor een afgelegen dorp. Welke elementen tonen hoe de drie deugden van deze les samenwerken? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2270,7 +2270,7 @@
       "source": "Les 9, dia 7-11"
     },
     {
-      "id": "h10-q066",
+      "id": "les09-q066",
       "type": "truefalse",
       "question": "Bij Thomas gaat caritas uiteindelijk, en zelfs op de eerste plaats, ook over het goede doen voor God (liefde tot God).",
       "correct": [
@@ -2285,7 +2285,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q067",
+      "id": "les09-q067",
       "type": "single",
       "question": "Welke rol speelt elke deugd in de structuur van deze les?",
       "options": [
@@ -2322,7 +2322,7 @@
       "source": "Les 9, dia 7-11"
     },
     {
-      "id": "h10-q068",
+      "id": "les09-q068",
       "type": "multiple",
       "question": "Welke begrippen zijn correct gekoppeld? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2364,7 +2364,7 @@
       "source": "Les 9, dia 7-10"
     },
     {
-      "id": "h10-q069",
+      "id": "les09-q069",
       "type": "single",
       "question": "Welke universele vraag staat centraal in het Boek Job zoals besproken in de les?",
       "options": [
@@ -2402,7 +2402,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q070",
+      "id": "les09-q070",
       "type": "multiple",
       "question": "Welke uitspraken over het Boek Job kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2445,7 +2445,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q071",
+      "id": "les09-q071",
       "type": "single",
       "question": "Waarom prijst God aan het einde van het boek Job, en niet zijn vrienden?",
       "options": [
@@ -2482,7 +2482,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q072",
+      "id": "les09-q072",
       "type": "truefalse",
       "question": "Het traditionele beeld van de 'geduldige Job' (vir admirandae patientiae) doet volgens de les recht aan het hele boek.",
       "correct": [
@@ -2497,7 +2497,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q073",
+      "id": "les09-q073",
       "type": "truefalse",
       "question": "Jobs slotwoorden zijn in het Hebreeuws dubbelzinnig, en dat open einde lijkt bewust: de lezer moet zelf nadenken over hoe om te gaan met onrecht en lijden.",
       "correct": [
@@ -2512,7 +2512,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q074",
+      "id": "les09-q074",
       "type": "single",
       "question": "Welke rol speelt Satan in de proloog van het boek Job zoals besproken in de les?",
       "options": [
@@ -2550,7 +2550,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q075",
+      "id": "les09-q075",
       "type": "single",
       "question": "Hoe wordt vergeving in de les omschreven?",
       "options": [
@@ -2587,7 +2587,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q076",
+      "id": "les09-q076",
       "type": "multiple",
       "question": "Wat is vergeving volgens de les *niet*? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2629,7 +2629,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q077",
+      "id": "les09-q077",
       "type": "truefalse",
       "question": "Morele verontwaardiging of wrok als eerste reactie op onrecht is volgens de les normaal en gepast.",
       "correct": [
@@ -2644,7 +2644,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q078",
+      "id": "les09-q078",
       "type": "multiple",
       "question": "Welke voorwaarden voor vergeving liggen volgens de les bij de dader? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2687,7 +2687,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q079",
+      "id": "les09-q079",
       "type": "multiple",
       "question": "Welke voorwaarden voor vergeving liggen volgens de les bij het slachtoffer? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2730,7 +2730,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q080",
+      "id": "les09-q080",
       "type": "single",
       "question": "Welke stelling over vergeving sluit het best aan bij de les?",
       "options": [
@@ -2768,7 +2768,7 @@
       "source": "Les 10 (samenvattingen medestudenten); Examen 2024"
     },
     {
-      "id": "h10-q081",
+      "id": "les09-q081",
       "type": "truefalse",
       "question": "Vergeving komt volgens de les niet in de plaats van het herstel van het onrecht en is inherent relationeel.",
       "correct": [
@@ -2782,7 +2782,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q082",
+      "id": "les09-q082",
       "type": "single",
       "question": "Waarom is vergeving volgens de les in de ingenieurswereld vaak extra moeilijk?",
       "options": [
@@ -2820,7 +2820,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q083",
+      "id": "les09-q083",
       "type": "multiple",
       "question": "Welke elementen gebruikt de les om te tonen dat vergeving centraal staat in de christelijke ethiek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2858,7 +2858,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q084",
+      "id": "les09-q084",
       "type": "single",
       "question": "Een collega heeft door slordigheid een fout gemaakt waardoor jouw project vertraging oploopt. Hij erkent zijn fout, legt uit wat er gebeurde en belooft zijn werkwijze aan te passen. Welke reactie sluit het best aan bij de les over vergeving?",
       "options": [
@@ -2896,7 +2896,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q085",
+      "id": "les09-q085",
       "type": "truefalse",
       "question": "Volgens de les is vergeving een klassieke aristotelische deugd, net zoals moed en matigheid.",
       "correct": [
@@ -2910,7 +2910,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q086",
+      "id": "les09-q086",
       "type": "multiple",
       "question": "Een energiebedrijf ontwikkelt een nieuw type batterijopslag voor het stroomnet. Welke elementen van deze situatie zijn voorbeelden van de handelingsonzekerheid die Bergen en Robaey beschrijven? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2948,7 +2948,7 @@
       "source": "Les 9, dia 3"
     },
     {
-      "id": "h10-q087",
+      "id": "les09-q087",
       "type": "multiple",
       "question": "Een ingenieursbureau weigert een lucratief contract omdat het ontwerp alleen haalbaar is door de veiligheidsmarges te verkleinen. Welke uitspraken interpreteren dit correct vanuit de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2987,7 +2987,7 @@
       "source": "Les 9, dia 4; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q088",
+      "id": "les09-q088",
       "type": "multiple",
       "question": "Welke reacties van een projectleider tonen een gebrek aan epistemische nederigheid? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3030,7 +3030,7 @@
       "source": "Les 9, dia 9; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q089",
+      "id": "les09-q089",
       "type": "multiple",
       "question": "Een softwarebedrijf moet beslissen of het een AI-systeem voor medische diagnose al vrijgeeft. Er zijn geen langetermijnstudies, er is geen regelgeving voor dit soort systemen en de risico's zijn moeilijk te kwantificeren. Welke uitspraken passen bij de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3074,7 +3074,7 @@
       "source": "Les 9, dia 6; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q090",
+      "id": "les09-q090",
       "type": "multiple",
       "question": "Welke uitspraken over het verband tussen deze les en eerdere lessen kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3112,7 +3112,7 @@
       "source": "Les 9, cursusnota's"
     },
     {
-      "id": "h10-q091",
+      "id": "les09-q091",
       "type": "multiple",
       "question": "Welke uitspraken over het verschil tussen prudentia en de deugden van de wil kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3155,7 +3155,7 @@
       "source": "Les 9, dia 8; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q092",
+      "id": "les09-q092",
       "type": "multiple",
       "question": "Iemand zegt: 'Nederigheid is voor ingenieurs gevaarlijk, want wie twijfelt aan zichzelf, durft geen beslissingen te nemen.' Welke tegenargumenten haal je uit de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3193,7 +3193,7 @@
       "source": "Les 9, dia 9; Les 9, cursusnota's"
     },
     {
-      "id": "h10-q093",
+      "id": "les09-q093",
       "type": "multiple",
       "question": "Welke uitspraken over het einde van het boek Job kloppen volgens de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3235,7 +3235,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q094",
+      "id": "les09-q094",
       "type": "multiple",
       "question": "Een bedrijf heeft door een ontwerpfout schade veroorzaakt bij omwonenden. Welke stappen van het bedrijf passen bij de voorwaarden voor vergeving aan de kant van de dader? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3278,7 +3278,7 @@
       "source": "Les 10 (samenvattingen medestudenten)"
     },
     {
-      "id": "h10-q095",
+      "id": "les09-q095",
       "type": "multiple",
       "question": "Welke uitspraken over phronesis in engineering kloppen volgens de les? Duid alle juiste antwoorden aan.",
       "options": [

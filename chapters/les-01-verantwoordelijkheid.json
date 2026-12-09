@@ -2,7 +2,7 @@
   "format": "rzl-oefenplatform",
   "version": 1,
   "chapter": {
-    "id": "h01",
+    "id": "les01",
     "number": 1,
     "title": "Verantwoordelijkheid",
     "description": "Rol-, morele en professionele verantwoordelijkheid, passieve en actieve verantwoordelijkheid, de Challenger-casus, separatism, technocratie, klokkenluiden en het Collingridge-dilemma.",
@@ -10,7 +10,7 @@
   },
   "questions": [
     {
-      "id": "h01-q001",
+      "id": "les01-q001",
       "type": "multiple",
       "question": "Welke ontwikkelingen tonen dat de samenleving van ingenieurs steeds meer maatschappelijke en ethische verantwoordelijkheid verwacht? Duid alle juiste antwoorden aan.",
       "options": [
@@ -49,7 +49,7 @@
       "source": "Les 1, dia 5"
     },
     {
-      "id": "h01-q002",
+      "id": "les01-q002",
       "type": "single",
       "question": "Wat eist ABET (Engineering Criteria 2000) behalve technische kennis van afgestudeerde ingenieurs?",
       "options": [
@@ -87,7 +87,7 @@
       "source": "Les 1, dia 5"
     },
     {
-      "id": "h01-q003",
+      "id": "les01-q003",
       "type": "multiple",
       "question": "Wat maakt het UNESCO-rapport van 2010 volgens de les bijzonder? Duid alle juiste antwoorden aan.",
       "options": [
@@ -124,7 +124,7 @@
       "source": "Les 1, dia 7"
     },
     {
-      "id": "h01-q004",
+      "id": "les01-q004",
       "type": "single",
       "question": "Welke verontrustende vaststelling uit het UNESCO-rapport van 2010 haalt de docent aan?",
       "options": [
@@ -161,7 +161,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q005",
+      "id": "les01-q005",
       "type": "single",
       "question": "Welke verschuiving in engineering ethics benoemt het UNESCO-rapport, en maakt de docent tot rode draad van het vak?",
       "options": [
@@ -199,7 +199,7 @@
       "source": "Les 1, dia 8; UNESCO 2010, p. 186"
     },
     {
-      "id": "h01-q006",
+      "id": "les01-q006",
       "type": "multiple",
       "question": "Welke uitspraken over ethische reflectie in engineering volgen het UNESCO-rapport en de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -237,7 +237,7 @@
       "source": "Les 1, dia 8"
     },
     {
-      "id": "h01-q007",
+      "id": "les01-q007",
       "type": "single",
       "question": "De docent vertelt hoe een webcam die toonde of de koffie klaar was, mee aan de basis lag van het internet zoals we het nu kennen. Wat illustreert dat voorbeeld vooral?",
       "options": [
@@ -275,7 +275,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q008",
+      "id": "les01-q008",
       "type": "multiple",
       "question": "Welke kaders gebruikt de les om de bredere maatschappelijke verantwoordelijkheid van ingenieurs en bedrijven te situeren? Duid alle juiste antwoorden aan.",
       "options": [
@@ -314,7 +314,7 @@
       "source": "Les 1, dia 7"
     },
     {
-      "id": "h01-q009",
+      "id": "les01-q009",
       "type": "single",
       "question": "Wat voegt 'Future Proof' toe aan de klassieke triple bottom line (People, Planet, Profit)?",
       "options": [
@@ -352,7 +352,7 @@
       "source": "Les 1, dia 7; transcriptie les 1"
     },
     {
-      "id": "h01-q010",
+      "id": "les01-q010",
       "type": "single",
       "question": "Welke vijf P's horen bij de UN 2030 Sustainable Development Goals zoals in de les voorgesteld?",
       "options": [
@@ -389,7 +389,7 @@
       "source": "Les 1, dia 7; transcriptie les 1"
     },
     {
-      "id": "h01-q011",
+      "id": "les01-q011",
       "type": "multiple",
       "question": "Welke vaardigheden en deugden noemde de rector in de openingstoespraak die de les aanhaalt? Duid alle juiste antwoorden aan.",
       "options": [
@@ -427,7 +427,7 @@
       "source": "Les 1, dia 9-10"
     },
     {
-      "id": "h01-q012",
+      "id": "les01-q012",
       "type": "single",
       "question": "Wat beoogt de leerlijn 'Ethiek en integriteit' van de faculteit ingenieurswetenschappen volgens de les?",
       "options": [
@@ -464,7 +464,7 @@
       "source": "Les 1, dia 4"
     },
     {
-      "id": "h01-q013",
+      "id": "les01-q013",
       "type": "single",
       "question": "Wat was de technische oorzaak van de Challenger-ramp (1986)?",
       "options": [
@@ -501,7 +501,7 @@
       "source": "Les 1, dia 13-14; Ethics ch. 1, p. 7-8"
     },
     {
-      "id": "h01-q014",
+      "id": "les01-q014",
       "type": "single",
       "question": "Welke volgorde van gebeurtenissen in de Challenger-casus is juist?",
       "options": [
@@ -538,7 +538,7 @@
       "source": "Les 1, dia 14"
     },
     {
-      "id": "h01-q015",
+      "id": "les01-q015",
       "type": "single",
       "question": "Wat gebeurde er volgens het handboek tijdens de onderbreking van het telefoonoverleg op de vooravond van de lancering?",
       "options": [
@@ -575,7 +575,7 @@
       "source": "Ethics ch. 1, p. 8"
     },
     {
-      "id": "h01-q016",
+      "id": "les01-q016",
       "type": "single",
       "question": "Wat was volgens het handboek en de les de kernfout van NASA rond de bewijslast?",
       "options": [
@@ -614,7 +614,7 @@
       "source": "Les 1, dia 16 (notities); Ethics ch. 1, p. 8 en 11"
     },
     {
-      "id": "h01-q017",
+      "id": "les01-q017",
       "type": "multiple",
       "question": "Welke factoren speelden mee in de beslissing om de Challenger toch te lanceren? Duid alle juiste antwoorden aan.",
       "options": [
@@ -652,7 +652,7 @@
       "source": "Ethics ch. 1, p. 8 en 12; transcriptie les 1"
     },
     {
-      "id": "h01-q018",
+      "id": "les01-q018",
       "type": "truefalse",
       "question": "Na de Challenger-ramp werden de verantwoordelijke ingenieurs en managers strafrechtelijk veroordeeld.",
       "correct": [
@@ -667,7 +667,7 @@
       "source": "Ethics ch. 1, p. 9; transcriptie les 1"
     },
     {
-      "id": "h01-q019",
+      "id": "les01-q019",
       "type": "single",
       "question": "Welke conclusie trok de presidentiële onderzoekscommissie na de Challenger-ramp volgens het handboek?",
       "options": [
@@ -704,7 +704,7 @@
       "source": "Ethics ch. 1, p. 8-9"
     },
     {
-      "id": "h01-q020",
+      "id": "les01-q020",
       "type": "truefalse",
       "question": "Bij de Challenger-ramp was het probleem met de O-ringen niet alleen voorzienbaar: de betrokkenen wisten het ook echt.",
       "correct": [
@@ -719,7 +719,7 @@
       "source": "Transcriptie les 1; Ethics ch. 1, p. 12"
     },
     {
-      "id": "h01-q021",
+      "id": "les01-q021",
       "type": "single",
       "question": "Welk ander voorbeeld noemt de docent waarin ingenieurs herhaaldelijk waarschuwden en een hoofdingenieur ontslag nam omdat hij er niet verantwoordelijk voor wilde zijn?",
       "options": [
@@ -757,7 +757,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q022",
+      "id": "les01-q022",
       "type": "single",
       "question": "Hoe definieert de les professionele verantwoordelijkheid?",
       "options": [
@@ -794,7 +794,7 @@
       "source": "Les 1, dia 15; Ethics ch. 1, p. 10"
     },
     {
-      "id": "h01-q023",
+      "id": "les01-q023",
       "type": "multiple",
       "question": "Welke uitspraken over rolverantwoordelijkheid zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -831,7 +831,7 @@
       "source": "Les 1, dia 15; Ethics ch. 1, p. 9-10"
     },
     {
-      "id": "h01-q024",
+      "id": "les01-q024",
       "type": "single",
       "question": "Waarop is morele verantwoordelijkheid gebaseerd?",
       "options": [
@@ -868,7 +868,7 @@
       "source": "Les 1, dia 15; Ethics ch. 1, p. 10"
     },
     {
-      "id": "h01-q025",
+      "id": "les01-q025",
       "type": "single",
       "question": "Boisjoly had in de Challenger-casus een conflict tussen twee rollen. Welke?",
       "options": [
@@ -906,7 +906,7 @@
       "source": "Ethics ch. 1, p. 10; transcriptie les 1"
     },
     {
-      "id": "h01-q026",
+      "id": "les01-q026",
       "type": "truefalse",
       "question": "Volgens het handboek kan morele verantwoordelijkheid rolverantwoordelijkheid ook beperken, omdat sommige rollen immorele verplichtingen met zich meebrengen.",
       "correct": [
@@ -921,7 +921,7 @@
       "source": "Ethics ch. 1, p. 10; transcriptie les 1"
     },
     {
-      "id": "h01-q027",
+      "id": "les01-q027",
       "type": "single",
       "question": "Een bio-ingenieur weigert mee te werken aan een onderzoek naar het levenseinde omdat dat tegen haar overtuiging ingaat, hoewel het binnen haar takenpakket valt. Welke vorm van verantwoordelijkheid speelt hier het sterkst?",
       "options": [
@@ -959,7 +959,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q028",
+      "id": "les01-q028",
       "type": "single",
       "question": "Een ingenieur-arts ontdekt dat veel onderzoek in zijn vakgroep statistisch niet deugt. Zijn professor zegt dat hij moet zwijgen omdat het om belangrijke collega's gaat. Wat illustreert dit voorbeeld van de docent?",
       "options": [
@@ -997,7 +997,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q029",
+      "id": "les01-q029",
       "type": "single",
       "question": "Wat kenmerkt passieve verantwoordelijkheid?",
       "options": [
@@ -1034,7 +1034,7 @@
       "source": "Les 1, dia 16; Ethics ch. 1, p. 10"
     },
     {
-      "id": "h01-q030",
+      "id": "les01-q030",
       "type": "single",
       "question": "De docent wijst als taalkundige op het woord 'ver-antwoord-elijkheid' en 'respons-ibility'. Wat wil hij daarmee duidelijk maken?",
       "options": [
@@ -1072,7 +1072,7 @@
       "source": "Les 1, dia 16; transcriptie les 1"
     },
     {
-      "id": "h01-q031",
+      "id": "les01-q031",
       "type": "multiple",
       "question": "Welke uitspraken over accountability en laakbaarheid zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1110,7 +1110,7 @@
       "source": "Les 1, dia 16; Ethics ch. 1, p. 11 en 28"
     },
     {
-      "id": "h01-q032",
+      "id": "les01-q032",
       "type": "multiple",
       "question": "Wat zijn de vier voorwaarden om iemand moreel laakbaar te noemen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1152,7 +1152,7 @@
       "source": "Les 1, dia 16; Ethics ch. 1, p. 11"
     },
     {
-      "id": "h01-q033",
+      "id": "les01-q033",
       "type": "single",
       "question": "Over welke soort normen kan het bij de voorwaarde 'fout' (wrong-doing) gaan?",
       "options": [
@@ -1190,7 +1190,7 @@
       "source": "Ethics ch. 1, p. 11"
     },
     {
-      "id": "h01-q034",
+      "id": "les01-q034",
       "type": "multiple",
       "question": "Welke uitspraken over de voorwaarde 'causaal verband' zijn correct volgens het handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1228,7 +1228,7 @@
       "source": "Ethics ch. 1, p. 11"
     },
     {
-      "id": "h01-q035",
+      "id": "les01-q035",
       "type": "single",
       "question": "Wat houdt de voorwaarde 'voorzienbaarheid' precies in?",
       "options": [
@@ -1266,7 +1266,7 @@
       "source": "Ethics ch. 1, p. 12; transcriptie les 1"
     },
     {
-      "id": "h01-q036",
+      "id": "les01-q036",
       "type": "single",
       "question": "Een ingenieur wordt onder druk gezet: als hij niet meewerkt aan een project, verliest hij zijn kans op promotie. Hoe beoordeelt het handboek zijn verantwoordelijkheid als hij meewerkt?",
       "options": [
@@ -1304,7 +1304,7 @@
       "source": "Ethics ch. 1, p. 12-13; transcriptie les 1"
     },
     {
-      "id": "h01-q037",
+      "id": "les01-q037",
       "type": "truefalse",
       "question": "Volgens het handboek had geen van de partijen in de Challenger-casus (NASA, Thiokol, Boisjoly) vrijheid van handelen, omdat ze allemaal onder zware druk stonden.",
       "correct": [
@@ -1319,7 +1319,7 @@
       "source": "Ethics ch. 1, p. 12-13"
     },
     {
-      "id": "h01-q038",
+      "id": "les01-q038",
       "type": "single",
       "question": "Een ingenieur gebruikte isolatie die niet aan de brandveiligheidsnorm voldeed, maar er brak nooit brand uit. Welke voorwaarde voor laakbaarheid voor schade ontbreekt hier duidelijk?",
       "options": [
@@ -1357,7 +1357,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q039",
+      "id": "les01-q039",
       "type": "single",
       "question": "Na een vechtpartij overlijdt iemand, maar het onderzoek toont aan dat de dood door een andere oorzaak kwam dan de klappen. Welke voorwaarde voor laakbaarheid voor het overlijden ontbreekt?",
       "options": [
@@ -1395,7 +1395,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q040",
+      "id": "les01-q040",
       "type": "single",
       "question": "Een ontwikkelaar kon met de beste beschikbare kennis onmogelijk weten dat een materiaal onder zeer specifieke omstandigheden zou falen. Welke voorwaarde voor laakbaarheid is dan niet vervuld?",
       "options": [
@@ -1433,7 +1433,7 @@
       "source": "Transcriptie les 1; Ethics ch. 1, p. 12"
     },
     {
-      "id": "h01-q041",
+      "id": "les01-q041",
       "type": "truefalse",
       "question": "Als aan één van de vier voorwaarden voor laakbaarheid helemaal niet voldaan is, is iemand niet laakbaar; de mate waarin aan de voorwaarden voldaan is, bepaalt hoe laakbaar iemand is.",
       "correct": [
@@ -1447,7 +1447,7 @@
       "source": "Ethics ch. 1, p. 11"
     },
     {
-      "id": "h01-q042",
+      "id": "les01-q042",
       "type": "multiple",
       "question": "Pas de vier voorwaarden voor laakbaarheid toe op de Challenger-casus. Welke uitspraken volgen het handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1485,7 +1485,7 @@
       "source": "Ethics ch. 1, p. 11-13"
     },
     {
-      "id": "h01-q043",
+      "id": "les01-q043",
       "type": "single",
       "question": "Welk onderscheid maakt de docent tussen aansprakelijkheid en laakbaarheid?",
       "options": [
@@ -1523,7 +1523,7 @@
       "source": "Transcriptie les 1; Ethics ch. 1, p. 10"
     },
     {
-      "id": "h01-q044",
+      "id": "les01-q044",
       "type": "single",
       "question": "Wat is actieve verantwoordelijkheid?",
       "options": [
@@ -1560,7 +1560,7 @@
       "source": "Les 1, dia 17; Ethics ch. 1, p. 13"
     },
     {
-      "id": "h01-q045",
+      "id": "les01-q045",
       "type": "multiple",
       "question": "Welke uitspraken over actieve verantwoordelijkheid volgen het handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1598,7 +1598,7 @@
       "source": "Ethics ch. 1, p. 13"
     },
     {
-      "id": "h01-q046",
+      "id": "les01-q046",
       "type": "multiple",
       "question": "Welke kenmerken van actieve verantwoordelijkheid noemt Mark Bovens (1998) volgens het handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1641,7 +1641,7 @@
       "source": "Ethics ch. 1, p. 13"
     },
     {
-      "id": "h01-q047",
+      "id": "les01-q047",
       "type": "single",
       "question": "Welke twee kenmerken hebben idealen volgens het handboek?",
       "options": [
@@ -1678,7 +1678,7 @@
       "source": "Ethics ch. 1, p. 13-14"
     },
     {
-      "id": "h01-q048",
+      "id": "les01-q048",
       "type": "multiple",
       "question": "Welke drie professionele idealen van ingenieurs bespreken de les en het handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1715,7 +1715,7 @@
       "source": "Les 1, dia 17; Ethics ch. 1, p. 14-20"
     },
     {
-      "id": "h01-q049",
+      "id": "les01-q049",
       "type": "single",
       "question": "Waarom gebruiken het handboek en de docent Wernher von Braun als voorbeeld bij technologisch enthousiasme?",
       "options": [
@@ -1754,7 +1754,7 @@
       "source": "Ethics ch. 1, p. 14-16; transcriptie les 1"
     },
     {
-      "id": "h01-q050",
+      "id": "les01-q050",
       "type": "truefalse",
       "question": "Volgens het handboek en de docent is technologisch enthousiasme op zich moreel verkeerd.",
       "correct": [
@@ -1768,7 +1768,7 @@
       "source": "Ethics ch. 1, p. 14; transcriptie les 1"
     },
     {
-      "id": "h01-q051",
+      "id": "les01-q051",
       "type": "single",
       "question": "Welk voorbeeld geeft het handboek van technologisch enthousiasme waarbij ontwikkelaars morele vragen over privacy en veiligheid uit het oog verloren?",
       "options": [
@@ -1805,7 +1805,7 @@
       "source": "Ethics ch. 1, p. 14"
     },
     {
-      "id": "h01-q052",
+      "id": "les01-q052",
       "type": "single",
       "question": "Hoe definieert het handboek effectiviteit en efficiëntie?",
       "options": [
@@ -1842,7 +1842,7 @@
       "source": "Ethics ch. 1, p. 16"
     },
     {
-      "id": "h01-q053",
+      "id": "les01-q053",
       "type": "multiple",
       "question": "Waarom is het ideaal van effectiviteit en efficiëntie volgens het handboek en de les niet moreel neutraal? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1880,7 +1880,7 @@
       "source": "Ethics ch. 1, p. 16-18; transcriptie les 1"
     },
     {
-      "id": "h01-q054",
+      "id": "les01-q054",
       "type": "single",
       "question": "Wie was Frederick W. Taylor volgens het handboek?",
       "options": [
@@ -1918,7 +1918,7 @@
       "source": "Ethics ch. 1, p. 16-18"
     },
     {
-      "id": "h01-q055",
+      "id": "les01-q055",
       "type": "single",
       "question": "De docent beschrijft een autofabriek waar één werknemer de hele dag enkel de bovenste plakband van een plastic hoes rond autozetels trekt, omdat dat het meest efficiënt is. Welk punt wil hij maken?",
       "options": [
@@ -1956,7 +1956,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q056",
+      "id": "les01-q056",
       "type": "multiple",
       "question": "Welke uitspraken over het ideaal van menselijk welzijn zijn correct volgens het handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1994,7 +1994,7 @@
       "source": "Ethics ch. 1, p. 18-21"
     },
     {
-      "id": "h01-q057",
+      "id": "les01-q057",
       "type": "single",
       "question": "Welke ingenieur gebruikt het handboek als voorbeeld van het ideaal van veiligheid en menselijk welzijn?",
       "options": [
@@ -2032,7 +2032,7 @@
       "source": "Ethics ch. 1, p. 19-20"
     },
     {
-      "id": "h01-q058",
+      "id": "les01-q058",
       "type": "truefalse",
       "question": "Volgens het handboek zijn technologisch enthousiasme en effectiviteit/efficiëntie nooit moreel verwerpelijk, omdat het professionele idealen zijn.",
       "correct": [
@@ -2046,7 +2046,7 @@
       "source": "Ethics ch. 1, p. 21 en 28-29"
     },
     {
-      "id": "h01-q059",
+      "id": "les01-q059",
       "type": "single",
       "question": "Wat bedoelt de docent met het 'problem of many hands'?",
       "options": [
@@ -2084,7 +2084,7 @@
       "source": "Transcriptie les 1; Ethics ch. 1, p. 3"
     },
     {
-      "id": "h01-q060",
+      "id": "les01-q060",
       "type": "single",
       "question": "Wat onderscheidt technocratie van separatism?",
       "options": [
@@ -2122,7 +2122,7 @@
       "source": "Les 1, dia 18; Voorbeeldvragen 2025-2026, vraag 1"
     },
     {
-      "id": "h01-q061",
+      "id": "les01-q061",
       "type": "multiple",
       "question": "Welke uitspraken over separatism zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2160,7 +2160,7 @@
       "source": "Les 1, dia 18; Ethics ch. 1, p. 21-22"
     },
     {
-      "id": "h01-q062",
+      "id": "les01-q062",
       "type": "single",
       "question": "'Once the rockets go up, who cares where they come down? That's not my department, said Wernher von Braun.' Welk model illustreert dit liedje van Tom Lehrer?",
       "options": [
@@ -2198,7 +2198,7 @@
       "source": "Ethics ch. 1, p. 22"
     },
     {
-      "id": "h01-q063",
+      "id": "les01-q063",
       "type": "single",
       "question": "Na de ramp zei Boisjoly: 'I had my say, and I never [would] take [away] any management right to take the input of an engineer and then make a decision based upon that input.' Bij welk model past deze houding volgens het handboek?",
       "options": [
@@ -2236,7 +2236,7 @@
       "source": "Ethics ch. 1, p. 21"
     },
     {
-      "id": "h01-q064",
+      "id": "les01-q064",
       "type": "single",
       "question": "Een ingenieur zegt: 'Ik ontwerp een jachtgeweer. Als iemand daar zijn partner mee doodschiet, is dat niet mijn verantwoordelijkheid.' Welk model verwoordt deze ingenieur?",
       "options": [
@@ -2274,7 +2274,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q065",
+      "id": "les01-q065",
       "type": "single",
       "question": "De docent verwijst naar een rechtszaak waarin TikTok aansprakelijk werd gesteld omdat zijn algoritmes bewust verslavend zijn geprogrammeerd. Wat toont dit voorbeeld over separatism?",
       "options": [
@@ -2312,7 +2312,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q066",
+      "id": "les01-q066",
       "type": "multiple",
       "question": "Welke bezwaren tegen technocratie noemen de les en het handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2350,7 +2350,7 @@
       "source": "Les 1, dia 18; Ethics ch. 1, p. 22-23"
     },
     {
-      "id": "h01-q067",
+      "id": "les01-q067",
       "type": "single",
       "question": "Wie stelde volgens het handboek voor dat ingenieurs de rol van managers en politici zouden overnemen, wat neerkomt op technocratie?",
       "options": [
@@ -2388,7 +2388,7 @@
       "source": "Ethics ch. 1, p. 22"
     },
     {
-      "id": "h01-q068",
+      "id": "les01-q068",
       "type": "single",
       "question": "Wat is paternalisme volgens het handboek?",
       "options": [
@@ -2426,7 +2426,7 @@
       "source": "Ethics ch. 1, p. 23; transcriptie les 1"
     },
     {
-      "id": "h01-q069",
+      "id": "les01-q069",
       "type": "single",
       "question": "Een groep ingenieurs zegt: 'Al dat politieke gepraat is tijdverlies. Laat de experts beslissen of er een brug of een tunnel komt; wij kunnen de gevolgen het best berekenen.' Welk model en welk probleem horen daarbij?",
       "options": [
@@ -2464,7 +2464,7 @@
       "source": "Les 1, dia 18; transcriptie les 1"
     },
     {
-      "id": "h01-q070",
+      "id": "les01-q070",
       "type": "single",
       "question": "Hoe definieert het handboek klokkenluiden (whistle-blowing)?",
       "options": [
@@ -2501,7 +2501,7 @@
       "source": "Ethics ch. 1, p. 24"
     },
     {
-      "id": "h01-q071",
+      "id": "les01-q071",
       "type": "multiple",
       "question": "Onder welke omstandigheden is klokkenluiden volgens de docent eventueel te verantwoorden? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2538,7 +2538,7 @@
       "source": "Les 1, dia 18; transcriptie les 1"
     },
     {
-      "id": "h01-q072",
+      "id": "les01-q072",
       "type": "multiple",
       "question": "Welke richtlijnen van Richard De George voor wanneer klokkenluiden moreel vereist is, staan in het handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2581,7 +2581,7 @@
       "source": "Ethics ch. 1, p. 24"
     },
     {
-      "id": "h01-q073",
+      "id": "les01-q073",
       "type": "multiple",
       "question": "Waarom is klokkenluiden volgens het handboek en de les geen bevredigend algemeen model voor de spanning tussen ingenieurs en managers? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2619,7 +2619,7 @@
       "source": "Les 1, dia 18; Ethics ch. 1, p. 24-25"
     },
     {
-      "id": "h01-q074",
+      "id": "les01-q074",
       "type": "single",
       "question": "Wat beveelt de les aan als beter alternatief voor klokkenluiden?",
       "options": [
@@ -2657,7 +2657,7 @@
       "source": "Les 1, dia 18; Ethics ch. 1, p. 25"
     },
     {
-      "id": "h01-q075",
+      "id": "les01-q075",
       "type": "single",
       "question": "Inez Austin weigerde in 1990 bij Westinghouse Hanford een plan goed te keuren om radioactief afval over te pompen, kreeg daarna slechte evaluaties en werd later ontslagen. Wat illustreert deze casus in het handboek?",
       "options": [
@@ -2695,7 +2695,7 @@
       "source": "Ethics ch. 1, p. 23"
     },
     {
-      "id": "h01-q076",
+      "id": "les01-q076",
       "type": "single",
       "question": "In de Bay Area (San Francisco) waarschuwden ingenieurs dat een nieuw spoorsysteem onveilig was, en ze stapten uiteindelijk naar hogere instanties. Bij welk model plaatst de docent dit voorbeeld?",
       "options": [
@@ -2733,7 +2733,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q077",
+      "id": "les01-q077",
       "type": "truefalse",
       "question": "Volgens het handboek is klokkenluiden soms onvermijdelijk, maar is het onwenselijk om de beroepsethiek van ingenieurs uitsluitend daarvan te laten afhangen.",
       "correct": [
@@ -2747,7 +2747,7 @@
       "source": "Ethics ch. 1, p. 24-25"
     },
     {
-      "id": "h01-q078",
+      "id": "les01-q078",
       "type": "multiple",
       "question": "Welke situaties passen bij de drie modellen? Duid de juiste koppelingen aan. Duid alle juiste antwoorden aan.",
       "options": [
@@ -2786,7 +2786,7 @@
       "source": "Les 1, dia 18"
     },
     {
-      "id": "h01-q079",
+      "id": "les01-q079",
       "type": "single",
       "question": "Wat is een 'actor' volgens het handboek?",
       "options": [
@@ -2824,7 +2824,7 @@
       "source": "Ethics ch. 1, p. 25"
     },
     {
-      "id": "h01-q080",
+      "id": "les01-q080",
       "type": "multiple",
       "question": "Welke actoren spelen volgens de les een rol in de sociale context van technologische ontwikkeling? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2862,7 +2862,7 @@
       "source": "Les 1, dia 19; Ethics ch. 1, p. 25"
     },
     {
-      "id": "h01-q081",
+      "id": "les01-q081",
       "type": "single",
       "question": "Wat onderscheidt stakeholders van andere actoren?",
       "options": [
@@ -2900,7 +2900,7 @@
       "source": "Ethics ch. 1, p. 26; transcriptie les 1"
     },
     {
-      "id": "h01-q082",
+      "id": "les01-q082",
       "type": "single",
       "question": "Wat houdt het Collingridge-dilemma (1980) in?",
       "options": [
@@ -2937,7 +2937,7 @@
       "source": "Les 1, dia 19; Ethics ch. 1, p. 27-28"
     },
     {
-      "id": "h01-q083",
+      "id": "les01-q083",
       "type": "multiple",
       "question": "Welke uitspraken over het Collingridge-dilemma zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2974,7 +2974,7 @@
       "source": "Les 1, dia 19; Ethics ch. 1, p. 27-28"
     },
     {
-      "id": "h01-q084",
+      "id": "les01-q084",
       "type": "single",
       "question": "Hoe illustreert Teflon het Collingridge-dilemma?",
       "options": [
@@ -3012,7 +3012,7 @@
       "source": "Ethics ch. 1, p. 26-27; transcriptie les 1"
     },
     {
-      "id": "h01-q085",
+      "id": "les01-q085",
       "type": "single",
       "question": "Wat is het idee achter Constructive Technology Assessment (CTA)?",
       "options": [
@@ -3050,7 +3050,7 @@
       "source": "Ethics ch. 1, p. 28"
     },
     {
-      "id": "h01-q086",
+      "id": "les01-q086",
       "type": "multiple",
       "question": "De les eindigt met de vraag of de sociale context (vele actoren, onvoorspelbaarheid) de verantwoordelijkheid van de ingenieur kleiner of groter maakt. Welke argumenten geeft het handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3089,7 +3089,7 @@
       "source": "Les 1, dia 19; Ethics ch. 1, p. 28"
     },
     {
-      "id": "h01-q087",
+      "id": "les01-q087",
       "type": "truefalse",
       "question": "Volgens de docent kan je een technologische ontwikkeling, eens ze er is, terugdraaien door de kennis ervan te laten verdwijnen.",
       "correct": [
@@ -3103,7 +3103,7 @@
       "source": "Transcriptie les 1"
     },
     {
-      "id": "h01-q088",
+      "id": "les01-q088",
       "type": "multiple",
       "question": "Welke ideeën staan in de UNESCO-tekst over engineering ethics (p. 185-186)? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3140,7 +3140,7 @@
       "source": "UNESCO 2010, p. 185-186"
     },
     {
-      "id": "h01-q089",
+      "id": "les01-q089",
       "type": "single",
       "question": "De UNESCO-tekst zegt: 'One cannot be held accountable for something about which one is ignorant.' Welke nuance voegt de tekst toe?",
       "options": [
@@ -3178,7 +3178,7 @@
       "source": "UNESCO 2010, p. 185"
     },
     {
-      "id": "h01-q090",
+      "id": "les01-q090",
       "type": "single",
       "question": "Welke definitie van ethiek van Paul Ricoeur haalt de UNESCO-tekst aan bij de taak van ingenieurs om de structuren waarin ze werken te verbeteren?",
       "options": [
@@ -3216,7 +3216,7 @@
       "source": "UNESCO 2010, p. 185"
     },
     {
-      "id": "h01-q091",
+      "id": "les01-q091",
       "type": "multiple",
       "question": "Welke elementen uit de Challenger-casus tonen hoe verantwoordelijkheid werd afgeschoven of verwaterde (problem of many hands)? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3254,7 +3254,7 @@
       "source": "Ethics ch. 1, p. 8; transcriptie les 1"
     },
     {
-      "id": "h01-q092",
+      "id": "les01-q092",
       "type": "multiple",
       "question": "Welke van de volgende zijn voorbeelden van actieve (en niet van passieve) verantwoordelijkheid? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3297,7 +3297,7 @@
       "source": "Les 1, dia 16-17"
     },
     {
-      "id": "h01-q093",
+      "id": "les01-q093",
       "type": "multiple",
       "question": "Koppel elk voorbeeld aan het juiste professionele ideaal. Welke koppelingen kloppen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3334,7 +3334,7 @@
       "source": "Ethics ch. 1, p. 14-21"
     },
     {
-      "id": "h01-q094",
+      "id": "les01-q094",
       "type": "multiple",
       "question": "Een ingenieur ziet dat haar bedrijf giftige stoffen loost. Welke stappen moet ze volgens De George en de docent eerst gezet hebben voor klokkenluiden verdedigbaar wordt? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3373,7 +3373,7 @@
       "source": "Ethics ch. 1, p. 24; transcriptie les 1"
     },
     {
-      "id": "h01-q095",
+      "id": "les01-q095",
       "type": "multiple",
       "question": "De docent vertelt over een kennis die in een lobbygroep van de auto-industrie zit. Welke uitspraken over de actoren in dat voorbeeld zijn correct? Duid alle juiste antwoorden aan.",
       "options": [

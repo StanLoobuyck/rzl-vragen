@@ -2,15 +2,61 @@
   "format": "rzl-oefenplatform-index",
   "version": 1,
   "chapters": [
-    "hoofdstuk-01-verantwoordelijkheid.json",
-    "hoofdstuk-02-gedragscodes-en-normen.json",
-    "hoofdstuk-03-ethische-theorieen-1.json",
-    "hoofdstuk-04-ethische-theorieen-2.json",
-    "hoofdstuk-05-ethische-cyclus.json",
-    "hoofdstuk-06-deugdethiek.json",
-    "hoofdstuk-07-deugdethiek-3.json",
-    "hoofdstuk-08-godsgeloof.json",
-    "hoofdstuk-09-matigheid-milieu-schepping.json",
-    "hoofdstuk-10-verstandigheid-nederigheid-liefde.json"
+    "les-01-verantwoordelijkheid.json",
+    "les-02-gedragscodes.json",
+    "les-03-ethische-theorieen-1.json",
+    "les-04-ethische-theorieen-2.json",
+    "les-05-ethische-cyclus-deugdethiek.json",
+    "les-06-kardinale-en-theologale-deugden.json",
+    "les-07-godsgeloof.json",
+    "les-08-matigheid-milieu-schepping.json",
+    "les-09-verstandigheid-nederigheid-liefde.json"
+  ],
+  "lessons": [
+    {
+      "id": "les01",
+      "number": 1,
+      "title": "Verantwoordelijkheid"
+    },
+    {
+      "id": "les02",
+      "number": 2,
+      "title": "Gedragscodes"
+    },
+    {
+      "id": "les03",
+      "number": 3,
+      "title": "Ethische theorieën (1)"
+    },
+    {
+      "id": "les04",
+      "number": 4,
+      "title": "Ethische theorieën (2)"
+    },
+    {
+      "id": "les05",
+      "number": 5,
+      "title": "Ethische cyclus + Deugdethiek"
+    },
+    {
+      "id": "les06",
+      "number": 6,
+      "title": "Kardinale en theologale deugden"
+    },
+    {
+      "id": "les07",
+      "number": 7,
+      "title": "Godsgeloof"
+    },
+    {
+      "id": "les08",
+      "number": 8,
+      "title": "Matigheid, milieu en schepping"
+    },
+    {
+      "id": "les09",
+      "number": 9,
+      "title": "Verstandigheid, nederigheid en liefde"
+    }
   ]
 }

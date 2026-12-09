@@ -2,7 +2,7 @@
   "format": "rzl-oefenplatform",
   "version": 1,
   "chapter": {
-    "id": "h04",
+    "id": "les04",
     "number": 4,
     "title": "Ethische theorieën (2)",
     "description": "Kant en de deontologie, de deugdethiek van Aristoteles en Thomas van Aquino, en de zorgethiek, met de cases Ford Pinto, Boeing 737 MAX, IKEA en LeMessurier.",
@@ -10,7 +10,7 @@
   },
   "questions": [
     {
-      "id": "h04-q001",
+      "id": "les04-q001",
       "type": "single",
       "question": "Op welk element van het handelingsschema (handeling – gevolgen – subject – anderen) richt de deontologie zich in de eerste plaats?",
       "options": [
@@ -48,7 +48,7 @@
       "source": "Les 4, dia 5-7"
     },
     {
-      "id": "h04-q002",
+      "id": "les04-q002",
       "type": "multiple",
       "question": "Welke koppelingen tussen een ethische theorie en haar vertrekpunt zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -91,7 +91,7 @@
       "source": "Les 4, dia 6 en 27"
     },
     {
-      "id": "h04-q003",
+      "id": "les04-q003",
       "type": "single",
       "question": "Als antwoord op de kritiek op het utilitarisme vermeldt de les een 'utilitarisme op basis van regels'. Wat houdt dat in?",
       "options": [
@@ -129,7 +129,7 @@
       "source": "Les 4, dia 8"
     },
     {
-      "id": "h04-q004",
+      "id": "les04-q004",
       "type": "truefalse",
       "question": "Omdat het regelutilitarisme naar regels kijkt, is het een vorm van deontologie.",
       "correct": [
@@ -145,7 +145,7 @@
       "source": "Les 4, dia 8"
     },
     {
-      "id": "h04-q005",
+      "id": "les04-q005",
       "type": "single",
       "question": "Wat is volgens Kant het uitgangspunt om te bepalen of een handeling ethisch is?",
       "options": [
@@ -183,7 +183,7 @@
       "source": "Les 4, dia 9"
     },
     {
-      "id": "h04-q006",
+      "id": "les04-q006",
       "type": "single",
       "question": "Wat betekent 'categorisch' in de term 'categorische imperatief'?",
       "options": [
@@ -221,7 +221,7 @@
       "source": "Les 4, dia 9"
     },
     {
-      "id": "h04-q007",
+      "id": "les04-q007",
       "type": "multiple",
       "question": "Welke formuleringen van de categorische imperatief worden in de les vermeld? Duid alle juiste antwoorden aan.",
       "options": [
@@ -264,7 +264,7 @@
       "source": "Les 4, dia 9"
     },
     {
-      "id": "h04-q008",
+      "id": "les04-q008",
       "type": "single",
       "question": "Het handboek noemt de tweede formulering van de categorische imperatief het 'reciprociteitsprincipe'. Waarom vindt de docent die naam niet helemaal correct?",
       "options": [
@@ -302,7 +302,7 @@
       "source": "Les 4, dia 9 (notities) en transcriptie"
     },
     {
-      "id": "h04-q009",
+      "id": "les04-q009",
       "type": "single",
       "question": "Bij het universaliteitsprincipe benadrukt de docent dat 'willen' meer is dan 'denken'. Welk voorbeeld toont een regel die wel denkbaar is, maar die je niet kunt willen?",
       "options": [
@@ -340,7 +340,7 @@
       "source": "Les 4, dia 10"
     },
     {
-      "id": "h04-q010",
+      "id": "les04-q010",
       "type": "truefalse",
       "question": "Volgens Kant volstaat het dat je een regel zonder logische tegenspraak als universele wet kunt denken; of je zo'n wereld ook wilt, speelt geen rol.",
       "correct": [
@@ -355,7 +355,7 @@
       "source": "Les 4, dia 10"
     },
     {
-      "id": "h04-q011",
+      "id": "les04-q011",
       "type": "single",
       "question": "Welke uitspraak over het mensheid-als-doel-principe is correct?",
       "options": [
@@ -393,7 +393,7 @@
       "source": "Les 4, dia 10"
     },
     {
-      "id": "h04-q012",
+      "id": "les04-q012",
       "type": "multiple",
       "question": "Welke uitspraken passen bij de uitleg van het mensheid-als-doel-principe in de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -436,7 +436,7 @@
       "source": "Les 4, dia 10 en transcriptie"
     },
     {
-      "id": "h04-q013",
+      "id": "les04-q013",
       "type": "single",
       "question": "Wat is volgens de les het belangrijkste verschil tussen het mensheid-als-doel-principe en het utilitarisme?",
       "options": [
@@ -475,7 +475,7 @@
       "source": "Les 4, dia 10"
     },
     {
-      "id": "h04-q014",
+      "id": "les04-q014",
       "type": "multiple",
       "question": "Welke kritieken op het kantianisme worden in de les genoemd? Duid alle juiste antwoorden aan.",
       "options": [
@@ -518,7 +518,7 @@
       "source": "Les 4, dia 11"
     },
     {
-      "id": "h04-q015",
+      "id": "les04-q015",
       "type": "single",
       "question": "Waarom kan het kantianisme volgens de les moeilijk normen tegen elkaar afwegen?",
       "options": [
@@ -557,7 +557,7 @@
       "source": "Les 4, dia 11"
     },
     {
-      "id": "h04-q016",
+      "id": "les04-q016",
       "type": "single",
       "question": "Hoe probeert Ross het probleem van botsende normen in het kantianisme op te lossen?",
       "options": [
@@ -596,7 +596,7 @@
       "source": "Les 4, dia 11; Ethics ch. 3, p. 95"
     },
     {
-      "id": "h04-q017",
+      "id": "les04-q017",
       "type": "single",
       "question": "Een docent heeft beloofd de toetsen binnen drie dagen verbeterd terug te geven. Dan raakt een goede vriend in hoge nood en heeft die dringend hulp nodig. Hoe redeneert de les vanuit Ross over dit geval?",
       "options": [
@@ -635,7 +635,7 @@
       "source": "Les 4, dia 11 en transcriptie"
     },
     {
-      "id": "h04-q018",
+      "id": "les04-q018",
       "type": "truefalse",
       "question": "Volgens de les komt het afwegen van normen in de deontologie vroeg of laat toch neer op (moeilijke) utilitaristische afwegingen.",
       "correct": [
@@ -651,7 +651,7 @@
       "source": "Les 4, dia 11"
     },
     {
-      "id": "h04-q019",
+      "id": "les04-q019",
       "type": "single",
       "question": "IKEA verbood plots alle kinderarbeid bij zijn onderaannemers en zette de minderjarigen meteen buiten. Die kinderen belandden daardoor in een slechtere situatie, zoals op straat of in de criminaliteit. Welke kritiek op het kantianisme illustreert dit vooral?",
       "options": [
@@ -690,7 +690,7 @@
       "source": "Les 4, dia 11 en transcriptie"
     },
     {
-      "id": "h04-q020",
+      "id": "les04-q020",
       "type": "single",
       "question": "Bij de deontologische analyse van de Ford Pinto test men de norm: 'Onveilige auto's op de markt brengen zonder de gebruikers op de hoogte te brengen, is toelaatbaar.' Wat is het resultaat van de universaliteitstest?",
       "options": [
@@ -729,7 +729,7 @@
       "source": "Les 4, dia 12; Ethics ch. 3, p. 95"
     },
     {
-      "id": "h04-q021",
+      "id": "les04-q021",
       "type": "single",
       "question": "Waarom schendt Ford volgens het mensheid-als-doel-principe dit principe in de Pinto-case?",
       "options": [
@@ -769,7 +769,7 @@
       "source": "Les 4, dia 12; Ethics ch. 3, p. 95"
     },
     {
-      "id": "h04-q022",
+      "id": "les04-q022",
       "type": "truefalse",
       "question": "Volgens de deontologische analyse in het handboek is het hoofdprobleem van de Ford Pinto dat Ford levens in gevaar bracht; of de kopers geïnformeerd werden, is bijkomstig.",
       "correct": [
@@ -785,7 +785,7 @@
       "source": "Ethics ch. 3, p. 95"
     },
     {
-      "id": "h04-q023",
+      "id": "les04-q023",
       "type": "single",
       "question": "De docent verwijst naar bijsluiters met eindeloze waarschuwingen en zelfs een fles melk met het label 'bevat melk'. Wat wil hij daarmee duidelijk maken?",
       "options": [
@@ -824,7 +824,7 @@
       "source": "Les 4, transcriptie bij dia 12"
     },
     {
-      "id": "h04-q024",
+      "id": "les04-q024",
       "type": "multiple",
       "question": "Welke uitspraken over de Boeing 737 MAX-case zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -867,7 +867,7 @@
       "source": "Les 4, dia 13"
     },
     {
-      "id": "h04-q025",
+      "id": "les04-q025",
       "type": "single",
       "question": "Waarom werden de piloten nauwelijks over het MCAS-systeem geïnformeerd en niet getraind?",
       "options": [
@@ -905,7 +905,7 @@
       "source": "Les 4, dia 13"
     },
     {
-      "id": "h04-q026",
+      "id": "les04-q026",
       "type": "multiple",
       "question": "Welke elementen maken van de Boeing 737 MAX volgens de les niet alleen een technisch maar ook een ethisch probleem? Duid alle juiste antwoorden aan.",
       "options": [
@@ -948,7 +948,7 @@
       "source": "Les 4, dia 15"
     },
     {
-      "id": "h04-q027",
+      "id": "les04-q027",
       "type": "single",
       "question": "Hoe kun je de Boeing 737 MAX-case lezen vanuit het mensheid-als-doel-principe?",
       "options": [
@@ -987,7 +987,7 @@
       "source": "Les 4, dia 12-15"
     },
     {
-      "id": "h04-q028",
+      "id": "les04-q028",
       "type": "single",
       "question": "Een ingenieur weigert een testrapport te verfraaien. Hij zegt: 'Ik probeer in alles een eerlijk mens te zijn; zo iemand vervalst geen rapporten.'\n\nBij welke ethische theorie sluit deze redenering het best aan?",
       "options": [
@@ -1025,7 +1025,7 @@
       "source": "Les 4, dia 17"
     },
     {
-      "id": "h04-q029",
+      "id": "les04-q029",
       "type": "single",
       "question": "Een ingenieur wil een lancering tegenhouden omdat hij volgens zijn contract juiste informatie verschuldigd is aan de opdrachtgever en het publiek.\n\nBij welke ethische theorie sluit deze redenering het best aan?",
       "options": [
@@ -1063,7 +1063,7 @@
       "source": "Les 4, dia 9"
     },
     {
-      "id": "h04-q030",
+      "id": "les04-q030",
       "type": "single",
       "question": "Een autobouwer stelt een terugroepactie uit omdat de verwachte schadeclaims lager uitvallen dan de kosten van de herstelling.\n\nBij welke ethische theorie sluit deze redenering het best aan?",
       "options": [
@@ -1101,7 +1101,7 @@
       "source": "Les 4, dia 6-8"
     },
     {
-      "id": "h04-q031",
+      "id": "les04-q031",
       "type": "single",
       "question": "'Het doel heiligt de middelen? Niets daarvan. Liegen kan nooit, zelfs geen leugentje om bestwil.'\n\nBij welke ethische theorie sluit deze redenering het best aan?",
       "options": [
@@ -1139,7 +1139,7 @@
       "source": "Les 4, dia 10"
     },
     {
-      "id": "h04-q032",
+      "id": "les04-q032",
       "type": "single",
       "question": "Een autobouwer roept een reeks wagens meteen terug voor herstelling omdat 'veiligheid deel is van wie wij als bedrijf willen zijn'.\n\nBij welke ethische theorie sluit deze redenering het best aan?",
       "options": [
@@ -1177,7 +1177,7 @@
       "source": "Les 4, dia 17"
     },
     {
-      "id": "h04-q033",
+      "id": "les04-q033",
       "type": "single",
       "question": "Bij een reorganisatie zoekt een productiemanager voor elke getroffen medewerker persoonlijk naar een passende oplossing, met extra aandacht voor wie het kwetsbaarst is. Ze vertrekt daarbij van de band die het bedrijf met die mensen heeft.\n\nBij welke ethische theorie sluit deze redenering het best aan?",
       "options": [
@@ -1215,7 +1215,7 @@
       "source": "Les 4, dia 28; Ethics ch. 3, p. 105"
     },
     {
-      "id": "h04-q034",
+      "id": "les04-q034",
       "type": "single",
       "question": "Een verpleegkundige krijgt zes minuten per bed. Ze laat de tijd die ze aan elke patiënt besteedt toch afhangen van wat die patiënt nodig heeft.\n\nBij welke ethische theorie sluit deze redenering het best aan?",
       "options": [
@@ -1253,7 +1253,7 @@
       "source": "Les 4, dia 28"
     },
     {
-      "id": "h04-q035",
+      "id": "les04-q035",
       "type": "single",
       "question": "Het handboek bekijkt de Ford Pinto-case ook vanuit de zorgethiek. Welke redenering hoort daarbij?",
       "options": [
@@ -1291,7 +1291,7 @@
       "source": "Ethics ch. 3, p. 105"
     },
     {
-      "id": "h04-q036",
+      "id": "les04-q036",
       "type": "single",
       "question": "In de Ford Pinto-case besliste Ford een ontwerpfout niet te herstellen omdat de herstelling meer zou kosten dan de verwachte schadeclaims. Welke interpretatie sluit het best aan bij de deugdethiek?",
       "options": [
@@ -1329,7 +1329,7 @@
       "source": "Les 4, dia 17; Voorbeeldvragen 2025-2026"
     },
     {
-      "id": "h04-q037",
+      "id": "les04-q037",
       "type": "single",
       "question": "Waarop legt de deugdethiek de nadruk?",
       "options": [
@@ -1366,7 +1366,7 @@
       "source": "Les 4, dia 17; Ethics ch. 3, p. 95"
     },
     {
-      "id": "h04-q038",
+      "id": "les04-q038",
       "type": "single",
       "question": "Wat is het meest fundamentele verschil tussen de deugdethiek en het utilitarisme of de deontologie?",
       "options": [
@@ -1404,7 +1404,7 @@
       "source": "Ethics ch. 3, p. 95-96; Voorbeeldvragen 2025-2026"
     },
     {
-      "id": "h04-q039",
+      "id": "les04-q039",
       "type": "multiple",
       "question": "Welke kenmerken van de deugdethiek worden op de dia's van les 4 genoemd? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1446,7 +1446,7 @@
       "source": "Les 4, dia 17"
     },
     {
-      "id": "h04-q040",
+      "id": "les04-q040",
       "type": "single",
       "question": "Waarom is er volgens de les recent opnieuw meer aandacht voor de deugdethiek, ook in de ingenieursethiek?",
       "options": [
@@ -1484,7 +1484,7 @@
       "source": "Les 4, dia 17; Ethics ch. 3, p. 98"
     },
     {
-      "id": "h04-q041",
+      "id": "les04-q041",
       "type": "truefalse",
       "question": "Wanneer de deugdethiek over 'karakter' spreekt, bedoelt ze vooral het aangeboren temperament, zoals van nature introvert of rustig zijn.",
       "correct": [
@@ -1499,7 +1499,7 @@
       "source": "Les 4, transcriptie bij dia 17"
     },
     {
-      "id": "h04-q042",
+      "id": "les04-q042",
       "type": "single",
       "question": "Wat bedoelt Aristoteles met eudaimonia?",
       "options": [
@@ -1537,7 +1537,7 @@
       "source": "Les 4, dia 18; Ethics ch. 3, p. 96"
     },
     {
-      "id": "h04-q043",
+      "id": "les04-q043",
       "type": "multiple",
       "question": "Langs welke wegen bereik je volgens Aristoteles eudaimonia? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1575,7 +1575,7 @@
       "source": "Les 4, dia 18; Ethics ch. 3, p. 96"
     },
     {
-      "id": "h04-q044",
+      "id": "les04-q044",
       "type": "truefalse",
       "question": "Volgens de uitleg in de les ontwikkel je deugden in de eerste plaats om anderen te helpen; je eigen vervulling is daarbij bijzaak.",
       "correct": [
@@ -1590,7 +1590,7 @@
       "source": "Les 4, transcriptie bij dia 18"
     },
     {
-      "id": "h04-q045",
+      "id": "les04-q045",
       "type": "single",
       "question": "Elke deugd is volgens Aristoteles de gulden middenweg tussen twee extremen. Welke reeks is correct?",
       "options": [
@@ -1628,7 +1628,7 @@
       "source": "Les 4, dia 18"
     },
     {
-      "id": "h04-q046",
+      "id": "les04-q046",
       "type": "single",
       "question": "Welke reeks volgt de structuur van de gulden middenweg zoals het handboek ze beschrijft?",
       "options": [
@@ -1666,7 +1666,7 @@
       "source": "Ethics ch. 3, p. 97"
     },
     {
-      "id": "h04-q047",
+      "id": "les04-q047",
       "type": "single",
       "question": "Waarom noemt de les het idee van de gulden middenweg 'typisch Grieks'?",
       "options": [
@@ -1704,7 +1704,7 @@
       "source": "Les 4, dia 18; Ethics ch. 3, p. 97"
     },
     {
-      "id": "h04-q048",
+      "id": "les04-q048",
       "type": "multiple",
       "question": "Hoe verwerf je volgens Aristoteles de morele deugden? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1747,7 +1747,7 @@
       "source": "Les 4, dia 19-20"
     },
     {
-      "id": "h04-q049",
+      "id": "les04-q049",
       "type": "single",
       "question": "In het citaat uit de Ethica Nicomachea onderscheidt Aristoteles twee soorten menselijke voortreffelijkheid. Welke beschrijving klopt?",
       "options": [
@@ -1785,7 +1785,7 @@
       "source": "Les 4, dia 20"
     },
     {
-      "id": "h04-q050",
+      "id": "les04-q050",
       "type": "truefalse",
       "question": "Aristoteles speelt ermee dat het Griekse woord voor morele voortreffelijkheid (vanwaar 'ethisch') is afgeleid van het Griekse woord voor 'gewoonte'.",
       "correct": [
@@ -1800,7 +1800,7 @@
       "source": "Les 4, dia 20"
     },
     {
-      "id": "h04-q051",
+      "id": "les04-q051",
       "type": "single",
       "question": "Een student merkt dat hij in groepswerk geneigd is problemen te verzwijgen en wil eerlijker worden. Welk advies sluit het best aan bij Aristoteles?",
       "options": [
@@ -1839,7 +1839,7 @@
       "source": "Les 4, dia 19-20"
     },
     {
-      "id": "h04-q052",
+      "id": "les04-q052",
       "type": "single",
       "question": "Waarom is de gulden middenweg volgens Aristoteles niet eenvoudig te vinden?",
       "options": [
@@ -1878,7 +1878,7 @@
       "source": "Les 4, dia 19"
     },
     {
-      "id": "h04-q053",
+      "id": "les04-q053",
       "type": "single",
       "question": "Hoe omschrijft het handboek praktische wijsheid?",
       "options": [
@@ -1916,7 +1916,7 @@
       "source": "Les 4, dia 19; Ethics ch. 3, p. 98"
     },
     {
-      "id": "h04-q054",
+      "id": "les04-q054",
       "type": "truefalse",
       "question": "Volgens de docent is praktisch oordeelsvermogen hetzelfde als ratio of verstand.",
       "correct": [
@@ -1930,7 +1930,7 @@
       "source": "Les 4, transcriptie bij dia 19"
     },
     {
-      "id": "h04-q055",
+      "id": "les04-q055",
       "type": "truefalse",
       "question": "Anders dan Plato en later Kant stelt Aristoteles dat het goede soms dubbelzinnig is: wat in het ene geval goed is, is dat in een ander geval niet noodzakelijk.",
       "correct": [
@@ -1945,7 +1945,7 @@
       "source": "Ethics ch. 3, p. 98"
     },
     {
-      "id": "h04-q056",
+      "id": "les04-q056",
       "type": "single",
       "question": "Welke van deze deugden is géén kardinale deugd?",
       "options": [
@@ -1983,7 +1983,7 @@
       "source": "Les 4, dia 21"
     },
     {
-      "id": "h04-q057",
+      "id": "les04-q057",
       "type": "multiple",
       "question": "Welke deugden zijn volgens Thomas van Aquino theologale deugden? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2026,7 +2026,7 @@
       "source": "Les 4, dia 21"
     },
     {
-      "id": "h04-q058",
+      "id": "les04-q058",
       "type": "single",
       "question": "Waar komt de naam 'kardinale deugden' vandaan?",
       "options": [
@@ -2064,7 +2064,7 @@
       "source": "Les 4, transcriptie bij dia 21"
     },
     {
-      "id": "h04-q059",
+      "id": "les04-q059",
       "type": "single",
       "question": "Hoe onderscheidt het handboek de kardinale van de theologale deugden bij Thomas van Aquino?",
       "options": [
@@ -2103,7 +2103,7 @@
       "source": "Ethics ch. 3, p. 98"
     },
     {
-      "id": "h04-q060",
+      "id": "les04-q060",
       "type": "multiple",
       "question": "Welke uitspraken over de doorwerking van Aristoteles' deugdethiek zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2147,7 +2147,7 @@
       "source": "Les 4, dia 21; Ethics ch. 3, p. 98"
     },
     {
-      "id": "h04-q061",
+      "id": "les04-q061",
       "type": "multiple",
       "question": "Welke kritieken op de deugdethiek worden in de les genoemd? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2190,7 +2190,7 @@
       "source": "Les 4, dia 22"
     },
     {
-      "id": "h04-q062",
+      "id": "les04-q062",
       "type": "truefalse",
       "question": "Volgens de les zijn deugden en normen volledig tot elkaar te herleiden: bij elke deugd hoort precies één regel, en omgekeerd.",
       "correct": [
@@ -2206,7 +2206,7 @@
       "source": "Les 4, dia 22; Ethics ch. 3, p. 98"
     },
     {
-      "id": "h04-q063",
+      "id": "les04-q063",
       "type": "single",
       "question": "William Frankena stelt dat de deugdethiek niet wezenlijk verschilt van de plichtethiek. Hoe reageert het handboek daarop?",
       "options": [
@@ -2245,7 +2245,7 @@
       "source": "Ethics ch. 3, p. 98"
     },
     {
-      "id": "h04-q064",
+      "id": "les04-q064",
       "type": "single",
       "question": "Een manager verdedigt een omstreden ontwerpkeuze: 'Onze hoofdingenieur is eerlijk en betrouwbaar, dus haar beslissing is per definitie moreel juist.' Welke kritiek op de deugdethiek maakt dit argument zwak?",
       "options": [
@@ -2284,7 +2284,7 @@
       "source": "Les 4, dia 22; Ethics ch. 3, p. 98"
     },
     {
-      "id": "h04-q065",
+      "id": "les04-q065",
       "type": "single",
       "question": "Het handboek vermeldt Kants voorbeeld van een kille psychopaat met veel zelfbeheersing en koel overleg. Welk punt wordt daarmee gemaakt?",
       "options": [
@@ -2323,7 +2323,7 @@
       "source": "Ethics ch. 3, p. 99"
     },
     {
-      "id": "h04-q066",
+      "id": "les04-q066",
       "type": "multiple",
       "question": "Bij 'deugden voor ingenieurs' vraagt de docent waar de grens ligt tussen professionele kwaliteiten en ethische deugden. Welke eigenschappen noemt hij eerder professionele kwaliteiten, waarvan het ethische karakter betwistbaar is? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2366,7 +2366,7 @@
       "source": "Les 4, dia 23"
     },
     {
-      "id": "h04-q067",
+      "id": "les04-q067",
       "type": "multiple",
       "question": "Welke deugden noemt Michael Pritchard volgens het handboek voor moreel verantwoordelijke ingenieurs? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2409,7 +2409,7 @@
       "source": "Ethics ch. 3, p. 99"
     },
     {
-      "id": "h04-q068",
+      "id": "les04-q068",
       "type": "single",
       "question": "Welke wijziging aan het ontwerp van het Citicorp-gebouw lag aan de basis van het probleem?",
       "options": [
@@ -2447,7 +2447,7 @@
       "source": "Les 4, dia 25; Ethics ch. 3, p. 100"
     },
     {
-      "id": "h04-q069",
+      "id": "les04-q069",
       "type": "single",
       "question": "Waarom stond het Citicorp-gebouw op pijlers in het midden van de zijden in plaats van op de hoeken?",
       "options": [
@@ -2485,7 +2485,7 @@
       "source": "Les 4, dia 24-25; Ethics ch. 3, p. 100"
     },
     {
-      "id": "h04-q070",
+      "id": "les04-q070",
       "type": "multiple",
       "question": "Wat deed LeMessurier nadat hij op het probleem werd gewezen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2528,7 +2528,7 @@
       "source": "Les 4, dia 25; Ethics ch. 3, p. 101"
     },
     {
-      "id": "h04-q071",
+      "id": "les04-q071",
       "type": "multiple",
       "question": "Welke deugden illustreert de LeMessurier-case volgens de les? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2571,7 +2571,7 @@
       "source": "Les 4, dia 25"
     },
     {
-      "id": "h04-q072",
+      "id": "les04-q072",
       "type": "single",
       "question": "Velen vinden dat LeMessurier geen lof verdient, omdat het melden van fouten gewoon zijn professionele plicht was. Waarom vindt Pritchard zijn handelen toch voorbeeldig?",
       "options": [
@@ -2609,7 +2609,7 @@
       "source": "Ethics ch. 3, p. 101"
     },
     {
-      "id": "h04-q073",
+      "id": "les04-q073",
       "type": "truefalse",
       "question": "De docent merkt op dat de creativiteit waarmee LeMessurier het probleem oploste op zich nog geen ethische kwaliteit is: daar dient een ingenieur nu eenmaal voor.",
       "correct": [
@@ -2624,7 +2624,7 @@
       "source": "Les 4, transcriptie bij dia 25"
     },
     {
-      "id": "h04-q074",
+      "id": "les04-q074",
       "type": "single",
       "question": "Waarom geldt de LeMessurier-case in de les als positief tegenvoorbeeld van de Ford Pinto- en de Boeing 737 MAX-case?",
       "options": [
@@ -2662,7 +2662,7 @@
       "source": "Les 4, dia 13-15 en 25"
     },
     {
-      "id": "h04-q075",
+      "id": "les04-q075",
       "type": "single",
       "question": "Wat is de kerngedachte van de zorgethiek, geïnspireerd door Carol Gilligan?",
       "options": [
@@ -2700,7 +2700,7 @@
       "source": "Les 4, dia 26; Ethics ch. 3, p. 102"
     },
     {
-      "id": "h04-q076",
+      "id": "les04-q076",
       "type": "single",
       "question": "Wat ontbreekt volgens de zorgethiek in het utilitarisme en het kantianisme?",
       "options": [
@@ -2738,7 +2738,7 @@
       "source": "Les 4, dia 26; Ethics ch. 3, p. 102"
     },
     {
-      "id": "h04-q077",
+      "id": "les04-q077",
       "type": "multiple",
       "question": "Welke kenmerken horen bij de zorgethiek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2780,7 +2780,7 @@
       "source": "Les 4, dia 26 en 28"
     },
     {
-      "id": "h04-q078",
+      "id": "les04-q078",
       "type": "single",
       "question": "Hoe verhoudt de zorgethiek zich tot de deugdethiek?",
       "options": [
@@ -2819,7 +2819,7 @@
       "source": "Les 4, dia 28; Ethics ch. 3, p. 102-103"
     },
     {
-      "id": "h04-q079",
+      "id": "les04-q079",
       "type": "single",
       "question": "Waarom besteedt de zorgethiek volgens het handboek bijzondere aandacht aan asymmetrische relaties, zoals ouder en kind, werkgever en werknemer, of arts en patiënt?",
       "options": [
@@ -2857,7 +2857,7 @@
       "source": "Ethics ch. 3, p. 103"
     },
     {
-      "id": "h04-q080",
+      "id": "les04-q080",
       "type": "multiple",
       "question": "Welke kritieken op de zorgethiek worden genoemd? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2900,7 +2900,7 @@
       "source": "Les 4, dia 28; Ethics ch. 3, p. 103"
     },
     {
-      "id": "h04-q081",
+      "id": "les04-q081",
       "type": "truefalse",
       "question": "In de les wordt ook als bedenking bij de zorgethiek gegeven dat zorg anderen afhankelijk kan maken, terwijl je hen soms net meer autonomie zou moeten geven.",
       "correct": [
@@ -2915,7 +2915,7 @@
       "source": "Les 4, transcriptie bij dia 28"
     },
     {
-      "id": "h04-q082",
+      "id": "les04-q082",
       "type": "single",
       "question": "Hoe zou de zorgethiek omgaan met kinderen die bij een onderaannemer van een groot meubelbedrijf werken?",
       "options": [
@@ -2954,7 +2954,7 @@
       "source": "Les 4, dia 29; Ethics ch. 3, p. 104-105"
     },
     {
-      "id": "h04-q083",
+      "id": "les04-q083",
       "type": "truefalse",
       "question": "In de zorgethische benadering van de IKEA-case staat de vraag of kinderarbeid principieel verboden moet worden centraal.",
       "correct": [
@@ -2969,7 +2969,7 @@
       "source": "Ethics ch. 3, p. 105"
     },
     {
-      "id": "h04-q084",
+      "id": "les04-q084",
       "type": "multiple",
       "question": "Waarom is de zorgethiek volgens de les ook relevant voor ingenieurs, en niet alleen voor zorgberoepen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3007,7 +3007,7 @@
       "source": "Les 4, dia 29; Ethics ch. 3, p. 103"
     },
     {
-      "id": "h04-q085",
+      "id": "les04-q085",
       "type": "single",
       "question": "Het handboek beschrijft een 'social ethics of engineering' (Devon) met normen voor groepsprocessen, zoals democratische informatiestromen en diversiteit. Wat is het belangrijkste verschil met de deugden van Pritchard?",
       "options": [
@@ -3046,7 +3046,7 @@
       "source": "Ethics ch. 3, p. 103-104"
     },
     {
-      "id": "h04-q086",
+      "id": "les04-q086",
       "type": "multiple",
       "question": "Waarom is toegepaste ethiek volgens het handboek niet simpelweg het toepassen van één ethische theorie op een casus? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3089,7 +3089,7 @@
       "source": "Ethics ch. 3, p. 105"
     },
     {
-      "id": "h04-q087",
+      "id": "les04-q087",
       "type": "truefalse",
       "question": "Volgens het mensheid-als-doel-principe is het moreel problematisch om een kassamedewerker te gebruiken om je boodschappen af te rekenen.",
       "correct": [
@@ -3104,7 +3104,7 @@
       "source": "Les 4, dia 10"
     },
     {
-      "id": "h04-q088",
+      "id": "les04-q088",
       "type": "single",
       "question": "Kant leefde in de verlichting. Welk element uit die tijd ligt volgens de les mee aan de basis van zijn ethiek?",
       "options": [
@@ -3142,7 +3142,7 @@
       "source": "Les 4, dia 9"
     },
     {
-      "id": "h04-q089",
+      "id": "les04-q089",
       "type": "single",
       "question": "Een ingenieur vraagt zich af of haar eigen levensstijl en ecologische voetafdruk ethisch verantwoord zijn. Welke vraag stelt ze vanuit het universaliteitsprincipe?",
       "options": [
@@ -3181,7 +3181,7 @@
       "source": "Les 4, transcriptie bij dia 10"
     },
     {
-      "id": "h04-q090",
+      "id": "les04-q090",
       "type": "multiple",
       "question": "Welke uitspraken over de categorische imperatief zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3219,7 +3219,7 @@
       "source": "Les 4, dia 9-11; Voorbeeldvragen 2025-2026"
     },
     {
-      "id": "h04-q091",
+      "id": "les04-q091",
       "type": "multiple",
       "question": "Welke uitspraken over de IKEA-case en de ethische theorieën zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3264,7 +3264,7 @@
       "source": "Les 4, dia 11 en 29"
     },
     {
-      "id": "h04-q092",
+      "id": "les04-q092",
       "type": "multiple",
       "question": "Een ingenieur ontdekt na de oplevering van een brug dat een berekening van haar team fout was. Ze merkt het pas omdat een stagiair een vraag stelde. Welke reacties tonen de deugden die de les in de LeMessurier-case ziet? Duid alle juiste antwoorden aan.",
       "options": [
@@ -3308,7 +3308,7 @@
       "source": "Les 4, dia 25; Ethics ch. 3, p. 101"
     },
     {
-      "id": "h04-q093",
+      "id": "les04-q093",
       "type": "multiple",
       "question": "Welke uitspraken typeren de deugdethiek van Aristoteles, in contrast met de ethiek van Kant? Duid alle juiste antwoorden aan.",
       "options": [

@@ -2,7 +2,7 @@
   "format": "rzl-oefenplatform",
   "version": 1,
   "chapter": {
-    "id": "h03",
+    "id": "les03",
     "number": 3,
     "title": "Ethische theorieën (1)",
     "description": "Moraal en ethiek, waarden, normen en deugden, relativisme en absolutisme, utilitarisme (Bentham, Mill) en de plichtethiek van Kant, toegepast op de Ford Pinto.",
@@ -10,7 +10,7 @@
   },
   "questions": [
     {
-      "id": "h03-q001",
+      "id": "les03-q001",
       "type": "single",
       "question": "In de Tumbler Ridge-casus markeerde OpenAI het account van de latere schutter, maar verwittigde het de politie niet. Welk waardenconflict staat volgens de les centraal?",
       "options": [
@@ -48,7 +48,7 @@
       "source": "Les 3, dia 2–4; transcriptie les 3"
     },
     {
-      "id": "h03-q002",
+      "id": "les03-q002",
       "type": "single",
       "question": "Waarom verwijst OpenAI naar het risico van 'onbedoelde schade' om zijn beleid te verdedigen dat het enkel bij dreigend gevaar de politie verwittigt?",
       "options": [
@@ -86,7 +86,7 @@
       "source": "Les 3, dia 4; transcriptie les 3"
     },
     {
-      "id": "h03-q003",
+      "id": "les03-q003",
       "type": "multiple",
       "question": "Waarom volstaan gedragscodes volgens de terugblik in les 3 niet om goed te handelen? Duid alle juiste antwoorden aan.",
       "options": [
@@ -124,7 +124,7 @@
       "source": "Les 3, dia 6"
     },
     {
-      "id": "h03-q004",
+      "id": "les03-q004",
       "type": "single",
       "question": "Welke drie aspecten van moreel handelen onderscheidt de les in het basisschema?",
       "options": [
@@ -161,7 +161,7 @@
       "source": "Les 3, dia 7; Ethics ch. 3, p. 77"
     },
     {
-      "id": "h03-q005",
+      "id": "les03-q005",
       "type": "truefalse",
       "question": "Bij de ethische beoordeling van een handeling tellen enkel de bedoelde gevolgen mee; onbedoelde gevolgen vallen buiten de morele afweging.",
       "correct": [
@@ -176,7 +176,7 @@
       "source": "Les 3, dia 7; transcriptie les 3"
     },
     {
-      "id": "h03-q006",
+      "id": "les03-q006",
       "type": "multiple",
       "question": "Dia 8 stelt dat ethisch handelen 'niet enkel rationaliteit' is. Welke uitspraken sluiten daarbij aan? Duid alle juiste antwoorden aan.",
       "options": [
@@ -215,7 +215,7 @@
       "source": "Les 3, dia 8"
     },
     {
-      "id": "h03-q007",
+      "id": "les03-q007",
       "type": "single",
       "question": "Volgens de les zijn de relaties waarin een subject handelt, bijvoorbeeld tussen een baas en een werknemer, typisch…",
       "options": [
@@ -253,7 +253,7 @@
       "source": "Les 3, dia 8; transcriptie les 3"
     },
     {
-      "id": "h03-q008",
+      "id": "les03-q008",
       "type": "single",
       "question": "Wat is het onderscheid tussen moraal en ethiek zoals het in de cursus gebruikt wordt?",
       "options": [
@@ -290,7 +290,7 @@
       "source": "Les 3, dia 10; Ethics ch. 3, p. 70–71"
     },
     {
-      "id": "h03-q009",
+      "id": "les03-q009",
       "type": "multiple",
       "question": "Welke uitspraken over de oorsprong van de woorden 'ethiek' en 'moraal' zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -327,7 +327,7 @@
       "source": "Les 3, dia 10; Ethics ch. 3, p. 70, 77"
     },
     {
-      "id": "h03-q010",
+      "id": "les03-q010",
       "type": "truefalse",
       "question": "Etymologisch gaat ethiek in de eerste plaats over hooggestemde idealen, niet over wat mensen gewoonlijk doen.",
       "correct": [
@@ -341,7 +341,7 @@
       "source": "Transcriptie les 3; Les 3, dia 10"
     },
     {
-      "id": "h03-q011",
+      "id": "les03-q011",
       "type": "single",
       "question": "Een onderzoeker stelt vast dat Scandinaviërs andere gedragsregels aanvaarden dan Spanjaarden, zonder te oordelen welke beter zijn. Wat voor ethiek bedrijft zij?",
       "options": [
@@ -378,7 +378,7 @@
       "source": "Les 3, dia 10; Ethics ch. 3, p. 71"
     },
     {
-      "id": "h03-q012",
+      "id": "les03-q012",
       "type": "multiple",
       "question": "Welke uitspraken over normatieve ethiek zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -415,7 +415,7 @@
       "source": "Les 3, dia 10; Ethics ch. 3, p. 71"
     },
     {
-      "id": "h03-q013",
+      "id": "les03-q013",
       "type": "single",
       "question": "Welke uitspraak is een normatief oordeel?",
       "options": [
@@ -452,7 +452,7 @@
       "source": "Ethics ch. 3, p. 71–72"
     },
     {
-      "id": "h03-q014",
+      "id": "les03-q014",
       "type": "truefalse",
       "question": "De uitspraak 'Steekpenningen aannemen is niet toegestaan' kan zowel een descriptief als een normatief oordeel zijn, afhankelijk van wat ermee bedoeld wordt.",
       "correct": [
@@ -466,7 +466,7 @@
       "source": "Ethics ch. 3, p. 72"
     },
     {
-      "id": "h03-q015",
+      "id": "les03-q015",
       "type": "single",
       "question": "Hoe definieert de cursus waarden?",
       "options": [
@@ -503,7 +503,7 @@
       "source": "Les 3, dia 11; Ethics ch. 3, p. 72"
     },
     {
-      "id": "h03-q016",
+      "id": "les03-q016",
       "type": "single",
       "question": "Een student spaart geld van een studentenjob om later te kunnen reizen. Welke soort waarde heeft dat geld voor haar?",
       "options": [
@@ -541,7 +541,7 @@
       "source": "Les 3, dia 11; transcriptie les 3"
     },
     {
-      "id": "h03-q017",
+      "id": "les03-q017",
       "type": "multiple",
       "question": "Welke uitspraken over intrinsieke en instrumentele waarden zijn correct volgens les en handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -579,7 +579,7 @@
       "source": "Ethics ch. 3, p. 73–74"
     },
     {
-      "id": "h03-q018",
+      "id": "les03-q018",
       "type": "single",
       "question": "Wat zijn normen volgens de cursus?",
       "options": [
@@ -616,7 +616,7 @@
       "source": "Les 3, dia 13; Ethics ch. 3, p. 74"
     },
     {
-      "id": "h03-q019",
+      "id": "les03-q019",
       "type": "truefalse",
       "question": "Een norm zonder onderliggende waarde is volgens de cursus zinloos.",
       "correct": [
@@ -631,7 +631,7 @@
       "source": "Les 3, dia 13; Ethics ch. 3, p. 74"
     },
     {
-      "id": "h03-q020",
+      "id": "les03-q020",
       "type": "single",
       "question": "Volgens tabel 3.3 in het handboek verhouden waarden en normen zich als volgt:",
       "options": [
@@ -669,7 +669,7 @@
       "source": "Ethics ch. 3, p. 74 (tabel 3.3)"
     },
     {
-      "id": "h03-q021",
+      "id": "les03-q021",
       "type": "multiple",
       "question": "Welke van de volgende regels zijn géén morele normen, volgens de voorbeelden uit les en handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -706,7 +706,7 @@
       "source": "Les 3, dia 13; transcriptie les 3; Ethics ch. 3, p. 74"
     },
     {
-      "id": "h03-q022",
+      "id": "les03-q022",
       "type": "multiple",
       "question": "Welke uitspraken over deugden zijn correct volgens dia 15? Duid alle juiste antwoorden aan.",
       "options": [
@@ -743,7 +743,7 @@
       "source": "Les 3, dia 15"
     },
     {
-      "id": "h03-q023",
+      "id": "les03-q023",
       "type": "single",
       "question": "Waarin verschillen morele deugden van intellectuele deugden volgens het handboek?",
       "options": [
@@ -780,7 +780,7 @@
       "source": "Ethics ch. 3, p. 75"
     },
     {
-      "id": "h03-q024",
+      "id": "les03-q024",
       "type": "multiple",
       "question": "De filosoof MacIntyre noemt vijf kenmerken van deugden. Welke horen daarbij? Duid alle juiste antwoorden aan.",
       "options": [
@@ -817,7 +817,7 @@
       "source": "Ethics ch. 3, p. 75"
     },
     {
-      "id": "h03-q025",
+      "id": "les03-q025",
       "type": "truefalse",
       "question": "Volgens de docent zijn deugden hetzelfde als je karakter: iets waarmee je geboren wordt en dat je niet kunt veranderen.",
       "correct": [
@@ -831,7 +831,7 @@
       "source": "Transcriptie les 3; Les 3, dia 15"
     },
     {
-      "id": "h03-q026",
+      "id": "les03-q026",
       "type": "single",
       "question": "Een bedrijf schrijft mooie waarden als integriteit en respect in zijn missie. Wat is volgens het handboek nodig om die waarden ook echt te realiseren?",
       "options": [
@@ -869,7 +869,7 @@
       "source": "Ethics ch. 3, p. 75"
     },
     {
-      "id": "h03-q027",
+      "id": "les03-q027",
       "type": "single",
       "question": "Wat beweert het (normatief) ethisch relativisme?",
       "options": [
@@ -906,7 +906,7 @@
       "source": "Les 3, dia 17; Ethics ch. 3, p. 76"
     },
     {
-      "id": "h03-q028",
+      "id": "les03-q028",
       "type": "multiple",
       "question": "Welke problemen van het relativisme worden in de les genoemd? Duid alle juiste antwoorden aan.",
       "options": [
@@ -943,7 +943,7 @@
       "source": "Les 3, dia 17; Ethics ch. 3, p. 76"
     },
     {
-      "id": "h03-q029",
+      "id": "les03-q029",
       "type": "single",
       "question": "Waarom noemt de docent het relativisme 'zelfondermijnend'?",
       "options": [
@@ -980,7 +980,7 @@
       "source": "Les 3, dia 17; transcriptie les 3"
     },
     {
-      "id": "h03-q030",
+      "id": "les03-q030",
       "type": "single",
       "question": "Een ingenieur weigert op tijd op vergaderingen te komen 'omdat zijn persoonlijke waarden anders zijn en die gerespecteerd moeten worden'. Welk probleem van het relativisme illustreert dit vooral?",
       "options": [
@@ -1017,7 +1017,7 @@
       "source": "Ethics ch. 3, p. 76"
     },
     {
-      "id": "h03-q031",
+      "id": "les03-q031",
       "type": "single",
       "question": "Wat is absolutisme?",
       "options": [
@@ -1054,7 +1054,7 @@
       "source": "Les 3, dia 18; Ethics ch. 3, p. 76"
     },
     {
-      "id": "h03-q032",
+      "id": "les03-q032",
       "type": "multiple",
       "question": "Welke problemen van het absolutisme worden in les en handboek genoemd? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1091,7 +1091,7 @@
       "source": "Les 3, dia 18; Ethics ch. 3, p. 77"
     },
     {
-      "id": "h03-q033",
+      "id": "les03-q033",
       "type": "single",
       "question": "Een klokkenluider moet kiezen tussen de plicht tot vertrouwelijkheid en de plicht om de samenleving voor risico's te waarschuwen. Welk probleem van het absolutisme toont dit voorbeeld uit het handboek?",
       "options": [
@@ -1128,7 +1128,7 @@
       "source": "Ethics ch. 3, p. 77"
     },
     {
-      "id": "h03-q034",
+      "id": "les03-q034",
       "type": "multiple",
       "question": "Welke uitspraken geven de opmerking van de docent over absolutisme en religie correct weer? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1166,7 +1166,7 @@
       "source": "Les 3, dia 18; transcriptie les 3"
     },
     {
-      "id": "h03-q035",
+      "id": "les03-q035",
       "type": "truefalse",
       "question": "'Liegen is altijd en overal verkeerd, ook tegen een bezetter die vraagt of je onderduikers verbergt.' Deze houding is een voorbeeld van absolutisme.",
       "correct": [
@@ -1180,7 +1180,7 @@
       "source": "Transcriptie les 3; Les 3, dia 18"
     },
     {
-      "id": "h03-q036",
+      "id": "les03-q036",
       "type": "truefalse",
       "question": "Volgens het handboek is een keuze die enkel op relativisme of absolutisme gebaseerd is, op zijn minst ethisch verdacht.",
       "correct": [
@@ -1195,7 +1195,7 @@
       "source": "Ethics ch. 3, p. 77"
     },
     {
-      "id": "h03-q037",
+      "id": "les03-q037",
       "type": "single",
       "question": "In tabel 3.4 van het handboek koppelt men elke theorie aan een moreel vertrekpunt. Welk vertrekpunt hoort bij het utilitarisme?",
       "options": [
@@ -1233,7 +1233,7 @@
       "source": "Ethics ch. 3, p. 78 (tabel 3.4)"
     },
     {
-      "id": "h03-q038",
+      "id": "les03-q038",
       "type": "multiple",
       "question": "Welke uitspraken over het utilitarisme van Bentham zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1271,7 +1271,7 @@
       "source": "Les 3, dia 21; Ethics ch. 3, p. 79–81"
     },
     {
-      "id": "h03-q039",
+      "id": "les03-q039",
       "type": "single",
       "question": "Welke waardetheorie verbindt Bentham met zijn ethiek?",
       "options": [
@@ -1309,7 +1309,7 @@
       "source": "Ethics ch. 3, p. 79"
     },
     {
-      "id": "h03-q040",
+      "id": "les03-q040",
       "type": "single",
       "question": "Welk instrument stelde Bentham voor om de morele juistheid van een handeling te bepalen?",
       "options": [
@@ -1348,7 +1348,7 @@
       "source": "Ethics ch. 3, p. 81"
     },
     {
-      "id": "h03-q041",
+      "id": "les03-q041",
       "type": "multiple",
       "question": "Volgens Bentham hangt de waarde van een genot of pijn af van een aantal omstandigheden. Welke noemt hij? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1386,7 +1386,7 @@
       "source": "Ethics ch. 3, p. 82–83"
     },
     {
-      "id": "h03-q042",
+      "id": "les03-q042",
       "type": "truefalse",
       "question": "Het utilitarisme van Bentham is een monistische vorm van consequentialisme: gevolgen worden aan één enkele waarde gemeten, namelijk geluk of genot.",
       "correct": [
@@ -1400,7 +1400,7 @@
       "source": "Ethics ch. 3, p. 78"
     },
     {
-      "id": "h03-q043",
+      "id": "les03-q043",
       "type": "multiple",
       "question": "Op welke twee punten verfijnt John Stuart Mill het utilitarisme van Bentham? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1438,7 +1438,7 @@
       "source": "Les 3, dia 22; Ethics ch. 3, p. 84–85"
     },
     {
-      "id": "h03-q044",
+      "id": "les03-q044",
       "type": "single",
       "question": "'Het is beter een ontevreden mens te zijn dan een tevreden varken; beter een ontevreden Socrates dan een tevreden dwaas.' Welk idee illustreert dit citaat van Mill?",
       "options": [
@@ -1475,7 +1475,7 @@
       "source": "Ethics ch. 3, p. 84"
     },
     {
-      "id": "h03-q045",
+      "id": "les03-q045",
       "type": "single",
       "question": "Mill bespreekt dronkenschap. Wanneer ontstaat volgens hem het recht om in te grijpen bij iemand die dronken is?",
       "options": [
@@ -1513,7 +1513,7 @@
       "source": "Ethics ch. 3, p. 84"
     },
     {
-      "id": "h03-q046",
+      "id": "les03-q046",
       "type": "single",
       "question": "Op welke kritiek op Bentham was het no-harm-principe van Mill vooral een antwoord?",
       "options": [
@@ -1552,7 +1552,7 @@
       "source": "Ethics ch. 3, p. 84"
     },
     {
-      "id": "h03-q047",
+      "id": "les03-q047",
       "type": "truefalse",
       "question": "Volgens het handboek kan het no-harm-principe bijna nooit volledig worden toegepast, omdat elk moreel probleem mogelijke schade, of minstens een risico op schade, voor anderen inhoudt.",
       "correct": [
@@ -1567,7 +1567,7 @@
       "source": "Ethics ch. 3, p. 85"
     },
     {
-      "id": "h03-q048",
+      "id": "les03-q048",
       "type": "multiple",
       "question": "Welke uitspraken zijn kritieken op het utilitarisme die in de les besproken worden? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1605,7 +1605,7 @@
       "source": "Les 3, dia 23"
     },
     {
-      "id": "h03-q049",
+      "id": "les03-q049",
       "type": "single",
       "question": "Wat is het probleem van de verdelende rechtvaardigheid in het utilitarisme?",
       "options": [
@@ -1643,7 +1643,7 @@
       "source": "Les 3, dia 23; Ethics ch. 3, p. 86"
     },
     {
-      "id": "h03-q050",
+      "id": "les03-q050",
       "type": "multiple",
       "question": "Utilitaristen geven twee antwoorden op het probleem van de verdelende rechtvaardigheid. Welke? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1682,7 +1682,7 @@
       "source": "Les 3, dia 23; Ethics ch. 3, p. 87"
     },
     {
-      "id": "h03-q051",
+      "id": "les03-q051",
       "type": "single",
       "question": "De docent zegt dat het voor je geluk geen verschil meer maakt of je één of twee miljoen per jaar verdient. Welk begrip illustreert hij hiermee?",
       "options": [
@@ -1719,7 +1719,7 @@
       "source": "Transcriptie les 3; Les 3, dia 23; Ethics ch. 3, p. 87"
     },
     {
-      "id": "h03-q052",
+      "id": "les03-q052",
       "type": "single",
       "question": "Je bent schipbreukeling en kunt ofwel je vriend, ofwel een beroemde chirurg redden. Volgens de klassieke utilitaristische redenering red je de chirurg. Welke kritiek illustreert dit voorbeeld?",
       "options": [
@@ -1757,7 +1757,7 @@
       "source": "Ethics ch. 3, p. 87; Les 3, dia 23"
     },
     {
-      "id": "h03-q053",
+      "id": "les03-q053",
       "type": "single",
       "question": "Een opdrachtgever vraagt een ingenieur zijn meetresultaten te vervalsen, omdat correcte resultaten tot een faillissement zouden leiden. Hoe oordeelt een regelutilitarist?",
       "options": [
@@ -1795,7 +1795,7 @@
       "source": "Ethics ch. 3, p. 87–88"
     },
     {
-      "id": "h03-q054",
+      "id": "les03-q054",
       "type": "truefalse",
       "question": "Volgens het utilitarisme kunnen zelfs fundamentele regels, zoals de rechten van de mens, gebroken worden als de positieve gevolgen groter zijn dan de negatieve.",
       "correct": [
@@ -1810,7 +1810,7 @@
       "source": "Ethics ch. 3, p. 87; Les 3, dia 23"
     },
     {
-      "id": "h03-q055",
+      "id": "les03-q055",
       "type": "multiple",
       "question": "Welke elementen horen bij de achtergrond van de Ford Pinto-casus? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1847,7 +1847,7 @@
       "source": "Les 3, dia 24; Ethics ch. 3, p. 67–68"
     },
     {
-      "id": "h03-q056",
+      "id": "les03-q056",
       "type": "single",
       "question": "Wat was de uitkomst van Fords kosten-batenanalyse in de Pinto-zaak?",
       "options": [
@@ -1885,7 +1885,7 @@
       "source": "Les 3, dia 24–25; Ethics ch. 3, p. 68–69"
     },
     {
-      "id": "h03-q057",
+      "id": "les03-q057",
       "type": "single",
       "question": "Waarom noemen les en handboek Fords argument utilitaristisch en niet egoïstisch?",
       "options": [
@@ -1923,7 +1923,7 @@
       "source": "Les 3, dia 26; Ethics ch. 3, p. 88"
     },
     {
-      "id": "h03-q058",
+      "id": "les03-q058",
       "type": "multiple",
       "question": "Welke vragen of bezwaren bij de utilitaristische analyse van de Pinto-casus staan op dia 26 of in het handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -1961,7 +1961,7 @@
       "source": "Les 3, dia 26; Ethics ch. 3, p. 88"
     },
     {
-      "id": "h03-q059",
+      "id": "les03-q059",
       "type": "multiple",
       "question": "Welke uitspraken over de Pinto-casus zijn correct? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2000,7 +2000,7 @@
       "source": "Les 3, dia 26; Ethics ch. 3, p. 88–89"
     },
     {
-      "id": "h03-q060",
+      "id": "les03-q060",
       "type": "single",
       "question": "Hoe zou het regelutilitarisme de Pinto-casus beoordelen?",
       "options": [
@@ -2038,7 +2038,7 @@
       "source": "Les 3, dia 26; Ethics ch. 3, p. 88–89"
     },
     {
-      "id": "h03-q061",
+      "id": "les03-q061",
       "type": "multiple",
       "question": "De docent nuanceert de Pinto-casus. Welke nuances geeft hij? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2075,7 +2075,7 @@
       "source": "Les 3, dia 26; transcriptie les 3; Ethics ch. 3, p. 68"
     },
     {
-      "id": "h03-q062",
+      "id": "les03-q062",
       "type": "single",
       "question": "'Als je je examen wilt halen, moet je studeren.' Wat voor norm is dit volgens het onderscheid van Kant?",
       "options": [
@@ -2113,7 +2113,7 @@
       "source": "Ethics ch. 3, p. 90"
     },
     {
-      "id": "h03-q063",
+      "id": "les03-q063",
       "type": "single",
       "question": "Waarom kan de maxime 'Ik mag mijn beloften breken wanneer het mij uitkomt' volgens Kant geen universele wet worden?",
       "options": [
@@ -2151,7 +2151,7 @@
       "source": "Ethics ch. 3, p. 90"
     },
     {
-      "id": "h03-q064",
+      "id": "les03-q064",
       "type": "single",
       "question": "Iemand leent geld en belooft het terug te betalen, terwijl hij weet dat hij dat niet zal doen. Waarom is dit volgens de tweede formulering van de categorische imperatief verkeerd?",
       "options": [
@@ -2189,7 +2189,7 @@
       "source": "Ethics ch. 3, p. 91"
     },
     {
-      "id": "h03-q065",
+      "id": "les03-q065",
       "type": "single",
       "question": "Een arts dwingt een patiënt medicatie te nemen 'voor zijn eigen bestwil', hoewel de patiënt die om religieuze redenen weigert. Hoe beoordeelt het principe van de mensheid als doel dit?",
       "options": [
@@ -2227,7 +2227,7 @@
       "source": "Ethics ch. 3, p. 91–92"
     },
     {
-      "id": "h03-q066",
+      "id": "les03-q066",
       "type": "truefalse",
       "question": "Iemand als doel behandelen betekent volgens het handboek gewoon doen wat die persoon wil.",
       "correct": [
@@ -2242,7 +2242,7 @@
       "source": "Ethics ch. 3, p. 92"
     },
     {
-      "id": "h03-q067",
+      "id": "les03-q067",
       "type": "multiple",
       "question": "Welke begrippen horen bij de ethiek van Kant volgens les en handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2279,7 +2279,7 @@
       "source": "Les 3, dia 27; Ethics ch. 3, p. 89–92"
     },
     {
-      "id": "h03-q068",
+      "id": "les03-q068",
       "type": "truefalse",
       "question": "Volgens Kant is een handeling al moreel goed als ze voortkomt uit goede bedoelingen, ook als ze niet door de morele norm geleid wordt.",
       "correct": [
@@ -2293,7 +2293,7 @@
       "source": "Ethics ch. 3, p. 89"
     },
     {
-      "id": "h03-q069",
+      "id": "les03-q069",
       "type": "multiple",
       "question": "Welke van de volgende zijn voorbeelden van gangbare prima facie-normen in de plichtethiek, volgens het handboek? Duid alle juiste antwoorden aan.",
       "options": [
@@ -2330,7 +2330,7 @@
       "source": "Ethics ch. 3, p. 94"
     },
     {
-      "id": "h03-q070",
+      "id": "les03-q070",
       "type": "single",
       "question": "Hoe zou Ross de kinderarbeidcasus (IKEA) beoordelen?",
       "options": [
@@ -2369,7 +2369,7 @@
       "source": "Ethics ch. 3, p. 95"
     },
     {
-      "id": "h03-q071",
+      "id": "les03-q071",
       "type": "multiple",
       "question": "Welke 'verwisselingen' zijn fout? Duid de uitspraken aan die een kritiek aan de verkeerde theorie of positie koppelen. Duid alle juiste antwoorden aan.",
       "options": [
@@ -2410,7 +2410,7 @@
       "source": "Les 3, dia 17–18, 23, 29"
     },
     {
-      "id": "h03-q072",
+      "id": "les03-q072",
       "type": "truefalse",
       "question": "Het handboek stelt dat utilitarisme en kantiaanse ethiek allebei een beroep doen op onze morele intuïties, maar in een casus als kinderarbeid lijnrecht tegenover elkaar kunnen staan.",
       "correct": [
