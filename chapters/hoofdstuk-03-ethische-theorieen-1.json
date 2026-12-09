@@ -1,0 +1,2428 @@
+{
+  "format": "rzl-oefenplatform",
+  "version": 1,
+  "chapter": {
+    "id": "h03",
+    "number": 3,
+    "title": "Ethische theorieën (1)",
+    "description": "Moraal en ethiek, waarden, normen en deugden, relativisme en absolutisme, utilitarisme (Bentham, Mill) en de plichtethiek van Kant, toegepast op de Ford Pinto.",
+    "language": "nl"
+  },
+  "questions": [
+    {
+      "id": "h03-q001",
+      "type": "single",
+      "question": "In de Tumbler Ridge-casus markeerde OpenAI het account van de latere schutter, maar verwittigde het de politie niet. Welk waardenconflict staat volgens de les centraal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Duurzaamheid tegenover technologische vooruitgang"
+        },
+        {
+          "id": "b",
+          "text": "Privacy van gebruikers tegenover veiligheid in de samenleving"
+        },
+        {
+          "id": "c",
+          "text": "Loyaliteit aan de werkgever tegenover de wettelijke meldplicht"
+        },
+        {
+          "id": "d",
+          "text": "Winstbejag van OpenAI tegenover de vrijheid van meningsuiting"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Duurzaamheid speelt in deze casus geen rol.",
+        "c": "Er is geen sprake van een wettelijke meldplicht die werd geschonden; het gaat om een afweging tussen twee waarden.",
+        "d": "Winst wordt in de casus niet als motief aangehaald; het bedrijf verwijst naar een drempel van reële dreiging en naar onbedoelde schade bij te brede meldingen."
+      },
+      "explanation": "De docent gebruikt de casus om te tonen dat twee waarden die we allebei belangrijk vinden, privacy en veiligheid, kunnen botsen. Codes en regels zeggen niet vanzelf waar de grens ligt om in te grijpen.",
+      "difficulty": 1,
+      "tags": [
+        "tumbler-ridge",
+        "waarden"
+      ],
+      "source": "Les 3, dia 2–4; transcriptie les 3"
+    },
+    {
+      "id": "h03-q002",
+      "type": "single",
+      "question": "Waarom verwijst OpenAI naar het risico van 'onbedoelde schade' om zijn beleid te verdedigen dat het enkel bij dreigend gevaar de politie verwittigt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat een melding de reputatie van OpenAI zou schaden"
+        },
+        {
+          "id": "b",
+          "text": "Omdat de politie juridisch niets mag doen met informatie van een privébedrijf"
+        },
+        {
+          "id": "c",
+          "text": "Omdat te brede meldingen ook onschuldige gebruikers zouden treffen en hun privacy zouden schenden"
+        },
+        {
+          "id": "d",
+          "text": "Omdat ChatGPT technisch niet in staat is gevaarlijke vragen te herkennen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Reputatie is niet het argument dat OpenAI zelf geeft.",
+        "b": "Dat wordt nergens beweerd; na de schietpartij gaf OpenAI de gegevens net wél door.",
+        "d": "Het systeem markeerde het account wel degelijk; herkennen is niet het probleem."
+      },
+      "explanation": "Wie meldt bij elk verdacht signaal, treft ook mensen die gewoon iets opzoeken zonder kwade bedoelingen. Iets denken of opzoeken is niet verboden. De afweging toont dat ook het onbedoelde gevolg van een handeling moreel meetelt.",
+      "difficulty": 2,
+      "tags": [
+        "tumbler-ridge",
+        "gevolgen"
+      ],
+      "source": "Les 3, dia 4; transcriptie les 3"
+    },
+    {
+      "id": "h03-q003",
+      "type": "multiple",
+      "question": "Waarom volstaan gedragscodes volgens de terugblik in les 3 niet om goed te handelen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze kunnen botsen met persoonlijke ethische overtuigingen"
+        },
+        {
+          "id": "b",
+          "text": "Hun verhouding tot wettelijke bepalingen en industrienormen is niet altijd duidelijk"
+        },
+        {
+          "id": "c",
+          "text": "Ze kunnen de complexiteit van concrete contexten niet volledig vatten"
+        },
+        {
+          "id": "d",
+          "text": "Ze zijn per definitie juridisch ongeldig"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "Codes zijn niet ongeldig; ze zijn nuttig, maar ze veronderstellen al een antwoord op de vraag wat goed is."
+      },
+      "explanation": "Dia 6 zet codes tegenover industrienormen, wettelijke bepalingen, persoonlijke overtuigingen en de complexiteit van contexten. Daarom is meer nodig: reflectie over goed en kwaad, over persoonlijke ethiek en over de eigen zingeving en levensbeschouwing.",
+      "difficulty": 2,
+      "tags": [
+        "gedragscodes",
+        "inleiding"
+      ],
+      "source": "Les 3, dia 6"
+    },
+    {
+      "id": "h03-q004",
+      "type": "single",
+      "question": "Welke drie aspecten van moreel handelen onderscheidt de les in het basisschema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het geweten, de rede en het gevoel"
+        },
+        {
+          "id": "b",
+          "text": "De ingenieur, de werkgever en de klant"
+        },
+        {
+          "id": "c",
+          "text": "Het subject, de handeling en de (bedoelde en onbedoelde) gevolgen"
+        },
+        {
+          "id": "d",
+          "text": "De wet, de code en de industrienorm"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Dat is geen indeling die in de les gebruikt wordt.",
+        "b": "Dat zijn stakeholders, geen aspecten van de structuur van een handeling.",
+        "d": "Dat zijn bronnen van regels uit les 2, niet de aspecten van een handeling."
+      },
+      "explanation": "Een handeling wordt gesteld door een subject en heeft gevolgen, bedoeld en onbedoeld. Verschillende ethische theorieën leggen de nadruk op een ander deel van die keten.",
+      "difficulty": 1,
+      "tags": [
+        "handelingsschema"
+      ],
+      "source": "Les 3, dia 7; Ethics ch. 3, p. 77"
+    },
+    {
+      "id": "h03-q005",
+      "type": "truefalse",
+      "question": "Bij de ethische beoordeling van een handeling tellen enkel de bedoelde gevolgen mee; onbedoelde gevolgen vallen buiten de morele afweging.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Het schema onderscheidt uitdrukkelijk bedoelde én onbedoelde gevolgen, en de docent benadrukt dat we ook de onbedoelde gevolgen moeten meerekenen als we beoordelen of een handeling goed is.",
+      "difficulty": 1,
+      "tags": [
+        "handelingsschema",
+        "gevolgen"
+      ],
+      "source": "Les 3, dia 7; transcriptie les 3"
+    },
+    {
+      "id": "h03-q006",
+      "type": "multiple",
+      "question": "Dia 8 stelt dat ethisch handelen 'niet enkel rationaliteit' is. Welke uitspraken sluiten daarbij aan? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een ingenieur moet zijn persoonlijke levensbeschouwing volledig buiten zijn beroepsbeslissingen houden"
+        },
+        {
+          "id": "b",
+          "text": "Zorgethiek vertrekt van menselijke relaties en de asymmetrieën daarin"
+        },
+        {
+          "id": "c",
+          "text": "Ernaar streven een goed persoon te zijn hangt samen met een diep gevoel van zingeving"
+        },
+        {
+          "id": "d",
+          "text": "Morele psychologie en deugdethiek kijken naar diep gewortelde houdingen die tot goed handelen leiden"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Het omgekeerde: de les benadrukt dat ethische keuzes op het werk samenhangen met wie je als héle mens bent, inclusief je levensbeschouwing."
+      },
+      "explanation": "Het subject is geen rekenmachine. Deugdethiek kijkt naar houdingen, die verbonden zijn met zingeving en levensbeschouwing. Zorgethiek kijkt naar het netwerk van ongelijke relaties waarin we handelen.",
+      "difficulty": 2,
+      "tags": [
+        "handelingsschema",
+        "zorgethiek",
+        "deugdethiek"
+      ],
+      "source": "Les 3, dia 8"
+    },
+    {
+      "id": "h03-q007",
+      "type": "single",
+      "question": "Volgens de les zijn de relaties waarin een subject handelt, bijvoorbeeld tussen een baas en een werknemer, typisch…",
+      "options": [
+        {
+          "id": "a",
+          "text": "louter contractueel en dus juridisch geregeld"
+        },
+        {
+          "id": "b",
+          "text": "symmetrisch: iedereen heeft dezelfde positie"
+        },
+        {
+          "id": "c",
+          "text": "moreel irrelevant zolang de code gevolgd wordt"
+        },
+        {
+          "id": "d",
+          "text": "asymmetrisch: er zijn ongelijke machtsverhoudingen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Het gaat over menselijke relaties, niet enkel over contracten.",
+        "b": "Net niet: de zorgethiek vertrekt precies vanuit de vaststelling dat relaties ongelijk zijn.",
+        "c": "Relaties zijn volgens de zorgethiek net moreel bepalend."
+      },
+      "explanation": "Dia 8 spreekt over 'networks of relations' met asymmetrieën. De zorgethiek is ontwikkeld om met zulke ongelijke relaties rekening te houden in het morele oordeel.",
+      "difficulty": 1,
+      "tags": [
+        "zorgethiek",
+        "handelingsschema"
+      ],
+      "source": "Les 3, dia 8; transcriptie les 3"
+    },
+    {
+      "id": "h03-q008",
+      "type": "single",
+      "question": "Wat is het onderscheid tussen moraal en ethiek zoals het in de cursus gebruikt wordt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ethiek is het geheel van aanvaarde gedragsregels; moraal is de systematische reflectie daarop"
+        },
+        {
+          "id": "b",
+          "text": "Moraal is het geheel van aanvaarde gedragsregels en meningen over wat goed is; ethiek is de systematische reflectie daarop"
+        },
+        {
+          "id": "c",
+          "text": "Ze zijn volledig synoniem, want beide betekenen 'gewoonte'"
+        },
+        {
+          "id": "d",
+          "text": "Moraal gaat over individuen, ethiek over beroepsgroepen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Dit draait de begrippen om.",
+        "c": "Etymologisch betekenen ze ongeveer hetzelfde, maar in de cursus worden ze bewust onderscheiden.",
+        "d": "Dat onderscheid wordt niet gemaakt; beide kunnen over individuen en groepen gaan."
+      },
+      "explanation": "Moraal is wat een groep feitelijk goed vindt (geaccepteerde gedragsregels). Ethiek is de systematische reflectie op wat moreel en goed is: is wat wij gewoon vinden ook echt goed?",
+      "difficulty": 1,
+      "tags": [
+        "moraal-ethiek"
+      ],
+      "source": "Les 3, dia 10; Ethics ch. 3, p. 70–71"
+    },
+    {
+      "id": "h03-q009",
+      "type": "multiple",
+      "question": "Welke uitspraken over de oorsprong van de woorden 'ethiek' en 'moraal' zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De Romeinen vertaalden ethos met mos"
+        },
+        {
+          "id": "b",
+          "text": "'Ethiek' komt van het Griekse deon: plicht"
+        },
+        {
+          "id": "c",
+          "text": "'Moraal' komt van het Latijnse mos/mores: gewoonte, gebruik"
+        },
+        {
+          "id": "d",
+          "text": "'Ethiek' komt van het Griekse ethos: gewoonte, gebruik, karakter, overtuiging"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "b": "Deon (plicht) is de oorsprong van 'deontologie', niet van 'ethiek'."
+      },
+      "explanation": "Beide woorden verwijzen oorspronkelijk naar gewoonte of gebruik: wat je gewoonlijk doet. Deon (plicht) hoort bij deontologie.",
+      "difficulty": 1,
+      "tags": [
+        "moraal-ethiek"
+      ],
+      "source": "Les 3, dia 10; Ethics ch. 3, p. 70, 77"
+    },
+    {
+      "id": "h03-q010",
+      "type": "truefalse",
+      "question": "Etymologisch gaat ethiek in de eerste plaats over hooggestemde idealen, niet over wat mensen gewoonlijk doen.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De docent wijst erop dat ethos en mos allebei 'gewoonte' of 'gebruik' betekenen: ethiek gaat in de naamgeving over wat je gewoonlijk doet, je houding en je karakter, en niet in essentie over verheven idealen.",
+      "difficulty": 2,
+      "tags": [
+        "moraal-ethiek"
+      ],
+      "source": "Transcriptie les 3; Les 3, dia 10"
+    },
+    {
+      "id": "h03-q011",
+      "type": "single",
+      "question": "Een onderzoeker stelt vast dat Scandinaviërs andere gedragsregels aanvaarden dan Spanjaarden, zonder te oordelen welke beter zijn. Wat voor ethiek bedrijft zij?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Normatieve ethiek"
+        },
+        {
+          "id": "b",
+          "text": "Deontologie"
+        },
+        {
+          "id": "c",
+          "text": "Ethisch relativisme"
+        },
+        {
+          "id": "d",
+          "text": "Descriptieve ethiek"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Normatieve ethiek beoordeelt morele systemen; hier wordt enkel beschreven.",
+        "b": "Deontologie is een normatieve theorie die handelingen aan normen toetst.",
+        "c": "Relativisme beweert dat alle standpunten gelijkwaardig zijn; wie enkel beschrijft, doet die normatieve uitspraak niet."
+      },
+      "explanation": "Descriptieve ethiek beschrijft bestaande moralen (per cultuur, tijd of leeftijdsgroep) zonder oordeel. Normatieve ethiek gaat een stap verder en beoordeelt ze.",
+      "difficulty": 2,
+      "tags": [
+        "descriptief-normatief"
+      ],
+      "source": "Les 3, dia 10; Ethics ch. 3, p. 71"
+    },
+    {
+      "id": "h03-q012",
+      "type": "multiple",
+      "question": "Welke uitspraken over normatieve ethiek zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze is per definitie niet waardevrij"
+        },
+        {
+          "id": "b",
+          "text": "Ze beoordeelt morele systemen en formuleert aanbevelingen over hoe te handelen"
+        },
+        {
+          "id": "c",
+          "text": "Ze gebruikt verschillende argumenten en ethische theorieën om tot een oordeel te komen"
+        },
+        {
+          "id": "d",
+          "text": "Ze geeft op elke morele vraag één eenduidig antwoord"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "Het boek zegt uitdrukkelijk dat normatieve ethiek geen eenduidig antwoord geeft; ze geeft argumenten vanuit verschillende theorieën."
+      },
+      "explanation": "Normatieve ethiek is het terrein van deze cursus. Ze vraagt of de gebruikte normen en waarden overeenkomen met hoe mensen zouden moeten handelen, en steunt daarbij op argumenten uit verschillende theorieën. Ethiek is geen handboek met antwoorden.",
+      "difficulty": 2,
+      "tags": [
+        "descriptief-normatief"
+      ],
+      "source": "Les 3, dia 10; Ethics ch. 3, p. 71"
+    },
+    {
+      "id": "h03-q013",
+      "type": "single",
+      "question": "Welke uitspraak is een normatief oordeel?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De Challenger voldeed aan alle veiligheidsnormen van die tijd."
+        },
+        {
+          "id": "b",
+          "text": "De Challenger had nooit gelanceerd mogen worden."
+        },
+        {
+          "id": "c",
+          "text": "Ik lust geen spruitjes."
+        },
+        {
+          "id": "d",
+          "text": "In 1986 ontplofte de Challenger kort na de lancering."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Dit beschrijft wat het geval was en is waar of onwaar: een descriptief oordeel.",
+        "c": "Dit is een smaakoordeel, geen moreel oordeel; daarover is geen zinvolle morele discussie mogelijk.",
+        "d": "Dit is een feitelijke, descriptieve uitspraak."
+      },
+      "explanation": "Een normatief oordeel zegt of iets goed of slecht, wenselijk of onwenselijk is, en verwijst vaak naar hoe de wereld zou moeten zijn. Descriptieve oordelen gaan over wat is, was of zal zijn.",
+      "difficulty": 2,
+      "tags": [
+        "descriptief-normatief"
+      ],
+      "source": "Ethics ch. 3, p. 71–72"
+    },
+    {
+      "id": "h03-q014",
+      "type": "truefalse",
+      "question": "De uitspraak 'Steekpenningen aannemen is niet toegestaan' kan zowel een descriptief als een normatief oordeel zijn, afhankelijk van wat ermee bedoeld wordt.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Betekent ze 'de wet verbiedt het', dan is het een descriptief oordeel. Betekent ze 'omkoping zou verboden moeten zijn', dan is het een normatief oordeel.",
+      "difficulty": 3,
+      "tags": [
+        "descriptief-normatief"
+      ],
+      "source": "Ethics ch. 3, p. 72"
+    },
+    {
+      "id": "h03-q015",
+      "type": "single",
+      "question": "Hoe definieert de cursus waarden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Blijvende overtuigingen over wat in het algemeen nagestreefd moet worden voor een goed leven of een rechtvaardige samenleving"
+        },
+        {
+          "id": "b",
+          "text": "Karaktereigenschappen die iemand tot een goed mens maken"
+        },
+        {
+          "id": "c",
+          "text": "Persoonlijke voorkeuren, zoals 'ik wil rijk worden'"
+        },
+        {
+          "id": "d",
+          "text": "Concrete regels die zeggen welke handelingen verplicht, toegelaten of verboden zijn"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Dat is de definitie van deugden.",
+        "c": "Het boek onderscheidt morele waarden net van persoonlijke voorkeuren of belangen.",
+        "d": "Dat is de definitie van normen."
+      },
+      "explanation": "Waarden zijn blijvend en algemeen: ze gaan over wat voor iedereen belangrijk is (vrijheid, duurzaamheid, privacy), niet over wat één persoon voor zichzelf wil.",
+      "difficulty": 1,
+      "tags": [
+        "waarden"
+      ],
+      "source": "Les 3, dia 11; Ethics ch. 3, p. 72"
+    },
+    {
+      "id": "h03-q016",
+      "type": "single",
+      "question": "Een student spaart geld van een studentenjob om later te kunnen reizen. Welke soort waarde heeft dat geld voor haar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een morele norm"
+        },
+        {
+          "id": "b",
+          "text": "Een instrumentele waarde"
+        },
+        {
+          "id": "c",
+          "text": "Een deugd"
+        },
+        {
+          "id": "d",
+          "text": "Een intrinsieke waarde"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Geld is geen regel die handelingen voorschrijft.",
+        "c": "Een deugd is een karaktereigenschap, geen goed dat je bezit.",
+        "d": "Het geld is hier geen doel op zich; het is een middel om iets anders te realiseren."
+      },
+      "explanation": "Een instrumentele waarde is goed met het oog op iets anders. De docent gebruikt geld als typisch voorbeeld: het maakt de vrijheid mogelijk om te kiezen hoe je je leven betekenis geeft.",
+      "difficulty": 1,
+      "tags": [
+        "waarden",
+        "intrinsiek-instrumenteel"
+      ],
+      "source": "Les 3, dia 11; transcriptie les 3"
+    },
+    {
+      "id": "h03-q017",
+      "type": "multiple",
+      "question": "Welke uitspraken over intrinsieke en instrumentele waarden zijn correct volgens les en handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voor Dagobert Duck (Scrooge McDuck) heeft geld een intrinsieke waarde, voor Moeder Teresa een instrumentele"
+        },
+        {
+          "id": "b",
+          "text": "Privacy wordt meestal instrumenteel verdedigd (bescherming tegen schade), maar volgens Deborah Johnson is ze ook nodig voor autonomie"
+        },
+        {
+          "id": "c",
+          "text": "Een waarde is ofwel altijd intrinsiek ofwel altijd instrumenteel, ongeacht de persoon"
+        },
+        {
+          "id": "d",
+          "text": "Werk kan zowel een intrinsieke als een instrumentele waarde hebben, afhankelijk van de persoon"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "optionFeedback": {
+        "c": "De voorbeelden van geld en werk tonen net dat hetzelfde goed voor de ene intrinsiek en voor de andere instrumenteel kan zijn."
+      },
+      "explanation": "Of iets intrinsiek of instrumenteel gewaardeerd wordt, hangt af van de rol die het speelt. Johnson ziet privacy als noodzakelijke voorwaarde voor autonomie, een fundamentele waarde.",
+      "difficulty": 3,
+      "tags": [
+        "waarden",
+        "intrinsiek-instrumenteel"
+      ],
+      "source": "Ethics ch. 3, p. 73–74"
+    },
+    {
+      "id": "h03-q018",
+      "type": "single",
+      "question": "Wat zijn normen volgens de cursus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Technische minimumstandaarden voor producten"
+        },
+        {
+          "id": "b",
+          "text": "Aangeleerde karaktertrekken"
+        },
+        {
+          "id": "c",
+          "text": "Blijvende overtuigingen over een goed leven"
+        },
+        {
+          "id": "d",
+          "text": "Regels die beschrijven welke handelingen nodig, toegelaten of verboden zijn, als manier om waarden te realiseren"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Dat zijn industrienormen (les 2), niet morele normen in de zin van dit hoofdstuk.",
+        "b": "Dat zijn deugden.",
+        "c": "Dat zijn waarden."
+      },
+      "explanation": "Normen vertalen waarden naar concreet handelen: ze schrijven voor wat moet, mag of niet mag, zodat de waarden gerealiseerd worden.",
+      "difficulty": 1,
+      "tags": [
+        "normen"
+      ],
+      "source": "Les 3, dia 13; Ethics ch. 3, p. 74"
+    },
+    {
+      "id": "h03-q019",
+      "type": "truefalse",
+      "question": "Een norm zonder onderliggende waarde is volgens de cursus zinloos.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Het boek geeft het voorbeeld van de regel 'alle fietsbellen moeten blauw zijn': er zit geen waarde achter, dus die regel zal grotendeels genegeerd worden. Waarden zonder normen zijn abstract, normen zonder waarden zijn blind.",
+      "difficulty": 1,
+      "tags": [
+        "normen",
+        "waarden"
+      ],
+      "source": "Les 3, dia 13; Ethics ch. 3, p. 74"
+    },
+    {
+      "id": "h03-q020",
+      "type": "single",
+      "question": "Volgens tabel 3.3 in het handboek verhouden waarden en normen zich als volgt:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Waarden zijn doelen en algemeen; normen zijn middelen en specifiek"
+        },
+        {
+          "id": "b",
+          "text": "Waarden zijn juridisch, normen zijn moreel"
+        },
+        {
+          "id": "c",
+          "text": "Waarden en normen zijn allebei middelen, maar op een ander niveau"
+        },
+        {
+          "id": "d",
+          "text": "Waarden zijn middelen en specifiek; normen zijn doelen en algemeen"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Dat onderscheid wordt niet gemaakt; er bestaan zowel morele als juridische normen.",
+        "c": "Waarden zijn doelen (ends), geen middelen.",
+        "d": "Dit draait de tabel om."
+      },
+      "explanation": "Waarden zijn 'ends' en 'global' en moeilijk te bereiken zonder normen. Normen zijn 'means' en 'specific' en ineffectief zonder waarden.",
+      "difficulty": 2,
+      "tags": [
+        "normen",
+        "waarden"
+      ],
+      "source": "Ethics ch. 3, p. 74 (tabel 3.3)"
+    },
+    {
+      "id": "h03-q021",
+      "type": "multiple",
+      "question": "Welke van de volgende regels zijn géén morele normen, volgens de voorbeelden uit les en handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je mag een ander niet bedriegen"
+        },
+        {
+          "id": "b",
+          "text": "In ons gezin eten we warm eten met mes en vork"
+        },
+        {
+          "id": "c",
+          "text": "Je spreekt niet met volle mond"
+        },
+        {
+          "id": "d",
+          "text": "Bij het voetbal mag een veldspeler de bal niet met de handen meenemen"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Dit is wel een morele norm: het gaat over wat intrinsiek goed of slecht is in hoe we met anderen omgaan."
+      },
+      "explanation": "Spelregels en omgangs- of fatsoensregels zijn geen morele normen. Of je met je handen eet, zoals de Indiase studenten van de docent, is niet onethisch. Morele normen gaan over wat intrinsiek goed of slecht is.",
+      "difficulty": 2,
+      "tags": [
+        "normen"
+      ],
+      "source": "Les 3, dia 13; transcriptie les 3; Ethics ch. 3, p. 74"
+    },
+    {
+      "id": "h03-q022",
+      "type": "multiple",
+      "question": "Welke uitspraken over deugden zijn correct volgens dia 15? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze worden uitgedrukt in het handelen"
+        },
+        {
+          "id": "b",
+          "text": "Het zijn menselijke eigenschappen die nodig zijn om ethisch te handelen"
+        },
+        {
+          "id": "c",
+          "text": "Ze kunnen aangeleerd worden, maar ook weer verloren gaan"
+        },
+        {
+          "id": "d",
+          "text": "Morele deugden vallen samen met technische kennis en vaardigheden"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "De dia zegt uitdrukkelijk: morele deugden ≠ kennis en vaardigheden."
+      },
+      "explanation": "Deugden zijn eigenschappen van het subject die zich tonen in hoe iemand handelt. Ze zijn verwant met waarden en noodzakelijk om die waarden te realiseren.",
+      "difficulty": 1,
+      "tags": [
+        "deugden"
+      ],
+      "source": "Les 3, dia 15"
+    },
+    {
+      "id": "h03-q023",
+      "type": "single",
+      "question": "Waarin verschillen morele deugden van intellectuele deugden volgens het handboek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Intellectuele deugden gaan over kennis en vaardigheden; morele deugden zijn eigenschappen die mensen goed maken"
+        },
+        {
+          "id": "b",
+          "text": "Er is geen verschil; beide termen zijn synoniemen"
+        },
+        {
+          "id": "c",
+          "text": "Morele deugden zijn aangeboren; intellectuele deugden zijn aangeleerd"
+        },
+        {
+          "id": "d",
+          "text": "Intellectuele deugden gelden alleen voor ingenieurs"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Het boek maakt het onderscheid uitdrukkelijk.",
+        "c": "Ook morele deugden kunnen aangeleerd worden, via opvoeding of in een organisatie.",
+        "d": "Dat is geen onderscheid dat het boek maakt."
+      },
+      "explanation": "Een ingenieur kan heel competent zijn (intellectuele deugd) zonder eerlijk of rechtvaardig te zijn (morele deugd). In deze cursus gaat het om de morele deugden.",
+      "difficulty": 2,
+      "tags": [
+        "deugden"
+      ],
+      "source": "Ethics ch. 3, p. 75"
+    },
+    {
+      "id": "h03-q024",
+      "type": "multiple",
+      "question": "De filosoof MacIntyre noemt vijf kenmerken van deugden. Welke horen daarbij? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze zijn blijvend en vormen een structurele basis voor het handelen"
+        },
+        {
+          "id": "b",
+          "text": "Het zijn gewenste eigenschappen die een waarde uitdrukken die het nastreven waard is"
+        },
+        {
+          "id": "c",
+          "text": "Ze kunnen door het individu beïnvloed worden"
+        },
+        {
+          "id": "d",
+          "text": "Ze tonen zich alleen in uitzonderlijke situaties en zijn daarbuiten afwezig"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "MacIntyre zegt dat deugden altijd aanwezig zijn, maar pas gebruikt worden wanneer dat nodig is."
+      },
+      "explanation": "MacIntyre: deugden zijn gewenst en drukken een waarde uit, worden uitgedrukt in het handelen, zijn blijvend, zijn altijd aanwezig maar worden gebruikt wanneer nodig, en kunnen door het individu beïnvloed (dus aangeleerd) worden.",
+      "difficulty": 3,
+      "tags": [
+        "deugden"
+      ],
+      "source": "Ethics ch. 3, p. 75"
+    },
+    {
+      "id": "h03-q025",
+      "type": "truefalse",
+      "question": "Volgens de docent zijn deugden hetzelfde als je karakter: iets waarmee je geboren wordt en dat je niet kunt veranderen.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De docent zegt net dat deugden geen aangeboren karakter zijn: je kunt ze aanleren door te oefenen, en je kunt ze ook weer afleren.",
+      "difficulty": 2,
+      "tags": [
+        "deugden"
+      ],
+      "source": "Transcriptie les 3; Les 3, dia 15"
+    },
+    {
+      "id": "h03-q026",
+      "type": "single",
+      "question": "Een bedrijf schrijft mooie waarden als integriteit en respect in zijn missie. Wat is volgens het handboek nodig om die waarden ook echt te realiseren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een strengere kosten-batenanalyse"
+        },
+        {
+          "id": "b",
+          "text": "Een uitgebreidere juridische afdeling"
+        },
+        {
+          "id": "c",
+          "text": "Morele deugden in het karakter van de werknemers"
+        },
+        {
+          "id": "d",
+          "text": "Meer industrienormen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Een berekening maakt mensen niet integer.",
+        "b": "Juridische controle kan helpen, maar het boek stelt dat er weinig bereikt wordt zonder deugden bij de werknemers.",
+        "d": "Industrienormen zijn technisch van aard en realiseren geen morele waarden in het gedrag van mensen."
+      },
+      "explanation": "Een organisatie kan zoveel waarden formuleren als ze wil: zonder morele deugden bij haar werknemers wordt er weinig van gerealiseerd. Waarden tonen welk soort mensen een organisatie verwacht.",
+      "difficulty": 2,
+      "tags": [
+        "deugden",
+        "waarden"
+      ],
+      "source": "Ethics ch. 3, p. 75"
+    },
+    {
+      "id": "h03-q027",
+      "type": "single",
+      "question": "Wat beweert het (normatief) ethisch relativisme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Waarden en normen gelden altijd en overal, zonder uitzondering"
+        },
+        {
+          "id": "b",
+          "text": "Alle ethische uitgangspunten zijn relatief én gelijkwaardig"
+        },
+        {
+          "id": "c",
+          "text": "Een handeling is goed als ze het grootste geluk oplevert"
+        },
+        {
+          "id": "d",
+          "text": "Morele regels verschillen per cultuur, maar sommige zijn beter dan andere"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Dat is absolutisme, het andere extreem.",
+        "c": "Dat is utilitarisme.",
+        "d": "Wie zegt dat sommige beter zijn, is net geen relativist."
+      },
+      "explanation": "Relativisme maakt van elk moreel oordeel een persoonlijke mening ('als ik vind dat A goed is, dan is A goed') en stelt dat geen enkel waardensysteem beter is dan een ander.",
+      "difficulty": 1,
+      "tags": [
+        "relativisme"
+      ],
+      "source": "Les 3, dia 17; Ethics ch. 3, p. 76"
+    },
+    {
+      "id": "h03-q028",
+      "type": "multiple",
+      "question": "Welke problemen van het relativisme worden in de les genoemd? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is zelfondermijnend, want het hanteert zelf een niet-relatieve norm"
+        },
+        {
+          "id": "b",
+          "text": "Het maakt elk ethisch gesprek onmogelijk"
+        },
+        {
+          "id": "c",
+          "text": "Het houdt geen rekening met omstandigheden en uitzonderingen"
+        },
+        {
+          "id": "d",
+          "text": "Het is praktisch onwerkbaar"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "optionFeedback": {
+        "c": "Dat is een probleem van het absolutisme, niet van het relativisme. De twee extremen zijn tegengesteld, en hun problemen dus ook."
+      },
+      "explanation": "Dia 17 noemt drie problemen: zelfondermijnend ('alle posities moeten gerespecteerd worden' is zelf een absolute norm), het maakt een ethisch gesprek onmogelijk, en het is praktisch onwerkbaar.",
+      "difficulty": 2,
+      "tags": [
+        "relativisme"
+      ],
+      "source": "Les 3, dia 17; Ethics ch. 3, p. 76"
+    },
+    {
+      "id": "h03-q029",
+      "type": "single",
+      "question": "Waarom noemt de docent het relativisme 'zelfondermijnend'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat het relativisme leidt tot religieuze intolerantie"
+        },
+        {
+          "id": "b",
+          "text": "Omdat het geen rekening houdt met conflicterende normen"
+        },
+        {
+          "id": "c",
+          "text": "Omdat relativisten in de praktijk altijd liegen"
+        },
+        {
+          "id": "d",
+          "text": "Omdat de stelling 'alles is relatief' zelf als absolute, niet-relatieve norm wordt gebracht"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Dat verband wordt niet gelegd.",
+        "b": "Dat is een probleem van het absolutisme.",
+        "c": "Het gaat om een logisch probleem, niet om het gedrag van relativisten."
+      },
+      "explanation": "Wie zegt dat alles relatief is, maakt een uitspraak die voor iedereen moet gelden. De docent vergelijkt het met de zin 'dit is een leugen', die zichzelf ondergraaft.",
+      "difficulty": 2,
+      "tags": [
+        "relativisme"
+      ],
+      "source": "Les 3, dia 17; transcriptie les 3"
+    },
+    {
+      "id": "h03-q030",
+      "type": "single",
+      "question": "Een ingenieur weigert op tijd op vergaderingen te komen 'omdat zijn persoonlijke waarden anders zijn en die gerespecteerd moeten worden'. Welk probleem van het relativisme illustreert dit vooral?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Relativisme leidt tot onwerkbare situaties"
+        },
+        {
+          "id": "b",
+          "text": "Relativisme maakt de mens tot louter middel"
+        },
+        {
+          "id": "c",
+          "text": "Relativisme laat geen ruimte voor een eigen moreel oordeel"
+        },
+        {
+          "id": "d",
+          "text": "Relativisme houdt geen rekening met omstandigheden"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Dat is een kantiaans criterium, geen kritiek op relativisme.",
+        "c": "Dat is net een probleem van het absolutisme; de relativist volgt hier juist zijn eigen oordeel.",
+        "d": "Dat is een probleem van het absolutisme."
+      },
+      "explanation": "Het boek gebruikt precies dit voorbeeld: ingenieurs werken in teams met geschreven en ongeschreven regels. Als iedereen die regels mag negeren op basis van persoonlijke waarden, wordt samenwerken onwerkbaar.",
+      "difficulty": 3,
+      "tags": [
+        "relativisme"
+      ],
+      "source": "Ethics ch. 3, p. 76"
+    },
+    {
+      "id": "h03-q031",
+      "type": "single",
+      "question": "Wat is absolutisme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De opvatting dat enkel gevolgen tellen"
+        },
+        {
+          "id": "b",
+          "text": "De opvatting dat waarden en normen absoluut gelden, zonder enige uitzondering"
+        },
+        {
+          "id": "c",
+          "text": "De opvatting dat alle morele standpunten gelijkwaardig zijn"
+        },
+        {
+          "id": "d",
+          "text": "De opvatting dat er universele normen zijn, maar dat er in uitzonderlijke omstandigheden ruimte is om ervan af te wijken"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Dat is consequentialisme.",
+        "c": "Dat is relativisme.",
+        "d": "Dat is een gematigde vorm van universalisme; absolutisme laat net géén uitzonderingen toe."
+      },
+      "explanation": "Absolutisme is een rigide vorm van universalisme: 'een regel is een regel'. Veel vormen van universalisme laten wel uitzonderingen toe.",
+      "difficulty": 1,
+      "tags": [
+        "absolutisme"
+      ],
+      "source": "Les 3, dia 18; Ethics ch. 3, p. 76"
+    },
+    {
+      "id": "h03-q032",
+      "type": "multiple",
+      "question": "Welke problemen van het absolutisme worden in les en handboek genoemd? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het laat geen ruimte voor een eigen moreel oordeel"
+        },
+        {
+          "id": "b",
+          "text": "Het geeft geen antwoord bij conflicterende normen of zelfs conflicterende waarden"
+        },
+        {
+          "id": "c",
+          "text": "Het houdt geen rekening met omstandigheden"
+        },
+        {
+          "id": "d",
+          "text": "Het maakt elk ethisch gesprek onmogelijk omdat iedereen gelijk heeft"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "Dit is een probleem van het relativisme."
+      },
+      "explanation": "Absolutisme kan niet om met situaties waarin een regel tot een slecht resultaat leidt (doden uit zelfverdediging), niet met botsende normen (een klokkenluider tussen geheimhouding en waarschuwen) en laat geen plaats voor een eigen oordeel.",
+      "difficulty": 2,
+      "tags": [
+        "absolutisme"
+      ],
+      "source": "Les 3, dia 18; Ethics ch. 3, p. 77"
+    },
+    {
+      "id": "h03-q033",
+      "type": "single",
+      "question": "Een klokkenluider moet kiezen tussen de plicht tot vertrouwelijkheid en de plicht om de samenleving voor risico's te waarschuwen. Welk probleem van het absolutisme toont dit voorbeeld uit het handboek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Absolutisme is zelfondermijnend"
+        },
+        {
+          "id": "b",
+          "text": "Absolutisme biedt geen antwoord bij conflicterende normen"
+        },
+        {
+          "id": "c",
+          "text": "Absolutisme kan geluk niet objectief meten"
+        },
+        {
+          "id": "d",
+          "text": "Absolutisme maakt elke morele discussie onmogelijk"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Zelfondermijning is het probleem van het relativisme.",
+        "c": "Dat is een kritiek op het utilitarisme.",
+        "d": "Dat is een probleem van het relativisme."
+      },
+      "explanation": "Als beide normen absoluut gelden, zegt het absolutisme niet welke je moet volgen wanneer ze botsen.",
+      "difficulty": 3,
+      "tags": [
+        "absolutisme"
+      ],
+      "source": "Ethics ch. 3, p. 77"
+    },
+    {
+      "id": "h03-q034",
+      "type": "multiple",
+      "question": "Welke uitspraken geven de opmerking van de docent over absolutisme en religie correct weer? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Religieuze ethiek is per definitie absolutistisch, omdat God de normen vastlegt"
+        },
+        {
+          "id": "b",
+          "text": "Absolutisme wordt soms aan religie toegeschreven, maar in religies wordt zelden zo absoluut gedacht"
+        },
+        {
+          "id": "c",
+          "text": "De idee van een natuurwet stelt dat ieder mens van nature aanvoelt wat goed en kwaad is, wat religies als door God gegeven kunnen zien"
+        },
+        {
+          "id": "d",
+          "text": "Binnen religies bestaan rechtsscholen en interpretatieverschillen met uitgebreide discussies over context"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "De docent nuanceert dit net: religieuze tradities denken heel genuanceerd na over omstandigheden."
+      },
+      "explanation": "Dia 18 voegt een opmerking toe: religies worden vaak als absolutistisch bestempeld, maar hun tradities bevatten ellenlange discussies over wat in een bepaalde context juist is.",
+      "difficulty": 2,
+      "tags": [
+        "absolutisme",
+        "religie"
+      ],
+      "source": "Les 3, dia 18; transcriptie les 3"
+    },
+    {
+      "id": "h03-q035",
+      "type": "truefalse",
+      "question": "'Liegen is altijd en overal verkeerd, ook tegen een bezetter die vraagt of je onderduikers verbergt.' Deze houding is een voorbeeld van absolutisme.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Wie een norm zonder enige uitzondering laat gelden, ook als het leven van mensen op het spel staat, denkt absolutistisch. De docent gebruikt dit voorbeeld om te tonen dat absolutisme geen rekening houdt met omstandigheden.",
+      "difficulty": 2,
+      "tags": [
+        "absolutisme"
+      ],
+      "source": "Transcriptie les 3; Les 3, dia 18"
+    },
+    {
+      "id": "h03-q036",
+      "type": "truefalse",
+      "question": "Volgens het handboek is een keuze die enkel op relativisme of absolutisme gebaseerd is, op zijn minst ethisch verdacht.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Ethiek reflecteert op moraal en vraagt beargumenteerde oordelen. De theorieën die daarna besproken worden, zijn rationeler dan deze twee extremen.",
+      "difficulty": 2,
+      "tags": [
+        "relativisme",
+        "absolutisme"
+      ],
+      "source": "Ethics ch. 3, p. 77"
+    },
+    {
+      "id": "h03-q037",
+      "type": "single",
+      "question": "In tabel 3.4 van het handboek koppelt men elke theorie aan een moreel vertrekpunt. Welk vertrekpunt hoort bij het utilitarisme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Normen"
+        },
+        {
+          "id": "b",
+          "text": "Deugden"
+        },
+        {
+          "id": "c",
+          "text": "Relaties"
+        },
+        {
+          "id": "d",
+          "text": "Waarden"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Normen zijn het vertrekpunt van de deontologie, die kijkt naar de handeling.",
+        "b": "Deugden zijn het vertrekpunt van de deugdethiek, die kijkt naar de actor.",
+        "c": "Relaties horen bij de zorgethiek, die niet in tabel 3.4 staat."
+      },
+      "explanation": "Het utilitarisme kijkt naar de gevolgen en vertrekt van waarden: het wil bepaalde doelen of toestanden realiseren, zoals genot bevorderen en pijn vermijden. Deontologie hoort bij handeling en normen, deugdethiek bij actor en deugden.",
+      "difficulty": 3,
+      "tags": [
+        "theorieen-overzicht",
+        "utilitarisme"
+      ],
+      "source": "Ethics ch. 3, p. 78 (tabel 3.4)"
+    },
+    {
+      "id": "h03-q038",
+      "type": "multiple",
+      "question": "Welke uitspraken over het utilitarisme van Bentham zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het wil het geluk in de samenleving maximaliseren: het grootste geluk voor het grootste aantal"
+        },
+        {
+          "id": "b",
+          "text": "Het woord komt van het Latijnse utilis, 'nuttig'"
+        },
+        {
+          "id": "c",
+          "text": "Het vertrekt van de ervaring dat mensen genot zoeken en pijn vermijden"
+        },
+        {
+          "id": "d",
+          "text": "Het stelt dat sommige vormen van genot hoger zijn dan andere"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "De kwaliteit van genot werd pas door Mill ingevoerd."
+      },
+      "explanation": "Bentham benadert ethiek bijna wetenschappelijk: empirisch (genot zoeken, pijn vermijden) en berekenend. Handelingen moeten zo nuttig mogelijk zijn voor een doel met intrinsieke waarde.",
+      "difficulty": 1,
+      "tags": [
+        "utilitarisme",
+        "bentham"
+      ],
+      "source": "Les 3, dia 21; Ethics ch. 3, p. 79–81"
+    },
+    {
+      "id": "h03-q039",
+      "type": "single",
+      "question": "Welke waardetheorie verbindt Bentham met zijn ethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hedonisme: genot is het enige dat op zich goed is; al het andere is daarvoor instrumenteel"
+        },
+        {
+          "id": "b",
+          "text": "Rigorisme: regels gelden zonder uitzondering"
+        },
+        {
+          "id": "c",
+          "text": "Personalisme: de persoon is de hoogste waarde"
+        },
+        {
+          "id": "d",
+          "text": "Deugdethiek: goed is wat een goed mens doet"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Rigorisme is een kritiek op Kant.",
+        "c": "Dat is geen theorie die het boek aan Bentham toeschrijft.",
+        "d": "Bentham beoordeelt gevolgen, niet karakter."
+      },
+      "explanation": "Het utilitarisme vraagt 'nuttig waarvoor?'. Voor Bentham is het antwoord genot (en het vermijden van pijn), de enige intrinsieke waarde.",
+      "difficulty": 2,
+      "tags": [
+        "utilitarisme",
+        "bentham"
+      ],
+      "source": "Ethics ch. 3, p. 79"
+    },
+    {
+      "id": "h03-q040",
+      "type": "single",
+      "question": "Welk instrument stelde Bentham voor om de morele juistheid van een handeling te bepalen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het no-harm-principe"
+        },
+        {
+          "id": "b",
+          "text": "Een gedragscode met sancties"
+        },
+        {
+          "id": "c",
+          "text": "De categorische imperatief als universaliseerbaarheidstest"
+        },
+        {
+          "id": "d",
+          "text": "Een morele balans waarin genot en pijn van elke mogelijke handeling tegen elkaar worden afgewogen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Dat principe komt van Mill.",
+        "b": "Codes zijn het onderwerp van les 2, niet het instrument van Bentham.",
+        "c": "Dat is het instrument van Kant."
+      },
+      "explanation": "Bentham wilde genot en pijn kwantitatief berekenen in een 'moral balance sheet'. De kosten-batenanalyse is daar een moderne variant van.",
+      "difficulty": 2,
+      "tags": [
+        "utilitarisme",
+        "bentham",
+        "kosten-baten"
+      ],
+      "source": "Ethics ch. 3, p. 81"
+    },
+    {
+      "id": "h03-q041",
+      "type": "multiple",
+      "question": "Volgens Bentham hangt de waarde van een genot of pijn af van een aantal omstandigheden. Welke noemt hij? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omvang: het aantal personen dat erdoor getroffen wordt"
+        },
+        {
+          "id": "b",
+          "text": "Intensiteit en duur"
+        },
+        {
+          "id": "c",
+          "text": "Of de handeling als universele wet gewild kan worden"
+        },
+        {
+          "id": "d",
+          "text": "Zekerheid en nabijheid in de tijd"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "optionFeedback": {
+        "c": "Dat is de test van Kant, geen omstandigheid uit Benthams calculus."
+      },
+      "explanation": "Bentham noemt intensiteit, duur, zekerheid, nabijheid, vruchtbaarheid (fecundity), zuiverheid (purity) en omvang (extent). Universaliseerbaarheid hoort bij Kant.",
+      "difficulty": 3,
+      "tags": [
+        "utilitarisme",
+        "bentham"
+      ],
+      "source": "Ethics ch. 3, p. 82–83"
+    },
+    {
+      "id": "h03-q042",
+      "type": "truefalse",
+      "question": "Het utilitarisme van Bentham is een monistische vorm van consequentialisme: gevolgen worden aan één enkele waarde gemeten, namelijk geluk of genot.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Er bestaan ook pluralistische vormen van consequentialisme, waarin verschillende waarden tegen elkaar moeten worden afgewogen.",
+      "difficulty": 3,
+      "tags": [
+        "utilitarisme"
+      ],
+      "source": "Ethics ch. 3, p. 78"
+    },
+    {
+      "id": "h03-q043",
+      "type": "multiple",
+      "question": "Op welke twee punten verfijnt John Stuart Mill het utilitarisme van Bentham? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hij vervangt geluk door plicht als uitgangspunt"
+        },
+        {
+          "id": "b",
+          "text": "Hij voert de kwaliteit van genot in: sommige vormen van genot zijn hoger dan andere"
+        },
+        {
+          "id": "c",
+          "text": "Hij voert het no-harm-principe in: iedereen mag zijn eigen genot maximaliseren zolang dat het genot van anderen niet in de weg staat"
+        },
+        {
+          "id": "d",
+          "text": "Hij beoordeelt niet langer gevolgen, maar het karakter van de handelende persoon"
+        }
+      ],
+      "correct": [
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Dat doet Kant, niet Mill; Mill blijft utilitarist.",
+        "d": "Dat is deugdethiek."
+      },
+      "explanation": "Mill blijft binnen het utilitarisme, maar voegt kwaliteit van genot toe ('beter een ontevreden Socrates dan een tevreden dwaas') en het no-harm- of vrijheidsprincipe.",
+      "difficulty": 1,
+      "tags": [
+        "utilitarisme",
+        "mill"
+      ],
+      "source": "Les 3, dia 22; Ethics ch. 3, p. 84–85"
+    },
+    {
+      "id": "h03-q044",
+      "type": "single",
+      "question": "'Het is beter een ontevreden mens te zijn dan een tevreden varken; beter een ontevreden Socrates dan een tevreden dwaas.' Welk idee illustreert dit citaat van Mill?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Genot verschilt in kwaliteit, niet alleen in hoeveelheid"
+        },
+        {
+          "id": "b",
+          "text": "De categorische imperatief"
+        },
+        {
+          "id": "c",
+          "text": "Het no-harm-principe"
+        },
+        {
+          "id": "d",
+          "text": "Het marginaal nut"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Dat is een begrip van Kant.",
+        "c": "Het citaat gaat over de rangorde van genietingen, niet over schade aan anderen.",
+        "d": "Marginaal nut gaat over het afnemende extra nut van bijvoorbeeld inkomen."
+      },
+      "explanation": "Volgens Mill kan een kwantitatief kleiner genot de voorkeur krijgen omdat het van nature waardevoller is, zoals intellectueel genot tegenover louter fysiek genot.",
+      "difficulty": 2,
+      "tags": [
+        "mill"
+      ],
+      "source": "Ethics ch. 3, p. 84"
+    },
+    {
+      "id": "h03-q045",
+      "type": "single",
+      "question": "Mill bespreekt dronkenschap. Wanneer ontstaat volgens hem het recht om in te grijpen bij iemand die dronken is?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nooit, omdat vrijheid absoluut is"
+        },
+        {
+          "id": "b",
+          "text": "Pas wanneer de dronken persoon anderen schade begint te berokkenen"
+        },
+        {
+          "id": "c",
+          "text": "Altijd, omdat dronkenschap slecht is voor de eigen gezondheid"
+        },
+        {
+          "id": "d",
+          "text": "Wanneer de meerderheid dat wenst"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "De vrijheid stopt waar schade aan anderen begint.",
+        "c": "Volgens Mill is schade aan de eigen gezondheid geen reden voor de wetgever om in te grijpen.",
+        "d": "Het no-harm-principe beschermt het individu net tegen de meerderheid."
+      },
+      "explanation": "Het voorbeeld illustreert het no-harm- of vrijheidsprincipe: je bent vrij te doen wat je wilt zolang je anderen geen schade doet.",
+      "difficulty": 2,
+      "tags": [
+        "mill",
+        "no-harm"
+      ],
+      "source": "Ethics ch. 3, p. 84"
+    },
+    {
+      "id": "h03-q046",
+      "type": "single",
+      "question": "Op welke kritiek op Bentham was het no-harm-principe van Mill vooral een antwoord?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat het utilitarisme te weinig rekening houdt met plichten tegenover God"
+        },
+        {
+          "id": "b",
+          "text": "Dat individuen of minderheden uitgebuit kunnen worden als het genot van de meerderheid zwaarder weegt"
+        },
+        {
+          "id": "c",
+          "text": "Dat geluk niet objectief meetbaar is"
+        },
+        {
+          "id": "d",
+          "text": "Dat Kant geen uitzonderingen toelaat"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Die kritiek komt niet in het materiaal voor.",
+        "c": "Die kritiek lost het no-harm-principe niet op.",
+        "d": "Mill reageert op Bentham, niet op Kant."
+      },
+      "explanation": "Benthams utilitarisme zegt niets over de verdeling van genot en pijn. Mill wil daarom de handeling kiezen die het meeste genot geeft zonder in te gaan tegen de menselijke natuur en waardigheid, en voegt het vrijheidsprincipe toe.",
+      "difficulty": 2,
+      "tags": [
+        "mill",
+        "no-harm",
+        "verdelende-rechtvaardigheid"
+      ],
+      "source": "Ethics ch. 3, p. 84"
+    },
+    {
+      "id": "h03-q047",
+      "type": "truefalse",
+      "question": "Volgens het handboek kan het no-harm-principe bijna nooit volledig worden toegepast, omdat elk moreel probleem mogelijke schade, of minstens een risico op schade, voor anderen inhoudt.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Het boek wijst op deze beperking: bijna elke keuze heeft een risico op schade voor iemand.",
+      "difficulty": 3,
+      "tags": [
+        "mill",
+        "no-harm"
+      ],
+      "source": "Ethics ch. 3, p. 85"
+    },
+    {
+      "id": "h03-q048",
+      "type": "multiple",
+      "question": "Welke uitspraken zijn kritieken op het utilitarisme die in de les besproken worden? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is rigoristisch en kan normen niet tegen elkaar afwegen"
+        },
+        {
+          "id": "b",
+          "text": "Geluk is niet objectief te meten"
+        },
+        {
+          "id": "c",
+          "text": "Het houdt geen rekening met persoonlijke relaties"
+        },
+        {
+          "id": "d",
+          "text": "Gevolgen zijn niet altijd te voorzien"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Rigorisme en het onvermogen om normen af te wegen zijn kritieken op Kant."
+      },
+      "explanation": "Dia 23 noemt: niet objectief meetbaar, gevolgen niet altijd te voorzien, probleem van verdelende rechtvaardigheid, geen rekening met persoonlijke relaties, en de vraag of het doel steeds de middelen heiligt.",
+      "difficulty": 1,
+      "tags": [
+        "utilitarisme",
+        "kritiek-utilitarisme"
+      ],
+      "source": "Les 3, dia 23"
+    },
+    {
+      "id": "h03-q049",
+      "type": "single",
+      "question": "Wat is het probleem van de verdelende rechtvaardigheid in het utilitarisme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het utilitarisme kan geen rekening houden met de gevolgen van een handeling"
+        },
+        {
+          "id": "b",
+          "text": "Het utilitarisme verbiedt elke vorm van inkomensongelijkheid"
+        },
+        {
+          "id": "c",
+          "text": "Het utilitarisme kijkt naar het totale geluk en zegt niets over hoe geluk, kosten en baten over mensen verdeeld worden"
+        },
+        {
+          "id": "d",
+          "text": "Het utilitarisme verdeelt geluk altijd perfect gelijk, wat onrealistisch is"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Gevolgen zijn net het enige waar het utilitarisme naar kijkt.",
+        "b": "Het utilitarisme verbiedt ongelijkheid niet per se; het rekent ze hooguit mee als pijn.",
+        "d": "Het probleem is net dat het niets zegt over verdeling, niet dat het alles gelijk verdeelt."
+      },
+      "explanation": "Mag een minderheid ongelukkiger worden als een meerderheid daardoor gelukkiger wordt? Rawls verwijt het utilitarisme dat het de 'fundamentele gescheidenheid van personen' niet erkent.",
+      "difficulty": 2,
+      "tags": [
+        "kritiek-utilitarisme",
+        "verdelende-rechtvaardigheid"
+      ],
+      "source": "Les 3, dia 23; Ethics ch. 3, p. 86"
+    },
+    {
+      "id": "h03-q050",
+      "type": "multiple",
+      "question": "Utilitaristen geven twee antwoorden op het probleem van de verdelende rechtvaardigheid. Welke? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inkomensongelijkheid veroorzaakt zelf pijn (bijvoorbeeld jaloezie) en moet dus meegerekend worden"
+        },
+        {
+          "id": "b",
+          "text": "Prima facie-normen moeten wijken voor vanzelfsprekende normen"
+        },
+        {
+          "id": "c",
+          "text": "Mensen mogen nooit louter als middel gebruikt worden"
+        },
+        {
+          "id": "d",
+          "text": "Marginaal nut: een extra inkomen levert een arme meer geluk op dan een rijke"
+        }
+      ],
+      "correct": [
+        "a",
+        "d"
+      ],
+      "optionFeedback": {
+        "b": "Dat is het antwoord van Ross op de kritiek op Kant.",
+        "c": "Dat is de tweede formulering van de categorische imperatief van Kant, geen utilitaristisch antwoord."
+      },
+      "explanation": "Dia 23 noemt 'maar: marginaal nut' en 'maar: inkomensongelijkheid leidt tot pijn'. Het handboek schrijft deze twee argumenten toe aan Richard Hare. Samen sturen ze de calculus zelf in de richting van een rechtvaardiger verdeling.",
+      "difficulty": 2,
+      "tags": [
+        "kritiek-utilitarisme",
+        "verdelende-rechtvaardigheid",
+        "marginaal-nut"
+      ],
+      "source": "Les 3, dia 23; Ethics ch. 3, p. 87"
+    },
+    {
+      "id": "h03-q051",
+      "type": "single",
+      "question": "De docent zegt dat het voor je geluk geen verschil meer maakt of je één of twee miljoen per jaar verdient. Welk begrip illustreert hij hiermee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Regelutilitarisme"
+        },
+        {
+          "id": "b",
+          "text": "Het no-harm-principe"
+        },
+        {
+          "id": "c",
+          "text": "Hedonisme"
+        },
+        {
+          "id": "d",
+          "text": "Afnemend marginaal nut"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Regelutilitarisme beoordeelt regels in plaats van losse handelingen.",
+        "b": "Het no-harm-principe gaat over schade aan anderen.",
+        "c": "Hedonisme stelt dat genot het enige intrinsieke goed is; het zegt niets over afnemend extra nut."
+      },
+      "explanation": "Het extra nut van een bijkomende hoeveelheid inkomen wordt kleiner naarmate je al meer hebt. Dat pleit ervoor welvaart beter te verdelen.",
+      "difficulty": 2,
+      "tags": [
+        "marginaal-nut"
+      ],
+      "source": "Transcriptie les 3; Les 3, dia 23; Ethics ch. 3, p. 87"
+    },
+    {
+      "id": "h03-q052",
+      "type": "single",
+      "question": "Je bent schipbreukeling en kunt ofwel je vriend, ofwel een beroemde chirurg redden. Volgens de klassieke utilitaristische redenering red je de chirurg. Welke kritiek illustreert dit voorbeeld?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het utilitarisme laat geen uitzonderingen toe"
+        },
+        {
+          "id": "b",
+          "text": "Het utilitarisme meet geluk te precies"
+        },
+        {
+          "id": "c",
+          "text": "Het utilitarisme is zelfondermijnend"
+        },
+        {
+          "id": "d",
+          "text": "Het utilitarisme houdt geen rekening met persoonlijke relaties"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Dat is een kritiek op Kant.",
+        "b": "De kritiek is net dat geluk níet precies te meten is.",
+        "c": "Zelfondermijning is een kritiek op het relativisme."
+      },
+      "explanation": "In Benthams balans telt ieder als anoniem eenheidje; wie gelukkig wordt, doet er niet toe. Maar we voelen bijzondere plichten tegenover wie ons nabij is. Mill noemde Benthams volgelingen daarom 'rekenmachines'.",
+      "difficulty": 2,
+      "tags": [
+        "kritiek-utilitarisme",
+        "relaties"
+      ],
+      "source": "Ethics ch. 3, p. 87; Les 3, dia 23"
+    },
+    {
+      "id": "h03-q053",
+      "type": "single",
+      "question": "Een opdrachtgever vraagt een ingenieur zijn meetresultaten te vervalsen, omdat correcte resultaten tot een faillissement zouden leiden. Hoe oordeelt een regelutilitarist?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hij vervalst, omdat in deze situatie de positieve gevolgen groter zijn"
+        },
+        {
+          "id": "b",
+          "text": "Hij laat het over aan zijn persoonlijke mening, want alle standpunten zijn gelijkwaardig"
+        },
+        {
+          "id": "c",
+          "text": "Hij weigert, omdat de regel 'meetgegevens moeten correct worden weergegeven' in het algemeen het meeste geluk oplevert"
+        },
+        {
+          "id": "d",
+          "text": "Hij weigert, omdat liegen tegen de categorische imperatief ingaat, los van de gevolgen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Zo redeneert de handelingsutilitarist.",
+        "b": "Dat is relativisme.",
+        "d": "Dat is een kantiaanse redenering; de regelutilitarist kijkt wel naar gevolgen, maar van regels."
+      },
+      "explanation": "Dit voorbeeld uit het handboek toont het verschil: het handelingsutilitarisme kan het vervalsen rechtvaardigen, het regelutilitarisme niet.",
+      "difficulty": 3,
+      "tags": [
+        "regelutilitarisme",
+        "toepassing"
+      ],
+      "source": "Ethics ch. 3, p. 87–88"
+    },
+    {
+      "id": "h03-q054",
+      "type": "truefalse",
+      "question": "Volgens het utilitarisme kunnen zelfs fundamentele regels, zoals de rechten van de mens, gebroken worden als de positieve gevolgen groter zijn dan de negatieve.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist, voor het klassieke (handelings)utilitarisme. Dat is de kritiek 'het doel heiligt de middelen'. Het regelutilitarisme is een poging om dat op te vangen.",
+      "difficulty": 2,
+      "tags": [
+        "kritiek-utilitarisme",
+        "regelutilitarisme"
+      ],
+      "source": "Ethics ch. 3, p. 87; Les 3, dia 23"
+    },
+    {
+      "id": "h03-q055",
+      "type": "multiple",
+      "question": "Welke elementen horen bij de achtergrond van de Ford Pinto-casus? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ford wist niets van het risico tot na de eerste dodelijke ongevallen"
+        },
+        {
+          "id": "b",
+          "text": "Ford wilde concurreren met kleinere, goedkopere Europese auto's"
+        },
+        {
+          "id": "c",
+          "text": "De ontwikkeltijd werd sterk ingekort (ongeveer 24 maanden in plaats van ruim 40)"
+        },
+        {
+          "id": "d",
+          "text": "De brandstoftank zat net achter de achteras, met risico op scheuren bij een aanrijding van achteren"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "De risico's waren bekend: de testresultaten gingen tot het hoogste management."
+      },
+      "explanation": "Onder tijdsdruk en met een maximumprijs van 2000 dollar koos Ford voor een ontwerp waarin styling voorging op veiligheid. De risico's waren bekend, en een alternatief zou ongeveer 11 dollar per wagen kosten.",
+      "difficulty": 1,
+      "tags": [
+        "ford-pinto"
+      ],
+      "source": "Les 3, dia 24; Ethics ch. 3, p. 67–68"
+    },
+    {
+      "id": "h03-q056",
+      "type": "single",
+      "question": "Wat was de uitkomst van Fords kosten-batenanalyse in de Pinto-zaak?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De kosten en baten waren gelijk, dus koos Ford de goedkoopste productie"
+        },
+        {
+          "id": "b",
+          "text": "Ford berekende enkel de eigen winst, zonder maatschappelijke kosten"
+        },
+        {
+          "id": "c",
+          "text": "De kosten van de aanpassing (ongeveer 137 miljoen dollar) waren hoger dan de baten (ongeveer 49,5 miljoen dollar aan vermeden doden, gewonden en uitgebrande wagens)"
+        },
+        {
+          "id": "d",
+          "text": "De aanpassing was goedkoper dan de verwachte schade, maar Ford deed ze toch niet"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "De bedragen verschilden sterk: 137 tegenover 49,5 miljoen.",
+        "b": "Het ging net om sociale kosten, niet om Fords eigen kosten.",
+        "d": "Volgens Fords berekening was het net omgekeerd: de aanpassing kostte meer dan ze opbracht."
+      },
+      "explanation": "11 dollar per voertuig voor ongeveer 12,5 miljoen voertuigen gaf ongeveer 137 miljoen dollar. Daartegenover stonden 180 doden (200.000 dollar per leven), 180 zwaar verbranden en 2100 uitgebrande wagens: ongeveer 49,5 miljoen dollar.",
+      "difficulty": 2,
+      "tags": [
+        "ford-pinto",
+        "kosten-baten"
+      ],
+      "source": "Les 3, dia 24–25; Ethics ch. 3, p. 68–69"
+    },
+    {
+      "id": "h03-q057",
+      "type": "single",
+      "question": "Waarom noemen les en handboek Fords argument utilitaristisch en niet egoïstisch?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de kosten-batenanalyse ging over sociale kosten voor de samenleving, niet over Fords eigen kosten"
+        },
+        {
+          "id": "b",
+          "text": "Omdat Ford de auto uiteindelijk terugriep"
+        },
+        {
+          "id": "c",
+          "text": "Omdat Ford de wettelijke veiligheidsnormen volgde"
+        },
+        {
+          "id": "d",
+          "text": "Omdat Ford geen winst maakte op de Pinto"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "De terugroeping kwam later, onder druk; ze maakt het oorspronkelijke argument niet utilitaristisch.",
+        "c": "Het volgen van de wet maakt een redenering niet utilitaristisch.",
+        "d": "Dat is niet het argument; het gaat om wiens kosten en baten berekend werden."
+      },
+      "explanation": "Dia 26: 'sociale kosten, niet eigen kosten'. Ford rekende het totale nut voor de samenleving uit, wat het een paradigmatisch voorbeeld van utilitarisme in de praktijk maakt.",
+      "difficulty": 2,
+      "tags": [
+        "ford-pinto",
+        "utilitarisme"
+      ],
+      "source": "Les 3, dia 26; Ethics ch. 3, p. 88"
+    },
+    {
+      "id": "h03-q058",
+      "type": "multiple",
+      "question": "Welke vragen of bezwaren bij de utilitaristische analyse van de Pinto-casus staan op dia 26 of in het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoe bereken je de waarde van een mensenleven?"
+        },
+        {
+          "id": "b",
+          "text": "Is de maxim van Ford universaliseerbaar zonder tegenspraak?"
+        },
+        {
+          "id": "c",
+          "text": "Hoe betrouwbaar is de schatting van het aantal slachtoffers?"
+        },
+        {
+          "id": "d",
+          "text": "Mag je slachtoffers 'opofferen' aan het algemeen goed?"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "b": "Dat is een vraag uit de deontologische analyse (Kant), niet uit de utilitaristische."
+      },
+      "explanation": "De bedragen lijken willekeurig, de schattingen onzeker, en vooral: Ford aanvaardde bewust dat een aantal mensen zou sterven die gered hadden kunnen worden. Het doel heiligt de middelen.",
+      "difficulty": 2,
+      "tags": [
+        "ford-pinto",
+        "kritiek-utilitarisme"
+      ],
+      "source": "Les 3, dia 26; Ethics ch. 3, p. 88"
+    },
+    {
+      "id": "h03-q059",
+      "type": "multiple",
+      "question": "Welke uitspraken over de Pinto-casus zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De Pinto is een goed voorbeeld van een correcte toepassing van het no-harm-principe"
+        },
+        {
+          "id": "b",
+          "text": "Het is een schoolvoorbeeld van utilitaristische kosten-batenanalyse"
+        },
+        {
+          "id": "c",
+          "text": "Ford schond het no-harm-principe van Mill: schade aan anderen werd bewust ingecalculeerd"
+        },
+        {
+          "id": "d",
+          "text": "Het regelutilitarisme rechtvaardigt Fords beslissing omdat ze de totale kosten minimaliseert"
+        }
+      ],
+      "correct": [
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Het is net een schending: volgens het no-harm-principe had Ford de wagen moeten terugroepen en herstellen.",
+        "d": "Het regelutilitarisme beoordeelt regels als 'autobouwers moeten veilige auto's maken' en zou Ford net verplichten de wagen terug te roepen."
+      },
+      "explanation": "De casus toont zowel de logica als de bezwaren van het (handelings)utilitarisme. Het handboek stelt dat Ford volgens het vrijheidsprincipe van Mill de auto had moeten terugroepen.",
+      "difficulty": 2,
+      "tags": [
+        "ford-pinto",
+        "no-harm",
+        "regelutilitarisme"
+      ],
+      "source": "Les 3, dia 26; Ethics ch. 3, p. 88–89"
+    },
+    {
+      "id": "h03-q060",
+      "type": "single",
+      "question": "Hoe zou het regelutilitarisme de Pinto-casus beoordelen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ford had de klanten moeten informeren om hun autonomie te respecteren"
+        },
+        {
+          "id": "b",
+          "text": "Het regelutilitarisme kan niets zeggen over deze casus omdat het geen gevolgen bekijkt"
+        },
+        {
+          "id": "c",
+          "text": "Ford handelde correct, want in dit specifieke geval waren de kosten groter dan de baten"
+        },
+        {
+          "id": "d",
+          "text": "Ford was verplicht de wagen terug te roepen, omdat een regel als 'autobouwers moeten veilige auto's maken' op lange termijn het meeste geluk oplevert"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Dat is de kantiaanse (deontologische) analyse.",
+        "b": "Het regelutilitarisme bekijkt wel gevolgen, namelijk die van regels.",
+        "c": "Dat is de redenering van het handelingsutilitarisme."
+      },
+      "explanation": "Dat een handeling in één situatie het nut maximaliseert, toont voor een regelutilitarist nog niet aan dat ze juist is. Wat telt is de regel waaruit iedereen het meest voordeel haalt.",
+      "difficulty": 3,
+      "tags": [
+        "ford-pinto",
+        "regelutilitarisme"
+      ],
+      "source": "Les 3, dia 26; Ethics ch. 3, p. 88–89"
+    },
+    {
+      "id": "h03-q061",
+      "type": "multiple",
+      "question": "De docent nuanceert de Pinto-casus. Welke nuances geeft hij? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ford overtrad bewust federale veiligheidswetten"
+        },
+        {
+          "id": "b",
+          "text": "De Pinto was statistisch niet onveiliger dan andere auto's uit die tijd, zelfs beter dan gemiddeld"
+        },
+        {
+          "id": "c",
+          "text": "Geen enkele auto is 100% veilig"
+        },
+        {
+          "id": "d",
+          "text": "De vraag blijft hoeveel extra veiligheidsmaatregelen mogen kosten"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Het handboek zegt net dat het ontwerp aan de veiligheidseisen van de overheid voldeed."
+      },
+      "explanation": "De docent wil de casus niet herleiden tot 'de slechte Ford'. Veiligheid en betaalbare mobiliteit zijn allebei waarden, en zulke afwegingen maken we altijd, alleen zelden zo expliciet.",
+      "difficulty": 2,
+      "tags": [
+        "ford-pinto"
+      ],
+      "source": "Les 3, dia 26; transcriptie les 3; Ethics ch. 3, p. 68"
+    },
+    {
+      "id": "h03-q062",
+      "type": "single",
+      "question": "'Als je je examen wilt halen, moet je studeren.' Wat voor norm is dit volgens het onderscheid van Kant?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een industrienorm"
+        },
+        {
+          "id": "b",
+          "text": "Een categorische norm"
+        },
+        {
+          "id": "c",
+          "text": "Een hypothetische norm"
+        },
+        {
+          "id": "d",
+          "text": "Een prima facie-norm in de zin van Ross"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Industrienormen zijn technische standaarden.",
+        "b": "Een categorische norm geldt onvoorwaardelijk; deze norm hangt af van een doel dat je wel of niet kunt hebben.",
+        "d": "Prima facie-normen zijn morele normen die kunnen wijken voor belangrijkere; dit is een voorwaardelijke norm."
+      },
+      "explanation": "Een hypothetische norm heeft de vorm 'als je X wilt, doe dan Y'. Ze geldt alleen onder die voorwaarde.",
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "categorische-imperatief"
+      ],
+      "source": "Ethics ch. 3, p. 90"
+    },
+    {
+      "id": "h03-q063",
+      "type": "single",
+      "question": "Waarom kan de maxime 'Ik mag mijn beloften breken wanneer het mij uitkomt' volgens Kant geen universele wet worden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat beloften hun betekenis zouden verliezen als iedereen ze zou breken wanneer het uitkomt: de regel spreekt zichzelf tegen"
+        },
+        {
+          "id": "b",
+          "text": "Omdat een deugdzaam persoon geen beloften breekt"
+        },
+        {
+          "id": "c",
+          "text": "Omdat de wet het breken van contracten verbiedt"
+        },
+        {
+          "id": "d",
+          "text": "Omdat beloften breken in de meeste gevallen meer pijn dan genot oplevert"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Dat is een deugdethische redenering.",
+        "c": "Kant gaat uit van de rede, niet van juridische regels.",
+        "d": "Dat is een utilitaristische redenering op basis van gevolgen."
+      },
+      "explanation": "Beloften breken veronderstelt dat mensen vertrouwen op beloften. Wordt breken een algemene wet, dan vertrouwt niemand nog een belofte en wordt beloven onmogelijk. Dat is de tegenspraak.",
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "universaliteitsprincipe"
+      ],
+      "source": "Ethics ch. 3, p. 90"
+    },
+    {
+      "id": "h03-q064",
+      "type": "single",
+      "question": "Iemand leent geld en belooft het terug te betalen, terwijl hij weet dat hij dat niet zal doen. Waarom is dit volgens de tweede formulering van de categorische imperatief verkeerd?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het totale geluk daalt, omdat de uitlener verlies lijdt"
+        },
+        {
+          "id": "b",
+          "text": "Het is wettelijk verboden om geld te lenen zonder contract"
+        },
+        {
+          "id": "c",
+          "text": "Een betrouwbaar mens doet zoiets niet"
+        },
+        {
+          "id": "d",
+          "text": "Hij misleidt de rationaliteit van de ander en gebruikt hem zo louter als middel voor zijn eigen doel"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Dat is een utilitaristisch argument op basis van gevolgen.",
+        "b": "De wet speelt in Kants argument geen rol.",
+        "c": "Dat is een deugdethische redenering."
+      },
+      "explanation": "De uitlener kan geen rationele, autonome keuze maken omdat hij onvoldoende informatie krijgt. Zijn rationaliteit wordt als middel gebruikt.",
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "mensheid-als-doel"
+      ],
+      "source": "Ethics ch. 3, p. 91"
+    },
+    {
+      "id": "h03-q065",
+      "type": "single",
+      "question": "Een arts dwingt een patiënt medicatie te nemen 'voor zijn eigen bestwil', hoewel de patiënt die om religieuze redenen weigert. Hoe beoordeelt het principe van de mensheid als doel dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aanvaardbaar, omdat de arts het welzijn van de patiënt dient"
+        },
+        {
+          "id": "b",
+          "text": "Aanvaardbaar, omdat de gevolgen positief zijn"
+        },
+        {
+          "id": "c",
+          "text": "Onaanvaardbaar: de arts behandelt de patiënt louter als middel, omdat hij diens recht op een eigen beslissing negeert"
+        },
+        {
+          "id": "d",
+          "text": "Het principe zegt hier niets over, want het gaat enkel over economische transacties"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Het boek noemt dit paradoxaal maar onaanvaardbaar: het principe is sterk antipaternalistisch.",
+        "b": "Gevolgen bepalen het kantiaanse oordeel niet.",
+        "d": "Het principe geldt voor elke omgang met personen."
+      },
+      "explanation": "Het principe is sterk antipaternalistisch: een persoon heeft als redelijk wezen het recht om zelf te beslissen. Iemand dwingen 'voor zijn eigen goed' is hem louter als middel behandelen.",
+      "difficulty": 3,
+      "tags": [
+        "kant",
+        "mensheid-als-doel"
+      ],
+      "source": "Ethics ch. 3, p. 91–92"
+    },
+    {
+      "id": "h03-q066",
+      "type": "truefalse",
+      "question": "Iemand als doel behandelen betekent volgens het handboek gewoon doen wat die persoon wil.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Een verkoper die niet wil onderhandelen over de prijs, behandelt de klant niet louter als middel, zolang hij correct informeert over prijs en staat van de auto. Iemand als doel behandelen is zijn autonome keuze respecteren, niet al zijn wensen inwilligen.",
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "mensheid-als-doel"
+      ],
+      "source": "Ethics ch. 3, p. 92"
+    },
+    {
+      "id": "h03-q067",
+      "type": "multiple",
+      "question": "Welke begrippen horen bij de ethiek van Kant volgens les en handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Goede wil: het enige dat onvoorwaardelijk goed is"
+        },
+        {
+          "id": "b",
+          "text": "Gelijkheidspostulaat: personen behandelen als gelijken, met gelijke zorg en respect"
+        },
+        {
+          "id": "c",
+          "text": "Hedonisme: genot als enige intrinsieke waarde"
+        },
+        {
+          "id": "d",
+          "text": "Autonomie: de mens moet zelf via de rede kunnen bepalen wat moreel juist is"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "optionFeedback": {
+        "c": "Hedonisme hoort bij Bentham; Kant verwerpt geluk als basis van de ethiek."
+      },
+      "explanation": "Kant spreekt van goede wil als we handelen uit respect voor de morele norm (uit plichtsbesef). Zijn ethiek is monistisch: alle normen volgen uit één principe, de categorische imperatief.",
+      "difficulty": 2,
+      "tags": [
+        "kant"
+      ],
+      "source": "Les 3, dia 27; Ethics ch. 3, p. 89–92"
+    },
+    {
+      "id": "h03-q068",
+      "type": "truefalse",
+      "question": "Volgens Kant is een handeling al moreel goed als ze voortkomt uit goede bedoelingen, ook als ze niet door de morele norm geleid wordt.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Het handboek benadrukt dat 'goede wil' iets anders is dan 'goede bedoelingen': er is pas goede wil als je handeling geleid wordt door de morele norm, uit plichtsbesef.",
+      "difficulty": 3,
+      "tags": [
+        "kant"
+      ],
+      "source": "Ethics ch. 3, p. 89"
+    },
+    {
+      "id": "h03-q069",
+      "type": "multiple",
+      "question": "Welke van de volgende zijn voorbeelden van gangbare prima facie-normen in de plichtethiek, volgens het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trouw: vrij gegeven beloften moeten nagekomen worden"
+        },
+        {
+          "id": "b",
+          "text": "Nutsmaximalisatie: kies altijd de handeling met het grootste totale geluk"
+        },
+        {
+          "id": "c",
+          "text": "Solidariteit: help mensen in nood, ongeacht hun prestaties of nut"
+        },
+        {
+          "id": "d",
+          "text": "Wederkerigheid: de Gulden Regel, in positieve of negatieve vorm"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "b": "Dat is het nutsprincipe van het utilitarisme, geen deontologische prima facie-norm."
+      },
+      "explanation": "Het boek noemt normen van trouw (faithfulness), wederkerigheid (reciprocity) en solidariteit als typische prima facie-normen.",
+      "difficulty": 3,
+      "tags": [
+        "ross"
+      ],
+      "source": "Ethics ch. 3, p. 94"
+    },
+    {
+      "id": "h03-q070",
+      "type": "single",
+      "question": "Hoe zou Ross de kinderarbeidcasus (IKEA) beoordelen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je moet het genot van de consumenten afwegen tegen dat van de kinderen"
+        },
+        {
+          "id": "b",
+          "text": "'Kinderarbeid is niet toegestaan' is hier een prima facie-norm; de vanzelfsprekende norm is dat kinderen niet in slavernij of prostitutie mogen belanden"
+        },
+        {
+          "id": "c",
+          "text": "Het is een kwestie van persoonlijke mening of kinderarbeid kan"
+        },
+        {
+          "id": "d",
+          "text": "Kinderarbeid moet altijd verboden worden, ongeacht de gevolgen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Dat is een utilitaristische calculus, niet de methode van Ross.",
+        "c": "Dat is relativisme.",
+        "d": "Dat is de rigoristische lezing waarop Ross net een antwoord wil bieden."
+      },
+      "explanation": "Volgens Ross hangt het van de situatie af welke norm vanzelfsprekend is. Hier vraagt de situatie om een goede toekomst voor de kinderen te verzekeren.",
+      "difficulty": 3,
+      "tags": [
+        "ross",
+        "kinderarbeid",
+        "toepassing"
+      ],
+      "source": "Ethics ch. 3, p. 95"
+    },
+    {
+      "id": "h03-q071",
+      "type": "multiple",
+      "question": "Welke 'verwisselingen' zijn fout? Duid de uitspraken aan die een kritiek aan de verkeerde theorie of positie koppelen. Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "'Houdt geen rekening met omstandigheden' is een probleem van het relativisme"
+        },
+        {
+          "id": "b",
+          "text": "'Kan normen niet tegen elkaar afwegen' is een kritiek op het utilitarisme"
+        },
+        {
+          "id": "c",
+          "text": "'Geluk is niet objectief meetbaar' is een kritiek op Kant"
+        },
+        {
+          "id": "d",
+          "text": "'Is zelfondermijnend' is een probleem van het relativisme"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "Deze koppeling klopt: zelfondermijning is wel degelijk een probleem van het relativisme."
+      },
+      "explanation": "Juiste koppelingen: geen oog voor omstandigheden hoort bij absolutisme, geen afweging van normen bij Kant, niet meetbaar geluk bij het utilitarisme, en zelfondermijning bij het relativisme.",
+      "difficulty": 3,
+      "tags": [
+        "synthese",
+        "kritiek-utilitarisme",
+        "kritiek-kant",
+        "relativisme",
+        "absolutisme"
+      ],
+      "source": "Les 3, dia 17–18, 23, 29"
+    },
+    {
+      "id": "h03-q072",
+      "type": "truefalse",
+      "question": "Het handboek stelt dat utilitarisme en kantiaanse ethiek allebei een beroep doen op onze morele intuïties, maar in een casus als kinderarbeid lijnrecht tegenover elkaar kunnen staan.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. De boycot toont de waarde van een strikt principe (Kant), terwijl utilitaristen wijzen op de negatieve gevolgen van zo'n strikte houding voor de kinderen.",
+      "difficulty": 2,
+      "tags": [
+        "synthese",
+        "kinderarbeid"
+      ],
+      "source": "Ethics ch. 3, p. 94–95"
+    }
+  ]
+}

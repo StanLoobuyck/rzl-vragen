@@ -1,0 +1,3467 @@
+{
+  "format": "rzl-oefenplatform",
+  "version": 1,
+  "chapter": {
+    "id": "h06",
+    "number": 6,
+    "title": "Deugdethiek",
+    "description": "Van Tongeren over deugdethiek: normen, waarden en deugd, poiesis en praxis, het leven als morele praxis, pluralisme en morele motivatie.",
+    "language": "nl"
+  },
+  "questions": [
+    {
+      "id": "h06-q001",
+      "type": "single",
+      "question": "Hoe situeert Van Tongeren de ethiek ten opzichte van andere disciplines?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als een onderdeel van het recht dat wetten en gedragscodes interpreteert"
+        },
+        {
+          "id": "b",
+          "text": "Als een tak van de sociale wetenschappen die beschrijft hoe mensen feitelijk handelen"
+        },
+        {
+          "id": "c",
+          "text": "Als onderdeel van een omvattender ‘wetenschap’: de filosofie (of eventueel de theologie)"
+        },
+        {
+          "id": "d",
+          "text": "Als een afzonderlijke discipline, zoals ethische commissies en ethische adviseurs laten uitschijnen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Ethiek is geen aparte ‘discipline’ maar een onderdeel van de filosofie (wijsgerige ethiek) of de theologie (moraaltheologie). Die filosofische inbedding voorkomt verkeerde verwachtingen.",
+      "optionFeedback": {
+        "a": "Ethiek is een filosofische (of theologische) reflectie, geen juridische discipline.",
+        "b": "Ethiek is normatief: ze gaat over hoe de mens moet handelen, niet over hoe mensen in feite handelen.",
+        "d": "Van Tongeren noemt die indruk uitdrukkelijk ‘ten onrechte’: ethiek bestaat slechts als onderdeel van filosofie of theologie."
+      },
+      "difficulty": 1,
+      "tags": [
+        "plaats-ethiek"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 15"
+    },
+    {
+      "id": "h06-q002",
+      "type": "multiple",
+      "question": "In welke opzichten is de ethiek volgens Van Tongeren een ‘praktische’ filosofie? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de ethicus zelf voorbeeldig moet handelen om iets zinnigs over ethiek te kunnen zeggen"
+        },
+        {
+          "id": "b",
+          "text": "Wat haar object betreft: ze denkt na over de praxis, het menselijk handelen"
+        },
+        {
+          "id": "c",
+          "text": "Wat haar doel betreft: ze denkt na over de praxis om het handelen zo goed mogelijk te laten zijn"
+        },
+        {
+          "id": "d",
+          "text": "Omdat ze concrete technische oplossingen levert voor ontwerpproblemen"
+        }
+      ],
+      "correct": [
+        "b",
+        "c"
+      ],
+      "explanation": "De ethiek is praktisch in twee opzichten: haar object is de praxis (de mens als handelend wezen) en haar doel is die praxis zelf zo goed mogelijk te laten zijn. Daarom is ze een normatieve discipline.",
+      "optionFeedback": {
+        "a": "De deskundigheid van een filosoof-ethicus is een kwaliteit van zijn denken, niet van zijn handelen; je beoordeelt hem op zijn argumenten.",
+        "d": "Hoe je iets efficiënt maakt, leer je volgens Van Tongeren in de wetenschappen en technologieën, niet in de ethiek."
+      },
+      "difficulty": 2,
+      "tags": [
+        "plaats-ethiek"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 15–16"
+    },
+    {
+      "id": "h06-q003",
+      "type": "truefalse",
+      "question": "Als een filosoof iets beweert over hoe we moeten handelen, moeten we dat volgens Van Tongeren vooral beoordelen op de manier waarop die filosoof zelf leeft.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De deskundigheid van een filosoof-ethicus is een kwaliteit van het denken, niet van het handelen. Een ethische uitspraak beoordeel je op de argumenten, niet op hoe de denker zelf handelt.",
+      "difficulty": 2,
+      "tags": [
+        "plaats-ethiek"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 15"
+    },
+    {
+      "id": "h06-q004",
+      "type": "single",
+      "question": "Welke koppeling van Kants drie filosofische vragen aan een discipline is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wat kan ik weten? = epistemologie; Wat moet ik doen? = ethiek; Wat mag ik hopen? = godsdienstfilosofie"
+        },
+        {
+          "id": "b",
+          "text": "Wat kan ik weten? = metafysica; Wat moet ik doen? = ethiek; Wat mag ik hopen? = sociale filosofie"
+        },
+        {
+          "id": "c",
+          "text": "Wat kan ik weten? = epistemologie; Wat moet ik doen? = godsdienstfilosofie; Wat mag ik hopen? = ethiek"
+        },
+        {
+          "id": "d",
+          "text": "Wat kan ik weten? = ethiek; Wat moet ik doen? = epistemologie; Wat mag ik hopen? = godsdienstfilosofie"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Kant vatte de hele filosofie samen in drie vragen: wat kan ik weten (epistemologie), wat moet ik doen (ethiek) en wat mag ik hopen of wat is het doel (godsdienstfilosofie).",
+      "optionFeedback": {
+        "b": "Kant koppelt de eerste vraag aan de epistemologie en de derde aan de godsdienstfilosofie.",
+        "c": "De vraag naar hoop en het doel van het leven hoort bij de godsdienstfilosofie, niet bij de ethiek.",
+        "d": "Hier zijn epistemologie (kennisleer) en ethiek omgewisseld."
+      },
+      "difficulty": 1,
+      "tags": [
+        "drie-vragen-kant"
+      ],
+      "source": "Les 5b, dia 13; Van Tongeren, Deugdelijk leven, p. 16"
+    },
+    {
+      "id": "h06-q005",
+      "type": "single",
+      "question": "Volgens Kant zijn zijn drie filosofische vragen specificaties van één algemene vraag. Welke?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wat is het grootste geluk voor het grootste aantal?"
+        },
+        {
+          "id": "b",
+          "text": "Wat is de mens?"
+        },
+        {
+          "id": "c",
+          "text": "Hoe moet ik leven?"
+        },
+        {
+          "id": "d",
+          "text": "Bestaat God?"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De drie vragen zijn specificaties van de antropologische vraag ‘wat is de mens?’. In de les: ze hangen allemaal samen met wat het betekent een mens te zijn.",
+      "optionFeedback": {
+        "a": "Dat is het utilitaristische principe, geen filosofische grondvraag van Kant.",
+        "c": "Dat is de vraag die de deugdethiek stelt; het is niet de overkoepelende antropologische vraag van Kant.",
+        "d": "De godsvraag hoort eerder bij ‘wat mag ik hopen?’; ze overkoepelt de drie vragen niet."
+      },
+      "difficulty": 2,
+      "tags": [
+        "drie-vragen-kant"
+      ],
+      "source": "Les 5b, dia 13; Van Tongeren, Deugdelijk leven, p. 16"
+    },
+    {
+      "id": "h06-q006",
+      "type": "multiple",
+      "question": "Waarom kan de ethiek volgens Van Tongeren niet los van andere filosofische disciplines bestaan? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ethische regels moeten worden afgeleid uit de dogma’s van een kerk"
+        },
+        {
+          "id": "b",
+          "text": "Op de vraag naar de zin van het leven geven religies en levensbeschouwingen al sinds mensenheugenis antwoorden"
+        },
+        {
+          "id": "c",
+          "text": "Ethische kennis heeft dezelfde zekerheid als kennis over de natuur"
+        },
+        {
+          "id": "d",
+          "text": "De vraag hoe ik moet handelen verwijst naar de vraag naar het doel of de zin van het leven"
+        },
+        {
+          "id": "e",
+          "text": "De ethiek moet zich afvragen wat ethische kennis eigenlijk is en in hoeverre ze mogelijk is"
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Ethiek hangt samen met godsdienstfilosofie (hoe moet ik leven verwijst naar het doel van het leven) en met epistemologie (welke status heeft ethische kennis). Daarom leidt de cursus van ethiek naar levensbeschouwing.",
+      "optionFeedback": {
+        "a": "Van Tongeren zegt dat ethiek niet zonder godsdienstfilosofie kan, niet dat ze uit dogma’s wordt afgeleid.",
+        "c": "Integendeel: door de vrijheid van de mens en de grilligheid van het lot laat de ethiek meer onzekerheid toe."
+      },
+      "difficulty": 2,
+      "tags": [
+        "drie-vragen-kant",
+        "plaats-ethiek"
+      ],
+      "source": "Les 5b, dia 13; Van Tongeren, Deugdelijk leven, p. 16–17"
+    },
+    {
+      "id": "h06-q007",
+      "type": "truefalse",
+      "question": "Omdat de mens vrij is en het lot grillig, laat de ethiek volgens Van Tongeren meer onzekerheid toe dan we bij kennis van de natuur aanvaardbaar zouden vinden.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Ethische theorieën hebben een andere kentheoretische status dan wetenschappelijke theorieën; vrijheid en grilligheid maken onzekerheid onvermijdelijk.",
+      "difficulty": 2,
+      "tags": [
+        "plaats-ethiek"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 17"
+    },
+    {
+      "id": "h06-q008",
+      "type": "single",
+      "question": "Wat onderscheidt ethische theorieën van bijvoorbeeld sociaalwetenschappelijke theorieën?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ethiek gaat over de niet-menselijke wereld, sociale wetenschappen over de mens"
+        },
+        {
+          "id": "b",
+          "text": "Er is geen verschil: beide beschrijven gedrag"
+        },
+        {
+          "id": "c",
+          "text": "Ethiek is exacter, omdat ze met universele principes werkt"
+        },
+        {
+          "id": "d",
+          "text": "Ethiek gaat over hoe mensen moeten handelen; sociale wetenschappen beschrijven hoe mensen in feite handelen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Ethiek is een normatieve discipline: ze denkt na over hoe het handelen moet zijn. Sociale wetenschappen beschrijven feitelijk gedrag.",
+      "optionFeedback": {
+        "a": "Ethiek gaat juist over de mens als handelend wezen.",
+        "b": "Het verschil is precies het normatieve karakter van de ethiek.",
+        "c": "Van Tongeren zegt net dat de ethiek meer onzekerheid moet toelaten."
+      },
+      "difficulty": 1,
+      "tags": [
+        "plaats-ethiek"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 16–17"
+    },
+    {
+      "id": "h06-q009",
+      "type": "single",
+      "question": "Een student zegt: “Ethiek gaat enkel over wat anderen niet schaadt. Hoe ik mijn eigen leven inricht, is ethisch neutraal.” Hoe reageert de deugdethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze is het ermee eens: ethiek is in essentie het vermijden van schade aan anderen"
+        },
+        {
+          "id": "b",
+          "text": "Ze vindt dat te eng: ze beoordeelt handelingen vanuit de houding en vanuit wat ze bijdragen aan een goed leven, ook het eigen leven"
+        },
+        {
+          "id": "c",
+          "text": "Ze is het ermee eens, maar alleen voor de beroepsethiek"
+        },
+        {
+          "id": "d",
+          "text": "Ze vindt dat gevolgen voor anderen voor de ethiek volstrekt onbelangrijk zijn"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Ethiek gaat volgens de deugdethiek veel verder dan anderen niet schaden: ze vraagt wat bijdraagt aan een zinvol, goed leven en kijkt naar de houding van waaruit je handelt.",
+      "optionFeedback": {
+        "a": "Dat is net de reductie van ethiek die de prof in de les bekritiseert.",
+        "c": "Ook in de beroepsethiek gaat het om de houding van de persoon, niet enkel om schade vermijden.",
+        "d": "Ze beoordeelt niet primair vanuit het effect op anderen, maar het slagen van je leven hangt wel samen met dat van anderen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "individueel-niet-egoistisch",
+        "toepassing"
+      ],
+      "source": "Les 6 (transcriptie); Les 5b, dia 12"
+    },
+    {
+      "id": "h06-q010",
+      "type": "single",
+      "question": "Welke vraag staat centraal in de deugdethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoe moet ik leven?"
+        },
+        {
+          "id": "b",
+          "text": "Wat moet ik doen?"
+        },
+        {
+          "id": "c",
+          "text": "Welke handeling levert het grootste nut op?"
+        },
+        {
+          "id": "d",
+          "text": "Welke regel kan zonder tegenspraak voor iedereen gelden?"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De deugdethiek vraagt niet zozeer ‘wat moet ik doen?’ maar ‘hoe moet ik leven?’: het gaat om het leven als geheel.",
+      "optionFeedback": {
+        "b": "Dat is de vraag van de andere benaderingen; ze gaat over afzonderlijke handelingen en regels.",
+        "c": "Dat is de utilitaristische vraag.",
+        "d": "Dat is de kantiaanse (deontologische) vraag."
+      },
+      "difficulty": 1,
+      "tags": [
+        "kernvraag"
+      ],
+      "source": "Les 5b, dia 9; Van Tongeren, Deugdelijk leven, p. 19"
+    },
+    {
+      "id": "h06-q011",
+      "type": "multiple",
+      "question": "Wat geldt volgens Van Tongeren voor de ethische vraag in de vorm ‘wat moet ik doen?’? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het gaat in die manier van vragen steeds om regels of normen"
+        },
+        {
+          "id": "b",
+          "text": "Ze gaat over het leven als geheel en stelt idealen centraal"
+        },
+        {
+          "id": "c",
+          "text": "Ze kan individueel of sociaal, algemeen of specifiek worden opgevat"
+        },
+        {
+          "id": "d",
+          "text": "De vraag heeft betrekking op feitelijke of mogelijke handelingen"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "‘Wat moet ik doen?’ kan individueel (‘ik’), sociaal (‘wij’), algemeen (‘men’) of specifiek (een arts) zijn, maar draait steeds om regels en om concrete handelingen.",
+      "optionFeedback": {
+        "b": "Dat kenmerkt net de andere vraag, ‘hoe moet ik leven?’."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kernvraag"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 19"
+    },
+    {
+      "id": "h06-q012",
+      "type": "multiple",
+      "question": "Wat kenmerkt de ethische vraag ‘hoe moet ik leven?’ volgens Van Tongeren? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eerder idealen dan regels staan centraal"
+        },
+        {
+          "id": "b",
+          "text": "Ook de houding van waaruit gehandeld wordt is van belang, met stemmingen, emoties, gewoontes en karaktertrekken"
+        },
+        {
+          "id": "c",
+          "text": "Het gaat vooral om de grens tussen wat wel en niet geoorloofd is"
+        },
+        {
+          "id": "d",
+          "text": "Het gaat niet zozeer om welbepaalde handelingen, maar om het leven als geheel"
+        },
+        {
+          "id": "e",
+          "text": "Ze kan alleen individueel worden opgevat, nooit sociaal"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Bij ‘hoe moet ik leven?’ gaat het om de beste vormgeving van leven en samenleven. Daarvoor tellen naast handelingen ook de houding en alles wat erin zit: emoties, gewoontes, karaktertrekken.",
+      "optionFeedback": {
+        "c": "Van Tongeren zegt uitdrukkelijk dat het hier niet om die grens gaat, maar om hoe je het leven best vormgeeft.",
+        "e": "Ook deze vraag kan individueel of sociaal, algemeen of specifiek worden opgevat."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kernvraag",
+        "houding"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 19"
+    },
+    {
+      "id": "h06-q013",
+      "type": "single",
+      "question": "Iemand vraagt: “Is het klonen van menselijk genetisch materiaal geoorloofd?” Wat moet een deugdethicus volgens Van Tongeren eerst doen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nagaan of de regel ‘klonen mag’ zonder tegenspraak universeel kan gelden"
+        },
+        {
+          "id": "b",
+          "text": "Een kosten-batenanalyse maken van de gevolgen van klonen voor alle betrokkenen"
+        },
+        {
+          "id": "c",
+          "text": "Rechtstreeks ja of nee antwoorden op basis van de geldende wetgeving"
+        },
+        {
+          "id": "d",
+          "text": "De vraag vertalen, bv. naar: welke houding spreekt uit het verlangen om te klonen, en in welke levenswijze past die?"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De vraag ‘is klonen geoorloofd?’ is van het type ‘wat moet/mag ik doen?’. De deugdethiek hoort bij ‘hoe moet ik leven?’ en moet zo’n vraag dus eerst vertalen naar houding en levenswijze.",
+      "optionFeedback": {
+        "a": "Dat is een kantiaanse toets, geen deugdethische vertaling.",
+        "b": "Dat is een utilitaristische aanpak; die beantwoordt de vraag op de eerste manier.",
+        "c": "De deugdethiek kan niet rechtstreeks antwoorden op een vraag van het type ‘wat mag?’."
+      },
+      "difficulty": 3,
+      "tags": [
+        "kernvraag",
+        "toepassing"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 19–20"
+    },
+    {
+      "id": "h06-q014",
+      "type": "truefalse",
+      "question": "De deugdethiek kan rechtstreeks antwoorden op vragen van het type ‘wat mag ik wel en wat mag ik niet doen?’.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De deugdethiek hoort bij de vraag ‘hoe moet ik leven?’. Een vraag over wat geoorloofd is, moet ze eerst vertalen naar een vraag over houding en levenswijze.",
+      "difficulty": 2,
+      "tags": [
+        "kernvraag"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 19"
+    },
+    {
+      "id": "h06-q015",
+      "type": "single",
+      "question": "Waarom spreekt Van Tongeren van deugdethiek als een bepaalde *benadering* in de ethiek, en niet louter als een onderdeel ervan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de deugdethiek geen eigen vraagstelling heeft en andere theorieën aanvult"
+        },
+        {
+          "id": "b",
+          "text": "Omdat deugden in andere ethische theorieën helemaal niet voorkomen"
+        },
+        {
+          "id": "c",
+          "text": "Omdat het thema deugd in vrijwel elke ethiek voorkomt; wat de deugdethiek onderscheidt, is hoe ze de ethische vraag zelf opvat"
+        },
+        {
+          "id": "d",
+          "text": "Omdat de deugdethiek alleen over beroepsethiek gaat"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Deugden komen als thema in bijna elke ethiek voor. Van een deugdethiek als benadering spreek je omdat ze de ethische vraag anders opvat (‘hoe moet ik leven?’), en dat bepaalt welk antwoord je vindt.",
+      "optionFeedback": {
+        "a": "Ze heeft net een eigen vraag: ‘hoe moet ik leven?’.",
+        "b": "Integendeel: in de meeste ethische theorieën vind je de deugd als onderdeel terug.",
+        "d": "De deugdethiek gaat over het leven als geheel, niet alleen over beroepen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "benaderingen"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 17"
+    },
+    {
+      "id": "h06-q016",
+      "type": "multiple",
+      "question": "Van Tongeren geeft verschillende manieren om ethische benaderingen te onderscheiden. Welke koppelingen kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Naar het aspect van moraal dat centraal staat: zo onderscheidt een waarde-ethiek zich van een deugdethiek"
+        },
+        {
+          "id": "b",
+          "text": "Naar het criterium: het consequentialisme kijkt naar de gevolgen, een gezindheidsethiek naar de intentie"
+        },
+        {
+          "id": "c",
+          "text": "Naar het aspect van menselijk handelen: een Diskurs-Ethik kijkt vooral naar de morele gevoelens"
+        },
+        {
+          "id": "d",
+          "text": "Naar het principe: een teleologische ethiek vertrekt van het doel (telos), een deontologische van een oorspronkelijk moeten (deon)"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Benaderingen kun je onderscheiden naar principe (teleologisch/deontologisch), criterium (gevolgen/intentie), aspect van handelen (rationeel spreken/gevoelens) of aspect van moraal (waarden/deugden).",
+      "optionFeedback": {
+        "c": "Een Diskurs-Ethik kijkt naar het rationele spreken; de ‘theory of moral sentiments’ kijkt naar de morele gevoelens."
+      },
+      "difficulty": 2,
+      "tags": [
+        "benaderingen"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 18"
+    },
+    {
+      "id": "h06-q017",
+      "type": "single",
+      "question": "Waarnaar kijkt een gezindheidsethiek vooral om de morele kwaliteit van een handeling te bepalen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Naar het doel (telos) van het menselijk handelen"
+        },
+        {
+          "id": "b",
+          "text": "Naar de gevolgen van de handeling"
+        },
+        {
+          "id": "c",
+          "text": "Naar de intentie van de handelende persoon"
+        },
+        {
+          "id": "d",
+          "text": "Naar het rationele gesprek tussen betrokkenen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Van Tongeren zet het consequentialisme (gevolgen) tegenover de gezindheidsethiek (intentie) als twee criteria om morele kwaliteit vast te stellen.",
+      "optionFeedback": {
+        "a": "Dat is het principe van een teleologische ethiek, geen criterium van gezindheid.",
+        "b": "Dat doet het consequentialisme.",
+        "d": "Dat is de focus van een Diskurs-Ethik."
+      },
+      "difficulty": 1,
+      "tags": [
+        "benaderingen"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 18"
+    },
+    {
+      "id": "h06-q018",
+      "type": "single",
+      "question": "Welke van deze vragen is volgens Van Tongeren een filosofische vraag?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Welke betekenis van straf ligt besloten in de tekst van het Wetboek van Strafrecht?"
+        },
+        {
+          "id": "b",
+          "text": "Hoe zit een radio technisch in elkaar?"
+        },
+        {
+          "id": "c",
+          "text": "Hoeveel mensen vinden euthanasie aanvaardbaar?"
+        },
+        {
+          "id": "d",
+          "text": "Wat staat er in het Wetboek van Strafrecht over euthanasie?"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Filosoferen begint met de juiste vragen stellen. Een filosofische vraag gaat over betekenis, bv. welke opvatting van straf in een wettekst besloten ligt.",
+      "optionFeedback": {
+        "b": "Dat is een technische vraag.",
+        "c": "Dat is een empirische, sociaalwetenschappelijke vraag.",
+        "d": "Dat is een feitelijke, juridische vraag, geen filosofische."
+      },
+      "difficulty": 2,
+      "tags": [
+        "plaats-ethiek"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 18"
+    },
+    {
+      "id": "h06-q019",
+      "type": "single",
+      "question": "Wat is het meest fundamentele verschil tussen de deugdethiek en andere ethische benaderingen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De deugdethiek wil het welzijn maximaliseren; andere benaderingen volgen regels"
+        },
+        {
+          "id": "b",
+          "text": "De deugdethiek stelt de vraag naar het goede leven als geheel centraal; andere benaderingen focussen op afzonderlijke handelingen"
+        },
+        {
+          "id": "c",
+          "text": "De deugdethiek verwerpt alle normen en waarden; andere benaderingen stellen die centraal"
+        },
+        {
+          "id": "d",
+          "text": "De deugdethiek gaat over emoties; andere benaderingen zijn rationeel"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Andere theorieën vragen ‘wat moet ik (hier) doen?’ en beoordelen losse handelingen. De deugdethiek vraagt ‘hoe moet ik leven?’ en kijkt naar het leven als geheel.",
+      "optionFeedback": {
+        "a": "Welzijn maximaliseren is het utilitarisme, geen deugdethiek.",
+        "c": "De deugd verbindt norm en waarde, ze verwerpt ze niet.",
+        "d": "Emoties tellen mee, maar het kernverschil is de vraag naar het leven als geheel."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kernvraag",
+        "examenvraag"
+      ],
+      "source": "Voorbeeldvragen 2026, vraag 6; Les 5b, dia 9"
+    },
+    {
+      "id": "h06-q020",
+      "type": "single",
+      "question": "Wat bedoelen de Grieken met *poiesis*?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Handelen waarvan het doel in de handeling zelf ligt"
+        },
+        {
+          "id": "b",
+          "text": "Uitsluitend het schrijven van gedichten"
+        },
+        {
+          "id": "c",
+          "text": "De kwaliteit om een praktijk excellent uit te oefenen"
+        },
+        {
+          "id": "d",
+          "text": "Handelen opgevat als ‘maken’: het doel ligt buiten de activiteit zelf"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Poiesis is maken: een tafel timmeren, een rapport schrijven, winst maken. Het belangrijkste kenmerk: het doel ligt buiten de activiteit.",
+      "optionFeedback": {
+        "a": "Dat is praxis.",
+        "b": "‘Poëzie’ komt wel van poiesis, maar het begrip omvat alle maken: tafels, rapporten, winst.",
+        "c": "Dat is de omschrijving van een deugd."
+      },
+      "difficulty": 1,
+      "tags": [
+        "poiesis-praxis"
+      ],
+      "source": "Les 5b, dia 9; Van Tongeren, Deugdelijk leven, p. 20–21"
+    },
+    {
+      "id": "h06-q021",
+      "type": "single",
+      "question": "Wat is *praxis* volgens de deugdethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een vorm of aspect van handelen waarvan het doel in de handeling zelf ligt, met eigen interne regels en criteria"
+        },
+        {
+          "id": "b",
+          "text": "Een regel die door een externe autoriteit wordt opgelegd"
+        },
+        {
+          "id": "c",
+          "text": "Elke handeling met een duidelijk extern eindproduct"
+        },
+        {
+          "id": "d",
+          "text": "Het toepassen van theorie in de praktijk, zoals in een labo"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Praxis is handelen waarvan het doel in het handelen zelf zit, zoals voetbal spelen om het plezier van het spel. Een praxis heeft eigen, interne regels en kwaliteitscriteria.",
+      "optionFeedback": {
+        "b": "Dat beschrijft eerder een norm.",
+        "c": "Een extern eindproduct kenmerkt poiesis.",
+        "d": "Dat is het alledaagse ‘praktijk’, niet het Griekse begrip praxis."
+      },
+      "difficulty": 1,
+      "tags": [
+        "poiesis-praxis"
+      ],
+      "source": "Les 5b, dia 9; Van Tongeren, Deugdelijk leven, p. 21"
+    },
+    {
+      "id": "h06-q022",
+      "type": "single",
+      "question": "Waarom heeft het volgens Van Tongeren geen zin om verder te timmeren als de tafel klaar is?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ethiek bepaalt wanneer een product af is"
+        },
+        {
+          "id": "b",
+          "text": "Omdat de interne regels van het timmeren dat verbieden"
+        },
+        {
+          "id": "c",
+          "text": "Omdat het doel van die activiteit buiten de activiteit ligt (de tafel) en bereikt is: dat is typisch poiesis"
+        },
+        {
+          "id": "d",
+          "text": "Omdat timmeren geen plezier kan geven"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Bij poiesis maakt het product geen deel uit van de activiteit. Zodra het doel bereikt is, heeft verder werken geen zin meer.",
+      "optionFeedback": {
+        "a": "Over dit aspect van handelen heeft de ethiek het niet; dat is het domein van wetenschap en techniek.",
+        "b": "Interne regels die het einde bepalen, horen bij een praxis zoals voetbal, niet bij het maken van een tafel.",
+        "d": "Timmeren kan wel plezier geven; dat is het praktische aspect ervan."
+      },
+      "difficulty": 1,
+      "tags": [
+        "poiesis-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 21"
+    },
+    {
+      "id": "h06-q023",
+      "type": "multiple",
+      "question": "Welke uitspraken over het domein van de ethiek kloppen volgens Van Tongeren? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Over het poiëtische aspect van handelen gaan de wetenschappen en technologieën"
+        },
+        {
+          "id": "b",
+          "text": "De ethiek leert je hoe je succes kunt creëren"
+        },
+        {
+          "id": "c",
+          "text": "De ethiek gaat over de praxis"
+        },
+        {
+          "id": "d",
+          "text": "Een technisch ontwerp is per definitie ethisch neutraal en kan nooit moreel relevant worden"
+        },
+        {
+          "id": "e",
+          "text": "Hoe je tafels timmert, rapporten schrijft of winst maakt, leer je niet in de ethiek"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explanation": "De doelmatigheid van maken (poiesis) hoort bij techniek en wetenschap. De ethiek gaat over de praxis: wat een handeling in zichzelf goed maakt en wat bijdraagt aan een goed leven.",
+      "optionFeedback": {
+        "b": "Succes ‘maken’ is net een voorbeeld van poiesis, waarover de ethiek het niet heeft.",
+        "d": "Ook poiëtische activiteiten staan altijd in een praktisch kader en kunnen zo moreel relevant worden."
+      },
+      "difficulty": 2,
+      "tags": [
+        "poiesis-praxis",
+        "morele-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 21; Les 6 (transcriptie)"
+    },
+    {
+      "id": "h06-q024",
+      "type": "single",
+      "question": "Wanneer wordt voetballen volgens Van Tongeren een *poiesis*?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wanneer je probeert te winnen"
+        },
+        {
+          "id": "b",
+          "text": "Wanneer het spel twee keer drie kwartier duurt"
+        },
+        {
+          "id": "c",
+          "text": "Wanneer er spelregels gelden"
+        },
+        {
+          "id": "d",
+          "text": "Wanneer het spel een middel wordt voor een doel daarbuiten, bijvoorbeeld geld verdienen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Wie speelt om het plezier van het spel, bereikt zijn doel ín het spelen. Wordt het spel een middel voor een extern doel, zoals geld, dan wordt het een poiesis.",
+      "optionFeedback": {
+        "a": "Proberen te winnen hoort net bij het spel als praxis.",
+        "b": "Die interne regel hoort bij de praxis van het spel.",
+        "c": "Spelregels constitueren de praxis; ze maken het spel geen poiesis."
+      },
+      "difficulty": 3,
+      "tags": [
+        "poiesis-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 21"
+    },
+    {
+      "id": "h06-q025",
+      "type": "truefalse",
+      "question": "Wie voetbalt om het plezier van het spel, probeert volgens Van Tongeren niet te winnen.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Wie speelt om het plezier blijft zoveel mogelijk spelen, ‘waarbij overigens hoort dat je probeert te winnen’. Alleen gaat het spel niet uitsluitend om de winst.",
+      "difficulty": 2,
+      "tags": [
+        "poiesis-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 21–22"
+    },
+    {
+      "id": "h06-q026",
+      "type": "single",
+      "question": "Wat bepaalt volgens Van Tongeren vooral het einde van een voetbalwedstrijd die je om het plezier speelt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De afspraken in een externe gedragscode"
+        },
+        {
+          "id": "b",
+          "text": "Regels die intern zijn aan de praxis van het spel, zoals de regel dat het spel twee keer drie kwartier duurt"
+        },
+        {
+          "id": "c",
+          "text": "De kosten-batenafweging van de spelers"
+        },
+        {
+          "id": "d",
+          "text": "Het moment waarop het doel van het spel bereikt is"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "In een praxis wordt het doel bereikt in de uitvoering, en die uitvoering gehoorzaamt aan regels die intern zijn aan de praktijk. Die regels bepalen ook het einde.",
+      "optionFeedback": {
+        "a": "De regels zijn intern aan de praktijk, niet van buitenaf opgelegd zoals een code.",
+        "c": "Die rol speelt geen berekening; vermoeidheid speelt wel mee, maar vooral de interne regels.",
+        "d": "Het doel, het plezier van het spel, wordt ín het spelen bereikt; er is geen eindpunt waarop het ‘af’ is."
+      },
+      "difficulty": 2,
+      "tags": [
+        "poiesis-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 21"
+    },
+    {
+      "id": "h06-q027",
+      "type": "multiple",
+      "question": "Wat zegt Van Tongeren over de interne regels van een praxis zoals voetbal? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het zijn vrijblijvende suggesties die elke speler naar eigen smaak kan invullen"
+        },
+        {
+          "id": "b",
+          "text": "Je kunt ze niet zomaar op eigen houtje veranderen zonder jezelf buiten te sluiten"
+        },
+        {
+          "id": "c",
+          "text": "Ze zeggen niet alleen wat je niet mag doen, maar ook wat je wel moet doen"
+        },
+        {
+          "id": "d",
+          "text": "Ze constitueren de praktijk: wat is voetbal zonder spelregels?"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De regels van een praxis zijn intern en constituerend: ze maken het spel tot wat het is, schrijven ook positief voor wat je moet doen, en je kunt ze niet eigenmachtig veranderen.",
+      "optionFeedback": {
+        "a": "Wie de regels op eigen houtje verandert, sluit zichzelf buiten het spel."
+      },
+      "difficulty": 2,
+      "tags": [
+        "poiesis-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 21–22"
+    },
+    {
+      "id": "h06-q028",
+      "type": "multiple",
+      "question": "Welke uitspraken over de kwaliteitscriteria van een praxis kloppen volgens Van Tongeren? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wie de meeste doelpunten maakt, is niet per se de beste voetballer"
+        },
+        {
+          "id": "b",
+          "text": "Wat ‘schoonheid’ of ‘sportiviteit’ in het spel betekent, kun je niet uitleggen aan wie het spel niet kent"
+        },
+        {
+          "id": "c",
+          "text": "De kwaliteitscriteria zijn intern aan de praktijk zelf en aan het daarin gegeven doel"
+        },
+        {
+          "id": "d",
+          "text": "De winst is uiteindelijk het enige criterium voor goed spelen"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "De criteria om te zeggen dat iemand beter speelt, liggen intern aan de praktijk en hebben maar voor een klein deel met de externe doelstelling (doelpunten, winst) te maken.",
+      "optionFeedback": {
+        "d": "Het spel gaat niet uitsluitend om punten of winst; het plezier van het spel heeft met veel meer te maken."
+      },
+      "difficulty": 3,
+      "tags": [
+        "poiesis-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 22; Les 6 (transcriptie)"
+    },
+    {
+      "id": "h06-q029",
+      "type": "multiple",
+      "question": "Welke uitspraken beschrijven de relatie tussen deugd en praxis correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deugd bepaalt welke externe doelen je moet nastreven"
+        },
+        {
+          "id": "b",
+          "text": "Deugd heeft betrekking op hoe men handelt, niet enkel op wat men doet"
+        },
+        {
+          "id": "c",
+          "text": "Deugd is de kwaliteit die nodig is om een praxis op excellente wijze uit te oefenen"
+        },
+        {
+          "id": "d",
+          "text": "Deugd vervangt regels door spontane reacties"
+        }
+      ],
+      "correct": [
+        "b",
+        "c"
+      ],
+      "explanation": "De meest elementaire omschrijving van deugd is de kwaliteit die nodig is om een praktijk excellent uit te oefenen. Niet alleen wát je doet, maar ook hóé je het doet (en ervaart en aanvoelt) bepaalt de praxis.",
+      "optionFeedback": {
+        "a": "Externe doelen horen bij poiesis; de deugd betreft de doelen die intern zijn aan een praktijk.",
+        "d": "Een praxis heeft net interne regels; de deugd is de kwaliteit om binnen die praktijk excellent te handelen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "poiesis-praxis",
+        "examenvraag"
+      ],
+      "source": "Voorbeeldvragen 2026, vraag 7; Les 5b, dia 9; Van Tongeren, Deugdelijk leven, p. 22"
+    },
+    {
+      "id": "h06-q030",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren omvat een praxis niet alleen handelingen: ook hoe je iets ervaart, aanvoelt en erop reageert, zoals ‘tegen je verlies kunnen’, hoort erbij.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. De praxis omvat niet uitsluitend handelingen in strikte zin: niet alleen wat je doet, maar ook hoe je het doet, ervaart en aanvoelt, bepaalt de praxis.",
+      "difficulty": 2,
+      "tags": [
+        "poiesis-praxis",
+        "houding"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 22"
+    },
+    {
+      "id": "h06-q031",
+      "type": "single",
+      "question": "Wat is volgens Van Tongeren de meest elementaire omschrijving van een deugd?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een aangeboren talent dat je al dan niet hebt"
+        },
+        {
+          "id": "b",
+          "text": "Het plichtsgetrouw volgen van normen, ook als je er geen zin in hebt"
+        },
+        {
+          "id": "c",
+          "text": "Kennis van de regels die op een praktijk van toepassing zijn"
+        },
+        {
+          "id": "d",
+          "text": "De kwaliteit die nodig is om een bepaalde praktijk op excellente manier uit te oefenen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Zoals voetbalkwaliteiten maken dat je het spel excellent speelt, zo maken morele kwaliteiten dat je morele praktijken optimaal uitvoert.",
+      "optionFeedback": {
+        "a": "Deugden zijn net producten van vorming en oefening.",
+        "b": "Wie alleen uit plicht handelt, is volgens Van Tongeren niet echt deugdzaam.",
+        "c": "Regels kennen is niet hetzelfde als de kwaliteit om de praktijk excellent uit te oefenen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "poiesis-praxis",
+        "deugd"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 22"
+    },
+    {
+      "id": "h06-q032",
+      "type": "multiple",
+      "question": "Welke uitspraken over de verhouding tussen poiesis en praxis kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Studeren doe je deels voor het diploma en hopelijk ook omdat het in zichzelf zinvol en plezierig is"
+        },
+        {
+          "id": "b",
+          "text": "De meeste handelingen hebben zowel poiëtische als praktische aspecten"
+        },
+        {
+          "id": "c",
+          "text": "Elke handeling hoort in precies één van beide categorieën thuis"
+        },
+        {
+          "id": "d",
+          "text": "Praktische activiteiten vereisen vaak poiëtische, en poiëtische activiteiten staan altijd in een praktisch kader"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Poiesis en praxis zijn geen twee soorten handelingen maar twee aspecten die met elkaar verweven zijn. Het verschil zit in de klemtoon van hoe je naar een handeling kijkt.",
+      "optionFeedback": {
+        "c": "Van Tongeren noemt die indruk uitdrukkelijk onjuist; ook de prof benadrukt dat ze niet te scheiden zijn."
+      },
+      "difficulty": 2,
+      "tags": [
+        "poiesis-praxis"
+      ],
+      "source": "Les 5b, dia 9; Van Tongeren, Deugdelijk leven, p. 23"
+    },
+    {
+      "id": "h06-q033",
+      "type": "single",
+      "question": "Een software-ingenieur werkt aan een app met een strikte deadline, maar beleeft zoveel plezier en fierheid aan het elegant schrijven van de code dat dat bijna een doel op zich wordt. Hoe beschrijf je dit in termen van de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is zuivere praxis, want de deadline speelt geen rol"
+        },
+        {
+          "id": "b",
+          "text": "Zodra je plezier hebt in je werk, is het geen poiesis meer"
+        },
+        {
+          "id": "c",
+          "text": "Het opleveren van de app is het poiëtische aspect; het excellent en met plezier coderen is het praktische aspect: beide zitten in dezelfde activiteit"
+        },
+        {
+          "id": "d",
+          "text": "Coderen is per definitie poiesis, dus het plezier is moreel irrelevant"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Zoals bij de meubelmaker die plezier vindt in het maken zelf: een doelgerichte activiteit kan ook als praxis worden beleefd. Beide aspecten zijn met elkaar verweven.",
+      "optionFeedback": {
+        "a": "De deadline en het product wijzen net op het poiëtische aspect.",
+        "b": "Het poiëtische aspect (een werkende app opleveren) blijft bestaan.",
+        "d": "Poiesis en praxis zijn aspecten, geen vaste categorieën; ook de prof geeft het voorbeeld van iemand die plezier vindt in code schrijven."
+      },
+      "difficulty": 3,
+      "tags": [
+        "poiesis-praxis",
+        "toepassing"
+      ],
+      "source": "Les 6 (transcriptie); Van Tongeren, Deugdelijk leven, p. 23"
+    },
+    {
+      "id": "h06-q034",
+      "type": "single",
+      "question": "Iemand neemt een krantenwijk om geld te verdienen voor voetbalschoenen. Hij zou ook geld kunnen stelen, maar doet dat niet. Wat illustreert Van Tongeren hiermee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat het doel de middelen heiligt"
+        },
+        {
+          "id": "b",
+          "text": "Ook een activiteit die je alleen voor een extern doel doet, staat in een praktisch kader, en uiteindelijk in de omvattende praxis van het leven"
+        },
+        {
+          "id": "c",
+          "text": "Dat voetbal een poiesis is, omdat je er geld voor nodig hebt"
+        },
+        {
+          "id": "d",
+          "text": "Dat de krantenwijk zuiver poiesis is en dus moreel onverschillig"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Het ene baantje vind je wel acceptabel en het andere niet, omdat het ene wel en het andere niet past binnen een leven zoals jij denkt dat het geleefd moet worden. Zo verwijst alles naar de praxis van het leven.",
+      "optionFeedback": {
+        "a": "Van Tongeren zegt het omgekeerde: je kiest middelen die passen binnen een leven zoals jij vindt dat het geleefd moet worden.",
+        "c": "Het spel blijft een praxis; het geld is het externe doel van de krantenwijk.",
+        "d": "Net omdat je werkt en niet steelt, blijkt dat ook zo’n activiteit naar de praxis van het leven verwijst."
+      },
+      "difficulty": 3,
+      "tags": [
+        "poiesis-praxis",
+        "morele-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 23–24"
+    },
+    {
+      "id": "h06-q035",
+      "type": "single",
+      "question": "Welke praxis omvat volgens de deugdethiek alle andere praxeis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het leven als geheel"
+        },
+        {
+          "id": "b",
+          "text": "Het beroep"
+        },
+        {
+          "id": "c",
+          "text": "Het ontwerpproces"
+        },
+        {
+          "id": "d",
+          "text": "De politieke gemeenschap"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Het leven als geheel is de praxis bij uitstek, die alle andere activiteiten omvat. Andere praxeis hebben zin omdat ze bijdragen aan het leven.",
+      "optionFeedback": {
+        "b": "Het beroep is een van de praktijken binnen het leven, maar omvat ze niet allemaal.",
+        "c": "Ontwerpen is vooral poiesis.",
+        "d": "Bij Aristoteles eindigt daar de hiërarchie van doelen, maar de omvattende praxis van de les is het leven zelf."
+      },
+      "difficulty": 1,
+      "tags": [
+        "morele-praxis"
+      ],
+      "source": "Les 5b, dia 10; Van Tongeren, Deugdelijk leven, p. 24"
+    },
+    {
+      "id": "h06-q036",
+      "type": "multiple",
+      "question": "Waarom is het leven volgens Van Tongeren een praxis en geen poiesis? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als het doel uitwendig was, zou je kunnen ophouden met leven zodra je het bereikt had, en zou sneller ook beter zijn: dat is onzinnig"
+        },
+        {
+          "id": "b",
+          "text": "Ook het leven wordt bepaald door interne regels, al zijn die moeilijk te definiëren"
+        },
+        {
+          "id": "c",
+          "text": "Het leven heeft geen enkel doel"
+        },
+        {
+          "id": "d",
+          "text": "Het leven is een project dat af is wanneer je alles van je checklist hebt afgevinkt"
+        },
+        {
+          "id": "e",
+          "text": "Het doel van het leven bestaat niet in iets wat buiten dat leven ligt"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Het doel van het leven bestaat in de realisering van dat leven op een goede manier. Je leeft niet om zo snel mogelijk aan het einde te komen.",
+      "optionFeedback": {
+        "c": "Het leven heeft wel een doel, alleen geen extern doel: het doel is het leven op een goede manier te voltrekken.",
+        "d": "Dat is net het leven als poiesis opvatten, wat de prof afwijst."
+      },
+      "difficulty": 2,
+      "tags": [
+        "morele-praxis"
+      ],
+      "source": "Les 5b, dia 10; Van Tongeren, Deugdelijk leven, p. 24"
+    },
+    {
+      "id": "h06-q037",
+      "type": "single",
+      "question": "Waar verwijzen de uitdrukking ‘dit is geen leven’ en de boektitel *Is dit een mens* van Primo Levi naar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Naar het feit dat het leven geen enkele regels kent"
+        },
+        {
+          "id": "b",
+          "text": "Naar de juridische definitie van menselijk leven"
+        },
+        {
+          "id": "c",
+          "text": "Naar universele wetten die overal en altijd hetzelfde betekenen"
+        },
+        {
+          "id": "d",
+          "text": "Naar regels waaraan een menselijk leven minstens moet voldoen om menselijk te heten"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Net als het voetbalspel wordt ook het leven door interne regels bepaald. Dat we zeggen ‘dit is geen leven’ toont dat we die regels kennen, ook al zijn ze moeilijk te definiëren.",
+      "optionFeedback": {
+        "a": "Die uitdrukkingen veronderstellen net dat er zulke regels zijn.",
+        "b": "Het gaat om interne regels van de praxis van het leven, niet om een wettelijke definitie.",
+        "c": "De regels zijn voor een belangrijk deel sociaal, cultureel en historisch bepaald."
+      },
+      "difficulty": 2,
+      "tags": [
+        "morele-praxis"
+      ],
+      "source": "Les 5b, dia 10; Van Tongeren, Deugdelijk leven, p. 24–25"
+    },
+    {
+      "id": "h06-q038",
+      "type": "truefalse",
+      "question": "Omdat de regels van het leven sociaal, cultureel en historisch bepaald zijn, kan iedereen ze volgens Van Tongeren zomaar op eigen houtje veranderen.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De regels zijn wel cultureel en historisch bepaald, maar we kunnen ze niet zomaar veranderen, op straffe van uitgesloten of opgesloten te worden. Die regels bepalen ons eerder dan andersom.",
+      "difficulty": 2,
+      "tags": [
+        "morele-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 25"
+    },
+    {
+      "id": "h06-q039",
+      "type": "single",
+      "question": "Wanneer is een activiteit volgens de deugdethiek *moreel* (goed of slecht)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wanneer en voor zover ze deel uitmaakt van de omvattende praxis van het leven, zich voegt naar (of ingaat tegen) de regels ervan en bijdraagt aan (of afbreuk doet aan) het doel ervan"
+        },
+        {
+          "id": "b",
+          "text": "Wanneer ze het totale geluk van alle betrokkenen beïnvloedt"
+        },
+        {
+          "id": "c",
+          "text": "Wanneer ze in strijd is met de wet"
+        },
+        {
+          "id": "d",
+          "text": "Wanneer en voor zover ze effecten heeft op de belangen van anderen"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Het antwoord van de deugdethiek: moreel relevant is wat deel uitmaakt van de omvattende praxis van het leven en zich verhoudt tot de daaraan inherente regels en het daaraan inherente doel.",
+      "optionFeedback": {
+        "b": "Dat is een utilitaristisch criterium.",
+        "c": "Wettelijkheid is niet het criterium van de deugdethiek.",
+        "d": "Zo bepalen andere ethische theorieën en het alledaagse spreken wat moreel is; de deugdethiek doet dat niet."
+      },
+      "difficulty": 2,
+      "tags": [
+        "morele-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 25"
+    },
+    {
+      "id": "h06-q040",
+      "type": "multiple",
+      "question": "Op welk niveau situeert zich de ethiek volgens de dia ‘Wat is moreel? Over de morele praxis’? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bij wat de wet of de gedragscode voorschrijft"
+        },
+        {
+          "id": "b",
+          "text": "Bij wat zich voegt (of niet) naar de regels van het leven"
+        },
+        {
+          "id": "c",
+          "text": "Bij hoe je een doelgerichte technische handeling zo efficiënt mogelijk uitvoert"
+        },
+        {
+          "id": "d",
+          "text": "Bij wat bijdraagt (of niet) aan de realisering van het doel van het leven"
+        }
+      ],
+      "correct": [
+        "b",
+        "d"
+      ],
+      "explanation": "Op het niveau van het leven als praxis zit de ethiek: wat draagt bij aan een zinvol, goed leven en wat voegt zich naar de regels van een goed leven?",
+      "optionFeedback": {
+        "a": "Het gaat om de interne regels van het leven als praxis, niet om externe normen.",
+        "c": "Dat is een poiëtische vraag, voor ingenieurs- en ontwerpvakken, niet voor de ethiek."
+      },
+      "difficulty": 2,
+      "tags": [
+        "morele-praxis"
+      ],
+      "source": "Les 5b, dia 10–11; Les 6 (transcriptie)"
+    },
+    {
+      "id": "h06-q041",
+      "type": "truefalse",
+      "question": "Volgens de deugdethiek kun je alleen hele levens moreel beoordelen, nooit een concrete praktijk zoals de manier waarop je studeert of werkt.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Ook een concrete praktijk (studeren, werken, lid zijn van een club of familie) kan moreel zijn, maar alleen omdat en voor zover ze deel uitmaakt van het leven als geheel.",
+      "difficulty": 2,
+      "tags": [
+        "morele-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 25"
+    },
+    {
+      "id": "h06-q042",
+      "type": "single",
+      "question": "Waarom hebben andere praxeis, zoals sport, muziek of studeren, volgens de dia zin?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ze door de samenleving verplicht worden"
+        },
+        {
+          "id": "b",
+          "text": "Omdat ze bijdragen aan het leven, de praxis die alle andere omvat"
+        },
+        {
+          "id": "c",
+          "text": "Omdat ze los van het leven een absoluut doel op zich zijn"
+        },
+        {
+          "id": "d",
+          "text": "Omdat ze een extern product opleveren"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Sport, muziek, studeren of een carrière passen binnen het ruimere project van een zinvol leven. Ze hebben zin in de mate dat ze daartoe bijdragen.",
+      "optionFeedback": {
+        "a": "Het is net een sterk individueel project welke praktijken je in je leven opneemt.",
+        "c": "Ze hebben zin binnen het ruimere geheel van hoe we ons leven zin willen geven.",
+        "d": "Dat is het kenmerk van poiesis, niet waarom praxeis zin hebben."
+      },
+      "difficulty": 1,
+      "tags": [
+        "morele-praxis"
+      ],
+      "source": "Les 5b, dia 10; Les 6 (transcriptie)"
+    },
+    {
+      "id": "h06-q043",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren weten we niet wát het doel van het leven is, maar wel dát het op een doel gericht is; anders zouden we niet kunnen spreken van een geslaagd of mislukt leven.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Ook al kennen we de inhoud van dat doel niet precies, dat we spreken van een geslaagd of mislukt leven veronderstelt dat het leven op een doel gericht is.",
+      "difficulty": 1,
+      "tags": [
+        "morele-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 25"
+    },
+    {
+      "id": "h06-q044",
+      "type": "single",
+      "question": "Iemand kijkt op zijn pensioen terug: “Ik heb alles in functie van mijn carrière gedaan. Had ik maar meer tijd gehad voor vrienden en gezin.” Hoe interpreteer je dat met de begrippen uit de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zijn leven was moreel geslaagd, want hij heeft zijn doelen bereikt"
+        },
+        {
+          "id": "b",
+          "text": "Hij heeft een deontologische fout gemaakt door een regel te overtreden"
+        },
+        {
+          "id": "c",
+          "text": "Hij heeft zijn leven vooral als poiesis behandeld en is voorbijgegaan aan het praxis-aspect van het leven zelf"
+        },
+        {
+          "id": "d",
+          "text": "Hij heeft zijn leven te veel als praxis beleefd en te weinig doelen gerealiseerd"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De prof geeft dit voorbeeld: wie alles ziet als een productieproces, mist de kwaliteit van het leven zelf. Het leven is geen poiesis maar een praxis gericht op een zinvol bestaan.",
+      "optionFeedback": {
+        "a": "Het leven is geen checklist die af is als je alle doelen hebt afgevinkt.",
+        "b": "Er is geen regel overtreden; het gaat over hoe hij zijn leven als geheel heeft vormgegeven.",
+        "d": "Het omgekeerde: hij zag zijn leven als een productieproces gericht op externe doelen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "morele-praxis",
+        "poiesis-praxis",
+        "toepassing"
+      ],
+      "source": "Les 6 (transcriptie)"
+    },
+    {
+      "id": "h06-q045",
+      "type": "single",
+      "question": "Van Tongeren vraagt: “Waarom zou voetballen eigenlijk niet zelf een morele praktijk zijn?” Wat is het antwoord van de deugdethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voetbal is altijd moreel, want elke excellente prestatie is een morele deugd"
+        },
+        {
+          "id": "b",
+          "text": "Voetbal is een poiesis en kan dus nooit moreel zijn"
+        },
+        {
+          "id": "c",
+          "text": "Voetbal is moreel omdat het spelregels heeft"
+        },
+        {
+          "id": "d",
+          "text": "Een concrete praktijk is pas moreel omdat en voor zover ze deel uitmaakt van het leven als geheel"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De morele praxis is het leven als geheel. Een deelpraktijk zoals voetbal wordt moreel relevant voor zover ze deel uitmaakt van die omvattende praxis (bv. eerlijk spelen, tegen je verlies kunnen).",
+      "optionFeedback": {
+        "a": "Van voetbal-‘deugden’ spreek je alleen in metaforische zin.",
+        "b": "Voetbal is net zijn voorbeeld van een praxis.",
+        "c": "Interne regels maken iets een praxis, nog geen morele praxis."
+      },
+      "difficulty": 3,
+      "tags": [
+        "morele-praxis"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 22–25"
+    },
+    {
+      "id": "h06-q046",
+      "type": "single",
+      "question": "Van waaruit beoordeelt de deugdethiek handelingen volgens de dia ‘Individuele ethiek?’",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vanuit het effect op de belangen van anderen"
+        },
+        {
+          "id": "b",
+          "text": "Vanuit de vraag of ze in overeenstemming zijn met een universele regel"
+        },
+        {
+          "id": "c",
+          "text": "Vanuit de praxis van het eigen leven, niet primair vanuit het effect op anderen"
+        },
+        {
+          "id": "d",
+          "text": "Vanuit de gevolgen voor de samenleving als geheel"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De deugdethiek richt zich op de praxis van het eigen leven en beoordeelt handelingen vanuit de houding en het leven als geheel, niet vanuit hun effect op anderen.",
+      "optionFeedback": {
+        "a": "Dat doen veel andere theorieën; de deugdethiek doet dat net niet primair.",
+        "b": "Dat is de deontologische benadering.",
+        "d": "Dat is een utilitaristische benadering."
+      },
+      "difficulty": 1,
+      "tags": [
+        "individueel-niet-egoistisch"
+      ],
+      "source": "Les 5b, dia 12"
+    },
+    {
+      "id": "h06-q047",
+      "type": "multiple",
+      "question": "Welke argumenten geeft de cursus waarom de deugdethiek wel individueel maar niet egoïstisch is? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een individu kan pas in een goede samenleving tot zijn recht komen"
+        },
+        {
+          "id": "b",
+          "text": "Het slagen van mijn leven hangt af van het slagen van het leven van anderen"
+        },
+        {
+          "id": "c",
+          "text": "De deugdethiek stelt het altruïsme als hoogste morele maatstaf"
+        },
+        {
+          "id": "d",
+          "text": "De deugdethiek beoordeelt alle handelingen op hun effect op anderen"
+        },
+        {
+          "id": "e",
+          "text": "De praxis van mijn leven speelt zich af in relaties, dus ook die relaties moet ik optimaliseren"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Drie argumenten: mijn leven is niet los te maken van dat van anderen, mijn praktijken bestaan in relaties, en het individu komt pas tot zijn recht in een goede gemeenschap.",
+      "optionFeedback": {
+        "c": "De deugdethiek identificeert goed en kwaad net niet met altruïstisch en egoïstisch.",
+        "d": "Ze beoordeelt handelingen niet primair vanuit het effect op anderen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "individueel-niet-egoistisch"
+      ],
+      "source": "Les 5b, dia 12; Van Tongeren, Deugdelijk leven, p. 26–27"
+    },
+    {
+      "id": "h06-q048",
+      "type": "single",
+      "question": "Wie de deugdethiek ‘egoïstisch’ noemt, spreekt volgens Van Tongeren vanuit …",
+      "options": [
+        {
+          "id": "a",
+          "text": "een modern individualistisch vooroordeel"
+        },
+        {
+          "id": "b",
+          "text": "een utilitaristisch perspectief dat het grootste geluk vooropstelt"
+        },
+        {
+          "id": "c",
+          "text": "een correct inzicht, want de deugdethiek gaat enkel over het eigen geluk"
+        },
+        {
+          "id": "d",
+          "text": "een religieuze opvatting over naastenliefde"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Het ‘eigen leven’ is niet per se het leven van het individu. In de geschiedenis van de deugdethiek staat vaak de gemeenschap centraal, en de deugd is uiteindelijk sociaal en politiek.",
+      "optionFeedback": {
+        "b": "Van Tongeren noemt het geen utilitaristisch maar een modern individualistisch vooroordeel.",
+        "c": "Van Tongeren weerlegt die kritiek met drie argumenten.",
+        "d": "Dat is niet de diagnose die Van Tongeren geeft."
+      },
+      "difficulty": 1,
+      "tags": [
+        "individueel-niet-egoistisch"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 27"
+    },
+    {
+      "id": "h06-q049",
+      "type": "truefalse",
+      "question": "In het alledaagse spreken en in andere ethische theorieën noemen we vaak ‘moreel’ wat de belangen of rechten van anderen raakt; de deugdethiek identificeert het morele niet op die manier.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. We zijn geneigd het morele als ‘sociaal’ op te vatten en goed/kwaad gelijk te stellen aan altruïstisch/egoïstisch. De deugdethiek doet dat niet, maar is daarom nog niet egoïstisch.",
+      "difficulty": 2,
+      "tags": [
+        "individueel-niet-egoistisch"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 26"
+    },
+    {
+      "id": "h06-q050",
+      "type": "single",
+      "question": "Bij welke instantie houdt de hiërarchie van doelen volgens Aristoteles (zoals Van Tongeren hem bespreekt) op?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bij het geluk van het individu"
+        },
+        {
+          "id": "b",
+          "text": "Bij de politieke gemeenschap, die leeft voor haar eigen welzijn"
+        },
+        {
+          "id": "c",
+          "text": "Bij het gezin"
+        },
+        {
+          "id": "d",
+          "text": "Bij God als hoogste doel"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Alles wat je doet, doe je omwille van een doel dat naar verdere doelen verwijst. Pas bij de politieke gemeenschap is er geen verder doel. Daarom is de deugd uiteindelijk sociaal en politiek.",
+      "optionFeedback": {
+        "a": "Voor Aristoteles is er pas bij het leven van de politieke gemeenschap geen verder doel meer.",
+        "c": "Het gezin is geen eindpunt van de hiërarchie van doelen bij Aristoteles.",
+        "d": "Van Tongeren verwijst hier naar de politieke gemeenschap, niet naar God."
+      },
+      "difficulty": 1,
+      "tags": [
+        "individueel-niet-egoistisch"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 27"
+    },
+    {
+      "id": "h06-q051",
+      "type": "single",
+      "question": "Welke vergelijking maakt Plato volgens Van Tongeren tussen individu en gemeenschap?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Individuen zijn deugdzaam als ze de wetten van de gemeenschap volgen"
+        },
+        {
+          "id": "b",
+          "text": "Individu en gemeenschap staan los van elkaar en hebben elk eigen deugden"
+        },
+        {
+          "id": "c",
+          "text": "Individuen zijn deugdzaam als hun vermogens in een goede verhouding staan; gemeenschappen als de mensen erin op de juiste wijze geordend zijn"
+        },
+        {
+          "id": "d",
+          "text": "Gemeenschappen zijn deugdzaam als ze het geluk van het grootste aantal maximaliseren"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Plato trekt een parallel: zoals een individu deugdzaam is als zijn vermogens ‘in orde’ zijn, zo is een politieke gemeenschap deugdzaam als de mensen erin juist geordend zijn.",
+      "optionFeedback": {
+        "a": "Plato spreekt over de goede ordening van vermogens, niet over wetsgehoorzaamheid.",
+        "b": "Plato maakt net een parallel tussen beide.",
+        "d": "Dat is een utilitaristisch criterium."
+      },
+      "difficulty": 2,
+      "tags": [
+        "individueel-niet-egoistisch"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 26"
+    },
+    {
+      "id": "h06-q052",
+      "type": "single",
+      "question": "Een ingenieur zegt: “Deugdethiek gaat over mijn eigen ontplooiing. Dat mijn team onder mijn gedrag lijdt, is dus niet mijn ethisch probleem.” Hoe reageert de deugdethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Terecht: de deugdethiek beoordeelt handelingen niet vanuit het effect op anderen"
+        },
+        {
+          "id": "b",
+          "text": "Onterecht: mijn leven kan niet slagen als anderen erdoor lijden, en relaties optimaliseren hoort bij de praxis van mijn leven"
+        },
+        {
+          "id": "c",
+          "text": "Onterecht, omdat het grootste geluk van het grootste aantal telt"
+        },
+        {
+          "id": "d",
+          "text": "Terecht, zolang hij geen regels uit de gedragscode overtreedt"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De deugdethiek is individueel maar niet egoïstisch: werken is een praktijk in relatie met anderen, en een excellent leven vraagt dat je ook die relaties excellent probeert te beleven.",
+      "optionFeedback": {
+        "a": "Ze beoordeelt niet primair vanuit het effect, maar het slagen van je leven hangt wel samen met dat van anderen.",
+        "c": "Dat is een utilitaristisch argument, geen deugdethisch.",
+        "d": "De deugdethiek gaat net verder dan normen naleven."
+      },
+      "difficulty": 3,
+      "tags": [
+        "individueel-niet-egoistisch",
+        "toepassing"
+      ],
+      "source": "Les 5b, dia 12; Les 6 (transcriptie)"
+    },
+    {
+      "id": "h06-q053",
+      "type": "multiple",
+      "question": "Van Tongeren besluit dat de deugd ‘uiteindelijk sociaal en politiek’ is. Welke elementen horen bij die redenering? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deugden worden door de staat opgelegd en gesanctioneerd"
+        },
+        {
+          "id": "b",
+          "text": "De deugd is de kwaliteit waardoor je de doelen die intern zijn aan een praktijk optimaal realiseert"
+        },
+        {
+          "id": "c",
+          "text": "Het ‘eigen leven’ dat centraal staat is niet per se het leven van het individu"
+        },
+        {
+          "id": "d",
+          "text": "Bij Aristoteles is het leven van de politieke gemeenschap het hoogste doel, zonder verder doel"
+        },
+        {
+          "id": "e",
+          "text": "De deugdethiek beoordeelt handelingen vooral op hun effect op de belangen van anderen"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Omdat de hiërarchie van doelen pas eindigt bij de politieke gemeenschap en de deugd interne doelen optimaal realiseert, is de deugd uiteindelijk sociaal en politiek.",
+      "optionFeedback": {
+        "a": "Opleggen en sanctioneren is typisch voor normen, niet voor deugden.",
+        "e": "Dat doet de deugdethiek net niet."
+      },
+      "difficulty": 3,
+      "tags": [
+        "individueel-niet-egoistisch"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 26–27"
+    },
+    {
+      "id": "h06-q054",
+      "type": "multiple",
+      "question": "Welke kenmerken horen volgens Van Tongeren bij *normen*? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze zijn subjectief en positief verwoord"
+        },
+        {
+          "id": "b",
+          "text": "Ze worden opgelegd en gesanctioneerd"
+        },
+        {
+          "id": "c",
+          "text": "Ze zijn (expliciet of impliciet) negatief verwoord"
+        },
+        {
+          "id": "d",
+          "text": "Ze zijn objectief en uitwendig: ze verplichten je, of je erin geïnteresseerd bent of niet"
+        },
+        {
+          "id": "e",
+          "text": "Ze zijn minimaal: ze geven grenzen aan"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Normen zijn uitwendig en objectief (ze verplichten of je wil of niet), doorgaans verboden, markeren een ondergrens en worden opgelegd en gesanctioneerd.",
+      "optionFeedback": {
+        "a": "Dat zijn kenmerken van waarden."
+      },
+      "difficulty": 1,
+      "tags": [
+        "normen-waarden-deugd"
+      ],
+      "source": "Les 5b, dia 4; Van Tongeren, Deugdelijk leven, p. 28"
+    },
+    {
+      "id": "h06-q055",
+      "type": "multiple",
+      "question": "Welke kenmerken horen volgens Van Tongeren bij *waarden*? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze zijn subjectief: ze bestaan voor een bewustzijn dat ze ‘van waarde acht’"
+        },
+        {
+          "id": "b",
+          "text": "Ze zijn ideaal en weinig concreet; je wordt ertoe opgeroepen"
+        },
+        {
+          "id": "c",
+          "text": "Ze markeren een ondergrens waar je niet onder mag vallen"
+        },
+        {
+          "id": "d",
+          "text": "Ze zijn positief verwoord en formuleren een optimum"
+        },
+        {
+          "id": "e",
+          "text": "Ze worden opgelegd en gesanctioneerd"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Waarden zijn positief, ideaal en subjectief. Daardoor trekken ze aan en motiveren ze, maar alleen wie zich erdoor aangesproken voelt.",
+      "optionFeedback": {
+        "c": "Een ondergrens (minimaliteit) is een kenmerk van normen.",
+        "e": "Opleggen en sanctioneren is typisch voor normen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "normen-waarden-deugd"
+      ],
+      "source": "Les 5b, dia 4; Van Tongeren, Deugdelijk leven, p. 29"
+    },
+    {
+      "id": "h06-q056",
+      "type": "single",
+      "question": "Hoe omschrijft Van Tongeren de deugd ten opzichte van normen en waarden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als een waarde die door de samenleving wordt opgelegd"
+        },
+        {
+          "id": "b",
+          "text": "Als een norm, maar dan positief geformuleerd"
+        },
+        {
+          "id": "c",
+          "text": "Als het gemiddelde van alle normen en waarden van een bedrijf"
+        },
+        {
+          "id": "d",
+          "text": "Als de houding waarin een waarde concreet wordt én waarin een norm verinnerlijkt is"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De deugd verbindt beide: de abstracte waarde krijgt ‘handen en voeten’ en de uitwendige norm wordt verinnerlijkt en verbonden met een oriëntatie op het goede leven.",
+      "optionFeedback": {
+        "a": "Waarden worden niet opgelegd, en een deugd is meer dan een waarde: een concrete houding.",
+        "b": "Een deugd is geen regel maar een houding.",
+        "c": "De deugd is een verbindend midden, geen gemiddelde van regels."
+      },
+      "difficulty": 2,
+      "tags": [
+        "normen-waarden-deugd",
+        "examenvraag"
+      ],
+      "source": "Les 5b, dia 4; Van Tongeren, Deugdelijk leven, p. 29"
+    },
+    {
+      "id": "h06-q057",
+      "type": "multiple",
+      "question": "Van Tongeren noemt ‘normen-en-waarden’ een *hendiadys*. Wat is daar volgens hem problematisch aan? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het spreekt over twee nogal verschillende zaken alsof het één ding is"
+        },
+        {
+          "id": "b",
+          "text": "Het verschil én de verbinding tussen normen en waarden worden daardoor toegedekt en weggemoffeld"
+        },
+        {
+          "id": "c",
+          "text": "Waarden zijn overbodig zodra je goede normen hebt"
+        },
+        {
+          "id": "d",
+          "text": "Normen en waarden zijn eigenlijk synoniemen, dus de uitdrukking is overbodig"
+        }
+      ],
+      "correct": [
+        "a",
+        "b"
+      ],
+      "explanation": "Een hendiadys drukt één zaak uit met twee woorden. Door ‘normen-en-waarden’ als één begrip te gebruiken, verstop je het probleem hoe twee zo verschillende zaken verbonden kunnen worden.",
+      "optionFeedback": {
+        "c": "Van Tongeren zegt dat de twee verbonden moeten zijn; dat is net het probleem.",
+        "d": "Het probleem is net dat ze erg verschillend zijn."
+      },
+      "difficulty": 2,
+      "tags": [
+        "normen-waarden-deugd"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 28–29"
+    },
+    {
+      "id": "h06-q058",
+      "type": "multiple",
+      "question": "De objectiviteit van normen is volgens Van Tongeren hun kracht, maar heeft ook een keerzijde. Welke kenmerken noemt hij als keerzijde? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Subjectiviteit: ze bestaan alleen voor wie ze waardeert"
+        },
+        {
+          "id": "b",
+          "text": "Negativiteit: normen zijn doorgaans verboden"
+        },
+        {
+          "id": "c",
+          "text": "Ze dagen uit tot overtreding"
+        },
+        {
+          "id": "d",
+          "text": "Minimaliteit: ze markeren slechts een ondergrens en zeggen niets over hoe je je binnen die grenzen beweegt"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Normen zijn negatief, minimaal en dagen uit tot overtreding: iedereen kent de verleiding om minstens eens uit te proberen wat verboden is.",
+      "optionFeedback": {
+        "a": "Subjectiviteit is een kenmerk van waarden."
+      },
+      "difficulty": 2,
+      "tags": [
+        "normen-waarden-deugd"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 28–29"
+    },
+    {
+      "id": "h06-q059",
+      "type": "single",
+      "question": "Welk gevaar dreigt volgens Van Tongeren voor waarden en voor normen, waarvoor de deugd een oplossing kan bieden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De waarde dreigt te vervluchtigen in irreële idealiteit; de norm dreigt te verharden in een uitwendige autoriteit die tot overtreding uitlokt"
+        },
+        {
+          "id": "b",
+          "text": "Waarden dreigen te streng te worden en normen te vaag"
+        },
+        {
+          "id": "c",
+          "text": "Beide dreigen te verdwijnen door de opkomst van gedragscodes"
+        },
+        {
+          "id": "d",
+          "text": "De norm dreigt te vervluchtigen in irreële idealiteit; de waarde dreigt te verharden tot een uitwendige autoriteit"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Omdat de waarde vervluchtigt en de norm verhardt, is de deugd misschien de verbinding die we zoeken.",
+      "optionFeedback": {
+        "b": "Het is omgekeerd: waarden zijn vaag, normen hard.",
+        "c": "Gedragscodes zijn net een normgerichte reactie.",
+        "d": "Hier zijn norm en waarde omgewisseld."
+      },
+      "difficulty": 2,
+      "tags": [
+        "normen-waarden-deugd"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 29"
+    },
+    {
+      "id": "h06-q060",
+      "type": "single",
+      "question": "Van Tongeren zegt dat de deugd nog in een andere zin ‘in het midden’ staat dan het klassieke midden tussen twee uitersten. Welke?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De deugd is het gemiddelde gedrag in een samenleving"
+        },
+        {
+          "id": "b",
+          "text": "De deugd vormt een verbindend midden tussen norm en waarde"
+        },
+        {
+          "id": "c",
+          "text": "De deugd ligt tussen lafheid en roekeloosheid"
+        },
+        {
+          "id": "d",
+          "text": "De deugd ligt halverwege tussen utilitarisme en deontologie"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Naast ‘de deugd in het midden’ tussen twee extremen staat de deugd hier in het midden als verbinding tussen de uitwendige norm en de subjectieve waarde.",
+      "optionFeedback": {
+        "a": "Een deugd is geen statistisch gemiddelde.",
+        "c": "Dat is net het klassieke midden tussen uitersten; de vraag gaat over een andere betekenis.",
+        "d": "Dat is niet het midden waarover Van Tongeren hier spreekt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "normen-waarden-deugd"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 29"
+    },
+    {
+      "id": "h06-q061",
+      "type": "multiple",
+      "question": "Welk voordeel heeft het begrip deugd volgens Van Tongeren op pedagogisch vlak boven ‘norm’ en ‘waarde’? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een deugdethiek helpt ook bij de praktische vraag hoe je daadwerkelijk zo kunt leren leven"
+        },
+        {
+          "id": "b",
+          "text": "Een centrale rol in het oefenen is weggelegd voor het voorbeeld"
+        },
+        {
+          "id": "c",
+          "text": "Normen volstaan, zolang ze maar streng genoeg gesanctioneerd worden"
+        },
+        {
+          "id": "d",
+          "text": "Waarden blijven vaak steken in opschrijven, bijvoorbeeld in mission statements"
+        },
+        {
+          "id": "e",
+          "text": "Deugden kun je leren en oefenen: ze zijn typisch producten van vorming en oefening"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Normen kun je opleggen, waarden beschrijven, maar deugden kun je leren en oefenen, vooral via voorbeelden. Zo helpt de deugdethiek bij de vraag hoe je echt goed leert leven.",
+      "optionFeedback": {
+        "c": "Normen kun je opleggen en sanctioneren, maar ‘iedereen weet dat dit niet volstaat’."
+      },
+      "difficulty": 2,
+      "tags": [
+        "normen-waarden-deugd",
+        "voorbeelden"
+      ],
+      "source": "Les 5b, dia 4; Van Tongeren, Deugdelijk leven, p. 29–30"
+    },
+    {
+      "id": "h06-q062",
+      "type": "truefalse",
+      "question": "Ook wie zelf (nog) niet voorbeeldig leeft, kan volgens Van Tongeren vaak al de voorbeeldigheid van anderen herkennen en aanwijzen.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Ook als we zelf nog niet weten hoe we ons moeten gedragen, kunnen we het voorbeeld al als voorbeeld herkennen. Daarom is het voorbeeld zo belangrijk bij het leren van deugden.",
+      "difficulty": 2,
+      "tags": [
+        "voorbeelden"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 30"
+    },
+    {
+      "id": "h06-q063",
+      "type": "single",
+      "question": "Een bedrijf hangt een lijst kernwaarden op (‘integriteit’, ‘duurzaamheid’) en voert een strenge gedragscode met sancties in. Toch blijven er problemen. Wat is de deugdethische diagnose?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Normen en waarden schieten allebei tekort: het bedrijf heeft mensen nodig die de waarden en normen verinnerlijkt hebben, gevormd door oefening en voorbeelden"
+        },
+        {
+          "id": "b",
+          "text": "De code is niet gedetailleerd genoeg; er zijn meer en preciezere regels nodig"
+        },
+        {
+          "id": "c",
+          "text": "De waarden moeten nog abstracter en inspirerender geformuleerd worden"
+        },
+        {
+          "id": "d",
+          "text": "De sancties zijn te licht; zwaardere straffen zullen het probleem oplossen"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De weg van de normen en die van de waarden schieten volgens Van Tongeren allebei tekort. Wat ontbreekt, is de deugd: een innerlijke houding waarin de waarde concreet en de norm verinnerlijkt is.",
+      "optionFeedback": {
+        "b": "Meer regels lossen het motivatieprobleem niet op; normen blijven minimaal en uitwendig.",
+        "c": "Waarden zijn al te vaag; het probleem is dat ze niet concreet worden in een houding.",
+        "d": "Sancties zijn nooit waterdicht en versterken het vertrouwen niet."
+      },
+      "difficulty": 3,
+      "tags": [
+        "normen-waarden-deugd",
+        "beroepsethiek",
+        "toepassing"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 29–31; Les 5b, dia 4–5"
+    },
+    {
+      "id": "h06-q064",
+      "type": "single",
+      "question": "Een nieuwe collega merkt dat in een afdeling al jaren iedereen vriendelijk en zorgvuldig werkt, ook al staat dat nergens in een regel. Hoe verklaart de prof dit vanuit de deugdethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is een kwestie van toeval en heeft met ethiek niets te maken"
+        },
+        {
+          "id": "b",
+          "text": "De werknemers hebben berekend dat vriendelijkheid de meeste winst oplevert"
+        },
+        {
+          "id": "c",
+          "text": "Er moet ergens een verborgen gedragscode bestaan die iedereen volgt"
+        },
+        {
+          "id": "d",
+          "text": "Een paar goede voorbeelden zetten de toon; zo wordt een houding doorgegeven, iets wat theorieën van regels en berekening niet meenemen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "In de les benadrukt de prof dat voorbeelden en ‘trekkers’ in een groep een enorme invloed hebben, ook over generaties van werknemers heen. Deugden leer je naar voorbeelden.",
+      "optionFeedback": {
+        "a": "Volgens de prof is de rol van voorbeelden veel groter dan je zou denken.",
+        "b": "Dat is een utilitaristische verklaring, niet die van de les.",
+        "c": "De prof wijst net op het belang van voorbeelden, los van regels."
+      },
+      "difficulty": 3,
+      "tags": [
+        "voorbeelden",
+        "toepassing"
+      ],
+      "source": "Les 5 (transcriptie); Les 5b, dia 4"
+    },
+    {
+      "id": "h06-q065",
+      "type": "multiple",
+      "question": "Waarom pleit de cursus voor deugden in de beroepsethiek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In de beroepsethiek is er veel aandacht voor normen en waarden, via gedragscodes en ethische commissies"
+        },
+        {
+          "id": "b",
+          "text": "Dat is niet voldoende om een ‘goede’ arts, ingenieur of econoom te zijn"
+        },
+        {
+          "id": "c",
+          "text": "Een goede professional volgt de regels, ook als die hem gestolen kunnen worden"
+        },
+        {
+          "id": "d",
+          "text": "Gedragscodes en ethische commissies zijn overbodig en moeten verdwijnen"
+        },
+        {
+          "id": "e",
+          "text": "Het ideaal is iemand die geleerd heeft met hart en ziel te doen wat verwacht wordt, vanuit een innerlijke houding"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Codes en commissies (normen) en mooie idealen (waarden) volstaan niet. Een goede professional handelt vanuit een innerlijke houding, met hart en ziel.",
+      "optionFeedback": {
+        "c": "Dat is net het tegendeel van het deugdethische ideaal.",
+        "d": "De codes worden niet afgeschaft; ze volstaan alleen niet."
+      },
+      "difficulty": 2,
+      "tags": [
+        "beroepsethiek"
+      ],
+      "source": "Les 5b, dia 5; Van Tongeren, Deugdelijk leven, p. 30–31"
+    },
+    {
+      "id": "h06-q066",
+      "type": "single",
+      "question": "Waarop zijn normgerichte regelingen zoals beroepscodes en ethische commissies volgens Van Tongeren waarschijnlijk zelf een reactie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Op het verdwijnen van het pluralisme"
+        },
+        {
+          "id": "b",
+          "text": "Op een tekort aan wetenschappelijke kennis"
+        },
+        {
+          "id": "c",
+          "text": "Op een al te vrijblijvend spreken over waarden"
+        },
+        {
+          "id": "d",
+          "text": "Op een overdreven aandacht voor deugden"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Codes zijn een reactie op het vrijblijvende spreken over waarden, alsof je er bent met mooie idealen. Maar normen en waarden schieten allebei tekort, en de deugdethiek reageert daarop.",
+      "optionFeedback": {
+        "a": "Het pluralisme is net toegenomen.",
+        "b": "Het gaat om een ethische, geen wetenschappelijke kwestie.",
+        "d": "De belangstelling voor deugden is net een reactie op die normgerichte ontwikkeling."
+      },
+      "difficulty": 2,
+      "tags": [
+        "beroepsethiek",
+        "normen-waarden-deugd"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 30"
+    },
+    {
+      "id": "h06-q067",
+      "type": "single",
+      "question": "Wie is volgens Van Tongeren een goede dokter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Iemand die verheven idealen van dienstbaarheid uitdraagt"
+        },
+        {
+          "id": "b",
+          "text": "Iemand die door oefening geleerd heeft met hart en ziel, en als vanzelf, te doen wat van een echte dokter verwacht wordt, op het juiste moment en tegenover de juiste persoon"
+        },
+        {
+          "id": "c",
+          "text": "Iemand die de beroepscode nauwkeurig naleeft"
+        },
+        {
+          "id": "d",
+          "text": "Iemand die technisch perfect werkt, los van zijn betrokkenheid"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De morele kwaliteit van de dokter bestaat in deugden: betrokken, deskundig, eerlijk, rechtvaardig, hartelijk, doortastend, betrouwbaar, en dat alles op het juiste moment.",
+      "optionFeedback": {
+        "a": "De beroepsmoraal bestaat evenmin slechts in verheven idealen.",
+        "c": "De beroepsmoraal bestaat volgens Van Tongeren niet in conformiteit aan de code.",
+        "d": "Technische perfectie volstaat niet; betrokkenheid, eerlijkheid en hartelijkheid horen erbij."
+      },
+      "difficulty": 1,
+      "tags": [
+        "beroepsethiek"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 30"
+    },
+    {
+      "id": "h06-q068",
+      "type": "single",
+      "question": "Wat vergt volgens Van Tongeren de morele kwaliteit van ondernemen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moreel gevormde mensen die vanuit een innerlijke houding of deugd laten zien wat goed ondernemen is"
+        },
+        {
+          "id": "b",
+          "text": "Plichtsgetrouwe opvolging van de regels"
+        },
+        {
+          "id": "c",
+          "text": "Een volledige lijst regels over steekpenningen, onderhandelen en belangenafweging"
+        },
+        {
+          "id": "d",
+          "text": "Maximale winst voor de aandeelhouders"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Zoals bij de arts: regels over rechtvaardigheid en verantwoordelijkheid volstaan niet. Goed ondernemen vraagt mensen met een innerlijke houding.",
+      "optionFeedback": {
+        "b": "Van Tongeren zegt: niet zozeer door kennis en plichtsgetrouwe opvolging van regels.",
+        "c": "De beroepsethiek van de zakenman kan niet volstaan met enkele regels en hun toepassing.",
+        "d": "Dat is geen criterium voor de morele kwaliteit van ondernemen in de deugdethiek."
+      },
+      "difficulty": 2,
+      "tags": [
+        "beroepsethiek"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 31"
+    },
+    {
+      "id": "h06-q069",
+      "type": "single",
+      "question": "In de Ford Pinto-zaak werd een ontwerpfout niet hersteld, omdat de kosten hoger werden ingeschat dan de verwachte schadeclaims. Welke kritiek sluit het best aan bij de deugdethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De beslissing is problematisch omdat ze niet zonder tegenspraak als universele regel kan gelden"
+        },
+        {
+          "id": "b",
+          "text": "De beslissing is problematisch omdat de schade voor de slachtoffers te laag werd ingeschat in de kosten-batenanalyse"
+        },
+        {
+          "id": "c",
+          "text": "De beslissing is problematisch omdat ze in strijd is met de geldende wetgeving"
+        },
+        {
+          "id": "d",
+          "text": "De beslissing is problematisch omdat ze wijst op een houding met een tekort aan verantwoordelijkheid en zorg voor de veiligheid van anderen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De deugdethiek kijkt niet naar de berekening of de regel, maar naar de houding van waaruit beslist wordt: wat zegt deze beslissing over het soort ingenieurs en managers dat men is?",
+      "optionFeedback": {
+        "a": "Dat is een kantiaanse kritiek.",
+        "b": "Dat is een utilitaristische kritiek op de rekensom zelf.",
+        "c": "Dat is een juridische of normgerichte kritiek."
+      },
+      "difficulty": 3,
+      "tags": [
+        "beroepsethiek",
+        "toepassing",
+        "examenvraag"
+      ],
+      "source": "Voorbeeldvragen 2026, vraag 8"
+    },
+    {
+      "id": "h06-q070",
+      "type": "single",
+      "question": "Bij welke ethische benadering past deze uitspraak het best? “Ingenieur Boisjoly had ook kunnen oordelen dat de Challenger niet gelanceerd mocht worden, gewoon omdat hij persoonlijk als een eerlijk mens door het leven wil gaan.”",
+      "options": [
+        {
+          "id": "a",
+          "text": "Personalisme en zorgethiek"
+        },
+        {
+          "id": "b",
+          "text": "Utilitarisme"
+        },
+        {
+          "id": "c",
+          "text": "Deugdethiek"
+        },
+        {
+          "id": "d",
+          "text": "Deontologie"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De motivatie ligt in het soort persoon dat hij wil zijn (een eerlijk mens): de houding, niet de regel of de gevolgen. Dat is typisch deugdethiek.",
+      "optionFeedback": {
+        "a": "De focus ligt hier niet op een concrete zorgrelatie, maar op het karakter van de persoon.",
+        "b": "Er wordt niets afgewogen in termen van gevolgen of nut.",
+        "d": "Een deontologische redenering zou verwijzen naar een plicht of regel, bv. ‘volgens mijn contract ben ik juiste informatie verschuldigd’."
+      },
+      "difficulty": 2,
+      "tags": [
+        "toepassing",
+        "examenvraag"
+      ],
+      "source": "Examen 2024 (reconstructie), vraag ethiek"
+    },
+    {
+      "id": "h06-q071",
+      "type": "multiple",
+      "question": "Welke uitspraken weerspiegelen een deugdethische redenering? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "“Morton Thiokol houdt de lancering niet tegen, want er staan contracten op het spel.”"
+        },
+        {
+          "id": "b",
+          "text": "“Boisjoly wil de lancering tegenhouden omdat hij als een eerlijk mens door het leven wil gaan.”"
+        },
+        {
+          "id": "c",
+          "text": "“De Challenger moet gelanceerd worden: de vlucht is al vaak uitgesteld en de hele wereld kijkt toe.”"
+        },
+        {
+          "id": "d",
+          "text": "“Ik weiger de testresultaten te vervalsen, omdat ik niet het soort ingenieur wil worden dat liegt.”"
+        },
+        {
+          "id": "e",
+          "text": "“Boisjoly moet de informatie geven, omdat zijn contract hem dat verplicht.”"
+        }
+      ],
+      "correct": [
+        "b",
+        "d"
+      ],
+      "explanation": "Deugdethisch redeneren vertrekt van de houding en het karakter: wat voor persoon wil ik zijn? Redeneringen op basis van plicht/contract (deontologie) of gevolgen (utilitarisme) zijn dat niet.",
+      "optionFeedback": {
+        "a": "Hier gaat het om de gevolgen voor het bedrijf, geen deugdethische motivatie.",
+        "c": "Hier worden gevolgen en belangen afgewogen; dat past eerder bij het utilitarisme.",
+        "e": "Een beroep op een contractuele plicht is een deontologische redenering."
+      },
+      "difficulty": 3,
+      "tags": [
+        "toepassing",
+        "examenvraag"
+      ],
+      "source": "Examen 2024 (reconstructie), vraag ethiek; Les 5b, dia 5"
+    },
+    {
+      "id": "h06-q072",
+      "type": "single",
+      "question": "Wat verstaat Van Tongeren onder *pluralisme*?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het samenleven van verschillende religies in één land"
+        },
+        {
+          "id": "b",
+          "text": "De opvatting dat er één ware moraal is die in alle culturen terugkomt"
+        },
+        {
+          "id": "c",
+          "text": "De overtuiging dat er onreduceerbaar vele en verschillende morele opvattingen bestaan"
+        },
+        {
+          "id": "d",
+          "text": "De overtuiging dat alle morele opvattingen evenwaardig zijn en het dus niet uitmaakt wat we doen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Pluralisme is een typisch kenmerk van de moraal in onze tijd: er zijn onherleidbaar vele morele opvattingen, gebonden aan tijd, cultuur en subcultuur.",
+      "optionFeedback": {
+        "a": "Het gaat hier om morele opvattingen in het algemeen.",
+        "b": "Dat is eerder universalisme.",
+        "d": "Dat is relativisme, een gevaar van het pluralisme, niet het pluralisme zelf."
+      },
+      "difficulty": 1,
+      "tags": [
+        "pluralisme"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 32"
+    },
+    {
+      "id": "h06-q073",
+      "type": "multiple",
+      "question": "Op welke manieren dringt het pluralisme zich volgens Van Tongeren op? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Morele opvattingen worden volledig bepaald door iemands genen"
+        },
+        {
+          "id": "b",
+          "text": "Morele opvattingen blijken gebonden aan een bepaalde historische periode"
+        },
+        {
+          "id": "c",
+          "text": "Binnen culturen zijn er subculturen (groepen, generaties) die onderling sterk verschillen"
+        },
+        {
+          "id": "d",
+          "text": "Onze overtuigingen zijn cultureel bepaald en we zien een pluraliteit van culturen"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Pluralisme dringt zich historisch, cultureel en subcultureel op. Omdat we onszelf nooit volledig als vertegenwoordiger van één groep zien, moeten we uiteindelijk individueel kiezen.",
+      "optionFeedback": {
+        "a": "Van Tongeren spreekt over historische, culturele en subculturele bepaaldheid, niet over genetische."
+      },
+      "difficulty": 1,
+      "tags": [
+        "pluralisme"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 32"
+    },
+    {
+      "id": "h06-q074",
+      "type": "multiple",
+      "question": "De keuzevrijheid in een pluralistische samenleving ervaren we als bevrijdend, maar ze heeft volgens Van Tongeren ook een keerzijde en een grens. Welke? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voor collectieve zaken zijn minstens regels nodig om van individuele voorkeuren tot een algemeen besluit te komen"
+        },
+        {
+          "id": "b",
+          "text": "Keuzes die de keuzevrijheid van anderen beperken, moeten verboden worden"
+        },
+        {
+          "id": "c",
+          "text": "Vrijheid betekent dat er geen enkele grens aan keuzes mag zijn"
+        },
+        {
+          "id": "d",
+          "text": "Je kunt niet alleen kiezen, je moet ook altijd kiezen (de ‘kiespijn’ van de hedendaagse mens)"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "De keerzijde: we moeten voortdurend kiezen, ook omdat reclame en propaganda ons anders beïnvloeden. De grens: keuzes die de vrijheid van anderen beperken, moeten verboden worden.",
+      "optionFeedback": {
+        "c": "Van Tongeren zegt net dat er zekere grenzen moeten worden gesteld."
+      },
+      "difficulty": 2,
+      "tags": [
+        "pluralisme"
+      ],
+      "source": "Les 5b, dia 6; Van Tongeren, Deugdelijk leven, p. 33"
+    },
+    {
+      "id": "h06-q075",
+      "type": "single",
+      "question": "Waar situeert de deugdethiek zich volgens de dia ‘Deugden in pluralistische wereld?’",
+      "options": [
+        {
+          "id": "a",
+          "text": "In het midden tussen relativisme (ieder zijn waarde/waarheid) en universalisme (overal dezelfde waarde)"
+        },
+        {
+          "id": "b",
+          "text": "Buiten het debat: de deugdethiek heeft niets te zeggen over pluralisme"
+        },
+        {
+          "id": "c",
+          "text": "Volledig aan de kant van het universalisme: overal gelden dezelfde regels"
+        },
+        {
+          "id": "d",
+          "text": "Volledig aan de kant van het relativisme: iedereen kiest zijn eigen deugden"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De deugdethiek vertrekt van wat jouw leven zin geeft (niet universalistisch), maar we kunnen erover in gesprek gaan en we zijn het over sommige deugden wel eens (niet relativistisch).",
+      "optionFeedback": {
+        "b": "Ze sluit net aan bij de pluralistische situatie.",
+        "c": "De deugdethiek vertrekt juist van wat jouw leven zin geeft, in een concrete context.",
+        "d": "De deugdethiek gaat niet mee in ‘doe maar’: er zijn dingen die beter zijn dan andere."
+      },
+      "difficulty": 1,
+      "tags": [
+        "pluralisme"
+      ],
+      "source": "Les 5b, dia 6; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h06-q076",
+      "type": "multiple",
+      "question": "Hoe kan de deugdethiek volgens Van Tongeren helpen bij het kiezen in een pluralistische situatie? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze laat je dichter bij jezelf en je eigen verlangens blijven"
+        },
+        {
+          "id": "b",
+          "text": "Ze geeft concrete hulp via kwaliteitscriteria die inherent zijn aan de praktijken waaraan we deelnemen"
+        },
+        {
+          "id": "c",
+          "text": "Ze kent een grote rol toe aan modellen of voorbeelden, ook negatieve voorbeelden van hoe het niet moet"
+        },
+        {
+          "id": "d",
+          "text": "Ze geeft één universele regel die voor iedereen in elke situatie geldt"
+        },
+        {
+          "id": "e",
+          "text": "Ze laat je in elke situatie vanaf nul nadenken over wat goed is"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "We weten wat een echte sportman, vriend of rechtvaardige rechter is omdat we voorbeelden kennen. Zo staan we niet met lege handen als we moeten kiezen.",
+      "optionFeedback": {
+        "d": "Dat is net wat de deugdethiek niet doet; ze is eerder particularistisch.",
+        "e": "Van Tongeren zegt dat we onze keuzes net niet blanco maken."
+      },
+      "difficulty": 2,
+      "tags": [
+        "pluralisme",
+        "voorbeelden"
+      ],
+      "source": "Les 5b, dia 6; Van Tongeren, Deugdelijk leven, p. 33"
+    },
+    {
+      "id": "h06-q077",
+      "type": "multiple",
+      "question": "Van Tongeren noemt gevaren van het pluralisme die de deugdethiek helpt af te weren. Welke omschrijvingen kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Relativisme: denken dat het niet uitmaakt wat we doen"
+        },
+        {
+          "id": "b",
+          "text": "Emotivisme: morele oordelen opvatten als rationele afleidingen uit universele principes"
+        },
+        {
+          "id": "c",
+          "text": "Subjectivisme: morele kwaliteiten opvatten als subjectieve voorkeuren waarover, net als over smaak, niet te twisten valt"
+        },
+        {
+          "id": "d",
+          "text": "Decisionisme: denken dat het goede door de keuze zelf bepaald wordt"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Vier gevaren: relativisme (het maakt niet uit), decisionisme (de keuze maakt het goed), subjectivisme (smaak) en emotivisme (enkel expressie van emoties).",
+      "optionFeedback": {
+        "b": "Emotivisme ziet morele oordelen als louter expressies van iemands emoties."
+      },
+      "difficulty": 3,
+      "tags": [
+        "pluralisme"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 34"
+    },
+    {
+      "id": "h06-q078",
+      "type": "single",
+      "question": "Waarom noemt Van Tongeren de deugdethiek eerder een *particularistische* dan een universalistische ethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ze enkel over individuele handelingen oordeelt, nooit over het leven als geheel"
+        },
+        {
+          "id": "b",
+          "text": "Omdat morele oordelen volgens haar steeds gebonden zijn aan een concrete context: de gemeenschap waarin je leeft en waarin je modellen herkent"
+        },
+        {
+          "id": "c",
+          "text": "Omdat ze vindt dat iedereen zijn eigen moraal mag kiezen en het niet uitmaakt hoe"
+        },
+        {
+          "id": "d",
+          "text": "Omdat ze alleen voor bepaalde beroepen geldt"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De deugdethiek erkent de inbedding in een concrete tijd, cultuur en gemeenschap. Daardoor staan we niet met lege handen, en kunnen we niet zeggen dat het niet uitmaakt hoe we kiezen.",
+      "optionFeedback": {
+        "a": "Ze gaat net over het leven als geheel.",
+        "c": "Ze laat net zien dat we niet kunnen zeggen dat het niet uitmaakt hoe we kiezen.",
+        "d": "Particularistisch slaat op de gebondenheid aan context, niet op beroepen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "pluralisme"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 34"
+    },
+    {
+      "id": "h06-q079",
+      "type": "truefalse",
+      "question": "De deugdethiek ontkent het pluralisme en wil terug naar één gedeelde moraal voor iedereen.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De deugdethiek ontkent het pluralisme niet maar radicaliseert het: ze stelt dat we onze eigen inbedding in een concrete tijd en cultuur ook serieus moeten nemen.",
+      "difficulty": 3,
+      "tags": [
+        "pluralisme"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 34"
+    },
+    {
+      "id": "h06-q080",
+      "type": "single",
+      "question": "Een collega zegt: “Wat een goede ingenieur is, is een kwestie van smaak, en over smaak valt niet te twisten.” Welk gevaar van het pluralisme herken je hierin?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Decisionisme"
+        },
+        {
+          "id": "b",
+          "text": "Universalisme"
+        },
+        {
+          "id": "c",
+          "text": "Emotivisme"
+        },
+        {
+          "id": "d",
+          "text": "Subjectivisme"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Subjectivisme vat morele kwaliteiten op als subjectieve voorkeuren waarover, net als over smaak, niet te twisten valt.",
+      "optionFeedback": {
+        "a": "Decisionisme stelt dat het goede door de keuze zelf bepaald wordt, niet dat het een kwestie van smaak is.",
+        "b": "Universalisme is het tegendeel: overal dezelfde waarden.",
+        "c": "Emotivisme ziet morele oordelen als expressies van emoties; het smaakargument hoort bij subjectivisme."
+      },
+      "difficulty": 3,
+      "tags": [
+        "pluralisme",
+        "toepassing"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 34"
+    },
+    {
+      "id": "h06-q081",
+      "type": "single",
+      "question": "Iemand zegt: “Wat goed is, hangt gewoon af van wat ik kies. Doordat ik het kies, is het goed.” Welk gevaar van het pluralisme is dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Particularisme"
+        },
+        {
+          "id": "b",
+          "text": "Subjectivisme"
+        },
+        {
+          "id": "c",
+          "text": "Relativisme"
+        },
+        {
+          "id": "d",
+          "text": "Decisionisme"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Decisionisme: denken dat het goede door de keuze zelf wordt bepaald.",
+      "optionFeedback": {
+        "a": "Particularisme is geen gevaar maar een kenmerk van de deugdethiek: gebondenheid aan context.",
+        "b": "Subjectivisme gaat over smaak en voorkeur, niet over de keuze die het goede bepaalt.",
+        "c": "Relativisme zegt dat het niet uitmaakt wat we doen; hier wordt de keuze zelf als bron van het goede gezien."
+      },
+      "difficulty": 3,
+      "tags": [
+        "pluralisme",
+        "toepassing"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 34"
+    },
+    {
+      "id": "h06-q082",
+      "type": "multiple",
+      "question": "Welke uitspraken over moderne, universele ethische opvattingen kloppen volgens de dia ‘Morele motivatie’? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De deontologie wil wat inzichtelijk is voor iedereen"
+        },
+        {
+          "id": "b",
+          "text": "Ze zijn particularistisch: gebonden aan één gemeenschap"
+        },
+        {
+          "id": "c",
+          "text": "Het utilitarisme streeft naar wat maximaal goed is voor iedereen"
+        },
+        {
+          "id": "d",
+          "text": "Ze missen een rationele onderbouwing"
+        },
+        {
+          "id": "e",
+          "text": "Ze missen motivatie en psychologie: waarom zou ik doen wat ik moet doen?"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explanation": "Utilitarisme (maximaal goed voor iedereen) en deontologie (inzichtelijk voor iedereen) zijn universeel, maar missen motivatie en psychologie.",
+      "optionFeedback": {
+        "b": "Ze zijn net universeel; de deugdethiek is eerder particularistisch.",
+        "d": "Ze zijn net sterk rationeel; wat ontbreekt is de psychologie van het willen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "morele-motivatie"
+      ],
+      "source": "Les 5b, dia 7; Van Tongeren, Deugdelijk leven, p. 35"
+    },
+    {
+      "id": "h06-q083",
+      "type": "multiple",
+      "question": "Hoe antwoorden moderne ethieken volgens Van Tongeren op het pluralisme, en wat is daarvan het gevolg? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Neem afstand van wat jou van de ander onderscheidt"
+        },
+        {
+          "id": "b",
+          "text": "Formuleer als regel wat in het belang is van iedereen of van de meesten (utilisme), of wat zonder tegenspraak voor iedereen kan gelden (kantianisme)"
+        },
+        {
+          "id": "c",
+          "text": "Ethiek wordt zo een inperking van het egoïsme"
+        },
+        {
+          "id": "d",
+          "text": "Vertrek van je eigen verlangens en vorm die tot je vanzelf het goede wilt"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Moderne ethieken vragen afstand van onszelf. Het probleem ligt precies in die afstand: ze zeggen wat ik moet doen, maar roepen de vraag op waarom ik dat zou doen.",
+      "optionFeedback": {
+        "d": "Dat is het antwoord van de deugdethiek, niet van de moderne ethieken."
+      },
+      "difficulty": 2,
+      "tags": [
+        "morele-motivatie"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 34–35"
+    },
+    {
+      "id": "h06-q084",
+      "type": "single",
+      "question": "Wat bedoelt de deugdethiek met ‘therapie van de verlangens’?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bepaalde verlangens inperken om het diepste, eigenlijke verlangen te bereiken, en zo je verlangens vormen"
+        },
+        {
+          "id": "b",
+          "text": "Elk verlangen onmiddellijk volgen, omdat het van jezelf komt"
+        },
+        {
+          "id": "c",
+          "text": "Verlangens vervangen door duidelijke regels"
+        },
+        {
+          "id": "d",
+          "text": "Alle verlangens en emoties uitroeien, omdat ze ons van het goede afleiden"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De deugdethiek sluit aan bij het verlangen om optimaal te zijn wie je bent. Daarvoor perk je sommige verlangens in, in dienst van het verlangen zelf.",
+      "optionFeedback": {
+        "b": "Therapie van de verlangens betekent net dat je sommige verlangens inperkt.",
+        "c": "Regels zijn volgens de les net niet voldoende.",
+        "d": "Emoties zijn voor de deugdethiek (meestal) materiaal dat gevormd wordt, geen kwade macht om uit te roeien."
+      },
+      "difficulty": 1,
+      "tags": [
+        "morele-motivatie"
+      ],
+      "source": "Les 5b, dia 7; Van Tongeren, Deugdelijk leven, p. 35–36"
+    },
+    {
+      "id": "h06-q085",
+      "type": "single",
+      "question": "Met welk voorbeeld illustreert Van Tongeren dat het inperken van een verlangen in dienst kan staan van een dieper verlangen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wie vals speelt om te winnen, krijgt een sanctie van de scheidsrechter"
+        },
+        {
+          "id": "b",
+          "text": "Wie een tafel maakt, stopt zodra de tafel klaar is"
+        },
+        {
+          "id": "c",
+          "text": "Wie het verlangen om te winnen boven alles stelt, bederft het spel; dat verlangen inperken staat in dienst van het verlangen om te spelen"
+        },
+        {
+          "id": "d",
+          "text": "Wie de meeste doelpunten maakt, is de beste speler"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "In het spel wil je ook winnen, maar als dat verlangen voorrang krijgt op alles, bederf je het spel. Het inperken ervan dient het eigenlijke verlangen om te spelen.",
+      "optionFeedback": {
+        "a": "Dat gaat over normen en sancties, niet over therapie van de verlangens.",
+        "b": "Dat illustreert poiesis, niet het inperken van verlangens.",
+        "d": "Van Tongeren zegt net dat dat niet per se zo is."
+      },
+      "difficulty": 2,
+      "tags": [
+        "morele-motivatie"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 35"
+    },
+    {
+      "id": "h06-q086",
+      "type": "multiple",
+      "question": "Welke twee problemen ziet Van Tongeren als een ethiek ons alleen een regel of criterium aanreikt om te kiezen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Regels zijn altijd onduidelijk geformuleerd"
+        },
+        {
+          "id": "b",
+          "text": "Als de regel mij dwingt tot een keuze tegen mijn zin, voel ik me nauwelijks gemotiveerd om hem te volgen"
+        },
+        {
+          "id": "c",
+          "text": "Regels houden nooit rekening met gevolgen"
+        },
+        {
+          "id": "d",
+          "text": "Meestal heb ik geen tijd om met een regel uit te zoeken wat in de situatie gedaan moet worden"
+        }
+      ],
+      "correct": [
+        "b",
+        "d"
+      ],
+      "explanation": "Motivatie en tijd: daarom probeert de deugdethiek onze passies zo te vormen dat we als het ware vanzelf het goede willen. In de les: vaak is er geen tijd voor een hele ethische cyclus.",
+      "optionFeedback": {
+        "a": "Dat is niet het probleem dat Van Tongeren noemt.",
+        "c": "Dat is geen van de twee problemen uit de tekst."
+      },
+      "difficulty": 2,
+      "tags": [
+        "morele-motivatie"
+      ],
+      "source": "Les 5b, dia 7; Van Tongeren, Deugdelijk leven, p. 36"
+    },
+    {
+      "id": "h06-q087",
+      "type": "truefalse",
+      "question": "Voor de deugdethiek zijn emoties of passies meestal een kwade macht die getemd of zelfs uitgeroeid moet worden.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Voor de deugdethiek zijn passies (meestal) het materiaal dat gevormd en bewerkt moet worden, om het te optimaliseren. Alleen sommige hellenistische ethieken neigen naar het uitroeien van emoties.",
+      "difficulty": 2,
+      "tags": [
+        "morele-motivatie"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 36"
+    },
+    {
+      "id": "h06-q088",
+      "type": "single",
+      "question": "Je vriendin bedriegt je niet, omdat ze berekend heeft dat ‘eerlijk het langst duurt’, of omdat ze inziet dat liegen haar met zichzelf in tegenspraak brengt. Waarom vindt Van Tongeren dit onbevredigend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat vriendschap volgens Van Tongeren buiten de ethiek valt"
+        },
+        {
+          "id": "b",
+          "text": "Omdat echte vrienden elkaar niet bedriegen omdat ze dat niet zouden willen; een deugdzame vriend is iemand wiens willen zo gevormd is"
+        },
+        {
+          "id": "c",
+          "text": "Omdat utilistische en kantiaanse redeneringen altijd tot verschillende conclusies leiden"
+        },
+        {
+          "id": "d",
+          "text": "Omdat het resultaat anders is: ze zal je uiteindelijk toch bedriegen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Je zou je bedrogen voelen als je vriendin je niet bedriegt alleen omdat het de norm of de nuttigste optie is. De morele kwaliteit zit in de gevormde wil.",
+      "optionFeedback": {
+        "a": "Vriendschap is net een voorbeeld van een morele praktijk.",
+        "c": "Hier leiden ze net tot dezelfde conclusie.",
+        "d": "Het resultaat is in beide gevallen hetzelfde; het probleem zit in de motivatie."
+      },
+      "difficulty": 3,
+      "tags": [
+        "morele-motivatie",
+        "toepassing"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 36–37"
+    },
+    {
+      "id": "h06-q089",
+      "type": "single",
+      "question": "In de les vertelt de prof over een partner die na een utilitaristische berekening en een toets aan de categorische imperatief besluit bij je te blijven. Wat wil hij daarmee tonen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat de utilitaristische berekening en de categorische imperatief tot tegengestelde conclusies leiden"
+        },
+        {
+          "id": "b",
+          "text": "Het resultaat is hetzelfde, maar de motivatie telt even zwaar: je wilt dat iemand vanuit een innerlijke houding bij je blijft, en die houding noemen we deugd"
+        },
+        {
+          "id": "c",
+          "text": "Dat een goede beslissing altijd rationeel berekend moet worden"
+        },
+        {
+          "id": "d",
+          "text": "Dat relaties buiten de ethiek vallen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Of je partner bij je blijft om nuttige of plichtmatige redenen dan wel omdat hij of zij je graag ziet, maakt voor ons een groot verschil. Hetzelfde verwachten we van een arts of een collega.",
+      "optionFeedback": {
+        "a": "In het voorbeeld leiden beide net tot dezelfde conclusie: blijven.",
+        "c": "Het voorbeeld toont net dat berekenen niet volstaat.",
+        "d": "Hij trekt het voorbeeld net door naar de professionele context."
+      },
+      "difficulty": 3,
+      "tags": [
+        "morele-motivatie",
+        "toepassing"
+      ],
+      "source": "Les 5 (transcriptie); Van Tongeren, Deugdelijk leven, p. 36"
+    },
+    {
+      "id": "h06-q090",
+      "type": "multiple",
+      "question": "Wat zegt Van Tongeren over sancties, met het voorbeeld van een tandarts die je alleen niet bedriegt omdat het niet mag? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sancties vormen de kern van de deugdethiek"
+        },
+        {
+          "id": "b",
+          "text": "Strenge sancties lossen het probleem volledig op"
+        },
+        {
+          "id": "c",
+          "text": "Sancties versterken het vertrouwen niet"
+        },
+        {
+          "id": "d",
+          "text": "Sancties zijn nooit waterdicht"
+        },
+        {
+          "id": "e",
+          "text": "Sancties kunnen je misschien geruster maken"
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Je wilt garanties tegen de tandarts die toch bezwijkt voor de verleiding. Maar vertrouwen ontstaat pas als iemand het goede wil, niet door sancties.",
+      "optionFeedback": {
+        "a": "Opleggen en sanctioneren hoort bij normen, niet bij deugden.",
+        "b": "Sancties zijn volgens Van Tongeren nooit waterdicht."
+      },
+      "difficulty": 2,
+      "tags": [
+        "morele-motivatie"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 37"
+    },
+    {
+      "id": "h06-q091",
+      "type": "single",
+      "question": "De prof weet dat de fiets beter is voor het milieu en zijn gezondheid, maar neemt toch vaak de auto. Wat illustreert dit voorbeeld?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je kunt perfect weten wat goed is en het toch niet doen: universele, rationele theorieën missen wat mensen aanzet om het goede te doen"
+        },
+        {
+          "id": "b",
+          "text": "Dat ecologische keuzes buiten de ethiek vallen"
+        },
+        {
+          "id": "c",
+          "text": "Dat regels over vervoer strenger moeten"
+        },
+        {
+          "id": "d",
+          "text": "Dat het utilitarisme de verkeerde keuze voorschrijft"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Weten is niet doen. Het voorbeeld toont het motivatieprobleem waarop de deugdethiek een antwoord wil bieden.",
+      "optionFeedback": {
+        "b": "Het voorbeeld gaat over morele motivatie, niet over het domein van de ethiek.",
+        "c": "Volgens de les werken opgelegde regels vaak net niet.",
+        "d": "Het voorbeeld gaat niet over welke keuze juist is, maar over waarom we het juiste niet doen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "morele-motivatie",
+        "toepassing"
+      ],
+      "source": "Les 5 (transcriptie); Les 5b, dia 7"
+    },
+    {
+      "id": "h06-q092",
+      "type": "truefalse",
+      "question": "Wie alleen rechtvaardig handelt omdat hij weet dat het moet en zich naar die plicht richt, maar niet omdat hij zo wil zijn, is volgens Van Tongeren niet echt rechtvaardig.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Wat voor vriendschap geldt, geldt ook voor rechtvaardigheid: wie het goede alleen uit plicht doet en het niet wil, is niet echt rechtvaardig.",
+      "difficulty": 2,
+      "tags": [
+        "morele-motivatie"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 37"
+    },
+    {
+      "id": "h06-q093",
+      "type": "multiple",
+      "question": "Waarom ligt de deugdethiek volgens Van Tongeren ‘in het verlengde van’ onze natuurlijke verlangens? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De deugd is wat maakt dat we wat we zijn (vriend, burger, arts, partner, speler) optimaal kunnen zijn"
+        },
+        {
+          "id": "b",
+          "text": "De morele praktijk bij uitstek is het eigen leven, dat alle andere praktijken omvat"
+        },
+        {
+          "id": "c",
+          "text": "Wat we willen zijn, omdat we ervoor gekozen hebben, wordt door de deugd geoptimaliseerd: hoe zouden we dat niet kunnen willen?"
+        },
+        {
+          "id": "d",
+          "text": "De deugd wordt ons van buitenaf opgelegd en daardoor gaan we haar vanzelf verlangen"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Moderne ethieken staan tegenover ons verlangen; de deugdethiek ligt in het verlengde ervan, omdat de deugd ons laat zijn wat we willen zijn.",
+      "optionFeedback": {
+        "d": "Opleggen is typisch voor normen; de deugd sluit aan bij wat we zelf willen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "morele-motivatie"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 35"
+    },
+    {
+      "id": "h06-q094",
+      "type": "single",
+      "question": "Volgens de prof gaan studenten vandaag samen in de bibliotheek studeren, zodat ze minder afgeleid worden door sociale media. Hoe past dit in de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het toont dat regels van buitenaf het beste werken"
+        },
+        {
+          "id": "b",
+          "text": "Het is een utilitaristische berekening van studietijd"
+        },
+        {
+          "id": "c",
+          "text": "Het is een voorbeeld van poiesis, want studeren heeft een extern doel"
+        },
+        {
+          "id": "d",
+          "text": "Het is een vorm van ‘therapie van de verlangens’: een kortetermijnverlangen inperken om een dieper, langetermijnverlangen (ingenieur worden) te realiseren"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "We organiseren ons leven zo dat goedkope, verslavende verlangens minder kans krijgen, in dienst van wat we werkelijk willen. Daar sluit de deugdethiek bij aan.",
+      "optionFeedback": {
+        "a": "Volgens de prof werken opgelegde regels vaak net tegengesteld; hier kiezen studenten zelf.",
+        "b": "Het gaat om het vormen van verlangens, niet om een nutsberekening.",
+        "c": "Studeren heeft ook een poiëtisch aspect, maar het voorbeeld dient om het ordenen van verlangens te tonen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "morele-motivatie",
+        "toepassing"
+      ],
+      "source": "Les 5 (transcriptie); Les 5b, dia 7"
+    },
+    {
+      "id": "h06-q095",
+      "type": "single",
+      "question": "Welk doel heeft het vormen van verlangens volgens de dia ‘Morele motivatie’ uiteindelijk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zoveel mogelijk regels verinnerlijken zonder ze te begrijpen"
+        },
+        {
+          "id": "b",
+          "text": "Een volledige ethische cyclus kunnen doorlopen bij elke beslissing"
+        },
+        {
+          "id": "c",
+          "text": "Het verlangen zó vormen dat we vanzelf het goede willen"
+        },
+        {
+          "id": "d",
+          "text": "Het verlangen volledig onderdrukken zodat enkel de rede overblijft"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Regels volstaan niet en vaak is er geen tijd voor een hele ethische cyclus. Daarom wil de deugdethiek het verlangen vormen tot we vanzelf het goede willen.",
+      "optionFeedback": {
+        "a": "Verinnerlijking van normen hoort bij de deugd, maar het doel is het goede willen, niet blinde regelvolging.",
+        "b": "Volgens de dia is daar vaak net geen tijd voor.",
+        "d": "Het gaat om vormen, niet om onderdrukken of uitroeien."
+      },
+      "difficulty": 1,
+      "tags": [
+        "morele-motivatie"
+      ],
+      "source": "Les 5b, dia 7"
+    },
+    {
+      "id": "h06-q096",
+      "type": "truefalse",
+      "question": "De deugd verwijst volgens Van Tongeren uitdrukkelijk naar een pedagogische context: normen kun je opleggen, maar deugden kun je leren en oefenen.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Dat is een voordeel van ‘deugd’ boven ‘norm’ en ‘waarde’: deugden zijn producten van vorming en oefening, met een centrale rol voor het voorbeeld.",
+      "difficulty": 1,
+      "tags": [
+        "normen-waarden-deugd",
+        "voorbeelden"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, p. 29"
+    },
+    {
+      "id": "h06-q097",
+      "type": "multiple",
+      "question": "Waarom past de deugdethiek volgens de les goed bij onze pluralistische tijd, waarin we constant zelf moeten kiezen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ze vertrekt van wat jouw leven zin en betekenis geeft"
+        },
+        {
+          "id": "b",
+          "text": "Omdat ze belang hecht aan voorbeelden om je aan te spiegelen (of net niet)"
+        },
+        {
+          "id": "c",
+          "text": "Omdat ze alle morele beslissingen aan experts overlaat"
+        },
+        {
+          "id": "d",
+          "text": "Omdat ze één duidelijke set regels geeft, zodat je niet meer hoeft te kiezen"
+        },
+        {
+          "id": "e",
+          "text": "Omdat ze stelt dat elke keuze even goed is"
+        }
+      ],
+      "correct": [
+        "a",
+        "b"
+      ],
+      "explanation": "Zoveel opvattingen los je niet op met meer regels, maar door na te denken over wat jouw leven zinvol maakt, met voorbeelden om je aan te spiegelen (of net niet).",
+      "optionFeedback": {
+        "c": "De deugdethiek legt de nadruk op de vorming van de persoon zelf.",
+        "d": "De oplossing ligt volgens de les niet in meer regels.",
+        "e": "Dat zou relativisme zijn, wat de deugdethiek afwijst."
+      },
+      "difficulty": 2,
+      "tags": [
+        "pluralisme",
+        "voorbeelden"
+      ],
+      "source": "Les 5b, dia 6; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h06-q098",
+      "type": "multiple",
+      "question": "Welke uitspraken over de deugd als houding kloppen volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een deugd is hetzelfde als kennis van de juiste regels"
+        },
+        {
+          "id": "b",
+          "text": "Een deugd is een houding waarin een waarde concreet wordt"
+        },
+        {
+          "id": "c",
+          "text": "Een deugd kun je vormen en oefenen, naar voorbeelden"
+        },
+        {
+          "id": "d",
+          "text": "Een deugd is een aangeboren talent dat niet gevormd kan worden"
+        },
+        {
+          "id": "e",
+          "text": "Een deugd is een houding waarin een norm verinnerlijkt wordt"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "Dia 4 vat het samen: deugd is een houding waarin de waarde concreet en de norm verinnerlijkt wordt, en die je kunt vormen en oefenen naar voorbeelden.",
+      "optionFeedback": {
+        "a": "Een deugd is een houding, geen kennis van regels.",
+        "d": "Deugden zijn net producten van vorming en oefening."
+      },
+      "difficulty": 1,
+      "tags": [
+        "normen-waarden-deugd"
+      ],
+      "source": "Les 5b, dia 4"
+    },
+    {
+      "id": "h06-q099",
+      "type": "single",
+      "question": "Een ziekenhuis verwacht dat een arts niet alleen de regels volgt, maar ook echt betrokken is bij de patiënt. Welke reden voor deugdethiek in de beroepsethiek illustreert dit het best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "We willen professionals die de kosten en baten van elke behandeling berekenen"
+        },
+        {
+          "id": "b",
+          "text": "We willen professionals die met hart en ziel, vanuit een innerlijke houding, doen wat de bedoeling is"
+        },
+        {
+          "id": "c",
+          "text": "We willen professionals die de gedragscode letterlijk naleven"
+        },
+        {
+          "id": "d",
+          "text": "We willen professionals die de waarden van het ziekenhuis kunnen opsommen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De prof: we verwachten niet dat de dokter enkel zegt ‘dit is de conclusie’, maar dat hij of zij echt met ons begaan is. Zo iemand handelt vanuit een innerlijke houding.",
+      "optionFeedback": {
+        "a": "Dat is een utilitaristische benadering.",
+        "c": "Dat is precies wat niet voldoende is volgens de les.",
+        "d": "Waarden onderschrijven volstaat evenmin."
+      },
+      "difficulty": 1,
+      "tags": [
+        "beroepsethiek"
+      ],
+      "source": "Les 5b, dia 5; Les 5 (transcriptie)"
+    }
+  ]
+}

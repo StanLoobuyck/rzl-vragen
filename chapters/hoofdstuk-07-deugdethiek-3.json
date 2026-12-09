@@ -1,0 +1,3295 @@
+{
+  "format": "rzl-oefenplatform",
+  "version": 1,
+  "chapter": {
+    "id": "h07",
+    "number": 7,
+    "title": "Deugdethiek (3)",
+    "description": "De deugd als houding, het midden en verstandigheid, de kardinale deugden, Augustinus en de goede wil, Thomas van Aquino en de theologale deugden.",
+    "language": "nl"
+  },
+  "questions": [
+    {
+      "id": "h07-q001",
+      "type": "single",
+      "question": "Welke vraag staat centraal in de deugdethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"Wat moet ik in deze concrete situatie doen?\""
+        },
+        {
+          "id": "b",
+          "text": "\"Welke handeling levert het meeste geluk op voor het grootste aantal?\""
+        },
+        {
+          "id": "c",
+          "text": "\"Welke regel kan ik willen als algemene wet?\""
+        },
+        {
+          "id": "d",
+          "text": "\"Hoe moet ik leven?\""
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De deugdethiek stelt niet zozeer de vraag \"wat moet ik doen?\", maar \"hoe moet ik leven?\": welk leven leidt tot goede beslissingen. Ze kijkt naar het leven als geheel en naar de houding van waaruit je handelt.",
+      "optionFeedback": {
+        "a": "Dat is de vraag die utilitarisme en deontologie vooral stellen. De deugdethiek vraagt \"niet zozeer\" wat je moet doen, maar hoe je moet leven.",
+        "b": "Dat is de utilitaristische vraag naar gevolgen, niet de vraag van de deugdethiek.",
+        "c": "Dat is de toets van Kants categorische imperatief (deontologie)."
+      },
+      "difficulty": 1,
+      "tags": [
+        "deugdethiek",
+        "kernvraag"
+      ],
+      "source": "Les 6, dia 4"
+    },
+    {
+      "id": "h07-q002",
+      "type": "single",
+      "question": "Wat is het meest fundamentele verschil tussen de deugdethiek en de andere ethische benaderingen uit de cursus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De deugdethiek wil welzijn maximaliseren, de andere benaderingen richten zich op regels."
+        },
+        {
+          "id": "b",
+          "text": "De deugdethiek verwerpt normen en waarden volledig, terwijl die in de andere theorieën centraal staan."
+        },
+        {
+          "id": "c",
+          "text": "De deugdethiek stelt de vraag naar het goede leven als geheel centraal, de andere benaderingen focussen op afzonderlijke handelingen."
+        },
+        {
+          "id": "d",
+          "text": "De deugdethiek gaat over emoties, de andere theorieën zijn rationeel."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Utilitarisme en deontologie beoordelen vooral afzonderlijke handelingen (via gevolgen of regels). De deugdethiek vraagt wat bijdraagt tot een goed, zinvol leven als geheel en kijkt naar de houding van waaruit gehandeld wordt.",
+      "optionFeedback": {
+        "a": "Welzijn maximaliseren is net het utilitarisme, een van die \"andere\" benaderingen.",
+        "b": "De deugdethiek verwerpt normen niet; ze vraagt vanuit welke houding je ze toepast. Thomas ziet de wet zelfs als hulp voor de rechtvaardigheid.",
+        "d": "Verstandigheid (phronesis) is een vorm van denken en de centrale deugd. De deugdethiek is dus niet louter emotioneel."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "kernvraag",
+        "ethische theorieën"
+      ],
+      "source": "Les 6, dia 4; voorbeeldvragen 2026"
+    },
+    {
+      "id": "h07-q003",
+      "type": "single",
+      "question": "Wat kenmerkt **poiesis** volgens het Griekse onderscheid in het menselijk handelen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het handelen is gericht op een doel buiten de handeling zelf, zoals een product maken."
+        },
+        {
+          "id": "b",
+          "text": "Het doel zit in de handeling zelf, met eigen regels en criteria."
+        },
+        {
+          "id": "c",
+          "text": "Het is het dichten van poëzie."
+        },
+        {
+          "id": "d",
+          "text": "Het is een vorm van handelen die niets met ethiek of techniek te maken heeft."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Poiesis bekijkt een handeling vanuit een doel buiten zichzelf: de meubelmaker maakt een tafel, de ingenieur een voertuig of software. Zodra het product er is, is de handeling af.",
+      "optionFeedback": {
+        "b": "Dat is praxis, niet poiesis.",
+        "c": "Poiesis komt van het Griekse werkwoord voor \"maken/doen\". Het verband met poëzie is een veel latere, afgeleide betekenis.",
+        "d": "Poiesis is net het domein van ontwerpen en techniek; ingenieurs zijn er volgens de docent \"heel goed in\"."
+      },
+      "difficulty": 1,
+      "tags": [
+        "poiesis",
+        "praxis"
+      ],
+      "source": "Les 6, dia 4"
+    },
+    {
+      "id": "h07-q004",
+      "type": "single",
+      "question": "Wat kenmerkt **praxis**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De handeling is af zodra het beoogde product klaar is."
+        },
+        {
+          "id": "b",
+          "text": "Het gaat om het toepassen van theoretische kennis op technische problemen."
+        },
+        {
+          "id": "c",
+          "text": "Het doel zit in de handeling zelf, die eigen regels en criteria heeft."
+        },
+        {
+          "id": "d",
+          "text": "Het is handelen zonder enige regel of criterium."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Bij praxis ligt de nadruk op de handeling zelf: je speelt een vriendschappelijke voetbalmatch om het spel zelf, zo goed en mooi mogelijk, binnen de regels van het spel.",
+      "optionFeedback": {
+        "a": "Dat is typisch voor poiesis: de handeling eindigt wanneer het externe doel bereikt is.",
+        "b": "Technische probleemoplossing is net de poietische kant van handelen.",
+        "d": "Praxis heeft juist eigen interne regels en criteria, zoals de spelregels van voetbal."
+      },
+      "difficulty": 1,
+      "tags": [
+        "poiesis",
+        "praxis"
+      ],
+      "source": "Les 6, dia 4"
+    },
+    {
+      "id": "h07-q005",
+      "type": "multiple",
+      "question": "Welke uitspraken over poiesis en praxis kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het zijn geen twee soorten handelingen maar twee manieren om naar handelen te kijken; ze zijn niet helemaal te scheiden."
+        },
+        {
+          "id": "b",
+          "text": "Wat in de opleiding ingenieurswetenschappen geleerd wordt (ontwerpen met een doel) is vooral poiesis."
+        },
+        {
+          "id": "c",
+          "text": "Een meubelmaker die een tafel wil verkopen, kan ook plezier en fierheid vinden in het maken zelf."
+        },
+        {
+          "id": "d",
+          "text": "Een handeling is altijd ofwel poiesis ofwel praxis, nooit allebei."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Poiesis en praxis zijn twee benaderingen van hetzelfde handelen. Productie legt de klemtoon op poiesis, een spel op praxis, maar ook de meubelmaker of de programmeur kan zijn werk als praxis beleven.",
+      "optionFeedback": {
+        "d": "De docent benadrukt dat geen enkele handeling het ene of het andere is; het gaat om de klemtoon in de manier van kijken."
+      },
+      "difficulty": 2,
+      "tags": [
+        "poiesis",
+        "praxis"
+      ],
+      "source": "Les 6, dia 4; transcript les 6"
+    },
+    {
+      "id": "h07-q006",
+      "type": "multiple",
+      "question": "Welke uitspraken beschrijven correct de relatie tussen deugd en praxis? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deugd heeft betrekking op hoe men handelt, niet enkel op wat men doet."
+        },
+        {
+          "id": "b",
+          "text": "Deugd vervangt regels door spontane, ondoordachte reacties."
+        },
+        {
+          "id": "c",
+          "text": "Deugd is de kwaliteit om een praxis op excellente wijze uit te oefenen."
+        },
+        {
+          "id": "d",
+          "text": "Deugd bepaalt welke externe doelen een product moet halen."
+        }
+      ],
+      "correct": [
+        "a",
+        "c"
+      ],
+      "explanation": "Een deugd is de kwaliteit om een praxis, en uiteindelijk het leven zelf, excellent uit te oefenen. Ze gaat over de manier en de houding van waaruit je handelt.",
+      "optionFeedback": {
+        "b": "Een deugd is een gevormde houding, en verstandigheid (een vorm van denken) staat centraal. Het gaat niet om ondoordachte impulsen.",
+        "d": "Externe doelen horen bij poiesis. Daarvoor dienen technische vakken, niet de deugd."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugd",
+        "praxis"
+      ],
+      "source": "Les 6, dia 4; voorbeeldvragen 2026"
+    },
+    {
+      "id": "h07-q007",
+      "type": "single",
+      "question": "Waarom noemt de deugdethiek het leven zelf \"de praxis bij uitstek\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat het leven een checklist van doelen is die je zo efficiënt mogelijk moet afwerken."
+        },
+        {
+          "id": "b",
+          "text": "Omdat ethiek zich vooral met technische doelmatigheid bezighoudt."
+        },
+        {
+          "id": "c",
+          "text": "Omdat het leven volledig door vaste, universele regels bepaald wordt."
+        },
+        {
+          "id": "d",
+          "text": "Omdat het leven geen productieproces is met een extern doel; het omvat alle andere praxeis, die zin krijgen doordat ze bijdragen aan een zinvol leven."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Het leven is geen poiesis die zo snel mogelijk naar een eindproduct moet. Het is de praxis die alle andere (sport, studie, vriendschap, werk) omvat; die hebben zin in de mate dat ze bijdragen aan een zinvol leven.",
+      "optionFeedback": {
+        "a": "Dat is net het beeld dat de docent afwijst: dan zou het leven \"af\" zijn zodra alles afgevinkt is.",
+        "b": "Ethiek houdt zich net niet met doelmatigheid (poiesis) bezig; daarvoor dienen ontwerp- en ingenieursvakken.",
+        "c": "De regels van het leven bestaan wel, maar zijn moeilijk te definiëren en verschillen naargelang context en persoon."
+      },
+      "difficulty": 2,
+      "tags": [
+        "praxis",
+        "leven"
+      ],
+      "source": "Les 6, dia 4; transcript les 6"
+    },
+    {
+      "id": "h07-q008",
+      "type": "truefalse",
+      "question": "Volgens de deugdethiek stelt de ethiek zich de vraag hoe je een doelgerichte, technische handeling zo efficiënt mogelijk uitvoert.",
+      "correct": [
+        false
+      ],
+      "explanation": "Dat is de poietische vraag, waarvoor technische kennis en ontwerpvakken dienen. De ethiek vraagt wat bijdraagt tot het goede leven, het doel van het leven zelf.",
+      "difficulty": 2,
+      "tags": [
+        "ethiek",
+        "poiesis"
+      ],
+      "source": "Transcript les 6"
+    },
+    {
+      "id": "h07-q009",
+      "type": "multiple",
+      "question": "De deugdethiek richt zich op de praxis van het persoonlijke leven. Welke uitspraken hierover kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zorgen voor een goede en rechtvaardige samenleving draagt bij tot het eigen levensproject."
+        },
+        {
+          "id": "b",
+          "text": "Ethiek gaat volgens de deugdethiek enkel over het vermijden van schade aan anderen."
+        },
+        {
+          "id": "c",
+          "text": "Ze is daarom niet egoïstisch: het slagen van mijn leven hangt samen met het slagen van het leven van de mensen rondom mij."
+        },
+        {
+          "id": "d",
+          "text": "Het optimaliseren van relaties met vrienden, familie en collega's hoort bij het project van een deugdzaam leven."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Deugdethiek beoordeelt handelingen vanuit de houding en vanuit wat ze bijdragen aan een zinvol leven. Dat leven speelt zich af in relaties en in een samenleving, dus het is individueel maar niet egoïstisch.",
+      "optionFeedback": {
+        "b": "De docent noemt dit net een reductie van ethiek: ethiek gaat veel verder dan anderen niet schaden."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "individuele ethiek"
+      ],
+      "source": "Transcript les 6"
+    },
+    {
+      "id": "h07-q010",
+      "type": "truefalse",
+      "question": "Omdat de deugdethiek vertrekt van mijn eigen zinvolle leven, is ze een egoïstische ethiek.",
+      "correct": [
+        false
+      ],
+      "explanation": "Ze is individueel maar niet egoïstisch: je kunt moeilijk van een geslaagd leven spreken als anderen er de dupe van zijn. Relaties en een rechtvaardige samenleving horen bij het eigen levensproject.",
+      "difficulty": 1,
+      "tags": [
+        "deugdethiek",
+        "individuele ethiek"
+      ],
+      "source": "Transcript les 6"
+    },
+    {
+      "id": "h07-q011",
+      "type": "single",
+      "question": "Welke koppeling tussen de drie grote filosofische vragen en hun domein is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wat kan ik weten? (natuurwetenschap), Wat moet ik doen? (recht), Wat mag ik hopen? (psychologie)"
+        },
+        {
+          "id": "b",
+          "text": "Wat kan ik weten? (epistemologie), Wat moet ik doen? (ethiek), Wat mag ik hopen? (godsdienstfilosofie)"
+        },
+        {
+          "id": "c",
+          "text": "Wat kan ik weten? (ethiek), Wat moet ik doen? (godsdienstfilosofie), Wat mag ik hopen? (epistemologie)"
+        },
+        {
+          "id": "d",
+          "text": "Wat kan ik weten? (epistemologie), Wat moet ik doen? (godsdienstfilosofie), Wat mag ik hopen? (ethiek)"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De drie vragen zijn: wat kan ik weten (epistemologie), wat moet ik doen (ethiek), wat mag ik hopen of wat is het doel (godsdienstfilosofie). Ze hangen samen in de vraag wat het betekent mens te zijn.",
+      "optionFeedback": {
+        "a": "Dit zijn niet de domeinen die op de dia staan.",
+        "c": "De domeinen zijn door elkaar gehaald. Kennis is epistemologie, doen is ethiek, hopen is godsdienstfilosofie.",
+        "d": "Ethiek gaat over wat ik moet doen; de vraag naar hoop en het doel van het leven hoort bij de godsdienstfilosofie."
+      },
+      "difficulty": 1,
+      "tags": [
+        "filosofische vragen",
+        "Kant"
+      ],
+      "source": "Les 6, dia 5"
+    },
+    {
+      "id": "h07-q012",
+      "type": "multiple",
+      "question": "Welke uitspraken over de plaats van ethiek in filosofie en theologie kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wat ik moet doen hangt samen met wat ik daarover kan weten."
+        },
+        {
+          "id": "b",
+          "text": "\"Wat mag ik hopen?\" is een vraag die de exacte wetenschappen beantwoorden."
+        },
+        {
+          "id": "c",
+          "text": "De drie filosofische vragen hangen samen in één centrale vraag: wat betekent het mens te zijn?"
+        },
+        {
+          "id": "d",
+          "text": "Ethische keuzes zijn niet los te maken van de levensbeschouwelijke vraag naar het doel of de zin van het leven."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "De vraag \"hoe moet ik leven\" staat niet op zichzelf. Ze hangt samen met wat ik kan weten en met wat het doel van het leven is, en zo verbindt ethiek zich met levensbeschouwing.",
+      "optionFeedback": {
+        "b": "\"Wat mag ik hopen?\" is de vraag van de godsdienstfilosofie naar het doel van het leven, niet van de exacte wetenschappen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "filosofische vragen",
+        "levensbeschouwing"
+      ],
+      "source": "Les 6, dia 5"
+    },
+    {
+      "id": "h07-q013",
+      "type": "single",
+      "question": "Waarom moet een deugd volgens Van Tongeren zowel iets **algemeens** als iets **specifieks** hebben?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat deugden aangeboren zijn en dus per persoon verschillen."
+        },
+        {
+          "id": "b",
+          "text": "Omdat het om een kwaliteit gaat die je \"als mens\" nodig hebt, maar die zich voor elke rol, situatie en persoon anders toont."
+        },
+        {
+          "id": "c",
+          "text": "Omdat elke beroepsgroep een eigen, volledig andere ethiek heeft zonder gemeenschappelijke basis."
+        },
+        {
+          "id": "d",
+          "text": "Omdat Aristoteles een vaste algemene definitie gaf die per land werd aangepast."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "\"Zo goed mogelijk worden wie of wat je bent\" geldt voor iedereen, maar betekent voor iedereen iets anders. Een mens heeft verschillende rollen (vriend, student, teamlid, ouder) en komt in verschillende situaties terecht.",
+      "optionFeedback": {
+        "a": "Deugden zijn niet aangeboren. Natuurlijke kwaliteiten (kracht, aanleg) zijn wel gegeven, maar die zijn geen deugden.",
+        "c": "Er is net wel iets algemeens: wat voor elke mens geldt. Enkel specifiek zou de deugd tot rolgedrag herleiden.",
+        "d": "Aristoteles gaf net geen algemene definitie; hij maakte vooral onderscheidingen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugd",
+        "algemeen en specifiek"
+      ],
+      "source": "Les 6, dia 7; Van Tongeren, Deugdelijk leven, H4, p. 55-56"
+    },
+    {
+      "id": "h07-q014",
+      "type": "truefalse",
+      "question": "Iemand die enkel in voorspoed goed functioneert, noemen we volgens Van Tongeren nog geen deugdzaam mens.",
+      "correct": [
+        true
+      ],
+      "explanation": "Een deugd moet zich tonen in heel verschillende situaties. Wie niet tegen verlies kan of enkel in tegenspoed goed is, is nog niet deugdzaam, zoals een goed debater nog geen goed politicus is.",
+      "difficulty": 2,
+      "tags": [
+        "deugd",
+        "algemeen en specifiek"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 56"
+    },
+    {
+      "id": "h07-q015",
+      "type": "multiple",
+      "question": "Wat zegt de cursus over hoe Aristoteles de deugd behandelt? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hij legt een vaste lijst van zeven deugden vast die voor iedereen geldt."
+        },
+        {
+          "id": "b",
+          "text": "Een deugd houdt volgens hem het midden of de maat."
+        },
+        {
+          "id": "c",
+          "text": "Hij onderscheidt intellectuele deugden en karakterdeugden."
+        },
+        {
+          "id": "d",
+          "text": "Hij geeft geen algemene definitie maar maakt een onderscheid."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Aristoteles onderscheidt intellectuele deugden (perfectie van het denken) en karakterdeugden, die het midden houden. Je ziet die deugden het best aan het werk in een mens die verstandig handelt.",
+      "optionFeedback": {
+        "a": "Ook bij Aristoteles is er geen vaste lijst. Het zevental (vier kardinale plus drie theologale) komt later, met Thomas van Aquino."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Aristoteles",
+        "intellectuele deugden",
+        "karakterdeugden"
+      ],
+      "source": "Les 6, dia 7; Van Tongeren, Deugdelijk leven, H4, p. 56"
+    },
+    {
+      "id": "h07-q016",
+      "type": "single",
+      "question": "Volgens de definitie uit Aristoteles' *Ethica Nicomachea* (boek II) is deugd een houding die het midden houdt \"in relatie tot ons\". Wie bepaalt dat midden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De rede, en wel zoals een verstandig mens het zou bepalen."
+        },
+        {
+          "id": "b",
+          "text": "De meerderheid van de stemgerechtigde burgers."
+        },
+        {
+          "id": "c",
+          "text": "De wet van de stadstaat."
+        },
+        {
+          "id": "d",
+          "text": "Een wiskundige berekening, precies halfweg tussen twee uitersten."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De definitie luidt: een houding die ons in staat stelt handelingen voor te nemen, die het midden houdt in relatie tot ons, een midden bepaald door overleg (de rede), zoals een verstandig mens het zou bepalen.",
+      "optionFeedback": {
+        "b": "De definitie verwijst niet naar een stemming maar naar de verstandige mens als maatstaf.",
+        "c": "De wet speelt bij Thomas een rol voor de rechtvaardigheid, maar in Aristoteles' definitie bepaalt de verstandige het midden.",
+        "d": "Het midden is \"in relatie tot ons\" en dus relatief; het is geen rekenkundig gemiddelde."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Aristoteles",
+        "definitie deugd",
+        "midden"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 57"
+    },
+    {
+      "id": "h07-q017",
+      "type": "multiple",
+      "question": "Welke uitspraken over de deugd als houding kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een deugd komt niet van nature maar wordt gevormd."
+        },
+        {
+          "id": "b",
+          "text": "Je vormt een deugd door het te doen en door eigen keuzes te maken."
+        },
+        {
+          "id": "c",
+          "text": "Door herhaling wordt een deugd op den duur iets \"vanzelf\"."
+        },
+        {
+          "id": "d",
+          "text": "Een deugd is een aangeboren talent, zoals spierkracht."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Je leert rechtvaardigheid door rechtvaardig te handelen. Door herhaaldelijk dezelfde goede keuze te maken, groeit een houding of attitude die als vanzelf goed handelen mogelijk maakt.",
+      "optionFeedback": {
+        "d": "Spierkracht is een natuurlijke kwaliteit. Een deugd is uitdrukkelijk geen aangeboren gave; ze groeit door oefening."
+      },
+      "difficulty": 1,
+      "tags": [
+        "deugd",
+        "houding"
+      ],
+      "source": "Les 6, dia 8"
+    },
+    {
+      "id": "h07-q018",
+      "type": "single",
+      "question": "Welke vraag stelt de deugdethiek volgens dia 8 in plaats van \"mag ik iets wel of niet doen?\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"Wat is de houding van waaruit ik handel?\""
+        },
+        {
+          "id": "b",
+          "text": "\"Welke straf staat er op deze handeling?\""
+        },
+        {
+          "id": "c",
+          "text": "\"Wat zijn de verwachte gevolgen voor alle betrokkenen?\""
+        },
+        {
+          "id": "d",
+          "text": "\"Wat zegt de gedragscode van mijn bedrijf?\""
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De vraag naar wat toegelaten is, is secundair. Als mijn houding juist is, zal ik wellicht de juiste beslissing nemen.",
+      "optionFeedback": {
+        "b": "Straf en sanctie zijn niet de invalshoek van de deugdethiek.",
+        "c": "Dat is de utilitaristische vraag naar gevolgen.",
+        "d": "Regels volgen is belangrijk, maar het is niet de kernvraag van de deugdethiek."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugd",
+        "houding"
+      ],
+      "source": "Les 6, dia 8"
+    },
+    {
+      "id": "h07-q019",
+      "type": "single",
+      "question": "Wanneer is een handeling volgens de (provocatief geformuleerde) stelling van de deugdethiek \"juist\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wanneer ze in overeenstemming is met een universaliseerbare regel."
+        },
+        {
+          "id": "b",
+          "text": "Wanneer de meerderheid van de betrokkenen ermee instemt."
+        },
+        {
+          "id": "c",
+          "text": "Wanneer ze het grootste nut oplevert voor het grootste aantal mensen."
+        },
+        {
+          "id": "d",
+          "text": "Wanneer ze gesteld wordt door iemand die de juiste houding heeft."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De juiste handeling is de handeling die gesteld wordt door wie de juiste houding heeft. De docent noemt dat provocatief, want een houding is niet meetbaar, maar gevolgen en regels vatten niet alles.",
+      "optionFeedback": {
+        "a": "Dat is het deontologische criterium van Kant.",
+        "b": "Instemming van een meerderheid is geen criterium uit de deugdethiek.",
+        "c": "Dat is het utilitaristische criterium."
+      },
+      "difficulty": 2,
+      "tags": [
+        "juiste handeling",
+        "houding"
+      ],
+      "source": "Les 6, dia 8; Van Tongeren, Deugdelijk leven, H4, p. 63"
+    },
+    {
+      "id": "h07-q020",
+      "type": "single",
+      "question": "Van Tongeren vergelijkt het vormen van een deugd met de conditionering van de hond van Pavlov. Wat is het belangrijkste verschil?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bij conditionering speelt herhaling een rol, bij deugdvorming niet."
+        },
+        {
+          "id": "b",
+          "text": "Er is geen verschil: een deugd is een geconditioneerde reflex."
+        },
+        {
+          "id": "c",
+          "text": "Honden kunnen deugden ontwikkelen, mensen alleen ondeugden."
+        },
+        {
+          "id": "d",
+          "text": "Bij het vormen van een houding spelen eigen keuzes een belangrijke rol; het gaat om handelingen waarvoor je kiest, niet om reflexen."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Je wordt misschien eerst door anderen geleid, maar als je niet geleidelijk zelf je keuze bepaalt, ontwikkel je geen eigen houding. Je ongeduld dwingt je niet: je kunt je ertegen verzetten.",
+      "optionFeedback": {
+        "a": "Ook bij deugdvorming speelt herhaling (oefening) een grote rol. Het verschil zit in de rol van de keuze.",
+        "b": "Van Tongeren benadrukt net het verschil tussen conditionering en vorming, en tussen dieren en mensen.",
+        "c": "Deugden in eigenlijke zin passen niet bij dieren, en ondeugden evenmin."
+      },
+      "difficulty": 3,
+      "tags": [
+        "houding",
+        "conditionering"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 58"
+    },
+    {
+      "id": "h07-q021",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren gaat het de deugdethiek niet alleen om het verbeteren van het handelen, maar ook om de vorming van het gevoel.",
+      "correct": [
+        true
+      ],
+      "explanation": "Je karakter bepaalt ook je gevoel: een moedig iemand voelt zich anders bij gevaar dan een angstig iemand. We vormen onze gevoelens en zijn ervoor verantwoordelijk; Van Tongeren spreekt van een \"éducation sentimentale\".",
+      "difficulty": 2,
+      "tags": [
+        "houding",
+        "gevoel"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 59"
+    },
+    {
+      "id": "h07-q022",
+      "type": "single",
+      "question": "De docent herinnert eraan dat het woord \"ethiek\" verwant is met een bepaald begrip. Hoe sluit dat aan bij de deugd als houding?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ethiek komt van \"gewoonte\": een deugd is een gewoonte geworden houding die niet meer los van jezelf staat."
+        },
+        {
+          "id": "b",
+          "text": "Ethiek komt van \"berekening\": een deugd is een nutsberekening."
+        },
+        {
+          "id": "c",
+          "text": "Ethiek komt van \"gevoel\": een deugd is een spontane emotie."
+        },
+        {
+          "id": "d",
+          "text": "Ethiek komt van \"wet\": een deugd is vooral een wettelijke verplichting."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Ethiek is wat je gewoon bent te doen. Door iets steeds weer op dezelfde manier te doen (zoals vriendelijk goeiedag zeggen) wordt het een karaktereigenschap.",
+      "optionFeedback": {
+        "b": "Nutsberekening hoort bij het utilitarisme, niet bij de etymologie van ethiek.",
+        "c": "Een deugd is geen spontane emotie maar een door oefening gevormde houding.",
+        "d": "De docent koppelt ethiek aan gewoonte, niet aan wet."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ethiek",
+        "gewoonte"
+      ],
+      "source": "Transcript les 6"
+    },
+    {
+      "id": "h07-q023",
+      "type": "multiple",
+      "question": "Welke uitspraken over \"het juiste midden\" bij Aristoteles kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het idee ontleent hij aan de geneeskunde van zijn vader, die ziekte zag als een te veel of te weinig."
+        },
+        {
+          "id": "b",
+          "text": "Het juiste midden is mede afhankelijk van de omstandigheden en van de persoon."
+        },
+        {
+          "id": "c",
+          "text": "Het is geen kwestie van rekenen of meten zoals het midden van een lijn."
+        },
+        {
+          "id": "d",
+          "text": "Er bestaat voor elke deugd een vast minimum en maximum, waartussen je het gemiddelde neemt."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Het juiste midden is relatief (\"in relatie tot ons\") en niet rekenkundig te bepalen. Toch is het niet zinloos: het leert je de morele vraag anders te stellen.",
+      "optionFeedback": {
+        "d": "Er is net geen vastgesteld minimum of maximum; wat de juiste hoeveelheid voedsel is, hangt af van je lichaam en of je al gegeten hebt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "midden",
+        "Aristoteles"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 59-60"
+    },
+    {
+      "id": "h07-q024",
+      "type": "single",
+      "question": "Van Tongeren past de leer van het midden toe op het kweken en klonen van menselijke embryo's. Wat doet een deugdethische analyse hier eerst?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze laat de beslissing volledig over aan de wetgever."
+        },
+        {
+          "id": "b",
+          "text": "Ze berekent de totale som van geluk en leed voor alle betrokkenen."
+        },
+        {
+          "id": "c",
+          "text": "Ze zoekt een principe dat de handeling evident verbiedt."
+        },
+        {
+          "id": "d",
+          "text": "Ze gaat na welke verlangens en vrezen de handeling motiveren (zoals nieuwsgierigheid, hulpvaardigheid, angst) en waar daarin een te veel en een te weinig ligt."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Je bent bv. te nieuwsgierig als je nieuwsgierigheid het respect voor wat je onderzoekt wegneemt, en te weinig nieuwsgierig als je alles neemt zoals het is. Ook hulp en angst kunnen boven- of ondermatig zijn.",
+      "optionFeedback": {
+        "a": "De deugdethiek kijkt naar houdingen, niet enkel naar wat de wet toelaat.",
+        "b": "Dat is een utilitaristische benadering.",
+        "c": "Van Tongeren zegt dat andere ethische invalshoeken zo zouden kunnen redeneren, maar dat de deugdethiek tot een heel andere analyse aanzet."
+      },
+      "difficulty": 3,
+      "tags": [
+        "midden",
+        "casus",
+        "embryo"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 60-61"
+    },
+    {
+      "id": "h07-q025",
+      "type": "multiple",
+      "question": "Om het midden fijner te bepalen, kijkt Aristoteles volgens Van Tongeren naar verschillende aspecten van een situatie. Welke aspecten worden genoemd? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het \"hoeveel winst\": de financiële opbrengst bepaalt het midden."
+        },
+        {
+          "id": "b",
+          "text": "Het \"(voor) wie\": bv. wie geholpen wordt met hoogtechnologisch onderzoek, de rijken of de armen."
+        },
+        {
+          "id": "c",
+          "text": "Het \"wanneer\": het juiste moment is vaak belangrijker dan de vraag óf je iets moet doen."
+        },
+        {
+          "id": "d",
+          "text": "Het \"waar\": een handeling kan op de verkeerde plaats gebeuren."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Naast het \"wat\" en \"waarom\" kijk je ook naar het waar, wanneer, (voor) wie, hoe en waarmee. Het juiste moment is vaak belangrijker dan de vraag of je iets moet doen.",
+      "optionFeedback": {
+        "a": "Winst wordt niet genoemd als aspect. Genoemd worden het wat, waarom, waar, wanneer, wie, hoe en waarmee."
+      },
+      "difficulty": 3,
+      "tags": [
+        "midden",
+        "omstandigheden"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 61-62"
+    },
+    {
+      "id": "h07-q026",
+      "type": "single",
+      "question": "Volgens Van Tongeren blijft de vraag \"Mag men dit wel of niet doen?\" nog op een ander soort ethiek georiënteerd. Waar gaat het in de deugdethiek wél om?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Om de efficiëntie van de gekozen middelen."
+        },
+        {
+          "id": "b",
+          "text": "Om de juridische aansprakelijkheid van de handelende persoon."
+        },
+        {
+          "id": "c",
+          "text": "Om de toelaatbaarheid van een handeling."
+        },
+        {
+          "id": "d",
+          "text": "Om de voorbeeldigheid van een houding."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Een deugdethische analyse leidt tot een soort karakterschets van mensen, groepen of zelfs een cultuur. Die houding wordt dan gewogen door ze te meten aan een ideaal.",
+      "optionFeedback": {
+        "a": "Efficiëntie van middelen hoort bij de poietische, technische vraag.",
+        "b": "Aansprakelijkheid is geen centraal begrip in dit hoofdstuk.",
+        "c": "Toelaatbaarheid is net wat Van Tongeren bij andere (gangbare) ethiek plaatst."
+      },
+      "difficulty": 2,
+      "tags": [
+        "houding",
+        "toelaatbaarheid"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 62"
+    },
+    {
+      "id": "h07-q027",
+      "type": "multiple",
+      "question": "Een deugdethische bespreking van een maatschappelijke kwestie (zoals embryo-onderzoek) zou volgens Van Tongeren... Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "...een karakterschets geven van mensen, groepen of zelfs een cultuur."
+        },
+        {
+          "id": "b",
+          "text": "...die houding wegen door ze te meten aan een ideaal."
+        },
+        {
+          "id": "c",
+          "text": "...uitsluitend de individuele onderzoeker beoordelen en de cultuur buiten beschouwing laten."
+        },
+        {
+          "id": "d",
+          "text": "...de houding beschrijven van onderzoekers, politici en het publiek dat om zulk onderzoek vraagt."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "De deugdethiek vraagt vanuit welke houding een praktijk voortkomt, bij individuen én in een cultuur, en weegt die houding tegen een ideaal.",
+      "optionFeedback": {
+        "c": "Van Tongeren noemt uitdrukkelijk ook \"de houding van ons allemaal\", die leven in een cultuur die zulk onderzoek waardeert."
+      },
+      "difficulty": 2,
+      "tags": [
+        "houding",
+        "karakterschets"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 62-63"
+    },
+    {
+      "id": "h07-q028",
+      "type": "single",
+      "question": "Aristoteles ziet dat het midden niet voor iedereen en in elke situatie hetzelfde is. Waarom is hij volgens Van Tongeren toch geen relativist?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat het midden in een gegeven situatie datgene is wat de verstandige mens als zodanig zal aanwijzen."
+        },
+        {
+          "id": "b",
+          "text": "Omdat hij voor elke deugd een universele regel opstelt."
+        },
+        {
+          "id": "c",
+          "text": "Omdat hij het midden laat bepalen door de goden."
+        },
+        {
+          "id": "d",
+          "text": "Omdat hij stelt dat het midden voor iedereen precies hetzelfde is."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Het laatste element van de definitie geeft een nader criterium: het midden is wat de verstandige aanwijst. Dat wijst ook op het belang van het voorbeeld.",
+      "optionFeedback": {
+        "b": "Aristoteles geeft net geen universele regels; de maatstaf is de verstandige mens.",
+        "c": "Er wordt geen goddelijke maatstaf genoemd; de verstandige mens is het criterium.",
+        "d": "Hij erkent net de relativiteit van het midden."
+      },
+      "difficulty": 3,
+      "tags": [
+        "midden",
+        "relativisme",
+        "verstandigheid"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 63"
+    },
+    {
+      "id": "h07-q029",
+      "type": "multiple",
+      "question": "Hoe leer je volgens de (aristotelische) deugdethiek goed handelen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Door je af te vragen hoe een voorbeeldig persoon zich in jouw situatie zou gedragen."
+        },
+        {
+          "id": "b",
+          "text": "Door te kijken naar hoe voorbeeldige mensen zich gedragen, zoals je hout leert hakken door een echte houthakker te bekijken."
+        },
+        {
+          "id": "c",
+          "text": "Uitsluitend door de definities van de deugden uit het hoofd te leren."
+        },
+        {
+          "id": "d",
+          "text": "Door te imiteren, zoals de jonge Picasso de geschiedenis van de schilderkunst imiterend doorwerkte."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Wat we in kunst en sport herkennen (leren door imiteren, oud-stervoetballers als trainer), geldt volgens de deugdethiek ook in de moraal.",
+      "optionFeedback": {
+        "c": "Volgens Aristoteles zeggen voorbeelden meer dan definities; je leert goed handelen niet uit een definitie."
+      },
+      "difficulty": 2,
+      "tags": [
+        "voorbeeld",
+        "leren"
+      ],
+      "source": "Les 6, dia 7 en 11; Van Tongeren, Deugdelijk leven, H4, p. 63-64"
+    },
+    {
+      "id": "h07-q030",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren is ethisch vragen paradoxaal: je vraagt naar het goede omdat je het nog niet weet, maar je kunt het alleen zinvol vragen omdat je het in zekere zin al weet.",
+      "correct": [
+        true
+      ],
+      "explanation": "Zoals je je fietssleutel al \"in je hoofd\" moet hebben om hem te herkennen, moet je al weten wat het goede is om ernaar te zoeken. De deugdethiek doet hieraan recht door te stellen dat we het goede al kennen in voorbeelden.",
+      "difficulty": 3,
+      "tags": [
+        "voorbeeld",
+        "ethisch vragen"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 63"
+    },
+    {
+      "id": "h07-q031",
+      "type": "single",
+      "question": "Wat betekent het volgens Van Tongeren als we het moeilijk vinden om het midden te bepalen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat we een strengere wet nodig hebben."
+        },
+        {
+          "id": "b",
+          "text": "Dat het midden in die situatie niet bestaat."
+        },
+        {
+          "id": "c",
+          "text": "Dat de deugdethiek in die situatie niet van toepassing is."
+        },
+        {
+          "id": "d",
+          "text": "Dat we nog niet de houding hebben van waaruit het midden als vanzelf getroffen wordt."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Pas als we de juiste houding verworven hebben, weten we wat we hier en nu moeten doen. Die houding is een \"weten te handelen in de gegeven situatie\".",
+      "optionFeedback": {
+        "a": "Van Tongeren verwijst hier naar houding en voorbeeld, niet naar wetgeving.",
+        "b": "Het midden bestaat wel; de moeilijkheid wijst op een gebrek aan de juiste houding.",
+        "c": "De deugdethiek blijft van toepassing; de houding moet nog groeien."
+      },
+      "difficulty": 1,
+      "tags": [
+        "houding",
+        "midden"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 63"
+    },
+    {
+      "id": "h07-q032",
+      "type": "multiple",
+      "question": "Welke uitspraken over verstandigheid (phronesis) als centrale deugd kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verstandigheid is kennis van doel én middelen, en ook het juiste doel nastreven."
+        },
+        {
+          "id": "b",
+          "text": "Aristoteles onderscheidt verstandigheid (denkend ons handelen sturen) van kennis/inzicht (begrijpen hoe de werkelijkheid in elkaar zit)."
+        },
+        {
+          "id": "c",
+          "text": "Verstandigheid wordt verondersteld bij elke karakterdeugd."
+        },
+        {
+          "id": "d",
+          "text": "Verstandigheid is hetzelfde als intelligentie of technische kennis, waar ingenieurs sterk in zijn."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Phronesis is de perfectie van het denken dat ons handelen stuurt. Ze verenigt kennis van doel en middelen met het nastreven van het juiste doel en is daarom de centrale deugd.",
+      "optionFeedback": {
+        "d": "De docent benadrukt: verstand, niet intellect. Een verstandige keuze is een wijze, afgewogen keuze, geen kwestie van intelligentie."
+      },
+      "difficulty": 2,
+      "tags": [
+        "verstandigheid",
+        "phronesis"
+      ],
+      "source": "Les 6, dia 9; quiz H7"
+    },
+    {
+      "id": "h07-q033",
+      "type": "single",
+      "question": "Hoe heet de deugd van de verstandigheid in het Grieks en in het Latijn?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Phronesis en prudentia"
+        },
+        {
+          "id": "b",
+          "text": "Dikaiosyne en justitia"
+        },
+        {
+          "id": "c",
+          "text": "Andreia en fortitudo"
+        },
+        {
+          "id": "d",
+          "text": "Sophia en sapientia"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Verstandigheid is phronesis in het Grieks en prudentia in het Latijn. In het Nederlands vertaalt Van Tongeren het als (morele) verstandigheid.",
+      "optionFeedback": {
+        "b": "Dat zijn de namen voor rechtvaardigheid.",
+        "c": "Dat zijn de Griekse en Latijnse namen voor moed.",
+        "d": "Sophia (wijsheid) is de perfectie van het theoretische verstand, niet van het praktische."
+      },
+      "difficulty": 1,
+      "tags": [
+        "verstandigheid",
+        "terminologie"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 65; H5, p. 71"
+    },
+    {
+      "id": "h07-q034",
+      "type": "single",
+      "question": "Aristoteles onderscheidt twee manieren van denken. Waarop is de perfectie van het **eerste**, theoretische denken (kennis, inzicht, wijsheid) uiteindelijk gericht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Op het sturen van het eigen handelen en dat van anderen."
+        },
+        {
+          "id": "b",
+          "text": "Op het beheersen van de begeerte."
+        },
+        {
+          "id": "c",
+          "text": "Op het maken van producten."
+        },
+        {
+          "id": "d",
+          "text": "Op contemplatie: genieten van het inzicht omwille van zichzelf."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Enerzijds proberen we denkend te begrijpen hoe de werkelijkheid in elkaar zit (gericht op contemplatie), anderzijds proberen we denkend ons handelen te sturen (verstandigheid).",
+      "optionFeedback": {
+        "a": "Dat is de tweede vorm van denken, waarvan verstandigheid de perfectie is.",
+        "b": "Het beheersen van de begeerte is de taak van de matigheid, een karakterdeugd.",
+        "c": "Producten maken is poiesis, geen vorm van denken in deze indeling."
+      },
+      "difficulty": 2,
+      "tags": [
+        "verstandigheid",
+        "twee vormen van denken"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 65"
+    },
+    {
+      "id": "h07-q035",
+      "type": "single",
+      "question": "Aristoteles' favoriete voorbeeld voor de verstandige mens is de boogschutter. Wat weet een goede boogschutter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hij kent enkel de techniek van het schieten, ongeacht welk doel."
+        },
+        {
+          "id": "b",
+          "text": "Hij kent enkel het doel; de omstandigheden doen er niet toe."
+        },
+        {
+          "id": "c",
+          "text": "Hij kent het doel dat hij wil raken én alle omstandigheden die het schot beïnvloeden, zoals wind, pijl en boogspanning."
+        },
+        {
+          "id": "d",
+          "text": "Hij schiet intuïtief, zonder na te denken."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De verstandige mens weet waarom het in het leven in het algemeen en in deze situatie in het bijzonder gaat, en merkt op wat van belang is om dat doel te realiseren.",
+      "optionFeedback": {
+        "a": "Wie geen doel voor ogen heeft, kan niet mikken. Techniek zonder doel is geen verstandigheid.",
+        "b": "Zonder kennis van de omstandigheden zal hij het doel missen. De verstandige kent doel én middelen.",
+        "d": "Verstandigheid is net een vorm van denken."
+      },
+      "difficulty": 2,
+      "tags": [
+        "verstandigheid",
+        "boogschutter"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 65-66"
+    },
+    {
+      "id": "h07-q036",
+      "type": "single",
+      "question": "Iemand ziet een drenkeling en springt meteen in het water om hem te redden, zonder te beseffen dat hij zelf niet kan zwemmen en zonder de reddingsboei op te merken die klaar hing. Hoe beoordeelt Van Tongeren dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deze persoon is moedig en dus deugdzaam, want hij kiest zonder aarzelen voor het goede."
+        },
+        {
+          "id": "b",
+          "text": "Deze persoon is niet verstandig: hij kent het doel, maar ziet niet wat van belang is om het te realiseren."
+        },
+        {
+          "id": "c",
+          "text": "Deze persoon is verstandig, omdat hij het juiste doel nastreeft."
+        },
+        {
+          "id": "d",
+          "text": "Het oordeel hangt enkel af van de afloop: als de redding lukt, was het verstandig."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Verstandigheid verenigt doel en middelen. Wie het doel kent maar de omstandigheden niet opmerkt, is niet verstandig, en wie alles opmerkt maar het niet betrekt op wat hem te doen staat, evenmin.",
+      "optionFeedback": {
+        "a": "Blindelings in gevaar springen is geen moed maar roekeloosheid. Moed veronderstelt verstandigheid.",
+        "c": "Het juiste doel kennen volstaat niet; verstandigheid vraagt ook kennis van de middelen en omstandigheden.",
+        "d": "De deugdethiek beoordeelt niet primair op gevolgen maar op de houding en de verstandigheid van het handelen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "verstandigheid",
+        "casus"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 66"
+    },
+    {
+      "id": "h07-q037",
+      "type": "multiple",
+      "question": "Welke uitspraken over de verhouding tussen verstandigheid en de karakterdeugden kloppen volgens Van Tongeren? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verstandigheid en karakterdeugd staan volledig los van elkaar."
+        },
+        {
+          "id": "b",
+          "text": "Verstandigheid is een moreel gevormde verstandigheid en onderscheidt zich daarin van slimheid."
+        },
+        {
+          "id": "c",
+          "text": "Zonder verstandigheid staat de karakterdeugd er onbeholpen bij, niet wetend wat te doen."
+        },
+        {
+          "id": "d",
+          "text": "Zonder karakterdeugd wordt verstandigheid een louter technische aangelegenheid die ook ten dienste van het slechte kan staan (\"de duivel is spreekwoordelijk slim\")."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De intellectuele deugd van de verstandigheid en de karakterdeugden hebben elkaar nodig. Daarom is het onderscheid \"moreel\" versus \"prudentieel\" in aristotelische zin onzinnig.",
+      "optionFeedback": {
+        "a": "Ze hebben elkaar net nodig: het doel als nastrevenswaardig zien vraagt een goed gevormd streven, en dat is de taak van de karakterdeugd."
+      },
+      "difficulty": 3,
+      "tags": [
+        "verstandigheid",
+        "karakterdeugden"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 66"
+    },
+    {
+      "id": "h07-q038",
+      "type": "truefalse",
+      "question": "Van Tongeren is het eens met Socrates en de Stoïcijnen dat de deugd uiteindelijk alleen een kwestie van weten is.",
+      "correct": [
+        false
+      ],
+      "explanation": "Dat \"gaat toch te ver\". Moed is behalve weten hoe je op gevaar moet reageren ook een geoefend gemoed dat in staat is te doen wat moet. Wie maat weet te houden, moet zijn verlangens getraind hebben.",
+      "difficulty": 2,
+      "tags": [
+        "verstandigheid",
+        "Socrates"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 64-65"
+    },
+    {
+      "id": "h07-q039",
+      "type": "single",
+      "question": "Van Tongeren noemt de houding van de deugdzame een \"weten te\". Welk voorbeeld gebruikt hij?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een computer die een programma uitvoert."
+        },
+        {
+          "id": "b",
+          "text": "Een student die een definitie uit het hoofd kent."
+        },
+        {
+          "id": "c",
+          "text": "Een ervaren timmerman weet in allerlei situaties onmiddellijk welk gereedschap hij nodig heeft, ook al kan hij het misschien niet uitleggen."
+        },
+        {
+          "id": "d",
+          "text": "Een wiskundige die een stelling bewijst."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Het \"weten te\" is een weten dat impliciet is in het handelen en zich toont in de keuzes. Hetzelfde geldt voor de deugdzame: de mens die weet te leven.",
+      "optionFeedback": {
+        "a": "Een programma uitvoeren is geen keuze; de deugd is een dispositie tot kiezen.",
+        "b": "Een definitie kennen is precies niet het impliciete \"weten te handelen\".",
+        "d": "Een bewijs is theoretisch weten; het \"weten te\" is impliciet in het handelen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "verstandigheid",
+        "weten te"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H4, p. 64"
+    },
+    {
+      "id": "h07-q040",
+      "type": "multiple",
+      "question": "Hoe kom je volgens Aristoteles (en Van Tongeren) te weten welke deugden er zijn? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Door de patronen van voorbeeldig handelen te herkennen die in die mensen terugkomen; die patronen zijn de deugden."
+        },
+        {
+          "id": "b",
+          "text": "Door een officiële, tijdloze lijst van deugden te raadplegen."
+        },
+        {
+          "id": "c",
+          "text": "Door je af te vragen welke mensen je, en velen met jou, bewonderen."
+        },
+        {
+          "id": "d",
+          "text": "Door samen met anderen te onderzoeken wat je voorbeeldig vindt, zodat je ervaring intersubjectief wordt."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "De deugdethiek is een concrete ethiek: eerst ontmoet je voorbeelden, pas daarna ontdek je waarvan ze een voorbeeld zijn. \"Eerst heb je een vriend, en dan ontdek je wat vriendschap is.\"",
+      "optionFeedback": {
+        "b": "Er bestaat geen uitputtende lijst met alle deugden; zelfs bij Aristoteles niet."
+      },
+      "difficulty": 2,
+      "tags": [
+        "welke deugden",
+        "voorbeelden"
+      ],
+      "source": "Les 6, dia 11; Van Tongeren, Deugdelijk leven, H5, p. 67-68"
+    },
+    {
+      "id": "h07-q041",
+      "type": "single",
+      "question": "Welk paar geeft dia 11 als voorbeeld van **actuele** deugden (naast \"tijdloze\" zoals rechtvaardigheid en moed)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Geloof en hoop"
+        },
+        {
+          "id": "b",
+          "text": "Rechtvaardigheid en moed"
+        },
+        {
+          "id": "c",
+          "text": "Tolerantie en trouw"
+        },
+        {
+          "id": "d",
+          "text": "Matigheid en verstandigheid"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Er is geen vaste lijst. Sommige deugden lijken tijdloos (rechtvaardigheid, moed), andere zijn eerder actueel, zoals tolerantie, openheid en trouw.",
+      "optionFeedback": {
+        "a": "Dat zijn theologale deugden, geen voorbeelden van actuele deugden op de dia.",
+        "b": "Die worden net als \"tijdloze\" deugden genoemd.",
+        "d": "Dat zijn kardinale deugden."
+      },
+      "difficulty": 1,
+      "tags": [
+        "welke deugden",
+        "tijdloos en actueel"
+      ],
+      "source": "Les 6, dia 11"
+    },
+    {
+      "id": "h07-q042",
+      "type": "single",
+      "question": "Volgens Van Tongeren dachten verschillende auteurs bij \"moed\" aan verschillende figuren. Welke koppeling klopt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aristoteles aan de Greenpeace-activist, Thomas aan de verzetsstrijder."
+        },
+        {
+          "id": "b",
+          "text": "Beiden dachten uitsluitend aan sporters."
+        },
+        {
+          "id": "c",
+          "text": "Aristoteles aan de soldaat in de oorlog, Thomas van Aquino aan de martelaar tijdens de vervolging."
+        },
+        {
+          "id": "d",
+          "text": "Aristoteles aan de martelaar, Thomas aan de soldaat."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Ook al zien we moed in andere situaties, we herkennen nog steeds hetzelfde patroon: weten te handelen in een situatie van gevaar, met het goede doel voor ogen, in het midden tussen roekeloosheid en lafheid.",
+      "optionFeedback": {
+        "a": "Verzetsstrijders en activisten zijn de figuren waar wij vandaag eerder aan denken.",
+        "b": "Sporters worden niet genoemd als voorbeeld van moed bij deze auteurs.",
+        "d": "Omgekeerd: de soldaat hoort bij Aristoteles, de martelaar bij Thomas."
+      },
+      "difficulty": 2,
+      "tags": [
+        "moed",
+        "tijdsgebonden"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 68-69"
+    },
+    {
+      "id": "h07-q043",
+      "type": "multiple",
+      "question": "Aristoteles beschrijft karakterdeugden als een midden tussen twee uitersten. Welke koppelingen zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moed: tussen roekeloze overmoed en lafheid"
+        },
+        {
+          "id": "b",
+          "text": "Matigheid: tussen moed en lafheid"
+        },
+        {
+          "id": "c",
+          "text": "Vrijgevigheid: tussen verkwistende spilzucht en gierigheid"
+        },
+        {
+          "id": "d",
+          "text": "Vriendelijkheid: tussen overmatig beleefde vleierij en twistzieke norsheid"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Volgens Aristoteles is elke karakterdeugd een midden. Andere voorbeelden: oprechte waarheidsliefde (tussen grootspraak en valse bescheidenheid), zachtmoedige bedaardheid (tussen opvliegendheid en gelatenheid).",
+      "optionFeedback": {
+        "b": "Matigheid ligt tussen onmatige bevrediging van zintuiglijke verlangens en volstrekte ongevoeligheid ervoor, niet tussen moed en lafheid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Aristoteles",
+        "karakterdeugden",
+        "midden"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 69-70"
+    },
+    {
+      "id": "h07-q044",
+      "type": "single",
+      "question": "Aristoteles noemt **nemesis** als deugd. Wat bedoelt hij daarmee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een oprechte verontwaardiging over onverdiend succes van anderen; het midden tussen afgunst en leedvermaak."
+        },
+        {
+          "id": "b",
+          "text": "Het verlangen naar wraak op wie je onrecht heeft aangedaan."
+        },
+        {
+          "id": "c",
+          "text": "De bereidheid om andermans succes altijd toe te juichen."
+        },
+        {
+          "id": "d",
+          "text": "De aartsvijand van een persoon."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Nemesis is het gevoel van onrechtvaardigheid tegenover succes dat anderen onverdiend krijgen. Het is een kwaliteit om niet blij te zijn met onrechtvaardig verkregen succes.",
+      "optionFeedback": {
+        "b": "Wraak is geen deugd bij Aristoteles; nemesis gaat over verontwaardiging bij onverdiend succes.",
+        "c": "Nemesis is net het niet blij zijn met onrechtvaardig verkregen succes.",
+        "d": "Dat is de hedendaagse betekenis van \"nemesis\", niet die van Aristoteles."
+      },
+      "difficulty": 2,
+      "tags": [
+        "nemesis",
+        "Aristoteles"
+      ],
+      "source": "Les 6, dia 11; Van Tongeren, Deugdelijk leven, H5, p. 70"
+    },
+    {
+      "id": "h07-q045",
+      "type": "truefalse",
+      "question": "Aristoteles geeft een vaste, afgesloten lijst van deugden die voor alle tijden geldt.",
+      "correct": [
+        false
+      ],
+      "explanation": "Ook bij Aristoteles is er geen vaste lijst. Hij onderscheidt intellectuele deugden (theoretisch en praktisch verstand) en karakterdeugden (zoals moed, vrijgevigheid, vriendelijkheid, nemesis).",
+      "difficulty": 1,
+      "tags": [
+        "Aristoteles",
+        "welke deugden"
+      ],
+      "source": "Les 6, dia 11"
+    },
+    {
+      "id": "h07-q046",
+      "type": "multiple",
+      "question": "Welke deugden behoren tot de vier kardinale deugden? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rechtvaardigheid"
+        },
+        {
+          "id": "b",
+          "text": "Matigheid"
+        },
+        {
+          "id": "c",
+          "text": "Verstandigheid"
+        },
+        {
+          "id": "d",
+          "text": "Liefde"
+        },
+        {
+          "id": "e",
+          "text": "Hoop"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "De vier kardinale deugden zijn verstandigheid, moed, matigheid en rechtvaardigheid. Geloof, hoop en liefde zijn de theologale deugden.",
+      "optionFeedback": {
+        "d": "Liefde is een theologale deugd, geen kardinale.",
+        "e": "Hoop is een theologale deugd (met geloof en liefde), geen kardinale."
+      },
+      "difficulty": 1,
+      "tags": [
+        "kardinale deugden"
+      ],
+      "source": "Les 6, dia 12; quiz H7"
+    },
+    {
+      "id": "h07-q047",
+      "type": "single",
+      "question": "Wie noemde de vier kardinale deugden voor het eerst als groep, en wie gaf ze de naam \"kardinaal\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ambrosius noemde ze als groep; Plato gaf ze de naam."
+        },
+        {
+          "id": "b",
+          "text": "Thomas van Aquino noemde ze als groep; Paulus gaf ze de naam."
+        },
+        {
+          "id": "c",
+          "text": "Aristoteles noemde ze als groep; Augustinus gaf ze de naam."
+        },
+        {
+          "id": "d",
+          "text": "Plato noemde ze als groep; Ambrosius (340-397) gaf ze de naam."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De groepering komt van Plato (4e eeuw v.C.). Pas in de 4e eeuw n.C. kreeg ze de naam \"kardinale\" deugden, van Ambrosius, bisschop van Milaan en Latijnse kerkvader.",
+      "optionFeedback": {
+        "a": "Omgekeerd: Plato (4e eeuw v.C.) eerst, de naam pas in de 4e eeuw n.C. door Ambrosius.",
+        "b": "Thomas werkte ze later uit; Paulus is verbonden aan de theologale triade geloof, hoop en liefde.",
+        "c": "Niet Aristoteles maar zijn tijdgenoot Plato noemde ze eerst als groep, en de naam komt van Ambrosius."
+      },
+      "difficulty": 1,
+      "tags": [
+        "kardinale deugden",
+        "Ambrosius",
+        "Plato"
+      ],
+      "source": "Les 6, dia 12; Van Tongeren, Deugdelijk leven, H5, p. 71"
+    },
+    {
+      "id": "h07-q048",
+      "type": "single",
+      "question": "Waar verwijst de term \"kardinaal\" (van het Latijnse *cardo*) naar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Naar het hart (cor), omdat het gevoelsdeugden zijn."
+        },
+        {
+          "id": "b",
+          "text": "Naar een scharnier of spil: het zijn de deugden waar het deugdzame leven om draait."
+        },
+        {
+          "id": "c",
+          "text": "Naar de kardinalen van de katholieke kerk, die ze opstelden."
+        },
+        {
+          "id": "d",
+          "text": "Naar de vier windrichtingen."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Cardo betekent spil of scharnier. De kardinale deugden zijn de scharnierdeugden waar alles rond draait.",
+      "optionFeedback": {
+        "a": "Cardo betekent scharnier, niet hart.",
+        "c": "De naam komt van \"cardo\" (scharnier), niet van de kerkelijke titel.",
+        "d": "Dat is een verwarring met de \"kardinale punten\"; in de cursus gaat het om het scharnier."
+      },
+      "difficulty": 1,
+      "tags": [
+        "kardinale deugden",
+        "etymologie"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 71; transcript les 6"
+    },
+    {
+      "id": "h07-q049",
+      "type": "multiple",
+      "question": "De kardinale deugden spreken vier niveaus van het menszijn aan. Welke koppelingen zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moed: gemoed, het psychische"
+        },
+        {
+          "id": "b",
+          "text": "Rechtvaardigheid: houdt alles samen"
+        },
+        {
+          "id": "c",
+          "text": "Matigheid: begeerte, het lichamelijke"
+        },
+        {
+          "id": "d",
+          "text": "Verstandigheid: begeerte, het lichamelijke"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "De kardinale deugden vormen een ordelijk geheel: matigheid (begeerte, lichaam), moed (gemoed, psyche), verstandigheid (verstand) en rechtvaardigheid, die alles samenhoudt.",
+      "optionFeedback": {
+        "d": "Verstandigheid spreekt het verstand aan; begeerte hoort bij matigheid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kardinale deugden",
+        "niveaus van het menszijn",
+        "Plato"
+      ],
+      "source": "Les 6, dia 13; quiz H7"
+    },
+    {
+      "id": "h07-q050",
+      "type": "single",
+      "question": "Volgens Plato is er een parallel tussen de structuur van de samenleving en die van de mens. Wanneer is een mens volgens deze visie rechtvaardig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wanneer de drie lagen (begeerte, gemoed, verstand) in hem op de juiste manier geordend zijn, met het hoofd boven de buik."
+        },
+        {
+          "id": "b",
+          "text": "Wanneer de begeerte de leiding neemt over het verstand."
+        },
+        {
+          "id": "c",
+          "text": "Wanneer hij zich volledig terugtrekt uit de samenleving."
+        },
+        {
+          "id": "d",
+          "text": "Wanneer hij alle wetten van de staat letterlijk volgt, ongeacht hun inhoud."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Zoals een staat rechtvaardig is als iedereen zijn plaats kent (werkers, soldaten, wijzen), is een mens rechtvaardig als begeerte (buik), gemoed (hart) en verstand (hoofd) juist geordend zijn.",
+      "optionFeedback": {
+        "b": "Wanneer het hoofd aan de buik onderworpen wordt, is die mens net \"niet in orde\".",
+        "c": "Plato koppelt de rechtvaardige mens net aan de rechtvaardige staat.",
+        "d": "Rechtvaardigheid gaat bij Plato over de juiste ordening van de onderdelen, niet over letterlijke wetsgetrouwheid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Plato",
+        "rechtvaardigheid",
+        "Politeia"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 72-73"
+    },
+    {
+      "id": "h07-q051",
+      "type": "single",
+      "question": "Bij Plato worden de lagen van de mens symbolisch gelokaliseerd. Welke koppeling is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Begeerte: hart (moed); gemoed: buik (matigheid); verstand: hoofd (verstandigheid)"
+        },
+        {
+          "id": "b",
+          "text": "Begeerte: buik (rechtvaardigheid); gemoed: hart (matigheid); verstand: hoofd (moed)"
+        },
+        {
+          "id": "c",
+          "text": "Begeerte: hoofd (verstandigheid); gemoed: hart (moed); verstand: buik (matigheid)"
+        },
+        {
+          "id": "d",
+          "text": "Begeerte: buik (matigheid); gemoed: hart (moed); verstand: hoofd (verstandigheid)"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De laag van de begeerte (buik) is het domein van de matigheid, die van het gemoed (hart) van de moed, die van het verstand (hoofd) van de verstandigheid. Rechtvaardigheid zorgt dat alles zijn plaats heeft.",
+      "optionFeedback": {
+        "a": "Gemoed (de oorsprong van verontwaardiging) wordt in het hart gesitueerd, begeerte in de buik.",
+        "b": "De deugden zijn verkeerd toegewezen; rechtvaardigheid heeft geen eigen laag maar ordent het geheel.",
+        "c": "Het verstand zit in het hoofd, niet in de buik."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Plato",
+        "niveaus van het menszijn"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 73"
+    },
+    {
+      "id": "h07-q052",
+      "type": "truefalse",
+      "question": "Rechtvaardigheid wordt de hoogste deugd genoemd omdat zij ervoor zorgt dat alle onderdelen hun juiste plaats hebben.",
+      "correct": [
+        true
+      ],
+      "explanation": "Rechtvaardigheid heeft geen eigen laag zoals de andere drie, maar zorgt dat begeerte, gemoed en verstand (en in de staat: werkers, soldaten en wijzen) juist geordend zijn.",
+      "difficulty": 2,
+      "tags": [
+        "rechtvaardigheid",
+        "hoogste deugd"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 72-73"
+    },
+    {
+      "id": "h07-q053",
+      "type": "multiple",
+      "question": "Welke uitspraken over de matigheid (temperantia) kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze is de kunst om in de juiste mate te genieten van wat de zintuigen geven: op het juiste moment en in de juiste omstandigheden."
+        },
+        {
+          "id": "b",
+          "text": "Hoe minder je geniet, hoe deugdzamer je bent."
+        },
+        {
+          "id": "c",
+          "text": "Zowel te veel als te weinig genieten is volgens de klassieke deugdethiek een ondeugd."
+        },
+        {
+          "id": "d",
+          "text": "Ze wordt vaak afgebeeld met een zandloper in de hand."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Matigheid is \"de kunst van het genoeg\": niet te veel en niet te weinig, alles op zijn juiste tijd. De docent past ze ook toe op het consumeren van beelden en informatie.",
+      "optionFeedback": {
+        "b": "Dat is de ascetische traditie waar de klassieke deugdethiek zich net tegen afzet."
+      },
+      "difficulty": 2,
+      "tags": [
+        "matigheid"
+      ],
+      "source": "Les 6, dia 13; Van Tongeren, Deugdelijk leven, H5, p. 71; transcript les 6"
+    },
+    {
+      "id": "h07-q054",
+      "type": "single",
+      "question": "Welke beschrijving van moed sluit het best aan bij de cursus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je zonder nadenken in het gevaar storten."
+        },
+        {
+          "id": "b",
+          "text": "Nooit angst voelen."
+        },
+        {
+          "id": "c",
+          "text": "Elk gevaar vermijden om jezelf te beschermen."
+        },
+        {
+          "id": "d",
+          "text": "Je bewust zijn van het gevaar en toch, na afweging, de juiste beslissing durven nemen."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Moed houdt het midden tussen lafheid en overmoed. Wie het gevaar in de ogen kijkt en na een risicoanalyse de juiste beslissing neemt, is moedig.",
+      "optionFeedback": {
+        "a": "Dat is overmoed of dwaasheid, het ene uiterste.",
+        "b": "Moed betekent niet dat je geen angst hebt, maar dat je juist handelt ondanks het gevaar.",
+        "c": "Bij het eerste gevaar weglopen is lafheid, het andere uiterste."
+      },
+      "difficulty": 2,
+      "tags": [
+        "moed",
+        "midden"
+      ],
+      "source": "Transcript les 6; Van Tongeren, Deugdelijk leven, H5, p. 70"
+    },
+    {
+      "id": "h07-q055",
+      "type": "multiple",
+      "question": "Welke uitspraken over rechtvaardigheid als kardinale deugd kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Distributieve rechtvaardigheid verdeelt naar verdienste."
+        },
+        {
+          "id": "b",
+          "text": "In specifieke zin is rechtvaardigheid: wat gelijkheid brengt."
+        },
+        {
+          "id": "c",
+          "text": "Retributieve rechtvaardigheid verdeelt goederen gelijk over iedereen, ongeacht verdienste."
+        },
+        {
+          "id": "d",
+          "text": "In algemene zin betekent rechtvaardigheid: handelen volgens de wet."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Rechtvaardigheid is algemeen (volgens de wet) en specifiek (gelijkheid). Die specifieke rechtvaardigheid is distributief (ieder volgens verdienste) of retributief (onrecht herstellen).",
+      "optionFeedback": {
+        "c": "Retributieve rechtvaardigheid gaat over het herstellen van onrecht (\"mathematisch\"), niet over een gelijke verdeling van goederen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "rechtvaardigheid",
+        "distributief",
+        "retributief"
+      ],
+      "source": "Les 6, dia 12; quiz H7"
+    },
+    {
+      "id": "h07-q056",
+      "type": "single",
+      "question": "Een bedrijf vraagt zich af hoeveel meer een ingenieur mag verdienen dan een lid van het onderhoudspersoneel. Over welke vorm van rechtvaardigheid gaat deze vraag?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Algemene rechtvaardigheid als handelen volgens de wet"
+        },
+        {
+          "id": "b",
+          "text": "Retributieve rechtvaardigheid"
+        },
+        {
+          "id": "c",
+          "text": "Commutatieve rechtvaardigheid bij vrijwillige ruil"
+        },
+        {
+          "id": "d",
+          "text": "Distributieve rechtvaardigheid"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Distributieve (verdelende) rechtvaardigheid geeft ieder naar verdienste. De docent gebruikt precies dit voorbeeld van loonverschillen binnen een bedrijf.",
+      "optionFeedback": {
+        "a": "Het gaat hier niet om wetsgetrouwheid maar om een verdeling naar verdienste.",
+        "b": "Retributieve rechtvaardigheid gaat over het herstellen van onrecht of schade, niet over het verdelen van loon.",
+        "c": "Commutatieve rechtvaardigheid is bij Thomas de herstellende of ruilrechtvaardigheid; het verdelen van goederen naar verdienste is distributief."
+      },
+      "difficulty": 2,
+      "tags": [
+        "rechtvaardigheid",
+        "distributief"
+      ],
+      "source": "Les 6, dia 12; transcript les 6"
+    },
+    {
+      "id": "h07-q057",
+      "type": "single",
+      "question": "Iemand steelt je fiets. Volgens de retributieve (correctieve) rechtvaardigheid wordt het onrecht hersteld wanneer...",
+      "options": [
+        {
+          "id": "a",
+          "text": "...de geleden schade precies wordt vergoed: een mathematische gelijkheid."
+        },
+        {
+          "id": "b",
+          "text": "...de schade vergoed wordt naar verhouding van wat de dader verdient."
+        },
+        {
+          "id": "c",
+          "text": "...iedereen in de stad evenveel fietsen krijgt."
+        },
+        {
+          "id": "d",
+          "text": "...de dader zo zwaar mogelijk gestraft wordt, ongeacht de schade."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Bij distributieve rechtvaardigheid is de gelijkheid proportioneel (naar verdienste); bij correctieve of retributieve rechtvaardigheid mathematisch: de geleden schade moet precies vergoed worden.",
+      "optionFeedback": {
+        "b": "Een proportionele gelijkheid naar verdienste hoort bij de distributieve rechtvaardigheid.",
+        "c": "Dat is geen herstel van een concreet onrecht.",
+        "d": "Correctieve rechtvaardigheid zoekt gelijkheid (de schade precies vergoeden), geen maximale straf."
+      },
+      "difficulty": 2,
+      "tags": [
+        "rechtvaardigheid",
+        "retributief"
+      ],
+      "source": "Les 6, dia 12; Van Tongeren, Deugdelijk leven, H5, p. 72"
+    },
+    {
+      "id": "h07-q058",
+      "type": "truefalse",
+      "question": "Bij distributieve rechtvaardigheid is de gelijkheid volgens Van Tongeren mathematisch: iedereen krijgt exact hetzelfde.",
+      "correct": [
+        false
+      ],
+      "explanation": "Bij de verdelende rechtvaardigheid is de gelijkheid relatief of proportioneel: naarmate iemand meer waard is, moet hij meer krijgen. De mathematische gelijkheid hoort bij de correctieve rechtvaardigheid.",
+      "difficulty": 3,
+      "tags": [
+        "rechtvaardigheid",
+        "distributief"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 72"
+    },
+    {
+      "id": "h07-q059",
+      "type": "multiple",
+      "question": "Waarom noemt Van Tongeren rechtvaardigheid \"misschien wel de meest gecompliceerde deugd\"? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ze zowel een algemene betekenis (overeenkomstig de wet) als een specifieke betekenis (gelijkheid) heeft."
+        },
+        {
+          "id": "b",
+          "text": "Omdat de specifieke rechtvaardigheid zich nog eens splitst in een verdelende en een herstellende vorm."
+        },
+        {
+          "id": "c",
+          "text": "Omdat Aristoteles er geen enkel boek aan wijdde."
+        },
+        {
+          "id": "d",
+          "text": "Omdat ze niet alleen een houding van een deugdzaam mens is, maar ook een bepaalde orde in een samenleving."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Anders dan de andere deugden slaat rechtvaardigheid ook op een maatschappelijke orde, en ze kent meerdere betekenissen en soorten. Aristoteles noemt haar de hoogste deugd.",
+      "optionFeedback": {
+        "c": "Aristoteles wijdt boek V van de Ethica Nicomachea in zijn geheel aan de rechtvaardigheid."
+      },
+      "difficulty": 3,
+      "tags": [
+        "rechtvaardigheid"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 71-72"
+    },
+    {
+      "id": "h07-q060",
+      "type": "single",
+      "question": "Welke Latijnse benaming hoort bij de matigheid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prudentia"
+        },
+        {
+          "id": "b",
+          "text": "Justitia"
+        },
+        {
+          "id": "c",
+          "text": "Temperantia"
+        },
+        {
+          "id": "d",
+          "text": "Fortitudo"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Moed: andreia/fortitudo; matigheid: soophrosyne/temperantia; rechtvaardigheid: dikaiosyne/justitia; verstandigheid: phronesis/prudentia.",
+      "optionFeedback": {
+        "a": "Prudentia is verstandigheid.",
+        "b": "Justitia is rechtvaardigheid.",
+        "d": "Fortitudo is moed of dapperheid."
+      },
+      "difficulty": 1,
+      "tags": [
+        "kardinale deugden",
+        "terminologie"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 71"
+    },
+    {
+      "id": "h07-q061",
+      "type": "single",
+      "question": "Thomas van Aquino werkt de vier kardinale deugden in de *Summa Theologiae* uit tot een netwerk van tientallen deugden. Hoe doet hij dat?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hij leidt alle deugden af uit de générosité."
+        },
+        {
+          "id": "b",
+          "text": "Hij deelt elke kardinale deugd op drie manieren onder: naar haar noodzakelijke bestanddelen, naar haar soorten en naar haar mogelijke uitwerkingen."
+        },
+        {
+          "id": "c",
+          "text": "Hij voegt aan elke kardinale deugd willekeurig nieuwe deugden toe die met de oorspronkelijke niets te maken hebben."
+        },
+        {
+          "id": "d",
+          "text": "Hij schaft de kardinale deugden af en vervangt ze door de theologale."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Zoals een huis bestanddelen heeft (fundament, muren, dak), dieren soorten (paarden, koeien) en iets toepassingen kent, deelt Thomas elke kardinale deugd op die drie manieren onder.",
+      "optionFeedback": {
+        "a": "De générosité als kerndeugd hoort bij Descartes, niet bij Thomas.",
+        "c": "De nieuwe deugden worden net uit de vier afgeleid; zo blijkt dat ze terecht \"kardinaal\" heten.",
+        "d": "Thomas behoudt de kardinale deugden en voegt er de theologale aan toe."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Thomas van Aquino",
+        "kardinale deugden"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 74"
+    },
+    {
+      "id": "h07-q062",
+      "type": "multiple",
+      "question": "Wat zegt Thomas van Aquino over de onderverdeling van de rechtvaardigheid? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recht doen aan God vraagt de deugd van de eerbied; de houding tegenover bloedverwanten noemt hij piëteit."
+        },
+        {
+          "id": "b",
+          "text": "Als soorten onderscheidt hij de distributieve en de commutatieve (herstellende of ruil-) rechtvaardigheid."
+        },
+        {
+          "id": "c",
+          "text": "De rechtvaardigheid levert bij hem de minste onderverdelingen op."
+        },
+        {
+          "id": "d",
+          "text": "Als bestanddelen noemt hij het vermijden van het kwaad en het doen van het goede."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "De rechtvaardigheid blijkt bij Thomas de meeste onderverdelingen op te leveren, wat haar status als hoogste deugd bevestigt.",
+      "optionFeedback": {
+        "c": "Ze levert net de meeste onderverdelingen op, wat haar status van hoogste deugd bevestigt."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Thomas van Aquino",
+        "rechtvaardigheid"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 75"
+    },
+    {
+      "id": "h07-q063",
+      "type": "single",
+      "question": "Waarom behandelt Thomas van Aquino de verstandigheid als eerste van de kardinale deugden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ze een theologale deugd is."
+        },
+        {
+          "id": "b",
+          "text": "Omdat Plato haar als enige vermeldde."
+        },
+        {
+          "id": "c",
+          "text": "Omdat ze vereist is voor de andere deugden."
+        },
+        {
+          "id": "d",
+          "text": "Omdat ze de minst belangrijke is en zo snel afgehandeld kan worden."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Zonder verstandigheid weten de andere deugden niet wat ze moeten doen; daarom komt ze bij Thomas als eerste.",
+      "optionFeedback": {
+        "a": "Verstandigheid is een kardinale, geen theologale deugd.",
+        "b": "Plato noemde alle vier; de reden is dat verstandigheid vereist is voor de andere.",
+        "d": "Het omgekeerde: ze komt eerst omdat alle andere deugden haar nodig hebben."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Thomas van Aquino",
+        "verstandigheid"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 75"
+    },
+    {
+      "id": "h07-q064",
+      "type": "single",
+      "question": "Welke auteur publiceerde in 1995 een bestseller over een twintigtal deugden, waaronder compassie, barmhartigheid en de liefde als agapè?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Paul van Tongeren"
+        },
+        {
+          "id": "b",
+          "text": "André Comte-Sponville"
+        },
+        {
+          "id": "c",
+          "text": "Thomas van Aquino"
+        },
+        {
+          "id": "d",
+          "text": "René Descartes"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "In zijn Kleine verhandeling over de grote deugden bespreekt Comte-Sponville naast de kardinale deugden ook deugden als beleefdheid, trouw, tolerantie, humor, en nieuwe soorten zoals compassie, barmhartigheid en agapè.",
+      "optionFeedback": {
+        "a": "Van Tongeren is de auteur van het handboek dat Comte-Sponville bespreekt.",
+        "c": "Thomas schreef de Summa Theologiae in de 13e eeuw.",
+        "d": "Descartes schreef Passions de l'Âme (17e eeuw) en maakt de générosité tot centrale deugd."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Comte-Sponville",
+        "eigentijdse deugden"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 76-77"
+    },
+    {
+      "id": "h07-q065",
+      "type": "single",
+      "question": "Wat ontbreekt volgens dia 14 in de klassieke beschrijving van de goede mens, die \"goed weet te denken\" en \"het goede weet na te streven\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het naleven van een uitgebreid stel regels."
+        },
+        {
+          "id": "b",
+          "text": "Het vermogen om gevoelens te ervaren."
+        },
+        {
+          "id": "c",
+          "text": "Kennis van de natuurwetenschappen."
+        },
+        {
+          "id": "d",
+          "text": "Het goede willen: niet alleen de keuzes kennen, maar ook echt kiezen."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De klassieke filosofie is optimistisch: wie het goede kent, zal ernaar streven. Wat ontbreekt is het goede willen, dat actiever is dan er alleen naar streven.",
+      "optionFeedback": {
+        "a": "Meer regels is een van de twee antwoorden op ons onvermogen, maar niet wat in de klassieke beschrijving ontbreekt.",
+        "b": "Gevoel en streven waren in de klassieke ethiek wel aanwezig; de wil had geen eigen plaats.",
+        "c": "Wetenschappelijke kennis is niet wat ontbreekt; het gaat om de wil."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugden van de wil",
+        "klassieke filosofie"
+      ],
+      "source": "Les 6, dia 14"
+    },
+    {
+      "id": "h07-q066",
+      "type": "multiple",
+      "question": "Welke uitspraken over de wil en de klassieke (Griekse) ethiek kloppen volgens Van Tongeren? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Willen is rationeler en actiever dan voelen: het laat zich niet meeslepen maar bepaalt zichzelf."
+        },
+        {
+          "id": "b",
+          "text": "Willen beschouwt niet de mogelijkheden zoals het denken, maar kiest eruit."
+        },
+        {
+          "id": "c",
+          "text": "Veel klassieke ethiek heeft een intellectualistisch karakter: wie niet deugt, moet in de eerste plaats \"naar school\"."
+        },
+        {
+          "id": "d",
+          "text": "Bij Aristoteles heeft de wil een eigen, afzonderlijk domein naast denken en streven."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "De klassieke antropologie zag de mens als denken en streven. Het idee dat je het goede wel weet maar het desondanks niet wilt, kwam niet in het hoofd van deze intellectualistische ethici op.",
+      "optionFeedback": {
+        "d": "Bij Aristoteles is de wil niet afwezig, maar heeft hij geen eigen afzonderlijke plaats; er is eerder een overlap van denken en streven."
+      },
+      "difficulty": 3,
+      "tags": [
+        "wil",
+        "intellectualisme"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 77-78"
+    },
+    {
+      "id": "h07-q067",
+      "type": "truefalse",
+      "question": "Volgens de klassieke oudheid is kwaad doen in essentie een gebrek aan inzicht of een vergissing.",
+      "correct": [
+        true
+      ],
+      "explanation": "De klassieke denkers meenden: wie het goede kent, zal het ook doen. Kwaad was dus een vergissing of onwetendheid. Augustinus brak met die visie.",
+      "difficulty": 2,
+      "tags": [
+        "deugden van de wil",
+        "klassieke filosofie"
+      ],
+      "source": "Les 6, dia 14-15"
+    },
+    {
+      "id": "h07-q068",
+      "type": "single",
+      "question": "Wat is volgens Augustinus de meest adequate verklaring voor het bestaan van kwaad handelen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kwaad ontstaat wanneer sociale structuren mensen verhinderen het goede na te streven."
+        },
+        {
+          "id": "b",
+          "text": "Kwaad kan voortkomen uit een bewuste en vrije keuze die ingaat tegen het gekende goede."
+        },
+        {
+          "id": "c",
+          "text": "Kwaad is in essentie het gevolg van een verkeerde inschatting van wat werkelijk goed is."
+        },
+        {
+          "id": "d",
+          "text": "Kwaad is een noodzakelijk onderdeel van de kosmische orde."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Augustinus ontdekte de vrije wil: de mens kan zelf kiezen en zich dus ook van het gekende goede afkeren. Kwaad is een moedwillige opstand tegen het goede.",
+      "optionFeedback": {
+        "a": "Augustinus legt de oorsprong van het kwaad in de vrije wil, niet in sociale structuren.",
+        "c": "Dat is de klassieke (Griekse) visie die Augustinus net verwerpt.",
+        "d": "Voor Augustinus is kwaad een moedwillige opstand tegen het goede, geen noodzakelijk deel van de kosmos."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Augustinus",
+        "kwaad"
+      ],
+      "source": "Les 6, dia 15; voorbeeldvragen 2026"
+    },
+    {
+      "id": "h07-q069",
+      "type": "multiple",
+      "question": "Welke uitspraken over Augustinus kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Na een tumultueuze jeugd wist hij wat het goede was, maar deed hij het niet."
+        },
+        {
+          "id": "b",
+          "text": "Hij leefde van 354 tot 430 en werd later bisschop (van Hippo, in Noord-Afrika)."
+        },
+        {
+          "id": "c",
+          "text": "Hij leefde in de 13e eeuw en schreef de *Summa Theologiae*."
+        },
+        {
+          "id": "d",
+          "text": "Over die ervaring schreef hij zijn *Confessiones* (Belijdenissen)."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Augustinus is een van de invloedrijkste vroegchristelijke denkers. Vanuit zijn eigen existentiële ervaring (\"ik wist wel wat goed was, maar ik deed het niet\") ontdekte hij de vrije wil.",
+      "optionFeedback": {
+        "c": "Dat is Thomas van Aquino (1225-1274)."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Augustinus",
+        "vrije wil"
+      ],
+      "source": "Les 6, dia 15; transcript les 6"
+    },
+    {
+      "id": "h07-q070",
+      "type": "multiple",
+      "question": "Augustinus besluit dat het echte kwaad een eigen oorsprong moet hebben: de wil. Welke redeneringen ondersteunen dat? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het kwaad brengt geen vervulling, dus het komt ook niet zomaar uit de begeerte."
+        },
+        {
+          "id": "b",
+          "text": "Het kwaad is onverstandig, dus het kan niet uit het verstand komen."
+        },
+        {
+          "id": "c",
+          "text": "Het kwaad is een vergissing, dus volstaat beter onderwijs."
+        },
+        {
+          "id": "d",
+          "text": "Hij zag zelf dat zijn denken in conflict was met zijn voelen, en dat conflict vroeg om een derde instantie."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Het kwaad is onverstandig (dus niet van het verstand) en onbevredigend (dus niet van de begeerte). Het moet een eigen oorsprong hebben: de vrije wil, die in opstand kan komen tegen het denken.",
+      "optionFeedback": {
+        "c": "Dat is net de klassieke visie: kwaad als vergissing. Voor Augustinus is het echte kwaad geen vergissing maar een moedwillige overtreding."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Augustinus",
+        "kwaad",
+        "wil"
+      ],
+      "source": "Les 6, dia 15; Van Tongeren, Deugdelijk leven, H5, p. 78"
+    },
+    {
+      "id": "h07-q071",
+      "type": "single",
+      "question": "Hoe wordt het kwaad in religieuze, christelijke taal volgens Van Tongeren omschreven?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als een overtreding van de wet van de stadstaat."
+        },
+        {
+          "id": "b",
+          "text": "Als een tekort aan wetenschappelijke kennis."
+        },
+        {
+          "id": "c",
+          "text": "Als een natuurramp die buiten de mens om gebeurt."
+        },
+        {
+          "id": "d",
+          "text": "Als zonde: door de vrije wil keert de mens zich af van God, die hem met dit vermogen heeft uitgerust."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Wat het christendom zonde noemt, is opstand of verzet tegen het goede, een afkeer van God. Van Tongeren ziet dat als de intrede van een nieuw, monotheïstisch element in de Europese cultuur, dat ook in jodendom en islam terugkomt.",
+      "optionFeedback": {
+        "a": "Zonde gaat over de verhouding tot God, niet tot een stadstaat.",
+        "b": "Dat sluit aan bij het klassieke intellectualisme, niet bij het christelijke zondebegrip.",
+        "c": "Zonde is net een daad van de vrije wil, geen natuurgebeuren."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Augustinus",
+        "zonde"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 78"
+    },
+    {
+      "id": "h07-q072",
+      "type": "multiple",
+      "question": "Volgens Augustinus is de goede wil \"het enige dat echt goed is\". Welke uitspraken hierover kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De goede wil is een geschenk, een genade van Godswege."
+        },
+        {
+          "id": "b",
+          "text": "Alle andere vermogens, zoals verstand of moed, kunnen misbruikt worden; de goede wil niet."
+        },
+        {
+          "id": "c",
+          "text": "Deugdvol zijn betekent van goede wil zijn."
+        },
+        {
+          "id": "d",
+          "text": "De goede wil kun je door het verstand verwerven, met voldoende studie en redenering."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "De slimme misdadiger, de crimineel die zich niet laat afschrikken en de vriendelijke vleier tonen dat goede kwaliteiten slecht gebruikt kunnen worden. Alleen de goede wil niet; daarom ligt de kern van de deugd in de wil.",
+      "optionFeedback": {
+        "d": "Net het tegendeel: de goede wil kun je niet door het verstand verwerven. Het is genade."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Augustinus",
+        "goede wil"
+      ],
+      "source": "Les 6, dia 16; quiz H7"
+    },
+    {
+      "id": "h07-q073",
+      "type": "single",
+      "question": "Welk voorbeeld illustreert volgens Van Tongeren het best dat goede kwaliteiten slecht gebruikt kunnen worden, wat de goede wil niet kan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De rechtvaardigheid van een eerlijke rechter."
+        },
+        {
+          "id": "b",
+          "text": "De vriendelijkheid van de vleier."
+        },
+        {
+          "id": "c",
+          "text": "De hoop van een gelovige."
+        },
+        {
+          "id": "d",
+          "text": "De matigheid van iemand die gezond eet."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Van Tongeren noemt de slimme misdadiger, de crimineel die zich niet laat afschrikken door risico's, en de vriendelijkheid van de vleier: telkens een goede kwaliteit in dienst van een kwade bedoeling.",
+      "optionFeedback": {
+        "a": "Dat is een goed gebruik van een deugd, geen misbruik.",
+        "c": "Hoop is een theologale deugd en wordt hier niet als voorbeeld van misbruik gebruikt.",
+        "d": "Dat is geen voorbeeld van misbruik van een kwaliteit."
+      },
+      "difficulty": 3,
+      "tags": [
+        "goede wil",
+        "misbruik"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 79"
+    },
+    {
+      "id": "h07-q074",
+      "type": "single",
+      "question": "Hoe kun je volgens Augustinus en Van Tongeren de wil zo vormen dat hij het goede wil?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Door emoties te trainen via oefening en gewoontevorming."
+        },
+        {
+          "id": "b",
+          "text": "Niet door het verstand en niet door technieken om emoties te vormen; de wil is daarvoor afhankelijk van God (genade)."
+        },
+        {
+          "id": "c",
+          "text": "Door het verstand voldoende te scholen."
+        },
+        {
+          "id": "d",
+          "text": "Door strenge straffen en beloningen."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De wil kan niet door het verstand gevormd worden, want hij kan er net tegenin gaan. Ook emotietechnieken veronderstellen al een goede wil. Het religieuze antwoord: de wil is daarvoor afhankelijk van God.",
+      "optionFeedback": {
+        "a": "Het goede gebruik van die technieken veronderstelt net al een goed gevormde wil.",
+        "c": "De wil werd juist ontdekt als het vermogen dat tegen het verstand in kan gaan (\"ik weet wel dat het niet goed is, maar ik doe het toch\").",
+        "d": "Straffen en beloningen worden niet genoemd als manier om de wil te vormen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "goede wil",
+        "genade"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 79-80"
+    },
+    {
+      "id": "h07-q075",
+      "type": "single",
+      "question": "Petrus Lombardus stelde uit citaten van Augustinus een definitie van de deugd samen. Welk element van die definitie is volgens Van Tongeren het belangrijkste?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat het een houding is die het midden houdt tussen twee uitersten."
+        },
+        {
+          "id": "b",
+          "text": "Dat het een plicht is die voortvloeit uit de categorische imperatief."
+        },
+        {
+          "id": "c",
+          "text": "Dat het een kwaliteit is \"die God in ons zonder ons bewerkt\": de deugd is een genadegave."
+        },
+        {
+          "id": "d",
+          "text": "Dat het een gewoonte is die je door eigen kracht verwerft."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De definitie luidt: \"een goede kwaliteit van de geest, waardoor een mens juist leeft, die niemand ten kwade gebruikt en die God in ons zonder ons bewerkt\". Theologisch gesproken is de deugd een genadegave.",
+      "optionFeedback": {
+        "a": "Dat is de aristotelische definitie, niet die van Lombardus.",
+        "b": "Dat hoort bij Kant, niet bij Lombardus.",
+        "d": "Net het tegendeel: het laatste element zegt dat God het in ons zonder ons bewerkt."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Petrus Lombardus",
+        "definitie deugd",
+        "genade"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 80"
+    },
+    {
+      "id": "h07-q076",
+      "type": "single",
+      "question": "Hoe verschilt de visie van Augustinus op het verwerven van het goede van die van Aristoteles?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bij Aristoteles is de deugd een goddelijk geschenk; bij Augustinus is ze volledig zelf te trainen."
+        },
+        {
+          "id": "b",
+          "text": "Augustinus heeft een positiever mensbeeld dan Aristoteles."
+        },
+        {
+          "id": "c",
+          "text": "Bij Aristoteles train je karakterdeugden door oefening en voorbeelden; bij Augustinus kan de goede wil niet zelf gemaakt worden en moet hij geschonken worden."
+        },
+        {
+          "id": "d",
+          "text": "Beiden menen dat het goede doen volgt uit voldoende kennis."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Aristoteles: je kent het goede, traint je erin en wordt er alsmaar beter in. Augustinus: op een bepaald moment bots je op een grens; de goede wil moet je gegeven worden, al kun je er wel actief voor openstaan.",
+      "optionFeedback": {
+        "a": "Omgekeerd: voor Aristoteles is deugd noch aangeboren noch een goddelijk geschenk, maar geoefend.",
+        "b": "Augustinus werd later net verweten een negatief mensbeeld te hebben, tegenover het optimisme van Aristoteles.",
+        "d": "Dat geldt voor de klassieke traditie, maar Augustinus verwerpt dit net."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Augustinus",
+        "Aristoteles",
+        "mensbeeld"
+      ],
+      "source": "Transcript les 6"
+    },
+    {
+      "id": "h07-q077",
+      "type": "multiple",
+      "question": "Welke uitspraken over Thomas van Aquino (1225-1274) kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voor het ultieme doel ontvangt de mens hulp van God: niet verworven, maar ontvangen."
+        },
+        {
+          "id": "b",
+          "text": "De wil heeft wel hulp van buitenaf nodig: de wet, voor de rechtvaardigheid."
+        },
+        {
+          "id": "c",
+          "text": "Hij meent, net als Augustinus, dat de wil van nature verdorven is en enkel kwaad wil."
+        },
+        {
+          "id": "d",
+          "text": "Volgens hem is de menselijke wil altijd al op het goede gericht."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Thomas is \"te veel aristotelicus om Augustinus zonder meer te volgen, maar te veel christen om bij Aristoteles te blijven\". De wil wil het goede, maar heeft hulp nodig: de wet en, voor het hoogste doel, God.",
+      "optionFeedback": {
+        "c": "Thomas is positiever dan Augustinus: de wil is van nature op het goede gericht."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Thomas van Aquino",
+        "wil",
+        "wet"
+      ],
+      "source": "Les 6, dia 16; transcript les 6"
+    },
+    {
+      "id": "h07-q078",
+      "type": "single",
+      "question": "Iedereen weet dat veilig rijden belangrijk is, en wil dat ook. Toch zijn er snelheidslimieten. Hoe zou Thomas van Aquino de rol van zo'n verkeersregel zien?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als bewijs dat de mens van nature slecht is."
+        },
+        {
+          "id": "b",
+          "text": "Als de enige bron van onze kennis over wat goed is."
+        },
+        {
+          "id": "c",
+          "text": "Als overbodig, omdat de goede wil nooit hulp nodig heeft."
+        },
+        {
+          "id": "d",
+          "text": "Als een geheugensteun en duwtje in de rug voor onze goede wil om te doen wat we al weten dat goed is."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De wet is er niet om ons te zeggen wat goed is, want dat weten we eigenlijk wel. Ze geeft onze goede wil een duwtje in de rug, zoals een deadline helpt om werk af te maken.",
+      "optionFeedback": {
+        "a": "Thomas ziet de mens net als fundamenteel goed van wil.",
+        "b": "Volgens Thomas weten we zelf wel wat goed is; de wet bepaalt niet wat het goede leven is.",
+        "c": "De goede wil heeft volgens Thomas wel hulp van buitenaf nodig."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Thomas van Aquino",
+        "wet",
+        "casus"
+      ],
+      "source": "Transcript les 6"
+    },
+    {
+      "id": "h07-q079",
+      "type": "single",
+      "question": "Waarom heeft de wil volgens Thomas de autoriteit en de dwang van de wet nodig om de stap naar de rechtvaardigheid te zetten?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de mens van nature niet weet wat rechtvaardig is."
+        },
+        {
+          "id": "b",
+          "text": "Omdat rechtvaardigheid volgens Thomas geen deugd is."
+        },
+        {
+          "id": "c",
+          "text": "Omdat rechtvaardigheid van een andere orde is dan de andere praktische deugden: het gaat primair om de ander, en die stap zetten we niet zomaar uit onszelf."
+        },
+        {
+          "id": "d",
+          "text": "Omdat de wet de theologale deugden vervangt."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De eerste stap maakt de overgang van zorg voor zichzelf naar rechtvaardigheid. Omdat het daarbij om de ander gaat, hebben we de autoriteit en dwang van de wet nodig.",
+      "optionFeedback": {
+        "a": "Het probleem is niet onwetendheid; de wil moet de stap zetten van het goede voor zichzelf naar het goede voor anderen.",
+        "b": "Rechtvaardigheid is wel een deugd, zelfs de hoogste kardinale deugd.",
+        "d": "De wet helpt voor de rechtvaardigheid; voor het hoogste doel zijn de theologale deugden nodig."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Thomas van Aquino",
+        "rechtvaardigheid",
+        "wet"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 80"
+    },
+    {
+      "id": "h07-q080",
+      "type": "multiple",
+      "question": "Welke deugden zijn de drie theologale deugden? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoop"
+        },
+        {
+          "id": "b",
+          "text": "Rechtvaardigheid"
+        },
+        {
+          "id": "c",
+          "text": "Geloof"
+        },
+        {
+          "id": "d",
+          "text": "Liefde"
+        },
+        {
+          "id": "e",
+          "text": "Verstandigheid"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "De theologale deugden zijn geloof, hoop en liefde. Ze komen voor in de brieven van Paulus en zijn gericht op het hoogste doel van het leven.",
+      "optionFeedback": {
+        "b": "Rechtvaardigheid is een kardinale deugd.",
+        "e": "Verstandigheid is een kardinale deugd."
+      },
+      "difficulty": 1,
+      "tags": [
+        "theologale deugden"
+      ],
+      "source": "Les 6, dia 17"
+    },
+    {
+      "id": "h07-q081",
+      "type": "single",
+      "question": "Welke koppeling van de theologale deugden aan hun omschrijving is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Geloof: het vertrouwen dat het hoogste doel gerealiseerd wordt; liefde: het willen ervan; hoop: kennis ervan."
+        },
+        {
+          "id": "b",
+          "text": "Geloof: kennis van het hoogste doel; liefde: het willen van het hoogste doel; hoop: het vertrouwen dat het hoogste doel gerealiseerd kan worden."
+        },
+        {
+          "id": "c",
+          "text": "Geloof: het willen van het hoogste doel; liefde: kennis van het hoogste doel; hoop: het vertrouwen dat het gerealiseerd wordt."
+        },
+        {
+          "id": "d",
+          "text": "Geloof: het volgen van de wet; liefde: het matigen van de begeerte; hoop: moed tegenover gevaar."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Geloof heeft met het verstand en kennis te maken, liefde met de wil, en hoop is het vertrouwen dat het hoogste doel kan en zal worden gerealiseerd.",
+      "optionFeedback": {
+        "a": "Hoop en geloof zijn omgewisseld. Hoop is vertrouwen, geloof is kennis.",
+        "c": "Geloof en liefde zijn omgewisseld. Geloof heeft met kennis te maken, liefde met de wil.",
+        "d": "Dit verwart de theologale deugden met rechtvaardigheid, matigheid en moed."
+      },
+      "difficulty": 2,
+      "tags": [
+        "theologale deugden"
+      ],
+      "source": "Les 6, dia 17"
+    },
+    {
+      "id": "h07-q082",
+      "type": "truefalse",
+      "question": "Volgens Thomas van Aquino worden de theologale deugden niet verworven door oefening, maar ontvangen.",
+      "correct": [
+        true
+      ],
+      "explanation": "Onze wil kan uit zichzelf nooit zo ver over zichzelf heen reiken als het laatste doel (God). Alleen God kan ons daarop richten; die gerichtheid wordt ontvangen, niet verworven.",
+      "difficulty": 2,
+      "tags": [
+        "theologale deugden",
+        "Thomas van Aquino"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 80-81"
+    },
+    {
+      "id": "h07-q083",
+      "type": "multiple",
+      "question": "Thomas onderscheidt drie soorten deugden. Welke uitspraken hierover kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voor de intellectuele deugden en de karakterdeugden geldt wat Aristoteles erover zei."
+        },
+        {
+          "id": "b",
+          "text": "Geloof is de kennis van het hoogste doel, die pas mogelijk wordt wanneer het verstand zich laat leiden door de wil."
+        },
+        {
+          "id": "c",
+          "text": "Alle drie de soorten worden op dezelfde manier verworven: door onderricht en oefening."
+        },
+        {
+          "id": "d",
+          "text": "Daarnaast zijn er deugden van de wil, die niet op dezelfde manier tot stand komen."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Intellectuele deugden ontstaan door onderricht en oefening, karakterdeugden door opvoeding en oefening. De theologale deugden van de wil worden ontvangen.",
+      "optionFeedback": {
+        "c": "De deugden van de wil komen net niet op dezelfde manier tot stand; ze worden ontvangen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Thomas van Aquino",
+        "drie soorten deugden"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 80"
+    },
+    {
+      "id": "h07-q084",
+      "type": "truefalse",
+      "question": "Van Tongeren vermoedt dat de theologale deugden ook in een seculiere wereld niet zonder betekenis zijn.",
+      "correct": [
+        true
+      ],
+      "explanation": "Ook zonder religieus geloof zien we het voorbeeldige van mensen die zich bijna tegen beter weten in voor een zaak inzetten, bv. door geloof te houden in een betere wereld in de verschrikkingen van oorlog en concentratiekampen.",
+      "difficulty": 2,
+      "tags": [
+        "theologale deugden",
+        "seculier"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 81"
+    },
+    {
+      "id": "h07-q085",
+      "type": "single",
+      "question": "Comte-Sponville onderscheidt drie soorten liefde. Welke vorm is de liefde die zichzelf vergeet, niet nuttig of rationeel is, en zich toont in naastenliefde, barmhartigheid en vergeving?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eros"
+        },
+        {
+          "id": "b",
+          "text": "Agapè"
+        },
+        {
+          "id": "c",
+          "text": "Nemesis"
+        },
+        {
+          "id": "d",
+          "text": "Philia"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Comte-Sponville onderscheidt eros (verlangen naar wat je mist), philia (vriendschap) en agapè (de liefde die zichzelf vergeet). Agapè toont zich in naastenliefde, barmhartigheid en vergeving.",
+      "optionFeedback": {
+        "a": "Eros is de liefde van het verlangen naar wat je mist.",
+        "c": "Nemesis is bij Aristoteles de oprechte verontwaardiging, geen vorm van liefde.",
+        "d": "Philia is de liefde van de wederkerige gemeenschappelijkheid, de vriendschap."
+      },
+      "difficulty": 2,
+      "tags": [
+        "liefde",
+        "Comte-Sponville"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 81"
+    },
+    {
+      "id": "h07-q086",
+      "type": "single",
+      "question": "Ook Descartes en Kant geven de wil een centrale plaats (Kant: \"niets kan zonder restrictie voor goed gehouden worden, behalve een goede wil\"). Wat is het grote verschil met Augustinus en Thomas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bij Augustinus en Thomas leidt de ontdekking van de wil tot afhankelijkheid van God en genade; bij Descartes en Kant staat ze in het teken van menselijke autonomie en verantwoordelijkheid."
+        },
+        {
+          "id": "b",
+          "text": "Bij Descartes en Kant is de goede wil een genadegave van God."
+        },
+        {
+          "id": "c",
+          "text": "Descartes en Kant ontkennen dat de mens een wil heeft."
+        },
+        {
+          "id": "d",
+          "text": "Er is geen verschil: alle vier zien de deugd als genadegave."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De ontdekking van de wil leidde bij Augustinus en Thomas tot het besef dat we voor onze deugdzaamheid (mede) afhankelijk zijn van God; bij Descartes en Kant staat ze in het teken van de menselijke autonomie.",
+      "optionFeedback": {
+        "b": "Dat is de visie van Augustinus en Thomas, niet van Descartes en Kant.",
+        "c": "Ze ontkennen de wil niet; Kant opent zijn Grundlegung net met de goede wil.",
+        "d": "De moderne denkers leggen net de nadruk op autonomie."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Descartes",
+        "Kant",
+        "autonomie"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 81-83"
+    },
+    {
+      "id": "h07-q087",
+      "type": "single",
+      "question": "Wat is bij Descartes de centrale deugd, waaruit hij de andere deugden afleidt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De liefde als agapè."
+        },
+        {
+          "id": "b",
+          "text": "De matigheid: de kunst van het genoeg."
+        },
+        {
+          "id": "c",
+          "text": "De générosité: de achting voor zichzelf als een wezen dat zelf zijn wil kan bepalen, en het vaste besluit dat vermogen goed te gebruiken."
+        },
+        {
+          "id": "d",
+          "text": "De nemesis: de verontwaardiging over onverdiend succes."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Volgens Descartes is het enige dat ik zeker in mijn macht heb mijn wil. De kern van de deugd ligt in de vastbeslotenheid om enkel na te streven wat werkelijk nastrevenswaardig is en in mijn macht ligt.",
+      "optionFeedback": {
+        "a": "Agapè komt aan bod bij Comte-Sponville, niet als kerndeugd van Descartes.",
+        "b": "Matigheid is een kardinale deugd; bij Descartes is de générosité de kern.",
+        "d": "Nemesis is een deugd bij Aristoteles."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Descartes",
+        "générosité"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 82"
+    },
+    {
+      "id": "h07-q088",
+      "type": "truefalse",
+      "question": "In de ethiek van Kant staat niet de deugd maar de plicht centraal, omdat het in de moraal volgens hem niet om het geluk mag gaan.",
+      "correct": [
+        true
+      ],
+      "explanation": "Voor Aristoteles is deugd de manier om gelukkig te worden. Volgens Kant zouden morele geboden dan niet gelden voor wie niet in geluk geïnteresseerd is; daarom staat bij hem de plicht centraal.",
+      "difficulty": 3,
+      "tags": [
+        "Kant",
+        "plicht"
+      ],
+      "source": "Van Tongeren, Deugdelijk leven, H5, p. 83"
+    },
+    {
+      "id": "h07-q089",
+      "type": "single",
+      "question": "Welke twee antwoorden geeft de cursus op het menselijke onvermogen om het goede te doen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Meer regels en verboden, of overgave aan genade van elders (de transcendentie van ons verlangen naar het goede)."
+        },
+        {
+          "id": "b",
+          "text": "Relativisme, of absolutisme."
+        },
+        {
+          "id": "c",
+          "text": "Meer technologie, of meer wetenschappelijke kennis."
+        },
+        {
+          "id": "d",
+          "text": "Meer straffen, of meer beloningen."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Je kunt op het onvermogen reageren met meer regels en verboden, of met overgave aan de genade: aanvaarden dat ons verlangen naar het goede van elders komt. Dat laatste leidt naar het thema godsgeloof.",
+      "optionFeedback": {
+        "b": "Dit zijn geen antwoorden die de cursus hier geeft.",
+        "c": "Technologie en wetenschap worden niet als antwoord genoemd.",
+        "d": "Straffen en belonen zijn niet de twee antwoorden van dia 17."
+      },
+      "difficulty": 1,
+      "tags": [
+        "onvermogen",
+        "genade",
+        "regels"
+      ],
+      "source": "Les 6, dia 17; quiz H7"
+    },
+    {
+      "id": "h07-q090",
+      "type": "multiple",
+      "question": "Welke uitspraken over de twee antwoorden op ons onvermogen om het goede te doen kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De relatie tot die transcendente bron is volgens de docent geen causale relatie, maar een relatie van wat mij als geschenk toekomt."
+        },
+        {
+          "id": "b",
+          "text": "Het tweede antwoord gaat op zoek naar de bron van het goede en aanvaardt dat ons verlangen naar het goede ons van buitenaf geschonken wordt."
+        },
+        {
+          "id": "c",
+          "text": "Volgens Thomas zijn regels prima, maar ze geven enkel een duwtje in de rug en bepalen niet wat het goede leven is."
+        },
+        {
+          "id": "d",
+          "text": "Volgens de cursus volstaat meer regels maken altijd om het goede te verzekeren."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "De ervaring \"we weten wat goed is en toch doen we het niet\" is volgens de docent essentieel voor elke mens. Het antwoord van de genade verwijst naar een transcendentie, het onderwerp van de volgende les.",
+      "optionFeedback": {
+        "d": "De cursus stelt net een tweede antwoord tegenover meer regels: overgave aan genade."
+      },
+      "difficulty": 2,
+      "tags": [
+        "onvermogen",
+        "genade",
+        "transcendentie"
+      ],
+      "source": "Les 6, dia 17; transcript les 6"
+    },
+    {
+      "id": "h07-q091",
+      "type": "single",
+      "question": "Ford besloot een ontwerpfout aan de Pinto niet te corrigeren omdat de aanpassing duurder werd ingeschat dan de verwachte schadeclaims. Welke interpretatie sluit het best aan bij een deugdethische benadering?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De beslissing is problematisch omdat ze strijdig is met de geldende wetten."
+        },
+        {
+          "id": "b",
+          "text": "De beslissing is problematisch omdat de negatieve gevolgen voor slachtoffers niet zwaar genoeg doorwegen in de kosten-batenanalyse."
+        },
+        {
+          "id": "c",
+          "text": "De beslissing is problematisch omdat de onderliggende houding wijst op een tekort aan verantwoordelijkheid en zorg voor de veiligheid van anderen."
+        },
+        {
+          "id": "d",
+          "text": "De beslissing is problematisch omdat ze niet zonder contradictie als universele regel gewild kan worden."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De deugdethiek kijkt naar de houding van waaruit gehandeld wordt. De juiste handeling is die van iemand met de juiste houding; hier wijst de beslissing op een gebrek aan verantwoordelijkheid en zorg.",
+      "optionFeedback": {
+        "a": "Wetsgetrouwheid is niet de kern van de deugdethiek; die kijkt naar de houding.",
+        "b": "Dat is een utilitaristische kritiek op de berekening van gevolgen.",
+        "d": "Dat is een deontologische (kantiaanse) kritiek."
+      },
+      "difficulty": 3,
+      "tags": [
+        "casus",
+        "Ford Pinto",
+        "deugdethiek"
+      ],
+      "source": "Voorbeeldvragen 2026; Les 6, dia 8"
+    },
+    {
+      "id": "h07-q092",
+      "type": "multiple",
+      "question": "Welke van de volgende uitspraken passen het best bij een **deugdethische** redenering? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een filosoof is een te volgen gids omwille van de wijsheid die hij in zijn leven en werk toont."
+        },
+        {
+          "id": "b",
+          "text": "Ingenieur Boisjoly had ook kunnen oordelen dat een lancering niet kon, omdat hij als een eerlijk mens door het leven tracht te gaan."
+        },
+        {
+          "id": "c",
+          "text": "Ford had de Pinto meteen kunnen terugroepen, omdat veiligheid deel uitmaakt van de identiteit en het karakter van het bedrijf."
+        },
+        {
+          "id": "d",
+          "text": "De NASA-managers lanceerden de Challenger omdat de hele wereld toekeek en verder uitstel te veel zou kosten."
+        },
+        {
+          "id": "e",
+          "text": "Boisjoly probeerde de vlucht tegen te houden omdat hij volgens zijn contract juiste informatie verschuldigd was."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Deugdethisch redeneren vertrekt vanuit karakter en houding (eerlijkheid, identiteit) en vanuit voorbeeldige personen. Gevolgen afwegen is utilitaristisch, handelen volgens contract of plicht deontologisch.",
+      "optionFeedback": {
+        "d": "Dit is een afweging van gevolgen en belangen (utilitaristisch), geen redenering vanuit houding of karakter.",
+        "e": "Handelen omdat een contract of regel het voorschrijft, is een deontologische redenering."
+      },
+      "difficulty": 3,
+      "tags": [
+        "casus",
+        "deugdethiek",
+        "ethische theorieën"
+      ],
+      "source": "Examen 2023-2024 (reconstructies); Les 6, dia 8"
+    },
+    {
+      "id": "h07-q093",
+      "type": "single",
+      "question": "Twee ingenieurs melden allebei een veiligheidsprobleem. Ingenieur A doet het enkel uit angst voor een boete; ingenieur B doet het omdat zorg voor veiligheid een vast deel van haar houding is geworden. Hoe beoordeelt de deugdethiek dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uiterlijk dezelfde handeling, maar de deugdethiek waardeert vooral B, omdat zij vanuit de juiste houding handelt."
+        },
+        {
+          "id": "b",
+          "text": "A en B zijn volledig gelijkwaardig, omdat de gevolgen identiek zijn."
+        },
+        {
+          "id": "c",
+          "text": "Geen van beiden handelt goed, omdat ze een collega verraden."
+        },
+        {
+          "id": "d",
+          "text": "A handelt deugdzamer, omdat hij strikt de regels volgt."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Een handeling is volgens de deugdethiek juist als ze gesteld wordt door iemand met de juiste houding. Die houding is gevormd door eigen keuzes en geworden tot iets \"vanzelf\".",
+      "optionFeedback": {
+        "b": "Gelijke gevolgen volstaan voor een utilitarist, maar de deugdethiek kijkt naar de houding.",
+        "c": "Een veiligheidsprobleem melden is hier verantwoordelijk handelen, geen verraad.",
+        "d": "Regels volgen uit angst voor straf is net niet het handelen vanuit een gevormde deugd."
+      },
+      "difficulty": 3,
+      "tags": [
+        "casus",
+        "houding",
+        "juiste handeling"
+      ],
+      "source": "Les 6, dia 8-9"
+    },
+    {
+      "id": "h07-q094",
+      "type": "truefalse",
+      "question": "De docent geeft toe dat de juiste houding niet meetbaar is, maar stelt dat je via gevolgen of regels alleen toch niet alles vat.",
+      "correct": [
+        true
+      ],
+      "explanation": "De stelling dat een handeling juist is als ze vanuit de juiste houding gesteld wordt, noemt de docent provocatief, omdat een houding niet meetbaar is. Toch kan een externe benadering via gevolgen of regels niet alles vatten.",
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "meetbaarheid"
+      ],
+      "source": "Transcript les 6"
+    }
+  ]
+}

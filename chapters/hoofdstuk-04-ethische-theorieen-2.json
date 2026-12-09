@@ -1,0 +1,3355 @@
+{
+  "format": "rzl-oefenplatform",
+  "version": 1,
+  "chapter": {
+    "id": "h04",
+    "number": 4,
+    "title": "Ethische theorieën (2)",
+    "description": "Kant en de deontologie, de deugdethiek van Aristoteles en Thomas van Aquino, en de zorgethiek, met de cases Ford Pinto, Boeing 737 MAX, IKEA en LeMessurier.",
+    "language": "nl"
+  },
+  "questions": [
+    {
+      "id": "h04-q001",
+      "type": "single",
+      "question": "Op welk element van het handelingsschema (handeling – gevolgen – subject – anderen) richt de deontologie zich in de eerste plaats?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Op de relatie met anderen: welke zorg vragen zij?"
+        },
+        {
+          "id": "b",
+          "text": "Op de handeling zelf: beantwoordt ze aan de juiste normen?"
+        },
+        {
+          "id": "c",
+          "text": "Op het subject: welke karaktereigenschappen heeft wie handelt?"
+        },
+        {
+          "id": "d",
+          "text": "Op de gevolgen: welke doelen en waarden worden gerealiseerd?"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De deontologie of plichtethiek beoordeelt de handeling zelf: een handeling is goed als ze beantwoordt aan een (ethische) norm. Gevolgen horen bij het utilitarisme, het subject bij de deugdethiek, relaties bij de zorgethiek.",
+      "optionFeedback": {
+        "a": "Dat is het vertrekpunt van de zorgethiek.",
+        "c": "Dat is het vertrekpunt van de deugdethiek.",
+        "d": "Dat is het vertrekpunt van het utilitarisme (consequentialisme)."
+      },
+      "difficulty": 1,
+      "tags": [
+        "handelingsschema",
+        "deontologie"
+      ],
+      "source": "Les 4, dia 5-7"
+    },
+    {
+      "id": "h04-q002",
+      "type": "multiple",
+      "question": "Welke koppelingen tussen een ethische theorie en haar vertrekpunt zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zorgethiek – een formele test die normen universeel toetst"
+        },
+        {
+          "id": "b",
+          "text": "Deontologie – de normen waaraan een handeling moet beantwoorden"
+        },
+        {
+          "id": "c",
+          "text": "Utilitarisme – de relaties met kwetsbare anderen"
+        },
+        {
+          "id": "d",
+          "text": "Deugdethiek – de karaktereigenschappen van de handelende persoon"
+        },
+        {
+          "id": "e",
+          "text": "Utilitarisme – de gevolgen van een handeling"
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Vier brillen: gevolgen = utilitarisme, normen = deontologie, deugden = deugdethiek, relaties = zorgethiek. De meeste strikvragen verwisselen net die koppelingen.",
+      "optionFeedback": {
+        "a": "Een formele universaliteitstest is de categorische imperatief van Kant (deontologie). De zorgethiek vertrekt van relaties.",
+        "c": "Het utilitarisme houdt net weinig rekening met persoonlijke relaties; relaties zijn het vertrekpunt van de zorgethiek."
+      },
+      "difficulty": 1,
+      "tags": [
+        "handelingsschema",
+        "overzicht"
+      ],
+      "source": "Les 4, dia 6 en 27"
+    },
+    {
+      "id": "h04-q003",
+      "type": "single",
+      "question": "Als antwoord op de kritiek op het utilitarisme vermeldt de les een 'utilitarisme op basis van regels'. Wat houdt dat in?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Men volgt de categorische imperatief en laat de gevolgen buiten beschouwing."
+        },
+        {
+          "id": "b",
+          "text": "Men beoordeelt niet elke losse handeling op haar nut, maar het nut van regels."
+        },
+        {
+          "id": "c",
+          "text": "Men telt enkel het geluk van de mensen met wie men een persoonlijke relatie heeft."
+        },
+        {
+          "id": "d",
+          "text": "Men maakt de nutsberekening per handeling nog nauwkeuriger door marginaal nut mee te rekenen."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Regelutilitarisme trekt de afweging naar een hoger niveau: wat is het nut van een bepaalde regel, eerder dan van de afzonderlijke handeling? Het kijkt nog steeds naar gevolgen en is dus geen deontologie.",
+      "optionFeedback": {
+        "a": "Dat is deontologie. De docent benadrukt dat regelutilitarisme nog geen deontologie is: het blijft naar nut kijken.",
+        "c": "Dat lost het probleem van persoonlijke relaties niet op en is geen regelutilitarisme.",
+        "d": "Marginaal nut is een element in de kritiek op verdelende rechtvaardigheid, geen omschrijving van regelutilitarisme."
+      },
+      "difficulty": 2,
+      "tags": [
+        "utilitarisme",
+        "regelutilitarisme"
+      ],
+      "source": "Les 4, dia 8"
+    },
+    {
+      "id": "h04-q004",
+      "type": "truefalse",
+      "question": "Omdat het regelutilitarisme naar regels kijkt, is het een vorm van deontologie.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Het regelutilitarisme beoordeelt regels op hun nut, dus op hun gevolgen. De docent zegt uitdrukkelijk dat dit 'nog geen deontologie' is; het brengt ons wel bij de aandacht voor regels.",
+      "difficulty": 2,
+      "tags": [
+        "utilitarisme",
+        "regelutilitarisme",
+        "deontologie"
+      ],
+      "source": "Les 4, dia 8"
+    },
+    {
+      "id": "h04-q005",
+      "type": "single",
+      "question": "Wat is volgens Kant het uitgangspunt om te bepalen of een handeling ethisch is?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het grootste geluk voor het grootste aantal mensen"
+        },
+        {
+          "id": "b",
+          "text": "De menselijke plicht, gebaseerd op autonoom redeneren"
+        },
+        {
+          "id": "c",
+          "text": "De karaktereigenschappen die je door gewoonte ontwikkelt"
+        },
+        {
+          "id": "d",
+          "text": "De zorg die een concrete relatie van je vraagt"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Voor Kant is niet het geluk maar de plicht het uitgangspunt. Die plicht volgt uit autonoom redeneren en gaat uit van de universele gelijkwaardigheid van mensen.",
+      "optionFeedback": {
+        "a": "Dat is het utilitarisme. Kant vindt dat genot of geluk niet het uitgangspunt kan zijn: gevolgen zijn moeilijk te voorspellen en geluk verschilt per persoon.",
+        "c": "Dat is de deugdethiek van Aristoteles.",
+        "d": "Dat is de zorgethiek."
+      },
+      "difficulty": 1,
+      "tags": [
+        "kant",
+        "deontologie"
+      ],
+      "source": "Les 4, dia 9"
+    },
+    {
+      "id": "h04-q006",
+      "type": "single",
+      "question": "Wat betekent 'categorisch' in de term 'categorische imperatief'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het bevel ordent normen in categorieën van belangrijk naar minder belangrijk."
+        },
+        {
+          "id": "b",
+          "text": "Het bevel geldt altijd en overal, los van de context."
+        },
+        {
+          "id": "c",
+          "text": "Het bevel geldt enkel als je een bepaald doel wilt bereiken."
+        },
+        {
+          "id": "d",
+          "text": "Het bevel geldt enkel binnen een bepaalde categorie, bijvoorbeeld een beroepsgroep."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Een imperatief is een bevel; 'categorisch' wil zeggen dat het altijd en overal geldig is. Daarmee kun je testen of een norm ethisch is.",
+      "optionFeedback": {
+        "a": "Kant biedt net geen rangorde van normen; dat is een van de kritieken (zie Ross).",
+        "c": "Dan zou het bevel voorwaardelijk zijn. 'Categorisch' betekent net onvoorwaardelijk: altijd en overal.",
+        "d": "Een norm die enkel voor een beroepsgroep geldt, hoort eerder bij een gedragscode. Kant zoekt normen die voor iedereen gelden."
+      },
+      "difficulty": 1,
+      "tags": [
+        "kant",
+        "categorische-imperatief"
+      ],
+      "source": "Les 4, dia 9"
+    },
+    {
+      "id": "h04-q007",
+      "type": "multiple",
+      "question": "Welke formuleringen van de categorische imperatief worden in de les vermeld? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het no-harm-principe"
+        },
+        {
+          "id": "b",
+          "text": "Het mensheid-als-doel-principe"
+        },
+        {
+          "id": "c",
+          "text": "Het utiliteitsprincipe"
+        },
+        {
+          "id": "d",
+          "text": "Het autonomieprincipe"
+        },
+        {
+          "id": "e",
+          "text": "Het universaliteitsprincipe"
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "De dia noemt drie formuleringen vanuit verschillende perspectieven: universaliteit, mensheid als doel en (tussen haakjes) autonomie. De docent bespreekt de eerste twee uitvoerig.",
+      "optionFeedback": {
+        "a": "Het no-harm-principe komt van Mill en hoort bij het utilitarisme.",
+        "c": "Het utiliteitsprincipe (zoveel mogelijk nut of geluk) hoort bij het utilitarisme."
+      },
+      "difficulty": 1,
+      "tags": [
+        "kant",
+        "categorische-imperatief"
+      ],
+      "source": "Les 4, dia 9"
+    },
+    {
+      "id": "h04-q008",
+      "type": "single",
+      "question": "Het handboek noemt de tweede formulering van de categorische imperatief het 'reciprociteitsprincipe'. Waarom vindt de docent die naam niet helemaal correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reciprociteit is een utilitaristisch begrip dat over de som van geluk gaat."
+        },
+        {
+          "id": "b",
+          "text": "Kant bedoelt niet wederkerigheid, maar dat je de mensheid steeds ook als doel behandelt."
+        },
+        {
+          "id": "c",
+          "text": "Reciprociteit hoort bij de eerste formulering, het universaliteitsprincipe."
+        },
+        {
+          "id": "d",
+          "text": "Kant heeft maar één formulering van de categorische imperatief gegeven."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Reciprociteit betekent 'wat ik jou aandoe, wil ik ook dat mij gebeurt'. Kants tweede formulering zegt iets anders: behandel de mensheid nooit louter als middel, maar ook steeds als doel. Daarom spreekt de docent liever van 'mensheid als doel'.",
+      "optionFeedback": {
+        "a": "Reciprociteit betekent wederkerigheid, niet een som van geluk.",
+        "c": "Het universaliteitsprincipe gaat over de vraag of je een regel als universele wet kunt willen, niet over wederkerigheid.",
+        "d": "Kant geeft meerdere formuleringen; de les vermeldt er drie."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "mensheid-als-doel"
+      ],
+      "source": "Les 4, dia 9 (notities) en transcriptie"
+    },
+    {
+      "id": "h04-q009",
+      "type": "single",
+      "question": "Bij het universaliteitsprincipe benadrukt de docent dat 'willen' meer is dan 'denken'. Welk voorbeeld toont een regel die wel denkbaar is, maar die je niet kunt willen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een wereld waarin scholen principieel valse diploma's mogen uitreiken"
+        },
+        {
+          "id": "b",
+          "text": "Een wereld waarin iedereen anderen ook als doel behandelt"
+        },
+        {
+          "id": "c",
+          "text": "Een wereld waarin het principieel toegelaten is elkaar niet te helpen"
+        },
+        {
+          "id": "d",
+          "text": "Een wereld waarin het principieel toegelaten is te liegen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Een wereld zonder hulp is logisch mogelijk, maar bij nader inzien willen we die niet. Bij liegen is er al een logisch probleem: zo'n wereld kun je niet eens denken.",
+      "optionFeedback": {
+        "a": "Dit is een variant op liegen: een diploma heeft geen betekenis meer als het vals mag zijn. Ook dat is niet eens denkbaar.",
+        "b": "Dat is net wat de tweede formulering vraagt; zo'n wereld is zowel denkbaar als wilbaar.",
+        "d": "Zo'n wereld is zelfs niet denkbaar: als niemand nog op informatie kan vertrouwen, valt alle communicatie weg."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "universaliteitsprincipe"
+      ],
+      "source": "Les 4, dia 10"
+    },
+    {
+      "id": "h04-q010",
+      "type": "truefalse",
+      "question": "Volgens Kant volstaat het dat je een regel zonder logische tegenspraak als universele wet kunt denken; of je zo'n wereld ook wilt, speelt geen rol.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De formulering luidt dat je moet kunnen willen dat de regel een universele wet wordt. 'Willen' gaat verder dan 'denken': een wereld zonder onderlinge hulp is denkbaar, maar niet wilbaar.",
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "universaliteitsprincipe"
+      ],
+      "source": "Les 4, dia 10"
+    },
+    {
+      "id": "h04-q011",
+      "type": "single",
+      "question": "Welke uitspraak over het mensheid-als-doel-principe is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je mag een ander als middel gebruiken, maar nooit louter als middel."
+        },
+        {
+          "id": "b",
+          "text": "Het principe geldt voor anderen, maar niet voor jezelf."
+        },
+        {
+          "id": "c",
+          "text": "Je mag een ander nooit als middel gebruiken, ook niet als die daarmee instemt."
+        },
+        {
+          "id": "d",
+          "text": "Je mag een ander louter als middel gebruiken als het totale geluk daardoor stijgt."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "'Handel zo dat je de mensheid, zowel in je eigen persoon als in die van elke ander, nooit louter als middel, maar ook steeds als doel behandelt.' Het zit in de kleine woordjes: 'louter' en 'ook steeds'.",
+      "optionFeedback": {
+        "b": "De formulering zegt uitdrukkelijk 'zowel in je eigen persoon als in die van elke ander'.",
+        "c": "Te streng. We gebruiken voortdurend anderen als middel (bv. een arts die ons helpt); het probleem is iemand louter als middel te zien.",
+        "d": "Dat is een utilitaristische redenering, die Kant net afwijst."
+      },
+      "difficulty": 1,
+      "tags": [
+        "kant",
+        "mensheid-als-doel"
+      ],
+      "source": "Les 4, dia 10"
+    },
+    {
+      "id": "h04-q012",
+      "type": "multiple",
+      "question": "Welke uitspraken passen bij de uitleg van het mensheid-als-doel-principe in de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een tandarts in opleiding die een patiënt enkel als 'geval' bespreekt en over diens hoofd heen praat, schiet tekort."
+        },
+        {
+          "id": "b",
+          "text": "Het principe vraagt respect voor de ander als individu."
+        },
+        {
+          "id": "c",
+          "text": "Het principe geldt ook voor jezelf: ook een werkgever mag jou niet louter als inzetbaar middel zien."
+        },
+        {
+          "id": "d",
+          "text": "Het principe verbiedt je een arts of verpleegkundige in te schakelen om jezelf te laten helpen."
+        },
+        {
+          "id": "e",
+          "text": "Het principe komt in wezen neer op het no-harm-principe: zolang je niemand schaadt, is alles in orde."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "De docent geeft twee voorbeelden: hijzelf als docent (de universiteit moet hem ook als doel zien) en zijn ervaring als patiënt in het universitair ziekenhuis. De kern is respect voor de ander als individu, wat meer is dan niet schaden.",
+      "optionFeedback": {
+        "d": "Anderen als middel gebruiken mag; alleen louter als middel niet.",
+        "e": "De docent maakt net dit onderscheid: niet schaden is nog iets anders dan iemand echt als individu en als doel zien."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "mensheid-als-doel"
+      ],
+      "source": "Les 4, dia 10 en transcriptie"
+    },
+    {
+      "id": "h04-q013",
+      "type": "single",
+      "question": "Wat is volgens de les het belangrijkste verschil tussen het mensheid-als-doel-principe en het utilitarisme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er is geen wezenlijk verschil: beide principes komen neer op het vermijden van schade."
+        },
+        {
+          "id": "b",
+          "text": "Kant kijkt naar de gevolgen voor de meerderheid; het utilitarisme naar de rechten van het individu."
+        },
+        {
+          "id": "c",
+          "text": "Het utilitarisme verbiedt elk gebruik van mensen als middel; Kant laat het toe als het nut groot genoeg is."
+        },
+        {
+          "id": "d",
+          "text": "In het utilitarisme kan een individu louter middel worden zolang de totale som positief is; bij Kant kan dat nooit."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De utilitaristische calculus laat toe dat negatieve gevolgen voor sommigen worden gecompenseerd door positieve voor anderen. Voor Kant mag de ander een middel zijn, maar nooit louter een middel.",
+      "optionFeedback": {
+        "a": "De docent onderstreept dat niet schaden nog iets anders is dan iemand als doel zien.",
+        "b": "Ook dit is omgekeerd: het utilitarisme kijkt naar gevolgen, Kant naar plicht en respect voor ieder individu.",
+        "c": "Dit draait de twee theorieën om."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "mensheid-als-doel",
+        "utilitarisme"
+      ],
+      "source": "Les 4, dia 10"
+    },
+    {
+      "id": "h04-q014",
+      "type": "multiple",
+      "question": "Welke kritieken op het kantianisme worden in de les genoemd? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is rigoristisch en kan moeilijk uitzonderingen maken."
+        },
+        {
+          "id": "b",
+          "text": "Morele regels kunnen soms ongewenste gevolgen hebben."
+        },
+        {
+          "id": "c",
+          "text": "Het houdt geen rekening met persoonlijke relaties."
+        },
+        {
+          "id": "d",
+          "text": "Geluk is niet objectief te meten."
+        },
+        {
+          "id": "e",
+          "text": "Het kan normen niet tegen elkaar afwegen."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Dia 11 noemt drie problemen: normen niet kunnen afwegen, rigorisme (geen uitzonderingen) en regels met ongewenste gevolgen (bv. IKEA). De andere twee horen bij het utilitarisme.",
+      "optionFeedback": {
+        "c": "Die kritiek staat in de les bij het utilitarisme (en is het vertrekpunt van de zorgethiek).",
+        "d": "Dat is een kritiek op het utilitarisme; Kant gebruikt geluk net niet als maatstaf."
+      },
+      "difficulty": 1,
+      "tags": [
+        "kant",
+        "kritiek"
+      ],
+      "source": "Les 4, dia 11"
+    },
+    {
+      "id": "h04-q015",
+      "type": "single",
+      "question": "Waarom kan het kantianisme volgens de les moeilijk normen tegen elkaar afwegen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alle normen zijn van dezelfde categorische imperatief afgeleid, dus er is geen ingebouwde rangorde."
+        },
+        {
+          "id": "b",
+          "text": "Kant laat enkel gevolgen meetellen, en die zijn moeilijk te voorspellen."
+        },
+        {
+          "id": "c",
+          "text": "Normen zijn voor Kant afhankelijk van de cultuur, dus er bestaat geen gemeenschappelijke maatstaf."
+        },
+        {
+          "id": "d",
+          "text": "Kant erkent maar één norm: niet liegen."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De categorische imperatief geeft vooral de formele vorm van regels. Wanneer concrete regels met elkaar botsen, zegt hij niet welke voorgaat.",
+      "optionFeedback": {
+        "b": "Kant laat gevolgen net buiten beschouwing; dat probleem hoort bij het utilitarisme.",
+        "c": "Kant zoekt net universele normen, onafhankelijk van context of cultuur.",
+        "d": "Niet liegen is een voorbeeld; de categorische imperatief levert vele concrete normen op."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "kritiek",
+        "ross"
+      ],
+      "source": "Les 4, dia 11"
+    },
+    {
+      "id": "h04-q016",
+      "type": "single",
+      "question": "Hoe probeert Ross het probleem van botsende normen in het kantianisme op te lossen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bij botsende normen kies je de norm met de beste gevolgen voor de meerderheid."
+        },
+        {
+          "id": "b",
+          "text": "Bij botsende normen vervallen beide normen en beslist het geweten."
+        },
+        {
+          "id": "c",
+          "text": "Er bestaan nooit echt botsende normen, omdat ze allemaal uit de categorische imperatief volgen."
+        },
+        {
+          "id": "d",
+          "text": "Sommige normen zijn vanzelfsprekend en andere niet; de vanzelfsprekende gaan voor."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Ross onderscheidt vanzelfsprekende normen van normen die pas in een context gelden. Volgens het boek hangt het van de situatie af welke norm de vanzelfsprekende is.",
+      "optionFeedback": {
+        "a": "Ross geeft een rangorde van normen; het is net een kritiek dat men daarna toch bij utilitaristische afwegingen uitkomt.",
+        "b": "Ross schaft de normen niet af; hij ordent ze.",
+        "c": "Net omdat ze allemaal uit dezelfde imperatief volgen, kunnen ze in concrete situaties botsen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "ross",
+        "kant",
+        "kritiek"
+      ],
+      "source": "Les 4, dia 11; Ethics ch. 3, p. 95"
+    },
+    {
+      "id": "h04-q017",
+      "type": "single",
+      "question": "Een docent heeft beloofd de toetsen binnen drie dagen verbeterd terug te geven. Dan raakt een goede vriend in hoge nood en heeft die dringend hulp nodig. Hoe redeneert de les vanuit Ross over dit geval?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Iemand in nood helpen is de vanzelfsprekende norm en gaat voor, maar uiteindelijk komt men daarbij toch bij een utilitaristische afweging."
+        },
+        {
+          "id": "b",
+          "text": "Een belofte is een belofte: de toetsen moeten op tijd terug, wat er ook gebeurt."
+        },
+        {
+          "id": "c",
+          "text": "Beide normen zijn even geldig, dus de keuze is ethisch onverschillig."
+        },
+        {
+          "id": "d",
+          "text": "Dit is geen ethisch probleem, want toetsen verbeteren is geen morele plicht."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Hulp aan iemand in nood is vanzelfsprekender dan een termijn halen. Maar om te verantwoorden waarom, kijkt men toch naar wie het meest zou lijden. Zo komt men vroeg of laat bij een utilitaristische afweging uit.",
+      "optionFeedback": {
+        "b": "Dat is de rigoristische lezing die Ross net wil vermijden.",
+        "c": "Ross stelt net een rangorde op tussen vanzelfsprekende en minder vanzelfsprekende normen.",
+        "d": "Een belofte nakomen is wel een norm; het probleem is dat ze botst met een andere norm."
+      },
+      "difficulty": 3,
+      "tags": [
+        "ross",
+        "kant",
+        "casus"
+      ],
+      "source": "Les 4, dia 11 en transcriptie"
+    },
+    {
+      "id": "h04-q018",
+      "type": "truefalse",
+      "question": "Volgens de les komt het afwegen van normen in de deontologie vroeg of laat toch neer op (moeilijke) utilitaristische afwegingen.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Dia 11 noemt als tweede antwoord op de kritiek: 'soms toch (moeilijke) utilitaristische afwegingen'. Ethiek levert in geen enkele benadering een zwart-wit antwoord op.",
+      "difficulty": 2,
+      "tags": [
+        "ross",
+        "kant",
+        "kritiek"
+      ],
+      "source": "Les 4, dia 11"
+    },
+    {
+      "id": "h04-q019",
+      "type": "single",
+      "question": "IKEA verbood plots alle kinderarbeid bij zijn onderaannemers en zette de minderjarigen meteen buiten. Die kinderen belandden daardoor in een slechtere situatie, zoals op straat of in de criminaliteit. Welke kritiek op het kantianisme illustreert dit vooral?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het kantianisme kan geen enkele regel universaliseren."
+        },
+        {
+          "id": "b",
+          "text": "Het kantianisme negeert persoonlijke relaties."
+        },
+        {
+          "id": "c",
+          "text": "Het rigorisme: een regel zonder uitzonderingen kan in een concrete context averechtse gevolgen hebben."
+        },
+        {
+          "id": "d",
+          "text": "Het kantianisme is te vaag om concrete handvaten te bieden."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De regel op zich is prima, maar door hem zonder uitzonderingen toe te passen, kwamen de kinderen er slechter aan toe. Door naar de gevolgen te kijken, ging men de regel minder rigoristisch toepassen.",
+      "optionFeedback": {
+        "a": "De regel 'geen kinderarbeid' is wel universaliseerbaar; het probleem is net de strikte toepassing ervan.",
+        "b": "Dat is een kritiek op het utilitarisme. Het IKEA-voorbeeld gaat over het rigorisme.",
+        "d": "Vaagheid is een kritiek op de zorgethiek en de deugdethiek. Het kantianisme is eerder te strikt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "rigorisme",
+        "ikea"
+      ],
+      "source": "Les 4, dia 11 en transcriptie"
+    },
+    {
+      "id": "h04-q020",
+      "type": "single",
+      "question": "Bij de deontologische analyse van de Ford Pinto test men de norm: 'Onveilige auto's op de markt brengen zonder de gebruikers op de hoogte te brengen, is toelaatbaar.' Wat is het resultaat van de universaliteitstest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De norm is enkel onethisch als er effectief slachtoffers vallen."
+        },
+        {
+          "id": "b",
+          "text": "De test is niet van toepassing, want het gaat om een kosten-batenafweging."
+        },
+        {
+          "id": "c",
+          "text": "De norm is niet universaliseerbaar en dus onethisch: als iedereen zo handelt, kan niemand nog een auto vertrouwen."
+        },
+        {
+          "id": "d",
+          "text": "De norm is universaliseerbaar, want in de praktijk doen veel autobouwers dit."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Als 'onveilige auto's verkopen zonder te informeren' een universele wet werd, zou niemand nog een auto kopen, omdat niemand nog op de veiligheid kan vertrouwen. De norm kan dus niet zonder tegenspraak gewild worden.",
+      "optionFeedback": {
+        "a": "De universaliteitstest kijkt niet naar de gevolgen achteraf, maar naar de regel zelf.",
+        "b": "De kosten-batenafweging is de utilitaristische lezing; de deontologische test is wel toepasbaar.",
+        "d": "Wat feitelijk gebeurt, is geen criterium. Het gaat erom of je de regel als universele wet kunt willen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "ford-pinto",
+        "universaliteitsprincipe"
+      ],
+      "source": "Les 4, dia 12; Ethics ch. 3, p. 95"
+    },
+    {
+      "id": "h04-q021",
+      "type": "single",
+      "question": "Waarom schendt Ford volgens het mensheid-als-doel-principe dit principe in de Pinto-case?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat Ford de waarde van een mensenleven in geld uitdrukte en verkeerd berekende."
+        },
+        {
+          "id": "b",
+          "text": "Door de kopers niet te informeren, respecteerde Ford hun autonomie niet: ze konden zelf geen geïnformeerde keuze maken."
+        },
+        {
+          "id": "c",
+          "text": "Omdat Ford te weinig zorg had voor zijn eigen werknemers."
+        },
+        {
+          "id": "d",
+          "text": "Omdat de auto in strijd was met de toenmalige wetgeving."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Het boek benadrukt dat het niet enkel gaat om het feit dat Ford levens in gevaar bracht, maar vooral dat het dit deed zonder de bestuurders over de risico's te informeren. Zo werden ze louter als middel gebruikt.",
+      "optionFeedback": {
+        "a": "Dat is een kritiek op de utilitaristische berekening, niet de kern van het tweede principe.",
+        "c": "Het gaat hier om de kopers, die als louter middel voor Fords omzet werden gebruikt.",
+        "d": "Wettelijkheid is geen criterium van de categorische imperatief."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "ford-pinto",
+        "mensheid-als-doel",
+        "autonomie"
+      ],
+      "source": "Les 4, dia 12; Ethics ch. 3, p. 95"
+    },
+    {
+      "id": "h04-q022",
+      "type": "truefalse",
+      "question": "Volgens de deontologische analyse in het handboek is het hoofdprobleem van de Ford Pinto dat Ford levens in gevaar bracht; of de kopers geïnformeerd werden, is bijkomstig.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Het boek zegt letterlijk het omgekeerde: het probleem is niet enkel dat Ford levens in gevaar bracht, maar dat het dit deed zonder de bestuurders te informeren. Daardoor werd hun autonome keuze ondermijnd.",
+      "difficulty": 3,
+      "tags": [
+        "kant",
+        "ford-pinto",
+        "autonomie"
+      ],
+      "source": "Ethics ch. 3, p. 95"
+    },
+    {
+      "id": "h04-q023",
+      "type": "single",
+      "question": "De docent verwijst naar bijsluiters met eindeloze waarschuwingen en zelfs een fles melk met het label 'bevat melk'. Wat wil hij daarmee duidelijk maken?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Allergenenlabels zijn een voorbeeld van een utilitaristische kosten-batenanalyse."
+        },
+        {
+          "id": "b",
+          "text": "Bedrijven die alles vermelden, passen het mensheid-als-doel-principe perfect toe."
+        },
+        {
+          "id": "c",
+          "text": "Waarschuwingen zijn overbodig, want gebruikers hebben geen recht op informatie."
+        },
+        {
+          "id": "d",
+          "text": "Informeren hoort voort te komen uit respect voor de autonomie van de gebruiker, maar in een claimcultuur dient het vaak vooral om schadeclaims te vermijden."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Vanuit de deontologie moet je gebruikers informeren zodat ze een geïnformeerde keuze kunnen maken. De docent merkt op dat dit in een claimcultuur doorschiet: men vermeldt alles om zich in te dekken, niet om echt te informeren.",
+      "optionFeedback": {
+        "a": "Het voorbeeld gaat over informeren en autonomie, niet over een kosten-batenberekening.",
+        "b": "De docent is net kritisch: zo'n etiket informeert de gebruiker niet echt, het beschermt vooral het bedrijf.",
+        "c": "Deontologisch hebben gebruikers net recht op informatie om autonoom te kunnen kiezen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "kant",
+        "autonomie",
+        "informeren"
+      ],
+      "source": "Les 4, transcriptie bij dia 12"
+    },
+    {
+      "id": "h04-q024",
+      "type": "multiple",
+      "question": "Welke uitspraken over de Boeing 737 MAX-case zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het vliegtuig had drie sensoren en het MCAS vergeleek ze steeds met elkaar."
+        },
+        {
+          "id": "b",
+          "text": "De piloten kregen uitgebreide simulatortraining over het MCAS-systeem."
+        },
+        {
+          "id": "c",
+          "text": "Er was geen indicator die de piloten waarschuwde wanneer de sensoren het oneens waren."
+        },
+        {
+          "id": "d",
+          "text": "Het MCAS-systeem baseerde zich op de gegevens van één sensor, terwijl er twee aanwezig waren."
+        },
+        {
+          "id": "e",
+          "text": "Om met de zuinigere Airbus A320 te concurreren, werden de motoren hoger en meer naar voren geplaatst, wat een risico op overtrekken gaf."
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Commerciële druk leidde tot een nieuw motorplacement en het MCAS-systeem. Dat steunde op één sensor, had geen waarschuwing bij onenigheid tussen de sensoren, was te autonoom en werd niet aan de piloten uitgelegd.",
+      "optionFeedback": {
+        "a": "Er waren maar twee sensoren, en het systeem gebruikte er maar één. Met drie kun je een afwijkende sensor herkennen.",
+        "b": "Net niet: het systeem werd niet of nauwelijks aan de piloten meegedeeld en er waren geen procedures of training."
+      },
+      "difficulty": 1,
+      "tags": [
+        "boeing-737-max",
+        "casus"
+      ],
+      "source": "Les 4, dia 13"
+    },
+    {
+      "id": "h04-q025",
+      "type": "single",
+      "question": "Waarom werden de piloten nauwelijks over het MCAS-systeem geïnformeerd en niet getraind?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Extra procedures en training zouden de drempel om het toestel te kopen verhogen."
+        },
+        {
+          "id": "b",
+          "text": "De ingenieurs hadden geen bezwaren, dus informatie leek overbodig."
+        },
+        {
+          "id": "c",
+          "text": "Het systeem werkte volledig onzichtbaar en kon nooit falen."
+        },
+        {
+          "id": "d",
+          "text": "De luchtvaartautoriteiten verboden Boeing om piloten erover te informeren."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Dia 13 vermeldt: geen procedures of training, want dat 'zou drempel verhogen'. Het is een commerciële afweging, zoals bij de Ford Pinto.",
+      "optionFeedback": {
+        "b": "De ingenieurs hadden wel gewaarschuwd; commerciële druk kreeg voorrang.",
+        "c": "Het systeem faalde net, mede omdat het op één sensor steunde.",
+        "d": "Integendeel: Boeing communiceerde misleidend met de FAA."
+      },
+      "difficulty": 2,
+      "tags": [
+        "boeing-737-max",
+        "casus"
+      ],
+      "source": "Les 4, dia 13"
+    },
+    {
+      "id": "h04-q026",
+      "type": "multiple",
+      "question": "Welke elementen maken van de Boeing 737 MAX volgens de les niet alleen een technisch maar ook een ethisch probleem? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het onderzoek wees uit dat de crashes uitsluitend te wijten waren aan slecht opgeleide piloten."
+        },
+        {
+          "id": "b",
+          "text": "De communicatie met de Federal Aviation Authorities was misleidend."
+        },
+        {
+          "id": "c",
+          "text": "Men wist wat het probleem was, maar informeerde de piloten niet."
+        },
+        {
+          "id": "d",
+          "text": "Boeing had alle regels gevolgd, dus het probleem lag enkel bij te strenge regelgeving."
+        },
+        {
+          "id": "e",
+          "text": "Er werden beslissingen genomen onder commerciële druk, ondanks waarschuwingen van ingenieurs."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "De docent: dit is geen louter constructiefout, want men wist wat er mis was en nam onder commerciële druk beslissingen die tot twee fatale crashes leidden. Gevolg: 20 maanden aan de grond, nieuwe regelgeving en productiebeperkingen.",
+      "optionFeedback": {
+        "a": "Dat werd na de eerste crash geopperd, maar na de tweede bleek het om een constructiefout én ethische fouten te gaan.",
+        "d": "Er was net onvoldoende regulering, en Boeing communiceerde misleidend."
+      },
+      "difficulty": 2,
+      "tags": [
+        "boeing-737-max",
+        "casus"
+      ],
+      "source": "Les 4, dia 15"
+    },
+    {
+      "id": "h04-q027",
+      "type": "single",
+      "question": "Hoe kun je de Boeing 737 MAX-case lezen vanuit het mensheid-als-doel-principe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Door de piloten niet te informeren over een systeem dat autonoom ingreep, werden ze niet als autonome subjecten gerespecteerd, maar louter als middel gebruikt."
+        },
+        {
+          "id": "b",
+          "text": "Boeing maakte een correcte kosten-batenanalyse, dus vanuit Kant is er geen probleem."
+        },
+        {
+          "id": "c",
+          "text": "Het probleem is vooral een gebrek aan creativiteit bij de ontwerpers."
+        },
+        {
+          "id": "d",
+          "text": "Het principe is niet van toepassing, omdat piloten werknemers van luchtvaartmaatschappijen zijn en geen klanten."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Zoals bij de Pinto ontnam het verzwijgen van informatie de betrokkenen hun autonome keuze. Zo worden ze louter middel voor een commercieel doel. De docent legt deze koppeling niet expliciet, maar de case staat in het deel over deontologie.",
+      "optionFeedback": {
+        "b": "Een kosten-batenanalyse is een utilitaristisch instrument; Kant beoordeelt het niet informeren van de betrokkenen.",
+        "c": "Creativiteit is hooguit een professionele kwaliteit; het ethische probleem is het niet informeren.",
+        "d": "Het principe geldt voor elke mens, ook voor piloten en passagiers."
+      },
+      "difficulty": 3,
+      "tags": [
+        "boeing-737-max",
+        "kant",
+        "mensheid-als-doel"
+      ],
+      "source": "Les 4, dia 12-15"
+    },
+    {
+      "id": "h04-q028",
+      "type": "single",
+      "question": "Een ingenieur weigert een testrapport te verfraaien. Hij zegt: 'Ik probeer in alles een eerlijk mens te zijn; zo iemand vervalst geen rapporten.'\n\nBij welke ethische theorie sluit deze redenering het best aan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Utilitarisme"
+        },
+        {
+          "id": "b",
+          "text": "Deontologie (Kant)"
+        },
+        {
+          "id": "c",
+          "text": "Deugdethiek"
+        },
+        {
+          "id": "d",
+          "text": "Zorgethiek"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De ingenieur verwijst naar zijn karakter (eerlijkheid), niet naar gevolgen, plichten of een relatie. Dat is deugdethisch.",
+      "optionFeedback": {
+        "a": "Hij weegt geen gevolgen af.",
+        "b": "Hij verwijst niet naar een plicht of regel, maar naar wie hij wil zijn.",
+        "d": "Hij vertrekt niet vanuit een relatie of de zorg voor een kwetsbare ander."
+      },
+      "difficulty": 2,
+      "tags": [
+        "theorie-herkennen",
+        "deugdethiek"
+      ],
+      "source": "Les 4, dia 17"
+    },
+    {
+      "id": "h04-q029",
+      "type": "single",
+      "question": "Een ingenieur wil een lancering tegenhouden omdat hij volgens zijn contract juiste informatie verschuldigd is aan de opdrachtgever en het publiek.\n\nBij welke ethische theorie sluit deze redenering het best aan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Utilitarisme"
+        },
+        {
+          "id": "b",
+          "text": "Deontologie (Kant)"
+        },
+        {
+          "id": "c",
+          "text": "Deugdethiek"
+        },
+        {
+          "id": "d",
+          "text": "Zorgethiek"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Het argument is een plicht of regel ('ik ben juiste informatie verschuldigd'), los van de gevolgen of van wie hij is. Dat past bij de deontologie.",
+      "optionFeedback": {
+        "a": "Er wordt geen afweging van gevolgen gemaakt.",
+        "c": "Hij beroept zich niet op zijn karakter, maar op een plicht.",
+        "d": "Het argument vertrekt niet vanuit zorg in een concrete relatie."
+      },
+      "difficulty": 2,
+      "tags": [
+        "theorie-herkennen",
+        "deontologie"
+      ],
+      "source": "Les 4, dia 9"
+    },
+    {
+      "id": "h04-q030",
+      "type": "single",
+      "question": "Een autobouwer stelt een terugroepactie uit omdat de verwachte schadeclaims lager uitvallen dan de kosten van de herstelling.\n\nBij welke ethische theorie sluit deze redenering het best aan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Utilitarisme"
+        },
+        {
+          "id": "b",
+          "text": "Deontologie (Kant)"
+        },
+        {
+          "id": "c",
+          "text": "Deugdethiek"
+        },
+        {
+          "id": "d",
+          "text": "Zorgethiek"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Dit is een kosten-batenafweging van gevolgen, zoals in de Ford Pinto-case. Dat is een (kale) utilitaristische redenering.",
+      "optionFeedback": {
+        "b": "Een deontoloog zou net vragen of je deze regel kunt universaliseren, en dat kan niet.",
+        "c": "Er wordt niet naar karakter of deugden verwezen.",
+        "d": "De kwetsbare consument staat hier net niet centraal."
+      },
+      "difficulty": 1,
+      "tags": [
+        "theorie-herkennen",
+        "utilitarisme"
+      ],
+      "source": "Les 4, dia 6-8"
+    },
+    {
+      "id": "h04-q031",
+      "type": "single",
+      "question": "'Het doel heiligt de middelen? Niets daarvan. Liegen kan nooit, zelfs geen leugentje om bestwil.'\n\nBij welke ethische theorie sluit deze redenering het best aan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Utilitarisme"
+        },
+        {
+          "id": "b",
+          "text": "Deontologie (Kant)"
+        },
+        {
+          "id": "c",
+          "text": "Deugdethiek"
+        },
+        {
+          "id": "d",
+          "text": "Zorgethiek"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Een absolute regel die altijd en overal geldt, ongeacht de gevolgen: dat is typisch kantiaans. Kant gebruikt liegen als voorbeeld van een regel die je niet kunt universaliseren.",
+      "optionFeedback": {
+        "a": "'Het doel heiligt de middelen' is net de utilitaristische gedachte die hier wordt afgewezen.",
+        "c": "De spreker verwijst niet naar karakter, maar naar een absolute norm.",
+        "d": "Zorgethiek kent geen vooraf gegeven regels die altijd gelden."
+      },
+      "difficulty": 2,
+      "tags": [
+        "theorie-herkennen",
+        "deontologie"
+      ],
+      "source": "Les 4, dia 10"
+    },
+    {
+      "id": "h04-q032",
+      "type": "single",
+      "question": "Een autobouwer roept een reeks wagens meteen terug voor herstelling omdat 'veiligheid deel is van wie wij als bedrijf willen zijn'.\n\nBij welke ethische theorie sluit deze redenering het best aan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Utilitarisme"
+        },
+        {
+          "id": "b",
+          "text": "Deontologie (Kant)"
+        },
+        {
+          "id": "c",
+          "text": "Deugdethiek"
+        },
+        {
+          "id": "d",
+          "text": "Zorgethiek"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De beslissing wordt verantwoord vanuit de identiteit of het karakter van het bedrijf (wie willen wij zijn), niet vanuit een rekensom of een plicht. Dat sluit aan bij de deugdethiek.",
+      "optionFeedback": {
+        "a": "Er is geen afweging van kosten en baten.",
+        "b": "Er wordt niet naar een universele regel verwezen, maar naar een identiteit.",
+        "d": "Er wordt niet vertrokken van een concrete relatie met kwetsbare personen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "theorie-herkennen",
+        "deugdethiek"
+      ],
+      "source": "Les 4, dia 17"
+    },
+    {
+      "id": "h04-q033",
+      "type": "single",
+      "question": "Bij een reorganisatie zoekt een productiemanager voor elke getroffen medewerker persoonlijk naar een passende oplossing, met extra aandacht voor wie het kwetsbaarst is. Ze vertrekt daarbij van de band die het bedrijf met die mensen heeft.\n\nBij welke ethische theorie sluit deze redenering het best aan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Utilitarisme"
+        },
+        {
+          "id": "b",
+          "text": "Deontologie (Kant)"
+        },
+        {
+          "id": "c",
+          "text": "Deugdethiek"
+        },
+        {
+          "id": "d",
+          "text": "Zorgethiek"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De manager vertrekt van de relatie tussen werkgever en werknemers en van hun kwetsbaarheid, en weegt de concrete noden af zonder vooraf gegeven regels. Het boek geeft precies dit voorbeeld.",
+      "optionFeedback": {
+        "a": "Ze maakt geen som van het totale nut.",
+        "b": "Ze past geen universele regel toe, maar kijkt naar concrete noden.",
+        "c": "De nadruk ligt op de relatie en de kwetsbaarheid van de ander, niet op haar eigen karakter."
+      },
+      "difficulty": 2,
+      "tags": [
+        "theorie-herkennen",
+        "zorgethiek"
+      ],
+      "source": "Les 4, dia 28; Ethics ch. 3, p. 105"
+    },
+    {
+      "id": "h04-q034",
+      "type": "single",
+      "question": "Een verpleegkundige krijgt zes minuten per bed. Ze laat de tijd die ze aan elke patiënt besteedt toch afhangen van wat die patiënt nodig heeft.\n\nBij welke ethische theorie sluit deze redenering het best aan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Utilitarisme"
+        },
+        {
+          "id": "b",
+          "text": "Deontologie (Kant)"
+        },
+        {
+          "id": "c",
+          "text": "Deugdethiek"
+        },
+        {
+          "id": "d",
+          "text": "Zorgethiek"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Ze laat een vaste regel los en kijkt naar de concrete noden van kwetsbare, afhankelijke mensen. Dat is de kern van de zorgethiek.",
+      "optionFeedback": {
+        "a": "Ze maximaliseert geen totaal nut; ze kijkt naar de noden van de individuele patiënt.",
+        "b": "Ze volgt net géén vaste regel.",
+        "c": "Haar houding is deugdzaam, maar het vertrekpunt is de zorgrelatie met afhankelijke patiënten."
+      },
+      "difficulty": 2,
+      "tags": [
+        "theorie-herkennen",
+        "zorgethiek"
+      ],
+      "source": "Les 4, dia 28"
+    },
+    {
+      "id": "h04-q035",
+      "type": "single",
+      "question": "Het handboek bekijkt de Ford Pinto-case ook vanuit de zorgethiek. Welke redenering hoort daarbij?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ford had moedige ingenieurs nodig die hun fouten toegeven."
+        },
+        {
+          "id": "b",
+          "text": "De regel 'verkoop geen onveilige auto's' moet altijd en overal gelden."
+        },
+        {
+          "id": "c",
+          "text": "Ford had een asymmetrische relatie met de kopers, die afhankelijk waren van Fords informatie. Daarom moest Ford hen over de risico's informeren of de auto niet verkopen."
+        },
+        {
+          "id": "d",
+          "text": "Het totale nut van een goedkope auto woog op tegen de verwachte slachtoffers."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Zorgethiek kijkt naar relaties en de kwetsbaarheid die daarin zit. De consument had geen zicht op de technische details en hing af van Ford. Uit die afhankelijkheid volgt de verantwoordelijkheid om te informeren.",
+      "optionFeedback": {
+        "a": "Dat is eerder een deugdethische lezing.",
+        "b": "Dat is een deontologische redenering.",
+        "d": "Dat is de utilitaristische kosten-batenredenering die Ford maakte."
+      },
+      "difficulty": 2,
+      "tags": [
+        "zorgethiek",
+        "ford-pinto"
+      ],
+      "source": "Ethics ch. 3, p. 105"
+    },
+    {
+      "id": "h04-q036",
+      "type": "single",
+      "question": "In de Ford Pinto-case besliste Ford een ontwerpfout niet te herstellen omdat de herstelling meer zou kosten dan de verwachte schadeclaims. Welke interpretatie sluit het best aan bij de deugdethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De beslissing is problematisch omdat ze in strijd is met de geldende wetgeving."
+        },
+        {
+          "id": "b",
+          "text": "De beslissing is problematisch omdat de onderliggende houding wijst op een gebrek aan verantwoordelijkheid en zorg voor de veiligheid van anderen."
+        },
+        {
+          "id": "c",
+          "text": "De beslissing is problematisch omdat de negatieve gevolgen voor de slachtoffers te weinig doorwogen in de berekening."
+        },
+        {
+          "id": "d",
+          "text": "De beslissing is problematisch omdat ze niet zonder tegenspraak tot universele wet kan worden verheven."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De deugdethiek kijkt naar het karakter en de houding van wie beslist. Het probleem is dan niet de rekensom, maar wat die beslissing zegt over de verantwoordelijkheidszin en zorg van de beslissers.",
+      "optionFeedback": {
+        "a": "Wettelijkheid is geen deugdethisch criterium.",
+        "c": "Dit kritiseert de rekensom zelf en blijft dus binnen het utilitarisme.",
+        "d": "Dit is de deontologische (kantiaanse) kritiek."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "ford-pinto"
+      ],
+      "source": "Les 4, dia 17; Voorbeeldvragen 2025-2026"
+    },
+    {
+      "id": "h04-q037",
+      "type": "single",
+      "question": "Waarop legt de deugdethiek de nadruk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Op de gevolgen: welke handeling levert het meeste geluk op?"
+        },
+        {
+          "id": "b",
+          "text": "Op de relatie: welke zorg heeft een kwetsbare ander nodig?"
+        },
+        {
+          "id": "c",
+          "text": "Op de handeling: beantwoordt ze aan een universele norm?"
+        },
+        {
+          "id": "d",
+          "text": "Op de handelende persoon: welke karaktereigenschappen leiden tot goed ethisch handelen?"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Utilitarisme en Kant zijn theorieën over criteria voor handelingen. De deugdethiek vertrekt van de aard van de handelende persoon en van welke goede eigenschappen (deugden) die moet ontwikkelen.",
+      "optionFeedback": {
+        "a": "Dat is het utilitarisme.",
+        "b": "Dat is de zorgethiek.",
+        "c": "Dat is de deontologie."
+      },
+      "difficulty": 1,
+      "tags": [
+        "deugdethiek"
+      ],
+      "source": "Les 4, dia 17; Ethics ch. 3, p. 95"
+    },
+    {
+      "id": "h04-q038",
+      "type": "single",
+      "question": "Wat is het meest fundamentele verschil tussen de deugdethiek en het utilitarisme of de deontologie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De deugdethiek vraagt welk soort persoon je moet zijn om goed te leven; de andere theorieën geven criteria om afzonderlijke handelingen te beoordelen."
+        },
+        {
+          "id": "b",
+          "text": "De deugdethiek is gebaseerd op emoties; de andere theorieën zijn rationeel."
+        },
+        {
+          "id": "c",
+          "text": "De deugdethiek verwerpt alle normen en waarden; de andere theorieën gebruiken ze."
+        },
+        {
+          "id": "d",
+          "text": "De deugdethiek maximaliseert het welzijn; de andere theorieën volgen regels."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Utilitarisme en kantianisme zijn theorieën over criteria voor handelingen. De deugdethiek kijkt naar de mens als geheel: welke eigenschappen moet je ontwikkelen om een goed leven te leiden?",
+      "optionFeedback": {
+        "b": "De deugdethiek is niet enkel ratio, maar ook psychologie. Ze is niet tegen de rede: redeneervermogen is net een deel van eudaimonia.",
+        "c": "Te sterk. Deugden bestaan niet zonder normen; dat is net een kritiek op de deugdethiek.",
+        "d": "Welzijn maximaliseren is utilitarisme, en het utilitarisme volgt niet in de eerste plaats regels."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "vergelijking"
+      ],
+      "source": "Ethics ch. 3, p. 95-96; Voorbeeldvragen 2025-2026"
+    },
+    {
+      "id": "h04-q039",
+      "type": "multiple",
+      "question": "Welke kenmerken van de deugdethiek worden op de dia's van les 4 genoemd? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deugden zijn het aangeboren temperament waarmee iemand ter wereld komt."
+        },
+        {
+          "id": "b",
+          "text": "Ze kent een lange traditie (Aristoteles, de christelijke traditie) en een recente herwaardering."
+        },
+        {
+          "id": "c",
+          "text": "Ze gaat niet enkel over de ratio, maar ook over psychologie."
+        },
+        {
+          "id": "d",
+          "text": "Karakter kan en moet worden gevormd."
+        },
+        {
+          "id": "e",
+          "text": "Ze biedt een formele test om na te gaan of een norm universeel geldig is."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Dia 17: nadruk op de handelende persoon, niet enkel ratio maar ook psychologie, karakter kan en moet gevormd worden, deugden zijn goede karaktereigenschappen (betrouwbaarheid, eerlijkheid, moed, solidariteit), met een lange traditie en een recente herwaardering.",
+      "optionFeedback": {
+        "a": "De docent onderscheidt karakter in de zin van deugden van aangeboren aanleg (bv. introvert zijn). Deugden worden gevormd.",
+        "e": "Dat is de categorische imperatief van Kant."
+      },
+      "difficulty": 1,
+      "tags": [
+        "deugdethiek"
+      ],
+      "source": "Les 4, dia 17"
+    },
+    {
+      "id": "h04-q040",
+      "type": "single",
+      "question": "Waarom is er volgens de les recent opnieuw meer aandacht voor de deugdethiek, ook in de ingenieursethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de Kerk de deugdethiek opnieuw verplicht heeft gemaakt."
+        },
+        {
+          "id": "b",
+          "text": "Omdat het utilitarisme en de deontologie wetenschappelijk weerlegd zijn."
+        },
+        {
+          "id": "c",
+          "text": "Omdat de deugdethiek als enige theorie concrete handvaten biedt voor elke casus."
+        },
+        {
+          "id": "d",
+          "text": "Omdat men botst op de grenzen (het 'deficit') van de andere ethische theorieën."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Dia 17: 'recente herwaardering door deficit andere ethische theorieën'. Na alle berekeningen en regeltests moet nog altijd een mens beslissen, en hoe die beslist, hangt af van zijn deugden. Het boek noemt vooral de invloed van Alasdair MacIntyre.",
+      "optionFeedback": {
+        "a": "Daarover zegt het lesmateriaal niets; de herwaardering komt uit de filosofie zelf.",
+        "b": "Ze zijn niet weerlegd; ze hebben beperkingen.",
+        "c": "Integendeel: een kritiek op de deugdethiek is net dat ze weinig concrete handvaten geeft."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "geschiedenis"
+      ],
+      "source": "Les 4, dia 17; Ethics ch. 3, p. 98"
+    },
+    {
+      "id": "h04-q041",
+      "type": "truefalse",
+      "question": "Wanneer de deugdethiek over 'karakter' spreekt, bedoelt ze vooral het aangeboren temperament, zoals van nature introvert of rustig zijn.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De docent erkent dat mensen met een bepaalde aanleg geboren worden, maar 'daar gaat het niet over'. Het gaat om eigenschappen die je jezelf aanleert en waarin je je kunt vormen: de deugden.",
+      "difficulty": 1,
+      "tags": [
+        "deugdethiek",
+        "karakter"
+      ],
+      "source": "Les 4, transcriptie bij dia 17"
+    },
+    {
+      "id": "h04-q042",
+      "type": "single",
+      "question": "Wat bedoelt Aristoteles met eudaimonia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een goed, vervullend leven waarin je je menselijke mogelijkheden ten volle ontwikkelt"
+        },
+        {
+          "id": "b",
+          "text": "Het plichtsbesef om altijd volgens universele regels te handelen"
+        },
+        {
+          "id": "c",
+          "text": "De gelukzaligheid na de dood als beloning voor een deugdzaam leven"
+        },
+        {
+          "id": "d",
+          "text": "Een leven met zoveel mogelijk genot en zo weinig mogelijk pijn"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Eudaimonia is het hoogste goed en het doel van het menselijk leven: een goed of vervullend leven. Dat is meer dan genot. Het betekent een goed mens zijn en uitblinken in wat typisch menselijk is.",
+      "optionFeedback": {
+        "b": "Dat lijkt op Kant, niet op Aristoteles.",
+        "c": "Aristoteles spreekt over een goed leven hier en nu, niet over een hiernamaals.",
+        "d": "Dat is het doel van de klassieke utilitaristen. Het boek zegt uitdrukkelijk dat eudaimonia geen gelukkige omstandigheid is die genot brengt."
+      },
+      "difficulty": 1,
+      "tags": [
+        "aristoteles",
+        "eudaimonia"
+      ],
+      "source": "Les 4, dia 18; Ethics ch. 3, p. 96"
+    },
+    {
+      "id": "h04-q043",
+      "type": "multiple",
+      "question": "Langs welke wegen bereik je volgens Aristoteles eudaimonia? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Door zoveel mogelijk ontspanning en genot op te zoeken"
+        },
+        {
+          "id": "b",
+          "text": "Door je redeneervermogen ten volle te ontwikkelen"
+        },
+        {
+          "id": "c",
+          "text": "Door je deugden, je goede karaktereigenschappen, te ontwikkelen"
+        },
+        {
+          "id": "d",
+          "text": "Door je ondeugden volledig te onderdrukken via strikte regels"
+        }
+      ],
+      "correct": [
+        "b",
+        "c"
+      ],
+      "explanation": "Een goed mens zijn betekent je menselijke mogelijkheden ten volle ontwikkelen: het redeneervermogen (wat ons typisch menselijk maakt) en de deugden. Het goede leven is een actief leven in overeenstemming met de deugden.",
+      "optionFeedback": {
+        "a": "De docent geeft het voorbeeld van binge-watchen: ontspannend, maar dat maakt een leven niet echt vervullend.",
+        "d": "Aristoteles werkt niet met strikte regels, maar met het vinden van de middenweg door oefening en oordeelsvermogen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "aristoteles",
+        "eudaimonia"
+      ],
+      "source": "Les 4, dia 18; Ethics ch. 3, p. 96"
+    },
+    {
+      "id": "h04-q044",
+      "type": "truefalse",
+      "question": "Volgens de uitleg in de les ontwikkel je deugden in de eerste plaats om anderen te helpen; je eigen vervulling is daarbij bijzaak.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De docent legt uit dat je het volgens Aristoteles niet in de eerste plaats voor de ander doet, maar omdat het ontwikkelen van je menselijke kwaliteiten je eigen leven vervullend maakt. Anderen hebben er natuurlijk ook baat bij.",
+      "difficulty": 2,
+      "tags": [
+        "aristoteles",
+        "eudaimonia"
+      ],
+      "source": "Les 4, transcriptie bij dia 18"
+    },
+    {
+      "id": "h04-q045",
+      "type": "single",
+      "question": "Elke deugd is volgens Aristoteles de gulden middenweg tussen twee extremen. Welke reeks is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "voorzichtigheid – lafheid – moed"
+        },
+        {
+          "id": "b",
+          "text": "roekeloosheid – lafheid – moed"
+        },
+        {
+          "id": "c",
+          "text": "lafheid – moed – roekeloosheid"
+        },
+        {
+          "id": "d",
+          "text": "moed – roekeloosheid – lafheid"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Moed ligt tussen lafheid (te weinig: uit angst niets durven) en roekeloosheid (te veel: gevaren negeren). Een moedig mens neemt het gevaar ernstig en handelt toch.",
+      "optionFeedback": {
+        "a": "Lafheid is een extreem, geen middenweg.",
+        "b": "Lafheid staat hier in het midden, maar lafheid is een ondeugd (te weinig).",
+        "d": "Hier staat moed aan de rand. De deugd ligt in het midden, tussen de twee ondeugden."
+      },
+      "difficulty": 1,
+      "tags": [
+        "aristoteles",
+        "gulden-middenweg"
+      ],
+      "source": "Les 4, dia 18"
+    },
+    {
+      "id": "h04-q046",
+      "type": "single",
+      "question": "Welke reeks volgt de structuur van de gulden middenweg zoals het handboek ze beschrijft?",
+      "options": [
+        {
+          "id": "a",
+          "text": "arrogantie – onderdanigheid – trots"
+        },
+        {
+          "id": "b",
+          "text": "verkwisting – gierigheid – vrijgevigheid"
+        },
+        {
+          "id": "c",
+          "text": "gierigheid – vrijgevigheid – verkwisting"
+        },
+        {
+          "id": "d",
+          "text": "vrijgevigheid – gierigheid – verkwisting"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Het boek geeft naast moed nog twee voorbeelden: vrijgevigheid tussen gierigheid en verkwisting, en trots tussen onderdanigheid en arrogantie. De deugd ligt telkens tussen een tekort en een teveel.",
+      "optionFeedback": {
+        "a": "Volgens het boek ligt trots in het midden, tussen onderdanigheid en arrogantie.",
+        "b": "De deugd moet in het midden staan, tussen de twee ondeugden.",
+        "d": "Gierigheid is een extreem (te weinig geven), geen middenweg."
+      },
+      "difficulty": 2,
+      "tags": [
+        "aristoteles",
+        "gulden-middenweg"
+      ],
+      "source": "Ethics ch. 3, p. 97"
+    },
+    {
+      "id": "h04-q047",
+      "type": "single",
+      "question": "Waarom noemt de les het idee van de gulden middenweg 'typisch Grieks'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de Grieken het genot als hoogste doel zagen"
+        },
+        {
+          "id": "b",
+          "text": "Omdat het belang van evenwicht en verhouding centraal staat in het Griekse denken"
+        },
+        {
+          "id": "c",
+          "text": "Omdat de Griekse wiskunde het gemiddelde van twee getallen uitvond"
+        },
+        {
+          "id": "d",
+          "text": "Omdat de Grieken de deugden als gaven van de goden zagen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Dia 18: 'typisch Grieks: belang van evenwicht en verhouding'. Het boek spreekt van een oude Griekse idee dat er een verhouding is die in evenwicht moet blijven om een optimale menselijke toestand te bereiken.",
+      "optionFeedback": {
+        "a": "Eudaimonia is net meer dan genot.",
+        "c": "Het gaat niet om een rekenkundig gemiddelde; de middenweg hangt af van de omstandigheden.",
+        "d": "Aristoteles zegt net dat deugden niet bovennatuurlijk zijn."
+      },
+      "difficulty": 2,
+      "tags": [
+        "aristoteles",
+        "gulden-middenweg"
+      ],
+      "source": "Les 4, dia 18; Ethics ch. 3, p. 97"
+    },
+    {
+      "id": "h04-q048",
+      "type": "multiple",
+      "question": "Hoe verwerf je volgens Aristoteles de morele deugden? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Door gewoonte"
+        },
+        {
+          "id": "b",
+          "text": "Al doende: door herhaaldelijk de betreffende daden te stellen"
+        },
+        {
+          "id": "c",
+          "text": "Ze zijn aangeboren: sommigen worden nu eenmaal eerlijk geboren."
+        },
+        {
+          "id": "d",
+          "text": "Ze worden ons als bovennatuurlijk geschenk gegeven."
+        },
+        {
+          "id": "e",
+          "text": "Vooral door onderricht: eerst de theorie leren, daarna toepassen"
+        }
+      ],
+      "correct": [
+        "a",
+        "b"
+      ],
+      "explanation": "Deugden zijn niet aangeboren en niet bovennatuurlijk; ze worden al doende geleerd. 'Zo worden mensen bouwers door te bouwen ... en worden we rechtvaardig door rechtvaardige daden te doen.' Morele voortreffelijkheid komt voort uit gewoonte.",
+      "optionFeedback": {
+        "c": "Aristoteles zegt uitdrukkelijk dat deugden niet aangeboren of natuurlijk zijn.",
+        "d": "Deugden zijn volgens Aristoteles ook niet bovennatuurlijk.",
+        "e": "Dat geldt volgens het citaat voor de intellectuele voortreffelijkheid, niet voor de morele."
+      },
+      "difficulty": 1,
+      "tags": [
+        "aristoteles",
+        "deugden-aanleren"
+      ],
+      "source": "Les 4, dia 19-20"
+    },
+    {
+      "id": "h04-q049",
+      "type": "single",
+      "question": "In het citaat uit de Ethica Nicomachea onderscheidt Aristoteles twee soorten menselijke voortreffelijkheid. Welke beschrijving klopt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Beide komen enkel voort uit onderricht, zoals een cursus ethiek."
+        },
+        {
+          "id": "b",
+          "text": "De intellectuele komt voort uit gewoonte; de morele groeit vooral uit onderricht."
+        },
+        {
+          "id": "c",
+          "text": "Beide zijn aangeboren en kunnen hooguit wat bijgeschaafd worden."
+        },
+        {
+          "id": "d",
+          "text": "De intellectuele groeit vooral uit onderricht en vraagt ervaring en tijd; de morele komt voort uit gewoonte."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Daarom zitten studenten op de universiteitsbanken voor hun intellectuele vorming. Morele voortreffelijkheid verwerf je door het te doen, net zoals je harpist wordt door harp te spelen.",
+      "optionFeedback": {
+        "a": "De docent zegt net dat een cursus ethiek je geen beter mens maakt: morele voortreffelijkheid komt uit gewoonte.",
+        "b": "Dit draait het citaat om.",
+        "c": "Aristoteles ziet geen van beide als aangeboren."
+      },
+      "difficulty": 2,
+      "tags": [
+        "aristoteles",
+        "deugden-aanleren"
+      ],
+      "source": "Les 4, dia 20"
+    },
+    {
+      "id": "h04-q050",
+      "type": "truefalse",
+      "question": "Aristoteles speelt ermee dat het Griekse woord voor morele voortreffelijkheid (vanwaar 'ethisch') is afgeleid van het Griekse woord voor 'gewoonte'.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Het citaat zegt dat de Griekse term voor morele voortreffelijkheid een afleiding is van het woord voor gewoonte (ethos). Ethiek is in die zin wat je jezelf door gewoonte eigen hebt gemaakt.",
+      "difficulty": 2,
+      "tags": [
+        "aristoteles",
+        "deugden-aanleren"
+      ],
+      "source": "Les 4, dia 20"
+    },
+    {
+      "id": "h04-q051",
+      "type": "single",
+      "question": "Een student merkt dat hij in groepswerk geneigd is problemen te verzwijgen en wil eerlijker worden. Welk advies sluit het best aan bij Aristoteles?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oefen het door in concrete situaties telkens opnieuw eerlijk te handelen, ook als het ongemakkelijk is."
+        },
+        {
+          "id": "b",
+          "text": "Maak telkens een berekening van wie er het meest bij wint als je eerlijk bent."
+        },
+        {
+          "id": "c",
+          "text": "Bestudeer eerst grondig een handboek ethiek; daarna volgt het eerlijke handelen vanzelf."
+        },
+        {
+          "id": "d",
+          "text": "Wacht af: eerlijkheid is een aanleg die je hebt of niet."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Je wordt rechtvaardig door rechtvaardige daden te stellen, en eerlijk door eerlijk te handelen. De docent vergelijkt het met leren lopen voor een marathon of een instrument leren bespelen: door te oefenen.",
+      "optionFeedback": {
+        "b": "Dat is een utilitaristische benadering, geen manier om een deugd te verwerven.",
+        "c": "Morele deugden leer je volgens Aristoteles niet eerst in theorie om ze daarna toe te passen.",
+        "d": "Deugden zijn volgens Aristoteles niet aangeboren."
+      },
+      "difficulty": 3,
+      "tags": [
+        "aristoteles",
+        "deugden-aanleren",
+        "toepassing"
+      ],
+      "source": "Les 4, dia 19-20"
+    },
+    {
+      "id": "h04-q052",
+      "type": "single",
+      "question": "Waarom is de gulden middenweg volgens Aristoteles niet eenvoudig te vinden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alleen filosofen kennen de middenweg, omdat die bovennatuurlijk geopenbaard wordt."
+        },
+        {
+          "id": "b",
+          "text": "Mensen weten wel wat ze willen, maar niet wat ze moeten doen, en de middenweg hangt af van de omstandigheden."
+        },
+        {
+          "id": "c",
+          "text": "De middenweg ligt altijd exact halverwege de twee extremen en is daardoor moeilijk te berekenen."
+        },
+        {
+          "id": "d",
+          "text": "De middenweg ligt vast in de wetten van de stad, en die zijn ingewikkeld."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Wat in het ene geval goed is, is dat in een ander geval niet noodzakelijk. Daarom heb je oordeelsvermogen of praktische wijsheid nodig om in concrete omstandigheden de juiste keuze te maken.",
+      "optionFeedback": {
+        "a": "Deugden en de middenweg zijn volgens Aristoteles niet bovennatuurlijk.",
+        "c": "Het gaat niet om een rekenkundig midden; wat goed is, hangt af van de situatie.",
+        "d": "Aristoteles verwijst niet naar wetten, maar naar praktische wijsheid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "aristoteles",
+        "gulden-middenweg",
+        "praktische-wijsheid"
+      ],
+      "source": "Les 4, dia 19"
+    },
+    {
+      "id": "h04-q053",
+      "type": "single",
+      "question": "Hoe omschrijft het handboek praktische wijsheid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als een theologale deugd, gericht op God"
+        },
+        {
+          "id": "b",
+          "text": "Als theoretische kennis van ethische theorieën"
+        },
+        {
+          "id": "c",
+          "text": "Als een morele deugd die het midden houdt tussen lafheid en roekeloosheid"
+        },
+        {
+          "id": "d",
+          "text": "Als de intellectuele deugd die je toelaat in concrete omstandigheden het juiste midden tussen twee ondeugden te kiezen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Praktische wijsheid is volgens het boek de intellectuele deugd waarmee je de juiste keuze maakt voor wat goed en nuttig is voor een geslaagd leven. Morele deugden en deze intellectuele deugd gaan hand in hand.",
+      "optionFeedback": {
+        "a": "De theologale deugden zijn geloof, hoop en liefde.",
+        "b": "Praktische wijsheid is geen theoretische kennis, maar een vermogen om in concrete situaties goed te oordelen.",
+        "c": "Dat is moed. Praktische wijsheid is volgens het boek een intellectuele deugd."
+      },
+      "difficulty": 2,
+      "tags": [
+        "aristoteles",
+        "praktische-wijsheid"
+      ],
+      "source": "Les 4, dia 19; Ethics ch. 3, p. 98"
+    },
+    {
+      "id": "h04-q054",
+      "type": "truefalse",
+      "question": "Volgens de docent is praktisch oordeelsvermogen hetzelfde als ratio of verstand.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De docent zegt uitdrukkelijk dat praktische wijsheid of praktisch oordeelsvermogen 'niet hetzelfde is als ratio, als verstand'. Ervaring helpt om in concrete omstandigheden te zien wat je moet doen.",
+      "difficulty": 2,
+      "tags": [
+        "praktische-wijsheid"
+      ],
+      "source": "Les 4, transcriptie bij dia 19"
+    },
+    {
+      "id": "h04-q055",
+      "type": "truefalse",
+      "question": "Anders dan Plato en later Kant stelt Aristoteles dat het goede soms dubbelzinnig is: wat in het ene geval goed is, is dat in een ander geval niet noodzakelijk.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Het boek wijst erop dat de middenweg afhangt van de omstandigheden. Volgens Aristoteles is het goede daarom soms dubbelzinnig, in tegenstelling tot Plato en Kant.",
+      "difficulty": 2,
+      "tags": [
+        "aristoteles",
+        "kant"
+      ],
+      "source": "Ethics ch. 3, p. 98"
+    },
+    {
+      "id": "h04-q056",
+      "type": "single",
+      "question": "Welke van deze deugden is géén kardinale deugd?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wijsheid"
+        },
+        {
+          "id": "b",
+          "text": "Gematigdheid"
+        },
+        {
+          "id": "c",
+          "text": "Hoop"
+        },
+        {
+          "id": "d",
+          "text": "Rechtvaardigheid"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De vier kardinale deugden zijn wijsheid, rechtvaardigheid, moed en gematigdheid. Hoop is, samen met geloof en liefde, een theologale deugd.",
+      "optionFeedback": {
+        "a": "Wijsheid (verstandigheid) is een kardinale deugd.",
+        "b": "Gematigdheid is een kardinale deugd.",
+        "d": "Rechtvaardigheid is een kardinale deugd."
+      },
+      "difficulty": 1,
+      "tags": [
+        "thomas-van-aquino",
+        "kardinale-deugden"
+      ],
+      "source": "Les 4, dia 21"
+    },
+    {
+      "id": "h04-q057",
+      "type": "multiple",
+      "question": "Welke deugden zijn volgens Thomas van Aquino theologale deugden? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoop"
+        },
+        {
+          "id": "b",
+          "text": "Liefde"
+        },
+        {
+          "id": "c",
+          "text": "Geloof"
+        },
+        {
+          "id": "d",
+          "text": "Moed"
+        },
+        {
+          "id": "e",
+          "text": "Gematigdheid"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Thomas van Aquino combineert vier kardinale deugden (uit de klassieke traditie) met drie theologale deugden uit de christelijke traditie: geloof, hoop en liefde. Samen zijn dat er zeven.",
+      "optionFeedback": {
+        "d": "Moed is een kardinale deugd.",
+        "e": "Gematigdheid is een kardinale deugd."
+      },
+      "difficulty": 1,
+      "tags": [
+        "thomas-van-aquino",
+        "theologale-deugden"
+      ],
+      "source": "Les 4, dia 21"
+    },
+    {
+      "id": "h04-q058",
+      "type": "single",
+      "question": "Waar komt de naam 'kardinale deugden' vandaan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Van het Latijnse woord voor 'hart', omdat ze uit het gevoel voortkomen"
+        },
+        {
+          "id": "b",
+          "text": "Van het feit dat Thomas van Aquino ze als eerste bedacht"
+        },
+        {
+          "id": "c",
+          "text": "Van de kardinalen van de Kerk, die deze deugden vastlegden"
+        },
+        {
+          "id": "d",
+          "text": "Van het Latijnse cardo, scharnier: het zijn scharnierdeugden of essentiële deugden."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Cardo betekent scharnier. Kardinale deugden zijn dus scharnierdeugden, de essentiële deugden waar de andere om draaien.",
+      "optionFeedback": {
+        "a": "Cardo betekent scharnier, niet hart.",
+        "b": "Volgens de docent bestonden ze al voor Thomas, in de klassieke traditie.",
+        "c": "De docent zegt uitdrukkelijk dat 'kardinaal' niets met een kerkelijke kardinaal te maken heeft."
+      },
+      "difficulty": 2,
+      "tags": [
+        "thomas-van-aquino",
+        "kardinale-deugden"
+      ],
+      "source": "Les 4, transcriptie bij dia 21"
+    },
+    {
+      "id": "h04-q059",
+      "type": "single",
+      "question": "Hoe onderscheidt het handboek de kardinale van de theologale deugden bij Thomas van Aquino?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er is geen verschil: Thomas gebruikt beide namen voor dezelfde zeven deugden."
+        },
+        {
+          "id": "b",
+          "text": "Kardinale deugden zijn natuurlijk en voor iedereen bindend; theologale deugden zijn bovennatuurlijk en hebben God als object."
+        },
+        {
+          "id": "c",
+          "text": "Kardinale deugden zijn bovennatuurlijk; theologale deugden kan iedereen door oefening verwerven."
+        },
+        {
+          "id": "d",
+          "text": "Kardinale deugden gelden enkel voor christenen; theologale deugden voor iedereen."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Thomas verzoent de 'heidense' deugdethiek van Aristoteles met de christelijke leer. De vier kardinale deugden zijn natuurlijk; de drie theologale (geloof, hoop, liefde) zijn bovennatuurlijk en op God gericht.",
+      "optionFeedback": {
+        "a": "Thomas onderscheidt vier kardinale en drie theologale deugden.",
+        "c": "Dit draait het onderscheid om.",
+        "d": "Omgekeerd: de kardinale deugden zijn volgens het boek voor iedereen bindend."
+      },
+      "difficulty": 2,
+      "tags": [
+        "thomas-van-aquino",
+        "kardinale-deugden",
+        "theologale-deugden"
+      ],
+      "source": "Ethics ch. 3, p. 98"
+    },
+    {
+      "id": "h04-q060",
+      "type": "multiple",
+      "question": "Welke uitspraken over de doorwerking van Aristoteles' deugdethiek zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sinds de zeventiende eeuw is de deugdethiek onafgebroken de dominante ethische theorie gebleven."
+        },
+        {
+          "id": "b",
+          "text": "Ze beïnvloedde Griekse (Byzantijnse) denkers."
+        },
+        {
+          "id": "c",
+          "text": "Thomas van Aquino verwierp Aristoteles als heidens en verving zijn deugden door de theologale."
+        },
+        {
+          "id": "d",
+          "text": "Ze werkte door via Syrische denkers en de Arabische filosofie."
+        },
+        {
+          "id": "e",
+          "text": "Thomas van Aquino verbond haar met het christelijke denken."
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Aristoteles had grote invloed in het Oosten (Syrië, Arabische filosofie, Byzantium) en later in het christelijke Westen via Thomas van Aquino. Vanaf 1600 verdween de deugdethiek grotendeels naar de achtergrond, tot de recente herwaardering.",
+      "optionFeedback": {
+        "a": "Volgens het boek raakte de deugdethiek vanaf 1600 in de vergetelheid, toen een ethiek van regels opkwam.",
+        "c": "Thomas verbond Aristoteles net met de christelijke leer: hij behield de kardinale deugden en voegde de theologale toe."
+      },
+      "difficulty": 2,
+      "tags": [
+        "aristoteles",
+        "thomas-van-aquino",
+        "geschiedenis"
+      ],
+      "source": "Les 4, dia 21; Ethics ch. 3, p. 98"
+    },
+    {
+      "id": "h04-q061",
+      "type": "multiple",
+      "question": "Welke kritieken op de deugdethiek worden in de les genoemd? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deugden leiden niet automatisch tot handelingen."
+        },
+        {
+          "id": "b",
+          "text": "Kan een handeling wel beoordeeld worden op basis van deugden of intenties?"
+        },
+        {
+          "id": "c",
+          "text": "Ze is rigoristisch en laat geen uitzonderingen toe."
+        },
+        {
+          "id": "d",
+          "text": "Is de deugdethiek wel echt verschillend van de deontologie? Er zijn geen deugden zonder normen."
+        },
+        {
+          "id": "e",
+          "text": "Ze kan normen niet tegen elkaar afwegen omdat ze allemaal uit één imperatief volgen."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Dia 22 noemt drie punten: de verhouding tot de deontologie (geen deugden zonder normen, maar ze zijn niet tot elkaar te herleiden), deugden leiden niet automatisch tot handelingen, en de vraag of je een handeling kunt beoordelen op deugden of intenties alleen.",
+      "optionFeedback": {
+        "c": "Dat is een kritiek op het kantianisme.",
+        "e": "Dat is een kritiek op het kantianisme."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "kritiek"
+      ],
+      "source": "Les 4, dia 22"
+    },
+    {
+      "id": "h04-q062",
+      "type": "truefalse",
+      "question": "Volgens de les zijn deugden en normen volledig tot elkaar te herleiden: bij elke deugd hoort precies één regel, en omgekeerd.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Er zijn geen deugden zonder normen, maar ze 'kunnen niet gereduceerd worden tot elkaar'. Het boek: niet alle plichten zijn tot deugden te herleiden, en omgekeerd.",
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "kritiek",
+        "frankena"
+      ],
+      "source": "Les 4, dia 22; Ethics ch. 3, p. 98"
+    },
+    {
+      "id": "h04-q063",
+      "type": "single",
+      "question": "William Frankena stelt dat de deugdethiek niet wezenlijk verschilt van de plichtethiek. Hoe reageert het handboek daarop?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het boek stelt dat de plichtethiek tot de deugdethiek te herleiden is, maar niet omgekeerd."
+        },
+        {
+          "id": "b",
+          "text": "Het boek geeft Frankena volledig gelijk: deugdethiek is overbodig naast de plichtethiek."
+        },
+        {
+          "id": "c",
+          "text": "Het boek antwoordt dat deugden niets met regels te maken hebben."
+        },
+        {
+          "id": "d",
+          "text": "Niet alle plichten zijn tot deugden te herleiden en omgekeerd; deugden typeren de persoon en de achtergrond van het handelen."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Volgens Frankena hoort bij elke deugd een morele regel en omgekeerd. Het boek antwoordt dat niet alle plichten tot deugden te herleiden zijn. Deugden zeggen iets over de persoon en de achtergrond van het handelen.",
+      "optionFeedback": {
+        "a": "Het boek stelt dat ze in geen van beide richtingen volledig tot elkaar te herleiden zijn.",
+        "b": "Het boek nuanceert Frankena net.",
+        "c": "Ook de les zegt: er zijn geen deugden zonder normen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "deugdethiek",
+        "kritiek",
+        "frankena"
+      ],
+      "source": "Ethics ch. 3, p. 98"
+    },
+    {
+      "id": "h04-q064",
+      "type": "single",
+      "question": "Een manager verdedigt een omstreden ontwerpkeuze: 'Onze hoofdingenieur is eerlijk en betrouwbaar, dus haar beslissing is per definitie moreel juist.' Welke kritiek op de deugdethiek maakt dit argument zwak?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eerlijkheid en betrouwbaarheid zijn geen deugden, maar professionele vaardigheden."
+        },
+        {
+          "id": "b",
+          "text": "Deugden wekken verwachtingen, maar geven geen maatstaf om een handeling te beoordelen, en intenties zijn moeilijk te controleren."
+        },
+        {
+          "id": "c",
+          "text": "De deugdethiek kijkt enkel naar gevolgen, niet naar wie handelt."
+        },
+        {
+          "id": "d",
+          "text": "De deugdethiek is rigoristisch en houdt geen rekening met omstandigheden."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Het boek geeft precies dit voorbeeld: dat een ingenieur integer en betrouwbaar is, maakt zijn handelen niet per definitie moreel. Een handeling kun je niet beoordelen op deugden of intenties alleen; ook de gevolgen spelen mee.",
+      "optionFeedback": {
+        "a": "In de les zijn eerlijkheid en betrouwbaarheid net de duidelijkste ethische deugden.",
+        "c": "De deugdethiek kijkt net naar wie handelt.",
+        "d": "Rigorisme is een kritiek op het kantianisme."
+      },
+      "difficulty": 3,
+      "tags": [
+        "deugdethiek",
+        "kritiek",
+        "toepassing"
+      ],
+      "source": "Les 4, dia 22; Ethics ch. 3, p. 98"
+    },
+    {
+      "id": "h04-q065",
+      "type": "single",
+      "question": "Het handboek vermeldt Kants voorbeeld van een kille psychopaat met veel zelfbeheersing en koel overleg. Welk punt wordt daarmee gemaakt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een deugd is niet zonder voorbehoud goed op zich: dezelfde eigenschappen kunnen iemand nog gevaarlijker maken."
+        },
+        {
+          "id": "b",
+          "text": "Zelfbeheersing is de belangrijkste van alle deugden."
+        },
+        {
+          "id": "c",
+          "text": "Kant bewijst daarmee dat deugden aangeboren zijn."
+        },
+        {
+          "id": "d",
+          "text": "Psychopaten hebben geen deugden, dus de deugdethiek is op hen niet van toepassing."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Met Kant kun je je afvragen of een morele deugd zonder voorbehoud goed is. Zelfbeheersing en koel overleg maken een psychopaat veel gevaarlijker dan hij zonder die eigenschappen zou zijn.",
+      "optionFeedback": {
+        "b": "Het voorbeeld toont net dat zelfbeheersing niet vanzelf goed is.",
+        "c": "Over het aangeboren karakter van deugden zegt dit voorbeeld niets.",
+        "d": "Het punt is net dat de psychopaat eigenschappen heeft die doorgaans als deugd gelden."
+      },
+      "difficulty": 3,
+      "tags": [
+        "deugdethiek",
+        "kritiek",
+        "kant"
+      ],
+      "source": "Ethics ch. 3, p. 99"
+    },
+    {
+      "id": "h04-q066",
+      "type": "multiple",
+      "question": "Bij 'deugden voor ingenieurs' vraagt de docent waar de grens ligt tussen professionele kwaliteiten en ethische deugden. Welke eigenschappen noemt hij eerder professionele kwaliteiten, waarvan het ethische karakter betwistbaar is? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eerlijkheid"
+        },
+        {
+          "id": "b",
+          "text": "Betrouwbaarheid"
+        },
+        {
+          "id": "c",
+          "text": "Creativiteit"
+        },
+        {
+          "id": "d",
+          "text": "Solidariteit"
+        },
+        {
+          "id": "e",
+          "text": "Communicatie"
+        }
+      ],
+      "correct": [
+        "c",
+        "e"
+      ],
+      "explanation": "Betrouwbaarheid, eerlijkheid, verantwoordelijkheid en solidariteit verwacht je van ieder mens. Bij communicatie en creativiteit vraagt de docent: is iemand die niet zo creatief is, ethisch tekortgeschoten? Waarschijnlijk niet. Dat zijn eerder professionele kwaliteiten.",
+      "optionFeedback": {
+        "a": "Eerlijkheid noemt de docent een ethische deugd die met je persoonlijkheid te maken heeft.",
+        "b": "Betrouwbaarheid behoort volgens de docent tot de deugden die je van iedereen mag verwachten: een duidelijke ethische deugd.",
+        "d": "Solidariteit (zorg dragen voor anderen) staat bij de algemene ethische deugden."
+      },
+      "difficulty": 3,
+      "tags": [
+        "deugden-ingenieurs",
+        "deugdethiek"
+      ],
+      "source": "Les 4, dia 23"
+    },
+    {
+      "id": "h04-q067",
+      "type": "multiple",
+      "question": "Welke deugden noemt Michael Pritchard volgens het handboek voor moreel verantwoordelijke ingenieurs? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Openheid voor kritiek"
+        },
+        {
+          "id": "b",
+          "text": "Onvoorwaardelijke loyaliteit aan de werkgever"
+        },
+        {
+          "id": "c",
+          "text": "Winstgerichtheid"
+        },
+        {
+          "id": "d",
+          "text": "De gewoonte om zorgvuldig over je werk te rapporteren"
+        },
+        {
+          "id": "e",
+          "text": "Streven naar kwaliteit"
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Pritchard noemt onder meer expertise, heldere communicatie, samenwerking, bereidheid tot compromissen, objectiviteit, openheid voor kritiek, uithoudingsvermogen, creativiteit, streven naar kwaliteit, oog voor detail en zorgvuldig rapporteren.",
+      "optionFeedback": {
+        "b": "Die staat niet in Pritchards lijst. Onvoorwaardelijke loyaliteit kan net botsen met verantwoord handelen.",
+        "c": "Winstgerichtheid staat niet in Pritchards lijst van deugden."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugden-ingenieurs",
+        "pritchard"
+      ],
+      "source": "Ethics ch. 3, p. 99"
+    },
+    {
+      "id": "h04-q068",
+      "type": "single",
+      "question": "Welke wijziging aan het ontwerp van het Citicorp-gebouw lag aan de basis van het probleem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "LeMessurier plaatste de pijlers bewust op de hoeken om kosten te besparen."
+        },
+        {
+          "id": "b",
+          "text": "LeMessurier koos zelf voor bouten omdat lassen technisch niet mogelijk was."
+        },
+        {
+          "id": "c",
+          "text": "Men liet de mass damper weg om het gebouw lichter te maken."
+        },
+        {
+          "id": "d",
+          "text": "De aannemer verving gelaste verbindingen door boutverbindingen, zonder dat LeMessurier het meteen wist."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Lassen was duur, dus de aannemer gebruikte bouten, wat technisch correct was en aan de veiligheidsnormen voldeed. Die verbindingen waren wel zwakker, wat bij bepaalde stormen gevaarlijk bleek.",
+      "optionFeedback": {
+        "a": "De pijlers stonden net in het midden van de zijden, en dat was geen kostenkeuze.",
+        "b": "De beslissing kwam van de aannemer, om kosten te besparen.",
+        "c": "De mass damper werd net achteraf van een back-up voorzien."
+      },
+      "difficulty": 1,
+      "tags": [
+        "lemessurier",
+        "casus"
+      ],
+      "source": "Les 4, dia 25; Ethics ch. 3, p. 100"
+    },
+    {
+      "id": "h04-q069",
+      "type": "single",
+      "question": "Waarom stond het Citicorp-gebouw op pijlers in het midden van de zijden in plaats van op de hoeken?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Om plaats te laten voor een kerk op een hoek van het bouwterrein"
+        },
+        {
+          "id": "b",
+          "text": "Om het gebouw goedkoper te maken"
+        },
+        {
+          "id": "c",
+          "text": "Omdat de stadsvoorschriften hoekpijlers verboden"
+        },
+        {
+          "id": "d",
+          "text": "Omdat LeMessurier dacht dat het gebouw dan stormen slechter zou doorstaan"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Onder een hoek van het terrein moest een kerk komen. Daarom rust de toren op pijlers van negen verdiepingen hoog in het midden van de zijden, een ongewone constructie.",
+      "optionFeedback": {
+        "b": "Kosten speelden mee bij de keuze voor bouten, niet bij de plaatsing van de pijlers.",
+        "c": "Daarover zegt het materiaal niets; de reden was de kerk.",
+        "d": "Hij meende net dat het gebouw zo beter bestand was tegen stormen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "lemessurier",
+        "casus"
+      ],
+      "source": "Les 4, dia 24-25; Ethics ch. 3, p. 100"
+    },
+    {
+      "id": "h04-q070",
+      "type": "multiple",
+      "question": "Wat deed LeMessurier nadat hij op het probleem werd gewezen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hij negeerde de opmerking, omdat de boutverbindingen aan de veiligheidsnormen voldeden."
+        },
+        {
+          "id": "b",
+          "text": "Hij liet het gebouw evacueren en afbreken."
+        },
+        {
+          "id": "c",
+          "text": "Hij maakte nieuwe berekeningen en liet windtunneltests uitvoeren."
+        },
+        {
+          "id": "d",
+          "text": "Hij liet de verbindingen verstevigen en voorzag een back-up voor de mass damper."
+        },
+        {
+          "id": "e",
+          "text": "Hij informeerde onder meer de advocaten, de verzekeraars, de hoofdarchitect, de directie van Citicorp en het stadsbestuur."
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "LeMessurier nam de kritiek ernstig, rekende alles opnieuw door, ontdekte het gevaar bij een storm die gemiddeld eens per 16 jaar voorkomt, lichtte alle betrokken partijen in en liet het gebouw aanpassen. Het is nu veiliger dan oorspronkelijk gepland.",
+      "optionFeedback": {
+        "a": "Net dat deed hij niet: hij nam de kritiek ernstig, ook al voldeed de constructie aan de normen.",
+        "b": "Het gebouw werd verstevigd, deels 's nachts terwijl het in gebruik was."
+      },
+      "difficulty": 2,
+      "tags": [
+        "lemessurier",
+        "casus"
+      ],
+      "source": "Les 4, dia 25; Ethics ch. 3, p. 101"
+    },
+    {
+      "id": "h04-q071",
+      "type": "multiple",
+      "question": "Welke deugden illustreert de LeMessurier-case volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De creativiteit om ze op te lossen"
+        },
+        {
+          "id": "b",
+          "text": "De moed om fouten toe te geven"
+        },
+        {
+          "id": "c",
+          "text": "Gematigdheid in het streven naar winst"
+        },
+        {
+          "id": "d",
+          "text": "Openheid voor kritiek, zelfs van studenten, wat op bescheidenheid wijst"
+        },
+        {
+          "id": "e",
+          "text": "Loyaliteit aan de aannemer door diens keuze te verzwijgen"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Dia 25: moed om fouten toe te geven, creativiteit om ze op te lossen, openheid voor kritiek (van studenten) als uiting van bescheidenheid.",
+      "optionFeedback": {
+        "c": "Die deugd wordt in deze case niet genoemd.",
+        "e": "Er werd niets verzwegen; hij informeerde alle betrokken partijen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "lemessurier",
+        "deugden-ingenieurs"
+      ],
+      "source": "Les 4, dia 25"
+    },
+    {
+      "id": "h04-q072",
+      "type": "single",
+      "question": "Velen vinden dat LeMessurier geen lof verdient, omdat het melden van fouten gewoon zijn professionele plicht was. Waarom vindt Pritchard zijn handelen toch voorbeeldig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er was veel moed nodig, omdat de melding zijn reputatie zwaar kon schaden, en hij stelde ook meteen een oplossing voor."
+        },
+        {
+          "id": "b",
+          "text": "Omdat hij de schuld volledig bij de aannemer legde."
+        },
+        {
+          "id": "c",
+          "text": "Omdat hij een betere kosten-batenanalyse maakte dan Ford."
+        },
+        {
+          "id": "d",
+          "text": "Omdat hij de fout verzweeg tot de herstelling klaar was, zodat er geen paniek ontstond."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Volgens Pritchard zijn er twee redenen: er was veel moed nodig om de fout te melden (zijn reputatie stond op het spel), en hij meldde niet alleen het probleem, maar stelde ook een oplossing voor.",
+      "optionFeedback": {
+        "b": "Daarover zegt Pritchard niets; de lof gaat over zijn moed en zijn oplossing.",
+        "c": "Het gaat om deugden, niet om een berekening.",
+        "d": "Hij verzweeg niets: hij informeerde alle betrokkenen en uiteindelijk ook de media."
+      },
+      "difficulty": 3,
+      "tags": [
+        "lemessurier",
+        "pritchard"
+      ],
+      "source": "Ethics ch. 3, p. 101"
+    },
+    {
+      "id": "h04-q073",
+      "type": "truefalse",
+      "question": "De docent merkt op dat de creativiteit waarmee LeMessurier het probleem oploste op zich nog geen ethische kwaliteit is: daar dient een ingenieur nu eenmaal voor.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Moed en openheid voor kritiek zijn duidelijk ethische deugden. Bij creativiteit maakt de docent een kanttekening: dat hoort bij het vak. Dat sluit aan bij zijn vraag naar de grens tussen professionele kwaliteiten en ethische deugden.",
+      "difficulty": 3,
+      "tags": [
+        "lemessurier",
+        "deugden-ingenieurs"
+      ],
+      "source": "Les 4, transcriptie bij dia 25"
+    },
+    {
+      "id": "h04-q074",
+      "type": "single",
+      "question": "Waarom geldt de LeMessurier-case in de les als positief tegenvoorbeeld van de Ford Pinto- en de Boeing 737 MAX-case?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat het gebouw, anders dan de auto en het vliegtuig, geen enkele technische fout bevatte."
+        },
+        {
+          "id": "b",
+          "text": "Omdat LeMessurier een correcte utilitaristische kosten-batenanalyse maakte."
+        },
+        {
+          "id": "c",
+          "text": "Omdat er bij Citicorp geen commerciële belangen speelden."
+        },
+        {
+          "id": "d",
+          "text": "Ondanks het risico voor zijn reputatie koos hij voor openheid en veiligheid, waar bij Ford en Boeing commerciële druk tot verzwijgen leidde."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Bij Ford en Boeing woog de commerciële druk door en werden gebruikers niet geïnformeerd. LeMessurier toonde moed, openheid en verantwoordelijkheid. Zo laat de case zien hoe deugden verantwoord handelen kunnen sturen.",
+      "optionFeedback": {
+        "a": "Er was wel degelijk een ernstig constructieprobleem.",
+        "b": "De case wordt deugdethisch gelezen, niet utilitaristisch.",
+        "c": "Die speelden er wel: de bouten werden net gekozen omdat lassen duur was."
+      },
+      "difficulty": 3,
+      "tags": [
+        "lemessurier",
+        "vergelijking"
+      ],
+      "source": "Les 4, dia 13-15 en 25"
+    },
+    {
+      "id": "h04-q075",
+      "type": "single",
+      "question": "Wat is de kerngedachte van de zorgethiek, geïnspireerd door Carol Gilligan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een handeling is goed als ze het grootste geluk voor het grootste aantal oplevert."
+        },
+        {
+          "id": "b",
+          "text": "We leren waarden en normen door contact met anderen in specifieke contexten, en morele verantwoordelijkheid vertrekt vanuit relaties."
+        },
+        {
+          "id": "c",
+          "text": "We leren waarden en normen door algemene morele principes te bestuderen en toe te passen."
+        },
+        {
+          "id": "d",
+          "text": "Een handeling is goed als je kunt willen dat ze een universele wet wordt."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Zorgethiek vertrekt niet van abstracte principes, maar ook van de sociale context. Menselijke relaties zijn belangrijk: morele verantwoordelijkheid en morele oplossingen vertrekken vanuit en zijn gericht op die relaties.",
+      "optionFeedback": {
+        "a": "Dat is het utilitarisme.",
+        "c": "Zorgethiek stelt net dat morele ontwikkeling niet gebeurt door algemene principes te leren.",
+        "d": "Dat is Kants universaliteitsprincipe."
+      },
+      "difficulty": 1,
+      "tags": [
+        "zorgethiek",
+        "gilligan"
+      ],
+      "source": "Les 4, dia 26; Ethics ch. 3, p. 102"
+    },
+    {
+      "id": "h04-q076",
+      "type": "single",
+      "question": "Wat ontbreekt volgens de zorgethiek in het utilitarisme en het kantianisme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aandacht voor de gevolgen van een handeling"
+        },
+        {
+          "id": "b",
+          "text": "Aandacht voor de concrete sociale context: ze veronderstellen een onafhankelijke, rationele actor die in een vacuüm beslist."
+        },
+        {
+          "id": "c",
+          "text": "Algemene en abstracte principes"
+        },
+        {
+          "id": "d",
+          "text": "Een systematische manier om normen te toetsen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Beide theorieën doen een beroep op abstracte, algemene principes (het nutsprincipe, het universaliteitsprincipe). Ze besteden geen aandacht aan de specifieke sociale context en gaan uit van een onafhankelijke, rationele beslisser.",
+      "optionFeedback": {
+        "a": "Het utilitarisme kijkt net naar de gevolgen.",
+        "c": "Net die abstracte principes vindt de zorgethiek onvoldoende.",
+        "d": "Die heeft Kant met de categorische imperatief. De zorgethiek zoekt iets anders."
+      },
+      "difficulty": 2,
+      "tags": [
+        "zorgethiek",
+        "vergelijking"
+      ],
+      "source": "Les 4, dia 26; Ethics ch. 3, p. 102"
+    },
+    {
+      "id": "h04-q077",
+      "type": "multiple",
+      "question": "Welke kenmerken horen bij de zorgethiek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Telkens de noden afwegen in concrete contexten, zonder vooraf gegeven regels"
+        },
+        {
+          "id": "b",
+          "text": "Vooraf vastgelegde universele regels die in elke situatie gelden"
+        },
+        {
+          "id": "c",
+          "text": "Morele oplossingen die gericht zijn op het behoud van relaties"
+        },
+        {
+          "id": "d",
+          "text": "Een onpartijdige berekening waarin ieders geluk even zwaar weegt"
+        },
+        {
+          "id": "e",
+          "text": "Bijzondere aandacht voor kwetsbaarheid en afhankelijkheid"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explanation": "Zorgethiek legt de nadruk op menselijke relaties, met bijzondere aandacht voor kwetsbaarheid en afhankelijkheid. Ze werkt niet met vooraf gegeven regels, maar weegt telkens de noden af in een concrete context.",
+      "optionFeedback": {
+        "b": "Zorgethiek kent net geen vooraf gegeven regels; dat lijkt eerder op Kant.",
+        "d": "Dat is het utilitarisme, dat persoonlijke relaties net uit het oog verliest."
+      },
+      "difficulty": 1,
+      "tags": [
+        "zorgethiek"
+      ],
+      "source": "Les 4, dia 26 en 28"
+    },
+    {
+      "id": "h04-q078",
+      "type": "single",
+      "question": "Hoe verhoudt de zorgethiek zich tot de deugdethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze zijn verwant: zorgethiek vraagt deugden als aandacht, medeleven en zorg, en beide zijn gericht op het goede leven."
+        },
+        {
+          "id": "b",
+          "text": "De zorgethiek is een vorm van regelutilitarisme."
+        },
+        {
+          "id": "c",
+          "text": "Ze zijn tegengesteld: de zorgethiek verwerpt elke aandacht voor karaktereigenschappen."
+        },
+        {
+          "id": "d",
+          "text": "De zorgethiek is de christelijke versie van de deugdethiek, met de drie theologale deugden."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Dia 28: relatie met deugdethiek: deugden van aandacht, medeleven en zorg, met het oog op het goede leven, en dat houdt ook zorg voor anderen in. Deugdethiek vertrekt van goede karaktertrekken, zorgethiek van zorg.",
+      "optionFeedback": {
+        "b": "De zorgethiek werkt niet met nutsberekeningen of regels.",
+        "c": "De zorgethiek steunt net op een aangeleerde houding van aandacht, medeleven en zorg.",
+        "d": "De theologale deugden horen bij Thomas van Aquino, niet bij de zorgethiek."
+      },
+      "difficulty": 2,
+      "tags": [
+        "zorgethiek",
+        "deugdethiek",
+        "vergelijking"
+      ],
+      "source": "Les 4, dia 28; Ethics ch. 3, p. 102-103"
+    },
+    {
+      "id": "h04-q079",
+      "type": "single",
+      "question": "Waarom besteedt de zorgethiek volgens het handboek bijzondere aandacht aan asymmetrische relaties, zoals ouder en kind, werkgever en werknemer, of arts en patiënt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat alleen in symmetrische relaties echte zorg mogelijk is."
+        },
+        {
+          "id": "b",
+          "text": "Omdat in zulke relaties kwetsbaarheid en afhankelijkheid een grote rol spelen, en je rol bepaalt welke zorg je mag verwachten of moet geven."
+        },
+        {
+          "id": "c",
+          "text": "Omdat asymmetrische relaties ethisch neutraal zijn en dus makkelijk te analyseren."
+        },
+        {
+          "id": "d",
+          "text": "Omdat in asymmetrische relaties de sterkste partij altijd gelijk heeft."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "In asymmetrische relaties is de ene partij kwetsbaar en afhankelijk van de andere. Rollen bepalen in welke mate we zorg van elkaar mogen verwachten en of we met de ander rekening moeten houden.",
+      "optionFeedback": {
+        "a": "Het is omgekeerd: zorg is vooral nodig waar iemand kwetsbaar of afhankelijk is.",
+        "c": "Ze zijn net ethisch beladen, door de afhankelijkheid die erin zit.",
+        "d": "Het gaat net om de verantwoordelijkheid tegenover de kwetsbaarste partij."
+      },
+      "difficulty": 2,
+      "tags": [
+        "zorgethiek",
+        "kwetsbaarheid"
+      ],
+      "source": "Ethics ch. 3, p. 103"
+    },
+    {
+      "id": "h04-q080",
+      "type": "multiple",
+      "question": "Welke kritieken op de zorgethiek worden genoemd? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze houdt geen rekening met persoonlijke relaties."
+        },
+        {
+          "id": "b",
+          "text": "Ze biedt weinig concrete handvaten om te handelen."
+        },
+        {
+          "id": "c",
+          "text": "Het is vaag wat 'zorg' precies inhoudt."
+        },
+        {
+          "id": "d",
+          "text": "Niet elke zorg is noodzakelijk goede zorg."
+        },
+        {
+          "id": "e",
+          "text": "Ze is rigoristisch en kan geen uitzonderingen maken."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Dia 28: vaag wat 'zorg' inhoudt, is elke zorg ook goede zorg, geen concrete handvaten. Het boek voegt toe dat de zorgethiek daardoor weinig normatief is, net als de deugdethiek.",
+      "optionFeedback": {
+        "a": "Persoonlijke relaties zijn net het vertrekpunt van de zorgethiek.",
+        "e": "Dat is de kritiek op het kantianisme. De zorgethiek is eerder te weinig strikt."
+      },
+      "difficulty": 1,
+      "tags": [
+        "zorgethiek",
+        "kritiek"
+      ],
+      "source": "Les 4, dia 28; Ethics ch. 3, p. 103"
+    },
+    {
+      "id": "h04-q081",
+      "type": "truefalse",
+      "question": "In de les wordt ook als bedenking bij de zorgethiek gegeven dat zorg anderen afhankelijk kan maken, terwijl je hen soms net meer autonomie zou moeten geven.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Bij de vraag of elke zorg goede zorg is, vraagt de docent: 'Maken we anderen niet afhankelijk door precies vanuit zorg te denken? Moeten we de anderen niet ook weer meer autonomie geven?'",
+      "difficulty": 2,
+      "tags": [
+        "zorgethiek",
+        "kritiek"
+      ],
+      "source": "Les 4, transcriptie bij dia 28"
+    },
+    {
+      "id": "h04-q082",
+      "type": "single",
+      "question": "Hoe zou de zorgethiek omgaan met kinderen die bij een onderaannemer van een groot meubelbedrijf werken?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het bedrijf heeft een relatie met die kwetsbare kinderen en draagt er zorg voor, bijvoorbeeld via medische zorg, scholing en betere werkomstandigheden."
+        },
+        {
+          "id": "b",
+          "text": "Niets doen, want de onderaannemer is verantwoordelijk, niet het bedrijf."
+        },
+        {
+          "id": "c",
+          "text": "Berekenen of de winst van kinderarbeid opweegt tegen de imagoschade."
+        },
+        {
+          "id": "d",
+          "text": "Alle minderjarigen onmiddellijk ontslaan, omdat kinderarbeid altijd en overal verboden moet zijn."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "In de IKEA-case zegt de zorgethiek: de kinderen zijn kwetsbaar en afhankelijk van IKEA, dus IKEA moet voor hen zorgen, met medische zorg, scholing en betere werkomstandigheden.",
+      "optionFeedback": {
+        "b": "Volgens de zorgethiek heeft het bedrijf wel een relatie met die kinderen, en dus ook een verantwoordelijkheid.",
+        "c": "Dat is een (kale) utilitaristische berekening.",
+        "d": "Dat is de rigoristisch-deontologische aanpak, die in het IKEA-voorbeeld net een tegengesteld effect had."
+      },
+      "difficulty": 2,
+      "tags": [
+        "zorgethiek",
+        "ikea",
+        "toepassing"
+      ],
+      "source": "Les 4, dia 29; Ethics ch. 3, p. 104-105"
+    },
+    {
+      "id": "h04-q083",
+      "type": "truefalse",
+      "question": "In de zorgethische benadering van de IKEA-case staat de vraag of kinderarbeid principieel verboden moet worden centraal.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Het boek zegt dat de vraag of kinderarbeid moet worden afgeschaft net naar de achtergrond verschuift. De betrokkenheid van IKEA bij deze kwetsbare kinderen wordt de centrale kwestie.",
+      "difficulty": 3,
+      "tags": [
+        "zorgethiek",
+        "ikea"
+      ],
+      "source": "Ethics ch. 3, p. 105"
+    },
+    {
+      "id": "h04-q084",
+      "type": "multiple",
+      "question": "Waarom is de zorgethiek volgens de les ook relevant voor ingenieurs, en niet alleen voor zorgberoepen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ingenieurs hebben geen eigen beroepscode en moeten daarom die van verpleegkundigen volgen."
+        },
+        {
+          "id": "b",
+          "text": "Ingenieurs hebben een sociale verantwoordelijkheid en ontwikkelen vaak oplossingen voor groepen met noden."
+        },
+        {
+          "id": "c",
+          "text": "Bedrijven en medewerkers staan in vele menselijke relaties, met klanten, collega's, leveranciers en omwonenden."
+        },
+        {
+          "id": "d",
+          "text": "De zorgethiek biedt exacte rekenregels die ingenieurs rechtstreeks kunnen toepassen."
+        }
+      ],
+      "correct": [
+        "b",
+        "c"
+      ],
+      "explanation": "Dia 29: sociale verantwoordelijkheid met oog voor groepen met noden, en bedrijven en medewerkers hebben vele menselijke relaties. Het boek ziet een rol voor zorgethiek in maatschappelijk verantwoord ondernemen, met een houding van medeleven, aandacht en zorg.",
+      "optionFeedback": {
+        "a": "Ingenieurs hebben wel eigen gedragscodes; dat is niet het argument.",
+        "d": "De zorgethiek biedt net weinig concrete handvaten; dat is een van de kritieken."
+      },
+      "difficulty": 2,
+      "tags": [
+        "zorgethiek",
+        "engineering"
+      ],
+      "source": "Les 4, dia 29; Ethics ch. 3, p. 103"
+    },
+    {
+      "id": "h04-q085",
+      "type": "single",
+      "question": "Het handboek beschrijft een 'social ethics of engineering' (Devon) met normen voor groepsprocessen, zoals democratische informatiestromen en diversiteit. Wat is het belangrijkste verschil met de deugden van Pritchard?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Devons normen zijn utilitaristisch, Pritchards deugden kantiaans."
+        },
+        {
+          "id": "b",
+          "text": "Pritchards deugden zijn individuele karaktertrekken; Devons normen gelden op het niveau van groepsprocessen en sociale arrangementen."
+        },
+        {
+          "id": "c",
+          "text": "Er is geen overlap: Devons normen lijken in niets op Pritchards deugden."
+        },
+        {
+          "id": "d",
+          "text": "Devon wil dat elke ingenieur zijn individuele morele oordeel altijd laat primeren op het groepsproces."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Sociale ethiek kijkt naar hoe beslissingen georganiseerd worden (een ontwerpteam, relaties met stakeholders). Devons normen lijken op Pritchards deugden, maar gelden voor groepsprocessen in plaats van individuen.",
+      "optionFeedback": {
+        "a": "Geen van beide wordt zo getypeerd; het verschil is het niveau: individu tegenover groep.",
+        "c": "Het boek zegt net dat sommige normen sterk op Pritchards deugden lijken.",
+        "d": "Devon laat net open dat een individu de uitkomst kan aanvaarden omdat het proces aanvaardbaar was."
+      },
+      "difficulty": 3,
+      "tags": [
+        "zorgethiek",
+        "sociale-ethiek",
+        "devon"
+      ],
+      "source": "Ethics ch. 3, p. 103-104"
+    },
+    {
+      "id": "h04-q086",
+      "type": "multiple",
+      "question": "Waarom is toegepaste ethiek volgens het handboek niet simpelweg het toepassen van één ethische theorie op een casus? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zelfs een aanvaard principe, zoals verdelende rechtvaardigheid, is in concrete situaties vaak niet eenduidig."
+        },
+        {
+          "id": "b",
+          "text": "Er is geen algemeen aanvaarde ethische theorie, en verschillende theorieën kunnen tot verschillende oordelen leiden."
+        },
+        {
+          "id": "c",
+          "text": "De deugdethiek is de enige theorie die rechtstreeks toepasbaar is."
+        },
+        {
+          "id": "d",
+          "text": "Ethische theorieën zijn in de toegepaste ethiek waardeloos en worden beter genegeerd."
+        },
+        {
+          "id": "e",
+          "text": "Theorieën ontstaan niet los van casussen; een nieuwe casus kan een fout in de theorie blootleggen."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Het boek noemt drie redenen: geen algemeen aanvaarde theorie, principes zijn in concrete gevallen niet eenduidig (bv. wat is een rechtvaardige verdeling van risico's?), en theorievorming gebeurt in wisselwerking met casussen. Theorieën blijven nuttig om ethische aspecten op te sporen.",
+      "optionFeedback": {
+        "c": "Het boek wijst net op het gebrek aan concrete handvaten bij de deugdethiek.",
+        "d": "Het boek zegt dat theorieën wel een rol hebben, bijvoorbeeld om de ethische aspecten van een situatie te ontdekken."
+      },
+      "difficulty": 3,
+      "tags": [
+        "toegepaste-ethiek",
+        "overzicht"
+      ],
+      "source": "Ethics ch. 3, p. 105"
+    },
+    {
+      "id": "h04-q087",
+      "type": "truefalse",
+      "question": "Volgens het mensheid-als-doel-principe is het moreel problematisch om een kassamedewerker te gebruiken om je boodschappen af te rekenen.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Je mag anderen als middel gebruiken, zolang je hen niet louter als middel ziet. Wie de kassamedewerker ook als persoon respecteert, handelt in overeenstemming met het principe.",
+      "difficulty": 1,
+      "tags": [
+        "kant",
+        "mensheid-als-doel"
+      ],
+      "source": "Les 4, dia 10"
+    },
+    {
+      "id": "h04-q088",
+      "type": "single",
+      "question": "Kant leefde in de verlichting. Welk element uit die tijd ligt volgens de les mee aan de basis van zijn ethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het streven naar zoveel mogelijk genot"
+        },
+        {
+          "id": "b",
+          "text": "Het belang van evenwicht en verhouding"
+        },
+        {
+          "id": "c",
+          "text": "De openbaring van theologale deugden"
+        },
+        {
+          "id": "d",
+          "text": "De universele gelijkwaardigheid van mensen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Dia 9: Kants ethiek is gebaseerd op de universele gelijkwaardigheid van mensen. De verlichting ging ervan uit dat mensen fundamenteel gelijkwaardig zijn; ethische normen moeten dus voor iedereen gelijk gelden.",
+      "optionFeedback": {
+        "a": "Kant vindt net dat genot of geluk niet het uitgangspunt kan zijn.",
+        "b": "Dat is typisch Grieks en hoort bij Aristoteles' gulden middenweg.",
+        "c": "Dat hoort bij Thomas van Aquino."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "deontologie"
+      ],
+      "source": "Les 4, dia 9"
+    },
+    {
+      "id": "h04-q089",
+      "type": "single",
+      "question": "Een ingenieur vraagt zich af of haar eigen levensstijl en ecologische voetafdruk ethisch verantwoord zijn. Welke vraag stelt ze vanuit het universaliteitsprincipe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Welke kwetsbare personen zijn van mij afhankelijk?"
+        },
+        {
+          "id": "b",
+          "text": "Wat zegt mijn levensstijl over mijn karakter, en ligt die tussen twee extremen?"
+        },
+        {
+          "id": "c",
+          "text": "Kan ik willen dat iedereen op aarde volgens dezelfde regel leeft, of maak ik voor mezelf een uitzondering?"
+        },
+        {
+          "id": "d",
+          "text": "Levert mijn levensstijl meer geluk dan pijn op voor de meeste mensen?"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De docent geeft dit voorbeeld zelf: kan ik willen dat alle wereldbewoners mijn levensstandaard hebben? Als dat niet kan, maak ik voor mezelf een uitzondering, en dat laat het universaliteitsprincipe niet toe.",
+      "optionFeedback": {
+        "a": "Dat is een zorgethische vraag.",
+        "b": "Dat is een deugdethische vraag (gulden middenweg).",
+        "d": "Dat is een utilitaristische vraag."
+      },
+      "difficulty": 3,
+      "tags": [
+        "kant",
+        "universaliteitsprincipe",
+        "toepassing"
+      ],
+      "source": "Les 4, transcriptie bij dia 10"
+    },
+    {
+      "id": "h04-q090",
+      "type": "multiple",
+      "question": "Welke uitspraken over de categorische imperatief zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze biedt een test om na te gaan of een regel zonder tegenspraak als algemene wet kan gelden."
+        },
+        {
+          "id": "b",
+          "text": "Ze vraagt dat je de gevolgen van een handeling voor alle betrokkenen afweegt."
+        },
+        {
+          "id": "c",
+          "text": "Ze laat toe dat je regels aanpast naargelang de omstandigheden."
+        },
+        {
+          "id": "d",
+          "text": "Ze houdt in dat mensen nooit louter als middel gebruikt mogen worden."
+        }
+      ],
+      "correct": [
+        "a",
+        "d"
+      ],
+      "explanation": "De twee formuleringen die in de les centraal staan: het universaliteitsprincipe (kun je de regel als universele wet willen?) en het mensheid-als-doel-principe (nooit louter als middel). Gevolgen en omstandigheden spelen geen rol, en dat is net de bron van de kritiek.",
+      "optionFeedback": {
+        "b": "Gevolgen afwegen is utilitarisme. Kant laat de gevolgen net buiten beschouwing.",
+        "c": "Integendeel: categorisch betekent altijd en overal geldig. Net daarom wordt Kant rigoristisch genoemd."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kant",
+        "categorische-imperatief"
+      ],
+      "source": "Les 4, dia 9-11; Voorbeeldvragen 2025-2026"
+    },
+    {
+      "id": "h04-q091",
+      "type": "multiple",
+      "question": "Welke uitspraken over de IKEA-case en de ethische theorieën zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een rigoristisch toegepaste regel tegen kinderarbeid had een tegengesteld effect: de kinderen kwamen er slechter aan toe."
+        },
+        {
+          "id": "b",
+          "text": "Door naar de gevolgen te kijken, ging men de regel minder rigoristisch toepassen, bijvoorbeeld door jongeren aan te nemen en hen ook op te leiden."
+        },
+        {
+          "id": "c",
+          "text": "De zorgethiek eist dat alle minderjarigen onmiddellijk worden ontslagen, omdat dat de kwetsbaarste groep beschermt."
+        },
+        {
+          "id": "d",
+          "text": "De zorgethiek legt de nadruk op de relatie met de kwetsbare kinderen en op zorg voor hun gezondheid, scholing en werkomstandigheden."
+        },
+        {
+          "id": "e",
+          "text": "Het IKEA-voorbeeld bewijst dat de regel 'geen kinderarbeid' op zich onethisch is."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "De docent gebruikt IKEA twee keer: als illustratie van het rigorisme van Kant (dia 11) en als voorbeeld van zorgethiek in engineering (dia 29). De regel zelf is goed, maar een strikte toepassing zonder oog voor de context schaadt net de kinderen.",
+      "optionFeedback": {
+        "c": "Net dat onmiddellijke ontslag maakte de kinderen kwetsbaarder. De zorgethiek kijkt naar hun concrete noden.",
+        "e": "De docent zegt dat de regel op zich prima is; het probleem is de rigoristische toepassing ervan."
+      },
+      "difficulty": 3,
+      "tags": [
+        "ikea",
+        "kant",
+        "zorgethiek",
+        "vergelijking"
+      ],
+      "source": "Les 4, dia 11 en 29"
+    },
+    {
+      "id": "h04-q092",
+      "type": "multiple",
+      "question": "Een ingenieur ontdekt na de oplevering van een brug dat een berekening van haar team fout was. Ze merkt het pas omdat een stagiair een vraag stelde. Welke reacties tonen de deugden die de les in de LeMessurier-case ziet? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De fout melden aan de betrokken partijen, ook al kan dat haar reputatie schaden"
+        },
+        {
+          "id": "b",
+          "text": "De fout stil laten herstellen zonder iemand in te lichten, om onrust te vermijden"
+        },
+        {
+          "id": "c",
+          "text": "Meteen ook een oplossing uitwerken om de brug veilig te maken"
+        },
+        {
+          "id": "d",
+          "text": "De opmerking van de stagiair naast zich neerleggen, omdat die minder ervaring heeft"
+        },
+        {
+          "id": "e",
+          "text": "De vraag van de stagiair ernstig nemen en alles opnieuw doorrekenen, ook al voldoet de brug aan de normen"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explanation": "Openheid voor kritiek (bescheidenheid), de moed om fouten toe te geven en de creativiteit om ze op te lossen: dat zijn de kenmerken van LeMessuriers handelen. Pritchard vindt vooral de combinatie van melden en een oplossing voorstellen voorbeeldig.",
+      "optionFeedback": {
+        "b": "LeMessurier informeerde net alle betrokken partijen. Verzwijgen is het tegendeel van de moed om fouten toe te geven.",
+        "d": "Openheid voor kritiek, zelfs van studenten, is net een van de deugden uit de case (bescheidenheid)."
+      },
+      "difficulty": 3,
+      "tags": [
+        "lemessurier",
+        "deugden-ingenieurs",
+        "toepassing"
+      ],
+      "source": "Les 4, dia 25; Ethics ch. 3, p. 101"
+    },
+    {
+      "id": "h04-q093",
+      "type": "multiple",
+      "question": "Welke uitspraken typeren de deugdethiek van Aristoteles, in contrast met de ethiek van Kant? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je hebt praktische wijsheid nodig om in een concrete situatie de juiste keuze te maken."
+        },
+        {
+          "id": "b",
+          "text": "Het uitgangspunt is de plicht, afgeleid uit autonoom redeneren."
+        },
+        {
+          "id": "c",
+          "text": "Een goede norm geldt altijd en overal, los van de context."
+        },
+        {
+          "id": "d",
+          "text": "Wat goed is, hangt mee af van de omstandigheden en is soms dubbelzinnig."
+        },
+        {
+          "id": "e",
+          "text": "Morele voortreffelijkheid groeit door gewoonte en oefening."
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Aristoteles benadrukt de omstandigheden, praktische wijsheid en het aanleren van deugden door gewoonte. Kant zoekt normen die altijd en overal gelden, gebaseerd op plicht en autonoom redeneren.",
+      "optionFeedback": {
+        "b": "Dat is het uitgangspunt van Kant.",
+        "c": "Dat is net Kants categorische imperatief."
+      },
+      "difficulty": 3,
+      "tags": [
+        "aristoteles",
+        "kant",
+        "vergelijking"
+      ],
+      "source": "Les 4, dia 9 en 18-20; Ethics ch. 3, p. 98"
+    }
+  ]
+}

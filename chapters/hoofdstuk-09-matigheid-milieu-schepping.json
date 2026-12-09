@@ -1,0 +1,3499 @@
+{
+  "format": "rzl-oefenplatform",
+  "version": 1,
+  "chapter": {
+    "id": "h09",
+    "number": 9,
+    "title": "Matigheid, milieu en schepping",
+    "description": "Milieu-ethiek: anthropocentrisme, biocentrisme en de maat van de natuur, de deugd van de matigheid bij Aristoteles en Thomas, en Laudato si'.",
+    "language": "nl"
+  },
+  "questions": [
+    {
+      "id": "h09-q001",
+      "type": "single",
+      "question": "Wat is het uitgangspunt waarmee les 8 terugkeert naar het thema transcendentie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De gegevenheid: het leven en de werkelijkheid overkomen ons, niemand is oorsprong van zichzelf"
+        },
+        {
+          "id": "b",
+          "text": "De vijf godsbewijzen van Thomas van Aquino als rationele grond voor het bestaan van God"
+        },
+        {
+          "id": "c",
+          "text": "De wetenschappelijke vaststelling dat het universum een eerste oorzaak nodig heeft"
+        },
+        {
+          "id": "d",
+          "text": "Het morele argument dat ethiek zonder God onmogelijk is"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Dia 2 vertrekt van de gegevenheid: we zijn aan onszelf gegeven en de werkelijkheid overkomt ons. Hoe we daarop reageren is een eigen keuze.",
+      "optionFeedback": {
+        "b": "De les vertrekt niet van een bewijs, maar van de ervaring dat de werkelijkheid ons gegeven is.",
+        "c": "Godsgeloof wordt hier uitdrukkelijk niet als verklaring voorgesteld.",
+        "d": "Er worden juist géén logische of morele argumenten gegeven die tot een bepaalde lezing dwingen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "gegevenheid",
+        "transcendentie"
+      ],
+      "source": "Les 8, dia 2"
+    },
+    {
+      "id": "h09-q002",
+      "type": "multiple",
+      "question": "Hoe kan men volgens de les reageren op de gegevenheid van de werkelijkheid? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Welke lezing men kiest, hangt samen met hoe men zichzelf ziet"
+        },
+        {
+          "id": "b",
+          "text": "Alleen een gelovige lezing is rationeel verdedigbaar"
+        },
+        {
+          "id": "c",
+          "text": "De werkelijkheid lezen als toeval of noodlot"
+        },
+        {
+          "id": "d",
+          "text": "De werkelijkheid lezen als gegeven, geschenk of gunst"
+        },
+        {
+          "id": "e",
+          "text": "Het is logisch bewezen dat de werkelijkheid een geschenk is"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "De werkelijkheid kan gelezen worden als toe-val/noodlot of als gave/gunst. Dat is geen evidentie maar een eigen keuze, die ook bepalend is voor en bepaald wordt door hoe we onszelf zien.",
+      "optionFeedback": {
+        "b": "Beide lezingen zijn mogelijk; geen van beide is evident of afdwingbaar.",
+        "e": "Er zijn geen dwingende verklarende of morele argumenten; het is een eigen beslissing."
+      },
+      "difficulty": 2,
+      "tags": [
+        "gegevenheid"
+      ],
+      "source": "Les 8, dia 2"
+    },
+    {
+      "id": "h09-q003",
+      "type": "single",
+      "question": "Wat is godsgeloof volgens de les in essentie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een verklaring van al wat bestaat"
+        },
+        {
+          "id": "b",
+          "text": "Een 'ja' zeggen aan de ontoegankelijke oorsprong van de gegevenheid en zich daaraan toevertrouwen"
+        },
+        {
+          "id": "c",
+          "text": "Een wetenschappelijke hypothese over het ontstaan van het universum"
+        },
+        {
+          "id": "d",
+          "text": "Het aanvaarden van de kerkelijke leer als morele code"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Godsgeloof is een nieuwe beslissing: 'ja' zeggen aan de ontoegankelijke oorsprong van de gegevenheid, die goed is en waarin ik aan mezelf gegeven ben. God wordt zo relationeel begrepen.",
+      "optionFeedback": {
+        "a": "Een verklaring is toegankelijk en verdwijnt zodra er een betere komt; zo wordt godsgeloof hier net niet opgevat.",
+        "c": "God wordt uitdrukkelijk niet als (wetenschappelijke) verklaring gezien.",
+        "d": "Dat staat niet in de les; het gaat om een relationeel toevertrouwen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "godsgeloof",
+        "transcendentie"
+      ],
+      "source": "Les 8, dia 3"
+    },
+    {
+      "id": "h09-q004",
+      "type": "truefalse",
+      "question": "Volgens de les mag God niet begrepen worden als verklaring van al wat is, omdat een verklaring toegankelijk is en verdwijnt zodra er een betere verklaring komt.",
+      "correct": [
+        true
+      ],
+      "explanation": "Dia 3 zet godsgeloof af tegen verklaren: een verklaring is toegankelijk en vervangbaar, terwijl de oorsprong van de gegevenheid ontoegankelijk blijft.",
+      "difficulty": 2,
+      "tags": [
+        "godsgeloof"
+      ],
+      "source": "Les 8, dia 3"
+    },
+    {
+      "id": "h09-q005",
+      "type": "multiple",
+      "question": "Welke gevolgen heeft het lezen van de werkelijkheid als gave volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De gave wordt ook een opgave: de werkelijkheid ook veranderen"
+        },
+        {
+          "id": "b",
+          "text": "Het beperkt de menselijke vrijheid, omdat men zich moet onderwerpen aan een hogere macht"
+        },
+        {
+          "id": "c",
+          "text": "Er blijft een verlangen naar een ontmoeting die ontsnapt, omdat de oorsprong ontoegankelijk is"
+        },
+        {
+          "id": "d",
+          "text": "De gave wordt in dankbaarheid erkend"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "De transcendente oorsprong wordt gelezen als ontmoeting: dankbaarheid, blijvend verlangen, en een opgave om de werkelijkheid te veranderen. Het is geen beperking van vrijheid.",
+      "optionFeedback": {
+        "b": "De dia zegt uitdrukkelijk: geen beperking van vrijheid, maar zich in vrijheid loslaten in iets goeds dat ons overstijgt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "gave",
+        "transcendentie"
+      ],
+      "source": "Les 8, dia 4"
+    },
+    {
+      "id": "h09-q006",
+      "type": "truefalse",
+      "question": "Volgens de les is het lezen van de werkelijkheid als gave een beperking van de menselijke vrijheid.",
+      "correct": [
+        false
+      ],
+      "explanation": "Integendeel: het is zich in vrijheid loslaten in iets goeds dat ons overstijgt, en de werkelijkheid niet beperken tot wat in ons eigen verlangen past.",
+      "difficulty": 1,
+      "tags": [
+        "gave"
+      ],
+      "source": "Les 8, dia 4"
+    },
+    {
+      "id": "h09-q007",
+      "type": "single",
+      "question": "Hoe wordt de overgang van zin-geving naar zin-ontvangen in de les verbonden met de deugdethiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deugd is louter een menselijke constructie die we zelf zin geven"
+        },
+        {
+          "id": "b",
+          "text": "Deugd wordt verklaard als een product van God, zodat ethiek een verklarend model wordt"
+        },
+        {
+          "id": "c",
+          "text": "Deugd wordt ook 'ontvangen' (Thomas van Aquino): een lezing van het overstijgende, van-elders-komende van ethisch handelen"
+        },
+        {
+          "id": "d",
+          "text": "Deugden worden overbodig zodra men in God gelooft"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Dia 5: met Thomas kan deugd ook 'ontvangen' worden. Dat is geen verklarend model, maar een lezing van het overstijgende in ethisch handelen. Daarna volgen specifieke deugden binnen een theologie van gegevenheid.",
+      "optionFeedback": {
+        "a": "Dat is net zin-geving; de les wijst op zin-ontvangen.",
+        "b": "De dia zegt uitdrukkelijk: niet een verklarend model.",
+        "d": "De les keert juist terug naar specifieke deugden, binnen een theologie van gegevenheid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "transcendentie"
+      ],
+      "source": "Les 8, dia 5"
+    },
+    {
+      "id": "h09-q008",
+      "type": "single",
+      "question": "Welke drie typen argumenten voor milieuverantwoordelijkheid onderscheidt de les (in navolging van Van Tongeren)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Utilitarisme, deontologie en deugdethiek"
+        },
+        {
+          "id": "b",
+          "text": "Duurzaamheid, technologische innovatie en wetgeving"
+        },
+        {
+          "id": "c",
+          "text": "Biocentrisme, ecocentrisme en theocentrisme"
+        },
+        {
+          "id": "d",
+          "text": "Verantwoordelijkheid voor de mens (anthropocentrisme), rechten van de natuur (biocentrisme) en de maat van de natuur"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Dia 6 noemt drie lijnen: rechten van de natuur (biocentrisme), verantwoordelijkheid voor de medemens nu en later (anthropocentrisme) en de maat van de natuur.",
+      "optionFeedback": {
+        "a": "Die theorieën komen terug in de kritiek, maar de typologie van milieuargumenten is een andere.",
+        "b": "Dat zijn geen argumenttypen uit de les.",
+        "c": "Ecocentrisme en theocentrisme worden niet als argumenttypen genoemd."
+      },
+      "difficulty": 1,
+      "tags": [
+        "milieu-ethiek",
+        "argumenten"
+      ],
+      "source": "Les 8, dia 6; Van Tongeren, p. 95-97"
+    },
+    {
+      "id": "h09-q009",
+      "type": "multiple",
+      "question": "Welke vragen stelt de les centraal bij milieu-ethiek (environmental ethics)? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoe gaan we duurzaam om met energiegebruik?"
+        },
+        {
+          "id": "b",
+          "text": "Hoe kunnen we bewijzen dat technologie altijd slecht is voor het milieu?"
+        },
+        {
+          "id": "c",
+          "text": "Welke ethische verantwoordelijkheid hebben we voor de milieu-impact van ontwikkeling en gebruik van technologie?"
+        },
+        {
+          "id": "d",
+          "text": "Met welke ethische argumenten kunnen we die verantwoordelijkheid onderbouwen?"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Milieu-ethiek is een van de grootste uitdagingen: de milieu-impact van technologie en de duurzaamheid van energiegebruik. De vraag is welke verantwoordelijkheid we hebben en met welke argumenten.",
+      "optionFeedback": {
+        "b": "Volgens de docent zijn milieueffecten niet per definitie slecht; het gaat om verantwoordelijkheid."
+      },
+      "difficulty": 1,
+      "tags": [
+        "milieu-ethiek"
+      ],
+      "source": "Les 8, dia 6"
+    },
+    {
+      "id": "h09-q010",
+      "type": "multiple",
+      "question": "Welke uitspraken passen bij het argument van de verantwoordelijkheid voor de mens (anthropocentrisme)? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De natuur heeft een waarde die niet afhangt van menselijke waardering of nut"
+        },
+        {
+          "id": "b",
+          "text": "Er is geen scheiding tussen mens en natuur: de mens is zelf natuur"
+        },
+        {
+          "id": "c",
+          "text": "De natuur is ons door de schepper in handen gegeven"
+        },
+        {
+          "id": "d",
+          "text": "Ethiek is primair gericht op het goed van de mens; de natuur is er voor de mens"
+        },
+        {
+          "id": "e",
+          "text": "We hebben de aarde 'in bruikleen van onze kinderen'"
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Het anthropocentrische argument stelt de mens centraal. Bijbels: de natuur is door de schepper aan de mens gegeven; seculier: we hebben de aarde in bruikleen van onze kinderen. De mens is dan rentmeester.",
+      "optionFeedback": {
+        "a": "Dat is het biocentrisme.",
+        "b": "Dat is de maat van de natuur."
+      },
+      "difficulty": 1,
+      "tags": [
+        "anthropocentrisme"
+      ],
+      "source": "Les 8, dia 7; Van Tongeren, p. 96"
+    },
+    {
+      "id": "h09-q011",
+      "type": "multiple",
+      "question": "Voor wie draagt de mens volgens het anthropocentrische argument verantwoordelijkheid? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voor armere bevolkingsgroepen, die de meeste gezondheidsrisico's lopen"
+        },
+        {
+          "id": "b",
+          "text": "Voor dieren, omdat zij pijn en genot kunnen ervaren"
+        },
+        {
+          "id": "c",
+          "text": "Uitsluitend voor de eigen generatie in het eigen land"
+        },
+        {
+          "id": "d",
+          "text": "Voor toekomstige generaties"
+        },
+        {
+          "id": "e",
+          "text": "Voor alle mensen, ook de zwakkeren, zoals de Global South die de meeste klimaatrisico's draagt"
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "De natuur moet er zijn voor alle mensen: ook voor armen, voor de Global South en voor wie nog moet komen.",
+      "optionFeedback": {
+        "b": "Sentience hoort bij de discussie over natuur- en dierenrechten (biocentrisme).",
+        "c": "Het argument breidt de verantwoordelijkheid net uit naar anderen elders en later."
+      },
+      "difficulty": 1,
+      "tags": [
+        "anthropocentrisme",
+        "toekomstige generaties"
+      ],
+      "source": "Les 8, dia 7"
+    },
+    {
+      "id": "h09-q012",
+      "type": "single",
+      "question": "Welk begrip koppelt Van Tongeren aan het argument dat toekomstige generaties evenveel recht hebben op de natuurlijke omgeving als wij?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Duurzame ontwikkeling (sustainable development)"
+        },
+        {
+          "id": "b",
+          "text": "Integrale ecologie"
+        },
+        {
+          "id": "c",
+          "text": "Ecologische bekering"
+        },
+        {
+          "id": "d",
+          "text": "Intrinsieke waarde"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Omdat toekomstige generaties evenveel recht hebben op de natuur, moeten we er duurzaam mee omgaan. Vandaar het spreken over duurzame ontwikkeling.",
+      "optionFeedback": {
+        "b": "Ook dat is een begrip uit Laudato si'.",
+        "c": "Dat is een begrip uit Laudato si'.",
+        "d": "Dat hoort bij het argument van de rechten van de natuur."
+      },
+      "difficulty": 1,
+      "tags": [
+        "anthropocentrisme",
+        "duurzaamheid"
+      ],
+      "source": "Van Tongeren, p. 96-97"
+    },
+    {
+      "id": "h09-q013",
+      "type": "single",
+      "question": "Waar zit volgens Van Tongeren de morele kracht van het anthropocentrische argument?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In de innerlijke maat die de mens in zichzelf vindt"
+        },
+        {
+          "id": "b",
+          "text": "In de rechtvaardigheid die we jegens andere mensen (ook toekomstige) moeten betrachten"
+        },
+        {
+          "id": "c",
+          "text": "In het economische nut van grondstoffen voor de industrie"
+        },
+        {
+          "id": "d",
+          "text": "In een recht dat de natuur zelf toekomt en ons verplicht"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De natuur wordt hier tot op zekere hoogte utilitair gedacht, maar het beslissende morele punt is de rechtvaardigheid en solidariteit tegenover andere mensen.",
+      "optionFeedback": {
+        "a": "Dat hoort bij de maat van de natuur en de deugdethiek.",
+        "c": "Het gaat om rechtvaardigheid tussen mensen, niet om economisch nut als zodanig.",
+        "d": "Dat is net het eerste type argument (biocentrisme)."
+      },
+      "difficulty": 2,
+      "tags": [
+        "anthropocentrisme",
+        "rechtvaardigheid"
+      ],
+      "source": "Van Tongeren, p. 96"
+    },
+    {
+      "id": "h09-q014",
+      "type": "multiple",
+      "question": "Welke kritiek geeft de les op het anthropocentrische argument? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Men kan tegenwerpen dat anderen elders of later niet ons probleem zijn: 'elke generatie moet haar eigen problemen oplossen'"
+        },
+        {
+          "id": "b",
+          "text": "Het maakt de mens ondergeschikt aan de natuur"
+        },
+        {
+          "id": "c",
+          "text": "Het wordt pas dringend omdat het niet-overleven van de natuur een gevaar is voor onszelf of voor mensen elders"
+        },
+        {
+          "id": "d",
+          "text": "Het ziet de natuur puur utilitaristisch, als collectief eigenbelang"
+        },
+        {
+          "id": "e",
+          "text": "Het is onmogelijk rechten te funderen op redelijkheid"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Dia 8: het argument is anthropocentrisch en utilitaristisch (collectief eigenbelang). De vraag is of dat ethisch te verantwoorden is, en of mensen elders of later wel 'ons probleem' zijn.",
+      "optionFeedback": {
+        "b": "Het anthropocentrisme doet het omgekeerde: het stelt de mens centraal.",
+        "e": "Die kritiek gaat over het biocentrisme, en dan nog omgekeerd: rechten worden net wél op redelijkheid gefundeerd, maar natuurrechten niet."
+      },
+      "difficulty": 2,
+      "tags": [
+        "anthropocentrisme",
+        "kritiek"
+      ],
+      "source": "Les 8, dia 8; Van Tongeren, p. 99"
+    },
+    {
+      "id": "h09-q015",
+      "type": "single",
+      "question": "Van Tongeren noemt de anthropocentrische redenering 'verantwoordelijkheid of collectief egoïsme?'. Wat is het probleem van de utilistische versie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze kent te veel rechten toe aan de natuur"
+        },
+        {
+          "id": "b",
+          "text": "Ze houdt te weinig rekening met de gevolgen op lange termijn"
+        },
+        {
+          "id": "c",
+          "text": "Ze komt de grenzen van het egoïsme niet te buiten: ze leert ons eigenbelang verstandig nastreven, niet moreel handelen"
+        },
+        {
+          "id": "d",
+          "text": "Ze verwerpt elke vorm van nut als moreel criterium"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Hoe verstandig ook (denk aan wie uit angst nooit naar de tandarts gaat), het utilisme blijft binnen het egoïsme: het leidt niet tot moreel handelen, alleen tot verstandig eigenbelang.",
+      "optionFeedback": {
+        "a": "Het utilisme verwijst naar onze eigen belangen, niet naar rechten van de natuur.",
+        "b": "Van Tongeren erkent net dat verstandig utilisme naar de lange termijn kijkt (het tandartsvoorbeeld).",
+        "d": "Utilisme is net gebaseerd op nut."
+      },
+      "difficulty": 3,
+      "tags": [
+        "anthropocentrisme",
+        "utilisme",
+        "kritiek"
+      ],
+      "source": "Van Tongeren, p. 99-100"
+    },
+    {
+      "id": "h09-q016",
+      "type": "single",
+      "question": "Waarom wordt het probleem van het utilisme volgens Van Tongeren nog groter wanneer het gaat over toekomstige generaties?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat toekomstige generaties volgens het utilisme geen rechten kunnen hebben"
+        },
+        {
+          "id": "b",
+          "text": "Omdat de gevolgen voor de toekomst niet te berekenen zijn"
+        },
+        {
+          "id": "c",
+          "text": "Omdat de natuur dan haar intrinsieke waarde verliest"
+        },
+        {
+          "id": "d",
+          "text": "Als het argument op eigenbelang steunt, is moeilijk in te zien waarom ik me iets zou aantrekken van het geluk van mensen die ik nooit zal zien"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Het voordeel van het utilisme (een sterk antwoord op 'waarom zou ik?') verdwijnt zodra het gaat om het grootste geluk voor het grootste aantal, en zeker als dat 'toekomstige generaties' zijn die ik nooit zal zien.",
+      "optionFeedback": {
+        "a": "Het punt gaat niet over rechten, maar over het wegvallen van de motivatie uit eigenbelang.",
+        "b": "Dat argument maakt Van Tongeren hier niet.",
+        "c": "Intrinsieke waarde speelt in het utilistische argument geen rol."
+      },
+      "difficulty": 3,
+      "tags": [
+        "anthropocentrisme",
+        "toekomstige generaties",
+        "kritiek"
+      ],
+      "source": "Van Tongeren, p. 100"
+    },
+    {
+      "id": "h09-q017",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren lost een mengvorm van deontologie (plichten tegenover toekomstige generaties) en consequentialisme (duurzame gevolgen) de problemen van de eerste twee argumenten op.",
+      "correct": [
+        false
+      ],
+      "explanation": "Van Tongeren vreest dat ook die mengvorm niet aan de problemen ontkomt: de kantiaanse fundering strekt zich moeilijk uit tot het realiseren van standen van zaken, en collectief egoïsme blijft ver van de universaliteit van de redelijkheid.",
+      "difficulty": 3,
+      "tags": [
+        "anthropocentrisme",
+        "kritiek"
+      ],
+      "source": "Van Tongeren, p. 100-101"
+    },
+    {
+      "id": "h09-q018",
+      "type": "truefalse",
+      "question": "Een anthropocentrische benadering kan de natuur nog steeds een morele betekenis geven en ons handelen tegenover de natuur aan morele regels binden.",
+      "correct": [
+        true
+      ],
+      "explanation": "Ook als de natuur er voor de mens is, is het niet moreel neutraal hoe we haar behandelen: ze moet er zijn voor alle mensen, nu en later.",
+      "difficulty": 2,
+      "tags": [
+        "anthropocentrisme"
+      ],
+      "source": "Van Tongeren, p. 96"
+    },
+    {
+      "id": "h09-q019",
+      "type": "multiple",
+      "question": "Welke uitspraken horen bij het biocentrisme (rechten van de natuur)? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Daaruit volgen natuur- en dierenrechten, naar analogie met mensenrechten"
+        },
+        {
+          "id": "b",
+          "text": "De natuur heeft een intrinsieke waarde"
+        },
+        {
+          "id": "c",
+          "text": "Die waarde hangt niet af van gebruik of nut"
+        },
+        {
+          "id": "d",
+          "text": "De natuur is ons in bruikleen gegeven door onze kinderen"
+        },
+        {
+          "id": "e",
+          "text": "Die waarde hangt niet af van waardering door mensen"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "Biocentrisme benadert de natuur niet utilitaristisch: ze heeft intrinsieke waarde, los van menselijke waardering en nut (in tegenstelling tot economische waarde). Daaruit volgen natuurrechten en respect.",
+      "optionFeedback": {
+        "d": "Dat is het anthropocentrische argument."
+      },
+      "difficulty": 1,
+      "tags": [
+        "biocentrisme",
+        "intrinsieke waarde"
+      ],
+      "source": "Les 8, dia 9; Van Tongeren, p. 95-96"
+    },
+    {
+      "id": "h09-q020",
+      "type": "multiple",
+      "question": "Wat betekent het volgens Van Tongeren dat iets een intrinsieke waarde heeft? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De waarde is niet instrumenteel: ze is niet ondergeschikt aan een andere waarde"
+        },
+        {
+          "id": "b",
+          "text": "De waarde is gelijk aan de marktprijs die mensen ervoor willen betalen"
+        },
+        {
+          "id": "c",
+          "text": "De waarde bestaat omdat iets nuttig is als voedsel, brandstof of ontspanning"
+        },
+        {
+          "id": "d",
+          "text": "De waarde hangt niet af van een feitelijke waardering: de waarde bepaalt de waardering, niet omgekeerd"
+        }
+      ],
+      "correct": [
+        "a",
+        "d"
+      ],
+      "explanation": "Intrinsieke waarde betekent twee dingen: ze is onafhankelijk van feitelijke waardering (de waarde dringt zich op) en ze is niet instrumenteel.",
+      "optionFeedback": {
+        "b": "Dat is een economische waarde, die net afhangt van feitelijke waardering.",
+        "c": "Dat is een utilitaire waarde, in dienst van andere waarden."
+      },
+      "difficulty": 2,
+      "tags": [
+        "intrinsieke waarde",
+        "biocentrisme"
+      ],
+      "source": "Van Tongeren, p. 95"
+    },
+    {
+      "id": "h09-q021",
+      "type": "single",
+      "question": "Hoe verschilt een economische waarde van een intrinsieke waarde volgens Van Tongeren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een economische waarde hangt grotendeels af van feitelijke waardering; bij een intrinsieke waarde bepaalt de waarde de waardering"
+        },
+        {
+          "id": "b",
+          "text": "Een intrinsieke waarde is een economische waarde op lange termijn"
+        },
+        {
+          "id": "c",
+          "text": "Er is geen verschil: beide hangen af van menselijke voorkeuren"
+        },
+        {
+          "id": "d",
+          "text": "Een economische waarde is objectief, een intrinsieke waarde subjectief"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Als niemand een product wil, heeft het geen economische waarde. Een intrinsieke waarde daarentegen moet je 'op waarde schatten': de waarde dringt zich op.",
+      "optionFeedback": {
+        "b": "Ze zijn net tegengesteld.",
+        "c": "Intrinsieke waarde hangt net niet af van voorkeuren.",
+        "d": "Het is eerder omgekeerd: intrinsieke waarde dringt zich op, los van onze voorkeuren."
+      },
+      "difficulty": 2,
+      "tags": [
+        "intrinsieke waarde"
+      ],
+      "source": "Les 8, dia 9; Van Tongeren, p. 95"
+    },
+    {
+      "id": "h09-q022",
+      "type": "single",
+      "question": "Wat betekent 'respect voor de natuur' binnen het biocentrische argument volgens Van Tongeren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De natuur zo efficiënt mogelijk gebruiken zodat er niets verspild wordt"
+        },
+        {
+          "id": "b",
+          "text": "Iets in zijn waarde laten, er geen inbreuk op maken, op afstand blijven: het omgekeerde van aanwending en gebruik"
+        },
+        {
+          "id": "c",
+          "text": "De natuur beschermen omdat dat in ons eigenbelang is"
+        },
+        {
+          "id": "d",
+          "text": "De maat van de natuur volgen voor onze eigen zelfverwerkelijking"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Respect is iets wat je verschuldigd bent en wat vanuit het te respecteren zelf wordt afgedwongen. De passende afstand drukt eerbied uit, het omgekeerde van gebruik.",
+      "optionFeedback": {
+        "a": "Dat is nog steeds een utilitaire verhouding.",
+        "c": "Dat is het anthropocentrische argument.",
+        "d": "Dat is het derde type argument."
+      },
+      "difficulty": 2,
+      "tags": [
+        "biocentrisme",
+        "respect"
+      ],
+      "source": "Van Tongeren, p. 96"
+    },
+    {
+      "id": "h09-q023",
+      "type": "multiple",
+      "question": "Welke twee soorten rechten onderscheidt de les in de kritiek op het biocentrisme? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Goddelijke rechten die uit de Bijbel worden afgeleid"
+        },
+        {
+          "id": "b",
+          "text": "Oorspronkelijke rechten, zoals de universele rechten van de mens"
+        },
+        {
+          "id": "c",
+          "text": "Natuurlijke rechten die alle levende wezens hebben op basis van sentience"
+        },
+        {
+          "id": "d",
+          "text": "Rechten verleend door de mens, bijvoorbeeld via een contract of afspraak"
+        }
+      ],
+      "correct": [
+        "b",
+        "d"
+      ],
+      "explanation": "Er zijn rechten die mensen elkaar verlenen (zoals studentenrechten) en oorspronkelijke rechten die iemand altijd al heeft (mensenrechten).",
+      "optionFeedback": {
+        "a": "Die worden niet als aparte soort genoemd.",
+        "c": "Dat is net wat volgens de les niet te funderen is."
+      },
+      "difficulty": 1,
+      "tags": [
+        "biocentrisme",
+        "rechten",
+        "kritiek"
+      ],
+      "source": "Les 8, dia 10; Van Tongeren, p. 98"
+    },
+    {
+      "id": "h09-q024",
+      "type": "single",
+      "question": "Hoe worden oorspronkelijke rechten (zoals mensenrechten) volgens de les gefundeerd?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Op een afspraak tussen alle landen van de Verenigde Naties"
+        },
+        {
+          "id": "b",
+          "text": "Op het nut dat ze opleveren voor de samenleving"
+        },
+        {
+          "id": "c",
+          "text": "Met een beroep op de redelijkheid: alleen redelijke argumenten zijn geldig, dus redelijkheid is onaantastbaar, en de mens als redelijk wezen ook"
+        },
+        {
+          "id": "d",
+          "text": "Op het vermogen pijn en genot te ervaren (sentience)"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Elke fundering gebruikt redelijkheid; redelijkheid kan alleen op zichzelf gefundeerd worden en is dus onaantastbaar. De mens als redelijk wezen is daarom onaantastbaar (Kant).",
+      "optionFeedback": {
+        "a": "Dan zouden het verleende rechten zijn, geen oorspronkelijke.",
+        "b": "Dat zou een utilitaire fundering zijn.",
+        "d": "De les zegt dat ook sentience geen fundering biedt; mensenrechten steunen op redelijkheid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "rechten",
+        "redelijkheid",
+        "kritiek"
+      ],
+      "source": "Les 8, dia 10; Van Tongeren, p. 98-99"
+    },
+    {
+      "id": "h09-q025",
+      "type": "multiple",
+      "question": "Waarom zijn natuur- en dierenrechten volgens de les (en Van Tongeren) moeilijk te funderen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de wet dieren al voldoende beschermt"
+        },
+        {
+          "id": "b",
+          "text": "Oorspronkelijke rechten worden gefundeerd op redelijkheid, en de niet-menselijke natuur is geen redelijk wezen"
+        },
+        {
+          "id": "c",
+          "text": "Ook het vermogen om pijn en genot te ervaren (sentience) biedt geen sluitende fundering"
+        },
+        {
+          "id": "d",
+          "text": "Kant stelt de redelijkheid net tegenover de natuur; mensenrechten gelden voor de mens als redelijk wezen, niet als natuurwezen"
+        },
+        {
+          "id": "e",
+          "text": "Omdat de natuur geen economische waarde heeft"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Natuurrechten zouden oorspronkelijke rechten moeten zijn, maar die steunen op redelijkheid. De uitbreiding van Kants fundering naar de milieu-ethiek is volgens Van Tongeren 'een ernstige misvatting'.",
+      "optionFeedback": {
+        "a": "Dat argument komt in de les niet voor.",
+        "e": "Dat is irrelevant voor de vraag naar de fundering van rechten."
+      },
+      "difficulty": 2,
+      "tags": [
+        "biocentrisme",
+        "kritiek",
+        "Kant"
+      ],
+      "source": "Les 8, dia 10; Van Tongeren, p. 99"
+    },
+    {
+      "id": "h09-q026",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren is het een ernstige misvatting om te denken dat de kantiaanse fundering van mensenrechten zich zonder meer laat uitbreiden naar rechten van de natuur.",
+      "correct": [
+        true
+      ],
+      "explanation": "Kants fundering heeft betrekking op de redelijkheid, die hij net tegenover de natuur plaatst. Mensenrechten zijn rechten van de mens als redelijk wezen.",
+      "difficulty": 2,
+      "tags": [
+        "Kant",
+        "biocentrisme",
+        "kritiek"
+      ],
+      "source": "Van Tongeren, p. 99"
+    },
+    {
+      "id": "h09-q027",
+      "type": "truefalse",
+      "question": "Volgens de les kunnen dierenrechten stevig gefundeerd worden op het feit dat dieren pijn en genot kunnen ervaren (sentience).",
+      "correct": [
+        false
+      ],
+      "explanation": "Dia 10 zegt uitdrukkelijk dat natuur- en dierenrechten ook niet op basis van sentience te funderen zijn.",
+      "difficulty": 1,
+      "tags": [
+        "biocentrisme",
+        "sentience"
+      ],
+      "source": "Les 8, dia 10"
+    },
+    {
+      "id": "h09-q028",
+      "type": "single",
+      "question": "Waarom springen verdedigers van het milieu volgens Van Tongeren vaak over van het biocentrische naar het anthropocentrische argument?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat het anthropocentrische argument geen kritiek kent"
+        },
+        {
+          "id": "b",
+          "text": "Omdat Laudato si' dat voorschrijft"
+        },
+        {
+          "id": "c",
+          "text": "Omdat het anthropocentrische argument de natuur een hogere intrinsieke waarde geeft"
+        },
+        {
+          "id": "d",
+          "text": "Omdat binnen het biocentrisme geen geldig antwoord kan worden gegeven op de vraag waarom de natuur rechten zou hebben"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Het spreken over rechten van de natuur stuit op de vraag 'waarom zou ik die erkennen?'. Daarom wordt vaak overgeschakeld op: als de natuur niet overleeft, gaat dat ten koste van ons.",
+      "optionFeedback": {
+        "a": "Ook dat argument heeft problemen (collectief egoïsme).",
+        "b": "Daar is geen sprake van.",
+        "c": "Het anthropocentrisme verwijst naar onze eigen belangen, niet naar intrinsieke waarde."
+      },
+      "difficulty": 3,
+      "tags": [
+        "biocentrisme",
+        "anthropocentrisme"
+      ],
+      "source": "Van Tongeren, p. 99"
+    },
+    {
+      "id": "h09-q029",
+      "type": "multiple",
+      "question": "Welke uitspraken horen bij het derde argument, de 'maat van de natuur'? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er is geen scheiding tussen mens en natuur, want de mens maakt deel uit van de natuur"
+        },
+        {
+          "id": "b",
+          "text": "De natuur heeft rechten naar analogie met de mensenrechten"
+        },
+        {
+          "id": "c",
+          "text": "De mens moet zich aan de natuur onderwerpen omwille van de natuur zelf"
+        },
+        {
+          "id": "d",
+          "text": "De natuur is leidraad voor menselijke ontwikkeling, dus de maat van de natuur is een maat voor menselijk handelen"
+        },
+        {
+          "id": "e",
+          "text": "Het is een poging tot verzoening tussen het recht van de mens en het recht van de natuur"
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "De maat van de natuur zoekt een derde weg: de mens is natuur en vindt in de natuur de leidraad voor optimale zelfverwerkelijking, die dan ook de natuur tot voltooiing brengt.",
+      "optionFeedback": {
+        "b": "Dat is het biocentrisme.",
+        "c": "Van Tongeren zegt: niet omwille van die natuur, maar omdat de mens daar de ideale maat vindt voor zijn én haar verwerkelijking."
+      },
+      "difficulty": 2,
+      "tags": [
+        "maat van de natuur"
+      ],
+      "source": "Les 8, dia 11; Van Tongeren, p. 97"
+    },
+    {
+      "id": "h09-q030",
+      "type": "single",
+      "question": "Waarin verschilt het derde argument (maat van de natuur) fundamenteel van de eerste twee volgens Van Tongeren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De eerste twee handhaven een scheiding of tegenstelling tussen mens en natuur; het derde doorbreekt die"
+        },
+        {
+          "id": "b",
+          "text": "De eerste twee zijn religieus, het derde is seculier"
+        },
+        {
+          "id": "c",
+          "text": "Het derde argument is louter consequentialistisch"
+        },
+        {
+          "id": "d",
+          "text": "Het derde argument kent alle rechten toe aan de natuur"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De natuur als materiaal voor mij (anthropocentrisme) of als moreel verplichtend tegenover mij (biocentrisme): beide houden mens en natuur gescheiden. De maat van de natuur doorbreekt die tegenstelling.",
+      "optionFeedback": {
+        "b": "Dat onderscheid maakt Van Tongeren niet.",
+        "c": "Het sluit aan bij de deugdethiek, niet bij consequentialisme.",
+        "d": "Dat doet het eerste type (biocentrisme)."
+      },
+      "difficulty": 2,
+      "tags": [
+        "maat van de natuur"
+      ],
+      "source": "Van Tongeren, p. 97"
+    },
+    {
+      "id": "h09-q031",
+      "type": "multiple",
+      "question": "Welke kritiek op de 'maat van de natuur' bespreekt de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De grenzen van de natuur kunnen ook een uitdaging zijn voor technische innovatie"
+        },
+        {
+          "id": "b",
+          "text": "Die kritiek veronderstelt een mateloze vrijheid van de mens"
+        },
+        {
+          "id": "c",
+          "text": "Het argument geeft te veel rechten aan dieren"
+        },
+        {
+          "id": "d",
+          "text": "De natuur heeft geen grenzen, want grondstoffen zijn onuitputtelijk"
+        },
+        {
+          "id": "e",
+          "text": "Dat de natuur een maat heeft (uitputtelijkheid), legt nog geen norm op aan ons handelen"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "De objectie: waarom zouden de grenzen van de natuur een maat opleggen? Ze kunnen ook een uitdaging zijn aan onze mateloze vrijheid, zoals een gebroken been helen ook niet tegennatuurlijk is.",
+      "optionFeedback": {
+        "c": "Dat is kritiek op het biocentrisme.",
+        "d": "Van Tongeren erkent net dat natuurlijke hulpbronnen niet onuitputtelijk zijn."
+      },
+      "difficulty": 2,
+      "tags": [
+        "maat van de natuur",
+        "kritiek"
+      ],
+      "source": "Les 8, dia 12; Van Tongeren, p. 101"
+    },
+    {
+      "id": "h09-q032",
+      "type": "single",
+      "question": "Welk voorbeeld gebruikt Van Tongeren om de objectie tegen de 'maat van de natuur' te illustreren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Natuurbeschermers die vergeten denken aan overstromingen en aardbevingen"
+        },
+        {
+          "id": "b",
+          "text": "We vinden het ook niet tegennatuurlijk om met medische technieken een gebroken been te helen"
+        },
+        {
+          "id": "c",
+          "text": "Wie uit angst nooit naar de tandarts gaat, draagt zelf de gevolgen"
+        },
+        {
+          "id": "d",
+          "text": "Het zaadje dat zich moet ontwikkelen tot een boom"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De objectie zegt: zoals we een gebroken been helen, hoeven we ons ook niet neer te leggen bij de grenzen van grondstoffen. De grenzen van de natuur zijn wat onze techniek bepaalt.",
+      "optionFeedback": {
+        "a": "Dat is de opmerking van Theo de Boer over de romantische natuur.",
+        "c": "Dat voorbeeld gebruikt hij bij de kritiek op het utilisme.",
+        "d": "Dat voorbeeld hoort bij de deugdethiek en zelfverwerkelijking."
+      },
+      "difficulty": 2,
+      "tags": [
+        "maat van de natuur",
+        "kritiek",
+        "techniek"
+      ],
+      "source": "Van Tongeren, p. 101"
+    },
+    {
+      "id": "h09-q033",
+      "type": "single",
+      "question": "Wat is volgens de les de uitweg uit de kritiek op de 'maat van de natuur'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strengere wetgeving die de grenzen van de natuur vastlegt"
+        },
+        {
+          "id": "b",
+          "text": "Vertrouwen op technologische innovatie om alle grenzen te overwinnen"
+        },
+        {
+          "id": "c",
+          "text": "Niet de maat van de natuur buiten ons, maar de maat van de natuur in ons: wij zijn natuur die zichzelf vorm kan geven en haar eigen maat zoekt"
+        },
+        {
+          "id": "d",
+          "text": "Toch terugkeren naar natuurrechten, zodat de natuur een eigen stem krijgt"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De kritiek installeert opnieuw een tegenstelling tussen mens en natuur. De uitweg: de mens is een eigensoortig stuk natuur dat zichzelf vorm moet geven en zijn eigen maat zoekt.",
+      "optionFeedback": {
+        "a": "De uitweg is geen externe grens maar een innerlijke maat.",
+        "b": "Dat is net de objectie, niet de uitweg.",
+        "d": "Dat zou de problemen van het biocentrisme terugbrengen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "maat van de natuur",
+        "deugdethiek"
+      ],
+      "source": "Les 8, dia 12; Van Tongeren, p. 102"
+    },
+    {
+      "id": "h09-q034",
+      "type": "truefalse",
+      "question": "De kritiek dat de grenzen van de natuur een uitdaging voor techniek kunnen zijn, installeert volgens de les opnieuw een tegenstelling tussen mens en natuur.",
+      "correct": [
+        true
+      ],
+      "explanation": "Precies daarom mist de objectie de inzet van de derde weg, die de tegenstelling tussen mens en natuur net achter zich wil laten.",
+      "difficulty": 2,
+      "tags": [
+        "maat van de natuur",
+        "kritiek"
+      ],
+      "source": "Les 8, dia 12; Van Tongeren, p. 102"
+    },
+    {
+      "id": "h09-q035",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren betekent de eenheid van mens en natuur in het derde argument een ideale harmonie waaruit elk probleem verdwenen is.",
+      "correct": [
+        false
+      ],
+      "explanation": "De natuur kan best een spanningsvolle orde zijn, zoals elke echte harmonie. Dat verbreekt de eenheid van mens en natuur echter niet.",
+      "difficulty": 2,
+      "tags": [
+        "maat van de natuur"
+      ],
+      "source": "Van Tongeren, p. 98"
+    },
+    {
+      "id": "h09-q036",
+      "type": "multiple",
+      "question": "Hoe sluit de 'maat van de natuur' aan bij de deugdethiek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De deugdethiek plaatst de niet-menselijke natuur in het centrum van de aandacht"
+        },
+        {
+          "id": "b",
+          "text": "De deugdethiek plaatst de mens en zijn zelfrealisatie in het midden"
+        },
+        {
+          "id": "c",
+          "text": "Omdat de mens natuur is, moet hij de natuur betrekken in zijn eigen ontwikkeling"
+        },
+        {
+          "id": "d",
+          "text": "De mens is redelijk te ordenen natuur en redelijkheid die in natuur gerealiseerd moet worden"
+        },
+        {
+          "id": "e",
+          "text": "De deugdethiek legt universele regels op voor ons milieugedrag"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De deugdethiek stelt de mens centraal, maar die mens is een eenheid van natuur en rede. Zich deugdzaam realiseren houdt daarom omgang met de omgeving en de natuurlijke condities in.",
+      "optionFeedback": {
+        "a": "Van Tongeren zegt uitdrukkelijk: de mens en zijn welzijn staan centraal, niet de niet-menselijke natuur.",
+        "e": "Een deugdethische benadering bepaalt net niet in abstract universele regels wat moet gebeuren."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "maat van de natuur"
+      ],
+      "source": "Les 8, dia 13; Van Tongeren, p. 102"
+    },
+    {
+      "id": "h09-q037",
+      "type": "multiple",
+      "question": "Om welke twee redenen houdt een deugdzame zelfverwerkelijking volgens Van Tongeren ook een verantwoorde omgang met het milieu in? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat wat voor zijn eigen natuur het beste is, rekening moet houden met zijn natuurlijke condities"
+        },
+        {
+          "id": "b",
+          "text": "Omdat de wet de mens daartoe verplicht"
+        },
+        {
+          "id": "c",
+          "text": "Omdat de mens, als stuk natuur, met zijn eigen vervolmaking bijdraagt aan de optimalisering van de natuur als geheel"
+        },
+        {
+          "id": "d",
+          "text": "Omdat de natuur rechten heeft die de mens moet respecteren"
+        }
+      ],
+      "correct": [
+        "a",
+        "c"
+      ],
+      "explanation": "Eigen realisatie draagt bij aan de realisatie van het geheel, en bepalen wat goed is voor de eigen natuur vraagt aandacht voor natuurlijke condities.",
+      "optionFeedback": {
+        "b": "Deugd gaat net niet over externe dwang.",
+        "d": "Dat is het biocentrische argument."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "zelfverwerkelijking"
+      ],
+      "source": "Les 8, dia 13; Van Tongeren, p. 103"
+    },
+    {
+      "id": "h09-q038",
+      "type": "single",
+      "question": "Waarom vervalt een deugdethische milieu-ethiek volgens Van Tongeren niet in een romantische illusie van de perfecte natuur?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ze de natuur als louter gebruiksmateriaal ziet"
+        },
+        {
+          "id": "b",
+          "text": "Omdat ze natuurrampen als straf voor menselijk gedrag ziet"
+        },
+        {
+          "id": "c",
+          "text": "Omdat ze de natuur buiten de mens plaatst"
+        },
+        {
+          "id": "d",
+          "text": "Omdat ze altijd spreekt van een natuur die gecultiveerd moet worden"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Theo de Boer merkte op dat natuurbeschermers vaak vergeten denken aan overstromingen en aardbevingen. Dat verwijt treft de deugdethiek niet: zij spreekt altijd van een natuur die gecultiveerd moet worden.",
+      "optionFeedback": {
+        "a": "Dat is geen deugdethische visie.",
+        "b": "Dat staat niet in de tekst.",
+        "c": "Ze doorbreekt net de scheiding tussen mens en natuur."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "romantische natuur"
+      ],
+      "source": "Les 8, dia 13; Van Tongeren, p. 103"
+    },
+    {
+      "id": "h09-q039",
+      "type": "single",
+      "question": "Wat betekent de Griekse naam voor de deugd van de maat, sophrosynè, volgens een oude etymologie die Van Tongeren aanhaalt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Goed bij je hoofd zijn en geen domme dingen doen: niet tegen je eigen belang in handelen"
+        },
+        {
+          "id": "b",
+          "text": "Het juiste mengen van verschillende dingen"
+        },
+        {
+          "id": "c",
+          "text": "Gehoorzamen aan de wetten van de stad"
+        },
+        {
+          "id": "d",
+          "text": "Zich volledig onthouden van genot"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Sophrosynè zou stammen van woorden die 'goed bij je hoofd zijn' betekenen. Zo verbindt het woord de deugd met het algemene motief: moraal in het verlengde van wat de mens natuurlijk nastreeft.",
+      "optionFeedback": {
+        "b": "Dat is de betekenis van het Latijnse temperare.",
+        "c": "Dat staat niet in de tekst.",
+        "d": "Matigheid is net geen totale onthouding."
+      },
+      "difficulty": 2,
+      "tags": [
+        "sophrosynè",
+        "matigheid"
+      ],
+      "source": "Van Tongeren, p. 103"
+    },
+    {
+      "id": "h09-q040",
+      "type": "single",
+      "question": "Wanneer is menselijk handelen volgens Van Tongeren pas echt deugdzaam?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wanneer een sterke wilskracht een mateloos verlangen in toom houdt"
+        },
+        {
+          "id": "b",
+          "text": "Wanneer het niet langer gedwongen wordt, maar vanzelf en graag goed gaat omdat het gestuurd wordt door een goed gevormd verlangen"
+        },
+        {
+          "id": "c",
+          "text": "Wanneer de gevolgen voor het grootste aantal mensen optimaal zijn"
+        },
+        {
+          "id": "d",
+          "text": "Wanneer men zich strikt houdt aan alle wetten en regels"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De maat die we volgen moet een innerlijke maat zijn, geen gewelddadige grens. Dat vereist dat het verlangen zelf gematigd is, wat veel stabieler is dan een mateloos verlangen in toom houden.",
+      "optionFeedback": {
+        "a": "De deugd is geen tegenkracht tegen een kwalijk verlangen, maar het goed gevormde verlangen zelf.",
+        "c": "Dat is een utilistisch criterium.",
+        "d": "Zolang we gedwongen moeten worden door wetten, hebben we het optimum nog niet bereikt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "verlangen"
+      ],
+      "source": "Van Tongeren, p. 103-104"
+    },
+    {
+      "id": "h09-q041",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren is de deugd een tegenkracht die een kwalijk, gevaarlijk verlangen in toom houdt.",
+      "correct": [
+        false
+      ],
+      "explanation": "De deugd is geen tegenkracht tegenover een kwalijk verlangen, maar het goed gevormde verlangen zelf. In een deugdethiek draait het om het vormen van het verlangen.",
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "verlangen"
+      ],
+      "source": "Van Tongeren, p. 104"
+    },
+    {
+      "id": "h09-q042",
+      "type": "multiple",
+      "question": "Welke rol spelen voorbeelden in een deugdethische benadering van het milieu volgens Van Tongeren? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voorbeelden zijn overbodig omdat Aristoteles een vaste definitie van de deugd geeft"
+        },
+        {
+          "id": "b",
+          "text": "Deugd ontstaat door oefening: eerst omdat het ons geleerd wordt, dan door iemand na te doen, tot het vanzelf gaat"
+        },
+        {
+          "id": "c",
+          "text": "Voorbeeldige mensen tonen wat een mens zou moeten zijn, doordat ze laten zien wat een mens kan zijn"
+        },
+        {
+          "id": "d",
+          "text": "Alleen grote historische voorbeelden tellen, niet de dagelijkse"
+        },
+        {
+          "id": "e",
+          "text": "Een verantwoorde omgang met het milieu kan alleen geleerd worden van opvoeders die zelf het voorbeeld geven"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "Deugdethiek raakt aan morele opvoeding. Voorbeelden van mensen die zich ongedwongen matigen (auto, vliegtuig, vlees) spelen een centrale rol; soms worden de opvoedelingen zelfs opvoeders.",
+      "optionFeedback": {
+        "a": "Aristoteles geeft een vuistregel, maar voorbeelden spelen bij hem een belangrijke rol.",
+        "d": "Ook dagelijkse voorbeelden zijn van groot belang."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "voorbeeld",
+        "opvoeding"
+      ],
+      "source": "Van Tongeren, p. 104-105"
+    },
+    {
+      "id": "h09-q043",
+      "type": "single",
+      "question": "Een studente vliegt bewust minder en eet minder maar betere vlees, zonder dat iemand haar dwingt, en geniet daar zichtbaar van. Hoe zou Van Tongeren dit duiden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als een vorm van ascetische verbetenheid die anderen tegen zich in het harnas jaagt"
+        },
+        {
+          "id": "b",
+          "text": "Als een slaaf van haar ideaal, dus een fanaticus"
+        },
+        {
+          "id": "c",
+          "text": "Als een voorbeeldig mens die haar genot niet beperkt maar kwalitatief verfijnt, en zo anderen inspireert"
+        },
+        {
+          "id": "d",
+          "text": "Als iemand die gehoorzaamt aan het utilitaristische principe"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Van Tongeren noemt precies zulke mensen: die zich ongeforceerd matigen in auto of vliegtuig, liever goed vlees of geen vlees eten, en hun genot kwalitatief verhogen.",
+      "optionFeedback": {
+        "a": "Ze handelt net graag en zonder verbetenheid.",
+        "b": "Een fanaticus is niet autonoom; zij handelt vanzelf en graag.",
+        "d": "Er is geen nutsberekening; het gaat om een goed gevormd verlangen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "voorbeeld",
+        "matigheid",
+        "casus"
+      ],
+      "source": "Van Tongeren, p. 104"
+    },
+    {
+      "id": "h09-q044",
+      "type": "single",
+      "question": "Hoe verhoudt de aparte deugd van de matigheid zich volgens de les tot de andere deugden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Matigheid is een ondergeschikt onderdeel van de rechtvaardigheid"
+        },
+        {
+          "id": "b",
+          "text": "Matigheid is een theologale deugd, naast geloof, hoop en liefde"
+        },
+        {
+          "id": "c",
+          "text": "Matigheid is de enige deugd die met de juiste maat te maken heeft"
+        },
+        {
+          "id": "d",
+          "text": "Elke deugd is het houden van de juiste maat (het juiste midden), maar daarnaast is er ook een aparte deugd van de matigheid"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Matigheid dankt haar plaats als kardinale deugd waarschijnlijk aan het feit dat elke deugd een kwestie van maat is. Toch is er ook een aparte deugd van de matigheid.",
+      "optionFeedback": {
+        "a": "Dat staat niet in de les.",
+        "b": "Matigheid is een van de vier kardinale deugden.",
+        "c": "Elke deugd is een kwestie van de juiste maat."
+      },
+      "difficulty": 1,
+      "tags": [
+        "matigheid",
+        "kardinale deugden"
+      ],
+      "source": "Les 8, dia 14; Van Tongeren, p. 106"
+    },
+    {
+      "id": "h09-q045",
+      "type": "multiple",
+      "question": "Hoe ziet Aristoteles de deugd van de matigheid (sophrosynè)? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De juiste maat is niet alleen 'niet te veel' maar ook 'niet te weinig'"
+        },
+        {
+          "id": "b",
+          "text": "In strikte zin beperkt tot zintuiglijkheid: genot en pijn van tast en smaak, voor zover we die met de dieren gemeen hebben"
+        },
+        {
+          "id": "c",
+          "text": "Aristoteles past de matigheid uitdrukkelijk toe op de omgang met het milieu"
+        },
+        {
+          "id": "d",
+          "text": "Niet alleen plezier, maar ook lijden moet gematigd worden"
+        },
+        {
+          "id": "e",
+          "text": "Matigheid betekent zo weinig mogelijk genieten"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Aristoteles perkt de matigheid enerzijds in tot tast en smaak, maar verruimt ze anderzijds: het midden staat tegenover te veel én te weinig, en geldt voor plezier én pijn.",
+      "optionFeedback": {
+        "c": "Bij Aristoteles staat niets over onze omgang met de natuurlijke omgeving: dat was toen geen probleem.",
+        "e": "Men kan ook ondeugdzaam zijn door te weinig te genieten."
+      },
+      "difficulty": 2,
+      "tags": [
+        "matigheid",
+        "Aristoteles"
+      ],
+      "source": "Les 8, dia 14; Van Tongeren, p. 106-107"
+    },
+    {
+      "id": "h09-q046",
+      "type": "single",
+      "question": "Wat is volgens Aristoteles de juiste maat bij matigheid, in de rijkere bepaling die de les geeft?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De juiste sensatie voor de juiste dingen, op de juiste tijd en de juiste plaats"
+        },
+        {
+          "id": "b",
+          "text": "Zo weinig mogelijk pijn en zo veel mogelijk plezier"
+        },
+        {
+          "id": "c",
+          "text": "Het gemiddelde van wat de meeste mensen doen"
+        },
+        {
+          "id": "d",
+          "text": "Een vaste hoeveelheid genot die voor iedereen hetzelfde is"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "'Het midden' is een verkorte vorm van een rijkere bepaling: sensaties van pijn en plezier ontwikkelen ten aanzien van de juiste dingen, op het juiste moment en in de juiste mate.",
+      "optionFeedback": {
+        "b": "Dat is eerder een hedonistische of utilistische formule.",
+        "c": "Het midden is geen statistisch gemiddelde, maar wordt door verstandige mensen bepaald.",
+        "d": "De juiste maat is niet voor altijd vast te leggen en verschilt per situatie."
+      },
+      "difficulty": 1,
+      "tags": [
+        "matigheid",
+        "juiste maat"
+      ],
+      "source": "Les 8, dia 14; Van Tongeren, p. 107"
+    },
+    {
+      "id": "h09-q047",
+      "type": "truefalse",
+      "question": "Volgens Aristoteles kan men ook ondeugdzaam zijn door te weinig te genieten.",
+      "correct": [
+        true
+      ],
+      "explanation": "Het deugdelijke midden onderscheidt zich niet alleen van een teveel, maar ook van een te weinig. Dat is belangrijk voor een goed begrip van soberheid.",
+      "difficulty": 1,
+      "tags": [
+        "matigheid",
+        "Aristoteles"
+      ],
+      "source": "Les 8, dia 14; Van Tongeren, p. 107"
+    },
+    {
+      "id": "h09-q048",
+      "type": "truefalse",
+      "question": "Volgens de les betekent matigheid ook dat men elk lijden moet vermijden.",
+      "correct": [
+        false
+      ],
+      "explanation": "Ook lijden moet gematigd worden: niet te veel en niet te weinig. De docent gaf het voorbeeld van de examenperiode: soms moet je afzien om iets te bereiken.",
+      "difficulty": 1,
+      "tags": [
+        "matigheid",
+        "lijden"
+      ],
+      "source": "Les 8, dia 14; Les 8, transcriptie"
+    },
+    {
+      "id": "h09-q049",
+      "type": "single",
+      "question": "Volgens Aristoteles is de matigheid in strikte zin de deugd van welk zintuig vooral?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De reukzin"
+        },
+        {
+          "id": "b",
+          "text": "De tastzin"
+        },
+        {
+          "id": "c",
+          "text": "Het gehoor"
+        },
+        {
+          "id": "d",
+          "text": "Het gezicht"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Sophrosynè is vooral de deugd van de tastzin, het enige zintuig dat bij de mens sterker ontwikkeld is dan bij de dieren, en van het genot dat ermee verbonden is.",
+      "optionFeedback": {
+        "a": "Ook de reuk valt erbuiten.",
+        "c": "Het gehoor valt buiten matigheid in strikte zin.",
+        "d": "Aristoteles koppelt matigheid aan tast en smaak, niet aan het zien."
+      },
+      "difficulty": 2,
+      "tags": [
+        "matigheid",
+        "Aristoteles"
+      ],
+      "source": "Van Tongeren, p. 106"
+    },
+    {
+      "id": "h09-q050",
+      "type": "single",
+      "question": "Waarom is de matigheid volgens de les contextafhankelijk en moeilijk te kwantificeren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat matigheid alleen over eten en drinken gaat"
+        },
+        {
+          "id": "b",
+          "text": "Omdat er geen enkele maatstaf bestaat en alles dus subjectief is"
+        },
+        {
+          "id": "c",
+          "text": "Omdat de juiste maat (bijvoorbeeld bij autorijden) per situatie, moment en persoon verschilt en steeds opnieuw door verstandige mensen bepaald moet worden"
+        },
+        {
+          "id": "d",
+          "text": "Omdat de wetgever de normen voortdurend wijzigt"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Een deugdethiek houdt maximaal rekening met omstandigheden. Wat het midden is bij autorijden, kan niet in het algemeen voor iedereen worden vastgelegd.",
+      "optionFeedback": {
+        "a": "Ze kan verbreed worden naar bijvoorbeeld mobiliteit.",
+        "b": "Er is wel een maatstaf: het juiste midden, dat we herkennen bij voorbeeldige mensen.",
+        "d": "Het gaat niet om wettelijke normen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "matigheid",
+        "context"
+      ],
+      "source": "Les 8, dia 15; Van Tongeren, p. 105, 107"
+    },
+    {
+      "id": "h09-q051",
+      "type": "single",
+      "question": "Tussen welke twee uitersten moet volgens de les een midden gezocht worden in ons verbruik van natuurlijke bronnen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hebzucht en eerzucht"
+        },
+        {
+          "id": "b",
+          "text": "Bandeloze nieuwsgierigheid en luie onverschilligheid"
+        },
+        {
+          "id": "c",
+          "text": "Lafheid en overmoed"
+        },
+        {
+          "id": "d",
+          "text": "Pijnlijke scrupulositeit en vergeetachtige oppervlakkigheid"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Inzake verbruik van natuurlijke bronnen ligt het midden tussen een pijnlijke scrupulositeit en een al te vrolijke, vergeetachtige oppervlakkigheid.",
+      "optionFeedback": {
+        "a": "Dat zijn twee mateloze verlangens, geen uitersten rond een midden.",
+        "b": "Dat zijn de uitersten bij de studiositas.",
+        "c": "Dat zijn de uitersten bij de deugd van de moed."
+      },
+      "difficulty": 1,
+      "tags": [
+        "matigheid",
+        "juiste midden"
+      ],
+      "source": "Les 8, dia 15; Van Tongeren, p. 107"
+    },
+    {
+      "id": "h09-q052",
+      "type": "multiple",
+      "question": "Welke verlangens worden volgens de les gemakkelijk mateloos en grenzeloos? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eerzucht: het verlangen om zich te doen gelden"
+        },
+        {
+          "id": "b",
+          "text": "Heerszucht: het verlangen om te heersen"
+        },
+        {
+          "id": "c",
+          "text": "Leergierigheid: het verlangen om te weten"
+        },
+        {
+          "id": "d",
+          "text": "Dankbaarheid: het verlangen om te danken"
+        },
+        {
+          "id": "e",
+          "text": "Hebzucht: het verlangen om te hebben"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Hebzucht, heerszucht en eerzucht kunnen ontsporen. Vooral de eerste twee zijn volgens Van Tongeren belangrijk voor onze omgang met de natuurlijke omgeving.",
+      "optionFeedback": {
+        "c": "De studiositas (willen weten) wordt net als maatvolle deugd genoemd.",
+        "d": "Dankbaarheid is een houding uit Laudato si', geen mateloos verlangen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "matigheid",
+        "verlangens"
+      ],
+      "source": "Les 8, dia 15; Van Tongeren, p. 108"
+    },
+    {
+      "id": "h09-q053",
+      "type": "single",
+      "question": "Een professor wil vooral gezien en erkend worden als dé specialist, ook al levert het geen geld op. Welk mateloos verlangen illustreert dit volgens de docent?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eerzucht"
+        },
+        {
+          "id": "b",
+          "text": "Gulzigheid"
+        },
+        {
+          "id": "c",
+          "text": "Heerszucht"
+        },
+        {
+          "id": "d",
+          "text": "Hebzucht"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De docent noemde eerzucht een grote verleiding in de academische wereld: willen gezien en gerespecteerd worden, ook al word je er niet rijk van.",
+      "optionFeedback": {
+        "b": "Dat gaat over eten en valt buiten deze drie.",
+        "c": "Het gaat niet om het voor het zeggen hebben over anderen.",
+        "d": "Het gaat niet om bezit of geld."
+      },
+      "difficulty": 3,
+      "tags": [
+        "verlangens",
+        "casus"
+      ],
+      "source": "Les 8, transcriptie"
+    },
+    {
+      "id": "h09-q054",
+      "type": "single",
+      "question": "Een teamleider wil altijd zelf bepalen wat er gebeurt en laat anderen geen ruimte. Welk ontspoord verlangen is dit volgens de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eerzucht: het verlangen om bewonderd te worden"
+        },
+        {
+          "id": "b",
+          "text": "Heerszucht: het op zich goede verlangen om verantwoordelijkheid te nemen is mateloos geworden"
+        },
+        {
+          "id": "c",
+          "text": "Hebzucht: het verlangen om meer te bezitten"
+        },
+        {
+          "id": "d",
+          "text": "Scrupulositeit: overdreven zorg om fouten te vermijden"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De docent benadrukte dat beslissingen nemen en verantwoordelijkheid opnemen belangrijk is, maar dat dit verlangen kan ontsporen tot heerszucht.",
+      "optionFeedback": {
+        "a": "Het gaat hier om controle, niet om erkenning.",
+        "c": "Het gaat niet om bezit.",
+        "d": "Dat is een uiterste bij het verbruik van natuurlijke bronnen, geen verlangen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "verlangens",
+        "casus"
+      ],
+      "source": "Les 8, transcriptie"
+    },
+    {
+      "id": "h09-q055",
+      "type": "multiple",
+      "question": "Hoe verbindt de les de schaarste van natuurlijke hulpbronnen met matigheid? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De uitputtelijkheid en schaarste van de natuur zijn ook een gevolg van onze verlangens"
+        },
+        {
+          "id": "b",
+          "text": "Zichzelf matigen is een goede maatstaf: 'verbeter de wereld, begin bij jezelf'"
+        },
+        {
+          "id": "c",
+          "text": "Matigheid moet vooral aan anderen worden opgelegd"
+        },
+        {
+          "id": "d",
+          "text": "Wie aan de mateloosheid van zijn verlangens werkt, verkleint tegelijk de schaarste in de wereld"
+        },
+        {
+          "id": "e",
+          "text": "Schaarste is volledig een economisch probleem dat los staat van verlangens"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Ook de wet van de schaarste wortelt mede in onze verlangens. Daarom begint matigheid bij jezelf; dat beschermt ook tegen fanatisme.",
+      "optionFeedback": {
+        "c": "Net niet: begin bij jezelf, tegen fanatisme.",
+        "e": "Van Tongeren erkent de economische kant, maar zegt dat schaarste mede wortelt in onze verlangens."
+      },
+      "difficulty": 2,
+      "tags": [
+        "matigheid",
+        "schaarste"
+      ],
+      "source": "Les 8, dia 15; Van Tongeren, p. 108"
+    },
+    {
+      "id": "h09-q056",
+      "type": "multiple",
+      "question": "Waarom beschermt de deugdethiek volgens Van Tongeren tegen fanatisme? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de deugdethiek elk engagement voor het milieu afraadt"
+        },
+        {
+          "id": "b",
+          "text": "De fanaticus is niet autonoom maar slaaf van zijn ideaal, terwijl matigheid een manier is om eigen baas te worden"
+        },
+        {
+          "id": "c",
+          "text": "De aandacht voor veranderlijke omstandigheden voorkomt abstracte, absolute regels"
+        },
+        {
+          "id": "d",
+          "text": "Wie bij zichzelf begint en zichzelf matigt, zal minder gauw geneigd zijn tot extremisme in zijn acties"
+        },
+        {
+          "id": "e",
+          "text": "Omdat ze milieuproblemen ontkent"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Begin bij jezelf, houd rekening met de omstandigheden, en wees eigen baas over je verlangens. Het geluk van de deugdzame kan een effectiever voorbeeld zijn dan ascetische verbetenheid.",
+      "optionFeedback": {
+        "a": "Ze raadt engagement niet af, maar vraagt de juiste maat, ook in verontwaardiging.",
+        "e": "De deugdethiek ontkent het milieuprobleem niet."
+      },
+      "difficulty": 2,
+      "tags": [
+        "fanatisme",
+        "deugdethiek"
+      ],
+      "source": "Les 8, dia 15; Van Tongeren, p. 105-108"
+    },
+    {
+      "id": "h09-q057",
+      "type": "single",
+      "question": "Een activist legt zichzelf en anderen met grimmige verbetenheid strenge regels op en jaagt zo mensen tegen zich in het harnas. Wat stelt Van Tongeren hier tegenover?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Volledige onverschilligheid, omdat engagement altijd fanatiek wordt"
+        },
+        {
+          "id": "b",
+          "text": "Een utilitaristische berekening van de beste maatregel"
+        },
+        {
+          "id": "c",
+          "text": "Het geluk van de deugdzame die op de juiste wijze en in de juiste mate weet te genieten, als veel effectiever voorbeeld"
+        },
+        {
+          "id": "d",
+          "text": "Nog strengere regels, zodat iedereen gedwongen wordt mee te doen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "In plaats van ascetische en strenge verbetenheid kan het geluk van de deugdzame een veel effectiever voorbeeld zijn.",
+      "optionFeedback": {
+        "a": "Dat zou het andere uiterste zijn.",
+        "b": "Hij stelt geen nutsberekening voorop maar het voorbeeld van de deugdzame.",
+        "d": "Externe dwang is voor Van Tongeren niet het optimum."
+      },
+      "difficulty": 3,
+      "tags": [
+        "fanatisme",
+        "casus"
+      ],
+      "source": "Van Tongeren, p. 108"
+    },
+    {
+      "id": "h09-q058",
+      "type": "multiple",
+      "question": "Welke kenmerken van de matigheid benadrukt Thomas van Aquino volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Niet omdat het 'moet', maar met plezier"
+        },
+        {
+          "id": "b",
+          "text": "Matigheid is een louter kwantitatief principe: hoe minder, hoe beter"
+        },
+        {
+          "id": "c",
+          "text": "Niet omwille van zichzelf, maar omwille van het rijk Gods (transcendentie)"
+        },
+        {
+          "id": "d",
+          "text": "Niet totale onthouding, maar de juiste maat"
+        },
+        {
+          "id": "e",
+          "text": "De eigen houding of kwaliteit is essentieel"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Dia 16 vat Thomas samen: juiste maat in plaats van onthouding, eigen houding als kern, omwille van het rijk Gods, en met plezier.",
+      "optionFeedback": {
+        "b": "Thomas wijst erop dat onthouding niet op zich goed is; het gaat om een redelijke maat."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Thomas van Aquino",
+        "matigheid"
+      ],
+      "source": "Les 8, dia 16; Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q059",
+      "type": "single",
+      "question": "Wat betekent 'omwille van het rijk Gods' bij Thomas, hedendaags uitgedrukt volgens Van Tongeren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omwille van gehoorzaamheid aan de kerkelijke wetten"
+        },
+        {
+          "id": "b",
+          "text": "Omwille van de beloning in het hiernamaals"
+        },
+        {
+          "id": "c",
+          "text": "Omwille van de eigen gezondheid en prestaties"
+        },
+        {
+          "id": "d",
+          "text": "Omwille van het goede leven, en niet voor eigen roem of de slanke lijn"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Onthouding is alleen een deugd als ze gebeurt omwille van het rijk Gods, hedendaags: omwille van het goede leven, niet voor roem of de slanke lijn.",
+      "optionFeedback": {
+        "a": "Het gaat niet om externe wetten.",
+        "b": "Van Tongeren vertaalt het als 'omwille van het goede leven'.",
+        "c": "Die motieven zijn volgens Thomas secundair en onvoldoende."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Thomas van Aquino",
+        "rijk Gods"
+      ],
+      "source": "Van Tongeren, p. 109"
+    },
+    {
+      "id": "h09-q060",
+      "type": "multiple",
+      "question": "Welke motieven zijn volgens de cursusnota's onvoldoende om matigheid tot een deugd te maken in de zin van Thomas? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Matig leven alleen om sociale verwachtingen in te lossen"
+        },
+        {
+          "id": "b",
+          "text": "Matig leven alleen voor de eigen gezondheid of prestaties"
+        },
+        {
+          "id": "c",
+          "text": "Matig leven alleen omdat de wet het oplegt"
+        },
+        {
+          "id": "d",
+          "text": "Matig leven omdat men erkent dat de werkelijkheid gegeven is en een waarde in zichzelf heeft"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Externe druk of instrumentele voordelen ontbreken de intrinsieke gerichtheid. Deugd vereist dat men het goede wil omwille van het goede zelf; gezondheid en efficiëntie zijn hooguit secundair.",
+      "optionFeedback": {
+        "d": "Dat is net de intrinsieke gerichtheid die Thomas vereist."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Thomas van Aquino",
+        "motivatie"
+      ],
+      "source": "Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q061",
+      "type": "truefalse",
+      "question": "Volgens Thomas van Aquino, zoals Van Tongeren hem leest, is iemand die het goede niet met opgewekt gemoed doet, op zijn best een beginner.",
+      "correct": [
+        true
+      ],
+      "explanation": "Onthouding is alleen een deugd als ze met opgewekt gemoed gebeurt: 'wie niet lachend het goede doet, is op zijn best een beginner'.",
+      "difficulty": 2,
+      "tags": [
+        "Thomas van Aquino"
+      ],
+      "source": "Van Tongeren, p. 109"
+    },
+    {
+      "id": "h09-q062",
+      "type": "single",
+      "question": "Welke rol speelt Aristoteles volgens de les in het idee dat matigheid 'met plezier' beoefend wordt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Matigheid ligt in het verlengde van het eigen verlangen naar een goed leven (eudaimonia)"
+        },
+        {
+          "id": "b",
+          "text": "Aristoteles verbindt matigheid met het rijk Gods"
+        },
+        {
+          "id": "c",
+          "text": "Aristoteles ziet matigheid als een externe correctie op een ongeordend verlangen"
+        },
+        {
+          "id": "d",
+          "text": "Aristoteles stelt dat plezier altijd verdacht is en vermeden moet worden"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Voor Aristoteles is moreel handelen het verlengde van het menselijk verlangen naar een goed leven. Verlangen en oordeel worden op elkaar afgestemd, zodat men het goede wil.",
+      "optionFeedback": {
+        "b": "Dat is Thomas.",
+        "c": "De cursusnota's zeggen net dat het geen externe correctie is.",
+        "d": "Integendeel, ook te weinig genieten is ondeugdzaam."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Aristoteles",
+        "eudaimonia"
+      ],
+      "source": "Les 8, dia 16; Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q063",
+      "type": "single",
+      "question": "Wat is de verecundia (schroom of schaamte) volgens Van Tongeren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De deugd van het matigen van drank"
+        },
+        {
+          "id": "b",
+          "text": "Een ondersteunende deugd: de lofwaardige passie van vrees voor een slechte of schandelijke daad"
+        },
+        {
+          "id": "c",
+          "text": "De deugd van het matigen van eten"
+        },
+        {
+          "id": "d",
+          "text": "Het willen weten, tussen nieuwsgierigheid en onverschilligheid"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Deugdzaam is wie niet alleen weet wat niet mag, maar echt vrees voelt voor verkeerd handelen en zich er als vanzelf van afwendt. Daarbij hoort de stelling: een beter milieu is meer gediend met zo'n houding dan met strenge wetten.",
+      "optionFeedback": {
+        "a": "Dat is de sobrietas.",
+        "c": "Dat is de abstinentia.",
+        "d": "Dat is de studiositas."
+      },
+      "difficulty": 2,
+      "tags": [
+        "verecundia",
+        "deeldeugden"
+      ],
+      "source": "Van Tongeren, p. 109"
+    },
+    {
+      "id": "h09-q064",
+      "type": "multiple",
+      "question": "Welke koppelingen tussen deeldeugd en betekenis van de temperantia bij Thomas zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sobrietas: nuchterheid, vooral inzake drank die het gebruik van de rede hindert"
+        },
+        {
+          "id": "b",
+          "text": "Clementia: eervolheid, afstand van dierlijke wellust"
+        },
+        {
+          "id": "c",
+          "text": "Humilitas: het willen weten"
+        },
+        {
+          "id": "d",
+          "text": "Castitas: matiging van de seksuele begeerte"
+        },
+        {
+          "id": "e",
+          "text": "Abstinentia: maat houden inzake de genoegens van het eten"
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Abstinentia (eten), sobrietas (drank), castitas (seksualiteit). Humilitas is nederigheid, studiositas het willen weten; clementia is mildheid, honestas eervolheid.",
+      "optionFeedback": {
+        "b": "Clementia is mildheid; eervolheid is de honestas.",
+        "c": "Humilitas is nederigheid; het willen weten is de studiositas."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deeldeugden",
+        "Thomas van Aquino"
+      ],
+      "source": "Van Tongeren, p. 109-110"
+    },
+    {
+      "id": "h09-q065",
+      "type": "single",
+      "question": "Waarom is de abstinentia volgens Van Tongeren relevant voor het milieudebat?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ze bepaalt dat men alleen omwille van de slanke lijn minder mag eten"
+        },
+        {
+          "id": "b",
+          "text": "Omdat ze het gebruik van de auto beperkt"
+        },
+        {
+          "id": "c",
+          "text": "Omdat maat houden inzake de genoegens van het eten van belang is in verband met bijvoorbeeld de bio-industrie"
+        },
+        {
+          "id": "d",
+          "text": "Omdat ze een totale onthouding van vlees voorschrijft"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De abstinentia is de deugd van maat inzake eten, niet onbelangrijk voor de bio-industrie. Maar 'hoe minder, hoe beter' geldt niet: het gaat om een redelijke maat.",
+      "optionFeedback": {
+        "a": "Dat motief maakt het net géén deugd.",
+        "b": "De abstinentia gaat over eten.",
+        "d": "Thomas wijst erop dat onthouding niet op zich goed is; het gaat om een redelijke maat."
+      },
+      "difficulty": 2,
+      "tags": [
+        "abstinentia",
+        "deeldeugden"
+      ],
+      "source": "Van Tongeren, p. 109"
+    },
+    {
+      "id": "h09-q066",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren is het eerder een teken van zwakte wanneer we van bepaalde geneugten helemaal afzien omdat we niet in staat zijn tot matiging.",
+      "correct": [
+        true
+      ],
+      "explanation": "Het gaat niet om een uitroeiing van de verlangens, maar om een goede vorming ervan.",
+      "difficulty": 2,
+      "tags": [
+        "matigheid",
+        "honestas"
+      ],
+      "source": "Van Tongeren, p. 109"
+    },
+    {
+      "id": "h09-q067",
+      "type": "multiple",
+      "question": "Welke uitspraken over de modestia (bescheidenheid) bij Thomas zijn correct volgens Van Tongeren? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze verbiedt het wetenschappelijk onderzoeken van de natuur"
+        },
+        {
+          "id": "b",
+          "text": "Ons verlangen om de natuur te leren kennen en beheersen kan zelf een maatvolle deugd zijn"
+        },
+        {
+          "id": "c",
+          "text": "Ze omvat de humilitas (nederigheid), het tegendeel van superbia of hybris (overmoed)"
+        },
+        {
+          "id": "d",
+          "text": "Ze gaat vooral over het matigen van drank"
+        },
+        {
+          "id": "e",
+          "text": "Ze omvat de studiositas (willen weten), het midden tussen bandeloze nieuwsgierigheid en luie onverschilligheid"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "Humilitas vraagt dat we zien waar onze technische omgang met de natuur overmoedig wordt. Studiositas toont dat kennis van de natuur maatvol kan zijn.",
+      "optionFeedback": {
+        "a": "Integendeel: willen weten kan net een deugd zijn als het het midden vindt.",
+        "d": "Dat is de sobrietas."
+      },
+      "difficulty": 2,
+      "tags": [
+        "modestia",
+        "humilitas",
+        "studiositas"
+      ],
+      "source": "Van Tongeren, p. 110"
+    },
+    {
+      "id": "h09-q068",
+      "type": "single",
+      "question": "Een ingenieur vraagt zich af waar onze technische, verbruikende omgang met de natuur overmoedig wordt en we de juiste maat uit het oog verliezen. Welk aspect van de temperantia is hier aan het werk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sobrietas (nuchterheid)"
+        },
+        {
+          "id": "b",
+          "text": "Verecundia (schroom)"
+        },
+        {
+          "id": "c",
+          "text": "Castitas (kuisheid)"
+        },
+        {
+          "id": "d",
+          "text": "Humilitas (nederigheid), het tegendeel van hybris"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Humilitas is het tegendeel van superbia of hybris: we moeten bepalen waar onze technische omgang met de natuur overmoedig is.",
+      "optionFeedback": {
+        "a": "Die gaat over drank.",
+        "b": "Die gaat over vrees voor een schandelijke daad, niet over overmoed in onze omgang met de natuur.",
+        "c": "Die gaat over seksuele begeerte."
+      },
+      "difficulty": 3,
+      "tags": [
+        "humilitas",
+        "casus"
+      ],
+      "source": "Van Tongeren, p. 110"
+    },
+    {
+      "id": "h09-q069",
+      "type": "single",
+      "question": "Milieuactivisten die tegenstanders niet verketteren maar hun praktijken doelmatig en proportioneel bestrijden, tonen welk aspect van de matigheid volgens Van Tongeren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clementia en mansuetudo (mildheid en zachtmoedigheid): de juiste maat in woede en verontwaardiging"
+        },
+        {
+          "id": "b",
+          "text": "Abstinentia (onthouding van eten)"
+        },
+        {
+          "id": "c",
+          "text": "Studiositas (willen weten)"
+        },
+        {
+          "id": "d",
+          "text": "Honestas (eervolheid)"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Ook in woede, verontwaardiging en actiebereidheid moet een mens de juiste maat houden: proportionaliteit, effectiviteit, tegenstanders niet verketteren.",
+      "optionFeedback": {
+        "b": "Die gaat over eten.",
+        "c": "Die gaat over kennis.",
+        "d": "Die gaat over afstand van dierlijke wellust."
+      },
+      "difficulty": 3,
+      "tags": [
+        "clementia",
+        "casus",
+        "fanatisme"
+      ],
+      "source": "Van Tongeren, p. 110"
+    },
+    {
+      "id": "h09-q070",
+      "type": "single",
+      "question": "Wat leert de brede uitwaaiering van de matigheid in deeldeugden bij Thomas volgens Van Tongeren over de omgang met het milieu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat milieu-ethiek een aparte deeldeugd van de matigheid is"
+        },
+        {
+          "id": "b",
+          "text": "Dat we ons niet alleen in onze omgang met de natuur kunnen matigen: we moeten ons hele leven naar de juiste maat vormen"
+        },
+        {
+          "id": "c",
+          "text": "Dat alleen de abstinentia relevant is voor het milieu"
+        },
+        {
+          "id": "d",
+          "text": "Dat Thomas het milieuprobleem al uitdrukkelijk behandelde"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Matigheid in omgang met het milieu hangt samen met matigheid in het hele leven (dia 16).",
+      "optionFeedback": {
+        "a": "Thomas noemt geen aparte milieudeugd.",
+        "c": "Meerdere aspecten zijn relevant, en vooral het geheel.",
+        "d": "Het milieu was voor geen van deze auteurs een probleem."
+      },
+      "difficulty": 2,
+      "tags": [
+        "matigheid",
+        "Thomas van Aquino"
+      ],
+      "source": "Les 8, dia 16; Van Tongeren, p. 110"
+    },
+    {
+      "id": "h09-q071",
+      "type": "single",
+      "question": "Wat betekent het Latijnse temperare, waarvan temperantia is afgeleid, volgens Van Tongeren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zich volledig onthouden"
+        },
+        {
+          "id": "b",
+          "text": "Tijd verdrijven"
+        },
+        {
+          "id": "c",
+          "text": "In de juiste verhouding mengen"
+        },
+        {
+          "id": "d",
+          "text": "Goed bij je hoofd zijn"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Temperantia is een ordenende deugd: een veelheid in de juiste verhouding brengen. Ook een maatvolle omgang met het milieu is geen kwestie van alles of niets, maar van juiste verhoudingen.",
+      "optionFeedback": {
+        "a": "Matigheid is net geen totale onthouding.",
+        "b": "Er is wel een vermoed verband met tempus (tijd), maar temperare betekent mengen.",
+        "d": "Dat is de etymologie van het Griekse sophrosynè."
+      },
+      "difficulty": 2,
+      "tags": [
+        "temperantia",
+        "etymologie"
+      ],
+      "source": "Van Tongeren, p. 111"
+    },
+    {
+      "id": "h09-q072",
+      "type": "single",
+      "question": "'Een beter milieu is beter gediend met zo'n houding dan met strenge wetten.' Welke positie nemen de cursusnota's in tegenover deze uitspraak van Van Tongeren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wetten zijn overbodig zodra mensen de juiste houding hebben"
+        },
+        {
+          "id": "b",
+          "text": "Alleen strenge wetten werken; houding is irrelevant"
+        },
+        {
+          "id": "c",
+          "text": "Het milieu is een zaak van de overheid en niet van individuen"
+        },
+        {
+          "id": "d",
+          "text": "Een middenpositie: duurzame verantwoordelijkheid vraagt zowel institutionele structuren als een culturele en morele transformatie"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Wetten kunnen gedrag sturen en grenzen stellen, maar zijn op lange termijn slechts effectief wanneer ze gedragen worden door een breed gedeelde ethische overtuiging.",
+      "optionFeedback": {
+        "a": "De nota's erkennen dat regelgeving rond vervuiling en pesticiden reële verbeteringen bracht.",
+        "b": "Zonder innerlijke motivatie is regelgeving slechts beperkt effectief.",
+        "c": "Dat staat haaks op de nadruk op deugd en houding."
+      },
+      "difficulty": 2,
+      "tags": [
+        "wetten",
+        "houding"
+      ],
+      "source": "Les 8, dia 16; Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q073",
+      "type": "multiple",
+      "question": "Welke argumenten geven de cursusnota's in de discussie over 'houding versus strenge wetten'? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wetten zijn altijd contraproductief omdat ze verzet oproepen"
+        },
+        {
+          "id": "b",
+          "text": "Pro wetten: regelgeving rond vervuiling, pesticiden en industriële productie heeft reële verbeteringen gebracht"
+        },
+        {
+          "id": "c",
+          "text": "Gedragsverandering is volgens psychologisch onderzoek duurzamer als ze voortkomt uit interne overtuiging"
+        },
+        {
+          "id": "d",
+          "text": "Pro houding: zonder innerlijke motivatie omzeilen mensen regels of handelen ze ertegenin"
+        },
+        {
+          "id": "e",
+          "text": "Een houding kan pas ontstaan nadat alle wetten zijn afgeschaft"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De nota's wegen beide kanten af en komen uit bij een middenpositie, met bijzondere nadruk op intrinsieke motivatie.",
+      "optionFeedback": {
+        "a": "Dat beweren de nota's niet; wetten blijven nodig.",
+        "e": "Dat staat nergens in het materiaal."
+      },
+      "difficulty": 2,
+      "tags": [
+        "wetten",
+        "houding",
+        "motivatie"
+      ],
+      "source": "Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q074",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren is een maatvolle levensstijl ook goed als er geen milieuprobleem zou zijn.",
+      "correct": [
+        true
+      ],
+      "explanation": "Dat is volgens hem precies de waarde van de deugdethiek: de innerlijke maat beperkt ons niet maar maakt ons beter en gelukkiger, los van het milieuprobleem.",
+      "difficulty": 2,
+      "tags": [
+        "matigheid",
+        "besluit"
+      ],
+      "source": "Van Tongeren, p. 112"
+    },
+    {
+      "id": "h09-q075",
+      "type": "multiple",
+      "question": "Wat is volgens het besluit van Van Tongeren het probleem met gangbare milieu-ethische argumentaties en milieuactivisme? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze schenken te veel aandacht aan de innerlijke houding van mensen"
+        },
+        {
+          "id": "b",
+          "text": "Ze gaan uit van een te optimistisch beeld van de mens"
+        },
+        {
+          "id": "c",
+          "text": "Een debat waarin angst voor de gevolgen strijdt met angst voor verlies van levenskwaliteit is een voedingsbodem voor fanatisme"
+        },
+        {
+          "id": "d",
+          "text": "Daardoor neemt de motivatie af zodra die gevaren afnemen of men hoopt op een technologische oplossing"
+        },
+        {
+          "id": "e",
+          "text": "Ze zijn vooral gemotiveerd door gevaren en bedreigingen"
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Angstgedreven motivatie is wankel. De deugdethiek zoekt een innerlijke maat die ons niet beperkt (geen inleveren of ruil) maar beter en gelukkiger maakt.",
+      "optionFeedback": {
+        "a": "Net omgekeerd: de deugdethiek wijst op het belang van een innerlijke maat.",
+        "b": "Dat zegt Van Tongeren niet."
+      },
+      "difficulty": 3,
+      "tags": [
+        "besluit",
+        "fanatisme"
+      ],
+      "source": "Van Tongeren, p. 112"
+    },
+    {
+      "id": "h09-q076",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren is de matigheid in een deugdethiek een kwestie van inleveren: een soort economische ruil van levenskwaliteit tegen een beter milieu.",
+      "correct": [
+        false
+      ],
+      "explanation": "De innerlijke maat beperkt ons niet; het is geen kwestie van inleveren of economische ruil, maar ze maakt ons beter en gelukkiger.",
+      "difficulty": 2,
+      "tags": [
+        "matigheid",
+        "besluit"
+      ],
+      "source": "Van Tongeren, p. 112"
+    },
+    {
+      "id": "h09-q077",
+      "type": "truefalse",
+      "question": "Volgens de cursusnota's is matigheid geen louter kwantitatief principe (zo weinig mogelijk genot), maar een kwalitatieve houding gericht op de juiste maat.",
+      "correct": [
+        true
+      ],
+      "explanation": "De nota's waarschuwen dat matigheid vaak verkeerd begrepen wordt als 'zo weinig mogelijk'; het gaat om de juiste maat.",
+      "difficulty": 1,
+      "tags": [
+        "matigheid"
+      ],
+      "source": "Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q078",
+      "type": "multiple",
+      "question": "Wat bedoelen de cursusnota's met de existentiële dimensie van matigheid? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is een voortdurende afweging van persoonlijke, sociale en ecologische factoren, geen absolute norm"
+        },
+        {
+          "id": "b",
+          "text": "De reflectie raakt aan concrete keuzes zoals consumptie, mobiliteit en gebruik van hulpbronnen"
+        },
+        {
+          "id": "c",
+          "text": "Matigheid legt een vaste, universele consumptienorm vast"
+        },
+        {
+          "id": "d",
+          "text": "De vraag wat voldoende is: hoeveel is genoeg, en wanneer wordt meer overbodig of schadelijk?"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "In een context van overvloed vervaagt het onderscheid tussen behoefte en overtolligheid. Matigheid vraagt om reflectie over grenzen, zonder absolute norm.",
+      "optionFeedback": {
+        "c": "Matigheid stelt net geen absolute norm."
+      },
+      "difficulty": 2,
+      "tags": [
+        "matigheid",
+        "genoeg"
+      ],
+      "source": "Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q079",
+      "type": "multiple",
+      "question": "Welke uitspraken over de encycliek Laudato si' zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De titel komt uit een gebed van Franciscus van Assisi"
+        },
+        {
+          "id": "b",
+          "text": "De titel verwijst naar het belangrijkste besluit aan het einde van de tekst"
+        },
+        {
+          "id": "c",
+          "text": "Een encycliek is een officiële rondzendbrief waarin een paus aanbevelingen doet over een belangrijk thema"
+        },
+        {
+          "id": "d",
+          "text": "Ze werd in 2015 gepubliceerd door paus Franciscus"
+        },
+        {
+          "id": "e",
+          "text": "Ze richt zich uitsluitend tot katholieke gelovigen"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Laudato si' (2015) is een encycliek van paus Franciscus. Zoals gebruikelijk is ze genoemd naar haar beginwoorden, ontleend aan een gebed van Franciscus van Assisi.",
+      "optionFeedback": {
+        "b": "Encyclieken worden genoemd naar hun beginwoorden.",
+        "e": "Ze richt zich tot de geloofsgemeenschap én tot 'alle mensen van goede wil'."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Laudato si'"
+      ],
+      "source": "Les 8, dia 17; Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q080",
+      "type": "single",
+      "question": "Hoe noemt paus Franciscus de aarde waarvoor de mens volgens Laudato si' een groeiende verantwoordelijkheid draagt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het gemeenschappelijke huis"
+        },
+        {
+          "id": "b",
+          "text": "De moeder van alle schepselen"
+        },
+        {
+          "id": "c",
+          "text": "De tuin van Eden"
+        },
+        {
+          "id": "d",
+          "text": "Het rijk Gods"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Centraal in Laudato si' staat de zorg voor ons 'gemeenschappelijk huis', de aarde.",
+      "optionFeedback": {
+        "b": "Het gebed spreekt van 'zuster, moeder aarde', maar de paus gebruikt de term 'gemeenschappelijk huis'.",
+        "c": "Die term komt niet voor.",
+        "d": "Dat begrip hoort bij Thomas van Aquino."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Laudato si'"
+      ],
+      "source": "Les 8, dia 18; Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q081",
+      "type": "multiple",
+      "question": "Welke uitspraken over integrale ecologie in Laudato si' zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De milieucrisis hangt samen met sociale ongelijkheid"
+        },
+        {
+          "id": "b",
+          "text": "Kwetsbare groepen worden het sterkst getroffen, zowel mondiaal als binnen welvarende samenlevingen"
+        },
+        {
+          "id": "c",
+          "text": "Integrale ecologie is vooral een technisch programma voor hernieuwbare energie"
+        },
+        {
+          "id": "d",
+          "text": "Milieu en de plaats van de mens daarin worden in samenhang gezien"
+        },
+        {
+          "id": "e",
+          "text": "Integrale ecologie betekent dat alleen het niet-menselijke leven telt"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "De paus pleit voor een integrale ecologie die alles meeneemt, omdat ecologische en sociale problemen samenhangen.",
+      "optionFeedback": {
+        "c": "Ze gaat over een samenhangende visie, niet over één technologie.",
+        "e": "Ze ziet mens en milieu net samen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "integrale ecologie",
+        "Laudato si'"
+      ],
+      "source": "Les 8, dia 18; Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q082",
+      "type": "multiple",
+      "question": "Hoe ziet Laudato si' de plaats van de mens? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De mens staat volledig buiten de schepping"
+        },
+        {
+          "id": "b",
+          "text": "Alle levensvormen staan volgens de paus op exact hetzelfde niveau"
+        },
+        {
+          "id": "c",
+          "text": "De mens kan oorzaak van milieuproblemen zijn, maar ook hoeder van de schepping"
+        },
+        {
+          "id": "d",
+          "text": "Het verwerpt een strikt anthropocentrisme waarbij enkel het menselijk belang telt"
+        },
+        {
+          "id": "e",
+          "text": "Het erkent toch de bijzondere waardigheid van de mens, die rationaliteit en wilskracht heeft"
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Laudato si' zoekt een evenwicht: geen strikt anthropocentrisme, maar wel een bijzondere waardigheid en verantwoordelijkheid van de mens als hoeder van een schepping met eigen intrinsieke waarde.",
+      "optionFeedback": {
+        "a": "De mens blijft een medeschepsel.",
+        "b": "De paus zegt dat niet alle levensvormen op hetzelfde niveau staan, maar dat dit de plicht tot zorg niet vermindert."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Laudato si'",
+        "anthropocentrisme"
+      ],
+      "source": "Les 8, dia 18; Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q083",
+      "type": "truefalse",
+      "question": "Laudato si' verwerpt de bijzondere waardigheid van de mens ten voordele van de natuur.",
+      "correct": [
+        false
+      ],
+      "explanation": "Laudato si' verwerpt wel een strikt anthropocentrisme, maar wijst tegelijk op de bijzondere waardigheid van de mens als hoeder van de schepping.",
+      "difficulty": 1,
+      "tags": [
+        "Laudato si'"
+      ],
+      "source": "Les 8, dia 18"
+    },
+    {
+      "id": "h09-q084",
+      "type": "single",
+      "question": "Wat bedoelt paus Franciscus met 'ecologische bekering'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het vervangen van alle fossiele brandstoffen door hernieuwbare energie"
+        },
+        {
+          "id": "b",
+          "text": "Een innerlijke verandering: een fundamentele ommekeer in denken en handelen, voorbij louter kennis van milieuproblemen"
+        },
+        {
+          "id": "c",
+          "text": "De overstap van een andere religie naar het katholicisme omwille van het milieu"
+        },
+        {
+          "id": "d",
+          "text": "Een verplichting voor bedrijven om een milieurapport op te stellen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Ecologische bekering is een morele en spirituele verandering, vertrekkend vanuit scheppingsgeloof. Ze sluit aan bij de deugdethiek.",
+      "optionFeedback": {
+        "a": "Dat is een beleidsmaatregel, geen bekering.",
+        "c": "Het gaat om een morele en spirituele ommekeer, niet om van religie veranderen.",
+        "d": "Het gaat om innerlijke verandering, niet om regels."
+      },
+      "difficulty": 1,
+      "tags": [
+        "ecologische bekering",
+        "Laudato si'"
+      ],
+      "source": "Les 8, dia 18-19; Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q085",
+      "type": "multiple",
+      "question": "Waarom sluit ecologische bekering volgens de les aan bij de deugdethiek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Louter regelgeving is volgens de paus onvoldoende om duurzaam gedrag te garanderen"
+        },
+        {
+          "id": "b",
+          "text": "Alleen door het cultiveren van gezonde deugden zijn mensen in staat tot een onbaatzuchtige ecologische inzet (LS 211)"
+        },
+        {
+          "id": "c",
+          "text": "Omdat de deugdethiek universele plichten oplegt"
+        },
+        {
+          "id": "d",
+          "text": "Karaktervorming en motivatie staan centraal, niet alleen regels"
+        },
+        {
+          "id": "e",
+          "text": "Omdat de deugdethiek de gevolgen van handelingen berekent"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "LS 211: wetten en regels zijn op lange termijn onvoldoende; de meerderheid moet gemotiveerd zijn en persoonlijk omgevormd worden. Dat is een deugdethische gedachte.",
+      "optionFeedback": {
+        "c": "Dat is eerder deontologie.",
+        "e": "Dat is consequentialisme."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ecologische bekering",
+        "deugdethiek"
+      ],
+      "source": "Les 8, dia 19; Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q086",
+      "type": "truefalse",
+      "question": "Volgens Laudato si' (LS 211) is het bestaan van wetten en regels op lange termijn onvoldoende om slecht gedrag in te perken, zelfs wanneer er doeltreffende handhaving is.",
+      "correct": [
+        true
+      ],
+      "explanation": "LS 211 stelt dat wetten pas diepgaande en blijvende effecten hebben als de meerderheid gemotiveerd is en persoonlijk omgevormd wordt.",
+      "difficulty": 2,
+      "tags": [
+        "Laudato si'",
+        "wetten"
+      ],
+      "source": "Les 8, dia 19"
+    },
+    {
+      "id": "h09-q087",
+      "type": "multiple",
+      "question": "Tot welke houdingen leidt het lezen van de werkelijkheid als gave volgens Laudato si' (LS 220)? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Creativiteit in het verbeteren van de werkelijkheid"
+        },
+        {
+          "id": "b",
+          "text": "Verantwoordelijkheid omwille van menselijke capaciteiten"
+        },
+        {
+          "id": "c",
+          "text": "Onverschilligheid, omdat de schepping in Gods handen ligt"
+        },
+        {
+          "id": "d",
+          "text": "Verbondenheid met alles, met dezelfde status als medeschepsel"
+        },
+        {
+          "id": "e",
+          "text": "Dankbaarheid"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "LS 220: de werkelijkheid als gave die ons voorafgaat en ons niet toebehoort, leidt tot dankbaarheid, verbondenheid, verantwoordelijkheid en creativiteit.",
+      "optionFeedback": {
+        "c": "De gave wordt net een opgave."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Laudato si'",
+        "gave"
+      ],
+      "source": "Les 8, dia 20"
+    },
+    {
+      "id": "h09-q088",
+      "type": "single",
+      "question": "Volgens de docent is de 'creativiteit in het verbeteren van de werkelijkheid' (LS 220) een opdracht die bijzonder op ingenieurs van toepassing is. Waarom?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat technologie het milieuprobleem volledig kan oplossen"
+        },
+        {
+          "id": "b",
+          "text": "Omdat ingenieurs de natuur als productiemiddel moeten maximaliseren"
+        },
+        {
+          "id": "c",
+          "text": "Omdat ingenieurs bij uitstek in staat zijn hun omgeving te veranderen, wat een verantwoordelijkheid meebrengt binnen het lezen van de werkelijkheid als geschenk"
+        },
+        {
+          "id": "d",
+          "text": "Omdat Laudato si' uitdrukkelijk een hoofdstuk aan ingenieurs wijdt"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Menselijke capaciteiten om de omgeving te veranderen brengen verantwoordelijkheid mee. De docent legde zelf de link met ingenieurs.",
+      "optionFeedback": {
+        "a": "Dat wordt niet beweerd.",
+        "b": "Dat is net de logica van de productie die niet mag domineren.",
+        "d": "De docent zei zelf dat de paus het niet over ingenieurs heeft; dat voegde de docent eraan toe."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Laudato si'",
+        "ingenieurs"
+      ],
+      "source": "Les 8, dia 20; Les 8, transcriptie"
+    },
+    {
+      "id": "h09-q089",
+      "type": "single",
+      "question": "Waarvoor waarschuwt paus Franciscus wanneer hij spreekt over de 'logica van de productie'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat elke vorm van productie moreel verwerpelijk is"
+        },
+        {
+          "id": "b",
+          "text": "Dat productie moet worden overgelaten aan de overheid"
+        },
+        {
+          "id": "c",
+          "text": "Dat productie alleen mag als ze economisch rendabel is"
+        },
+        {
+          "id": "d",
+          "text": "Dat die de 'logica van de gave' niet mag verdringen: de werkelijkheid is niet alleen een voorraad middelen maar ook een geschenk"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De natuur mag niet louter als productiemiddel worden gezien. Productie is legitiem, maar het evenwicht met de logica van de gave moet bewaard blijven.",
+      "optionFeedback": {
+        "a": "Productie op zich is legitiem volgens de nota's.",
+        "b": "Dat staat niet in het materiaal.",
+        "c": "Dat is net de eenzijdige productielogica."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Laudato si'",
+        "logica van de gave"
+      ],
+      "source": "Les 8, dia 20; Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q090",
+      "type": "multiple",
+      "question": "Hoe verbinden de cursusnota's de transcendentie van de werkelijkheid met een niet-gelovig perspectief? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een seculier perspectief moet de natuur noodzakelijk als louter gebruiksobject zien"
+        },
+        {
+          "id": "b",
+          "text": "Vanuit dat besef wordt matigheid een passende verhouding tot wat ons gegeven is, niet iets wat wordt opgelegd"
+        },
+        {
+          "id": "c",
+          "text": "Ook buiten een gelovig kader kan men erkennen dat de natuur niet door de mens is voortgebracht en ons voorafgaat"
+        },
+        {
+          "id": "d",
+          "text": "Zonder geloof in God heeft matigheid geen enkele betekenis"
+        }
+      ],
+      "correct": [
+        "b",
+        "c"
+      ],
+      "explanation": "Thomas leest de werkelijkheid als schepping (rijk Gods), maar ook seculier blijft de intuïtie overeind: de werkelijkheid gaat ons vooraf en is geen product van onze wil.",
+      "optionFeedback": {
+        "a": "Ook seculier kan men erkennen dat de werkelijkheid ons niet volledig ter beschikking staat.",
+        "d": "De nota's zeggen dat de intuïtie ook seculier van groot belang blijft."
+      },
+      "difficulty": 2,
+      "tags": [
+        "transcendentie",
+        "matigheid"
+      ],
+      "source": "Les 8, cursusnota's"
+    },
+    {
+      "id": "h09-q091",
+      "type": "single",
+      "question": "Welke grondhouding ligt volgens de les onder de deugden die Laudato si' vraagt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De werkelijkheid lezen als gave of geschenk (Gods schepping) die ons voorafgaat en ons niet toebehoort"
+        },
+        {
+          "id": "b",
+          "text": "De werkelijkheid lezen als een bedreiging die beheerst moet worden"
+        },
+        {
+          "id": "c",
+          "text": "De werkelijkheid lezen als toevallig en zinloos"
+        },
+        {
+          "id": "d",
+          "text": "De werkelijkheid lezen als grondstof waarover de mens als eigenaar beschikt"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Dia 20: de fundering van deze deugden is de werkelijkheid als gave, als Gods schepping die ons voorafgaat. Zo sluit Laudato si' aan bij het begin van de les over gegevenheid.",
+      "optionFeedback": {
+        "b": "Dat staat niet in de les.",
+        "c": "Dat is de andere lezing van de gegevenheid, niet die van Laudato si'.",
+        "d": "Dat is precies wat de paus bekritiseert."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Laudato si'",
+        "gave",
+        "gegevenheid"
+      ],
+      "source": "Les 8, dia 20"
+    },
+    {
+      "id": "h09-q092",
+      "type": "single",
+      "question": "'We moeten de Amazone beschermen, want ze is waardevol in zichzelf, ook als niemand er ooit iets aan heeft.' Bij welk argument past deze uitspraak?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maat van de natuur"
+        },
+        {
+          "id": "b",
+          "text": "Biocentrisme (intrinsieke waarde en rechten van de natuur)"
+        },
+        {
+          "id": "c",
+          "text": "Utilisme"
+        },
+        {
+          "id": "d",
+          "text": "Anthropocentrisme (verantwoordelijkheid voor de mens)"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Waarde los van nut of waardering door mensen is precies de intrinsieke waarde van het biocentrisme.",
+      "optionFeedback": {
+        "a": "Die gaat uit van de mens als natuur die zijn eigen maat zoekt.",
+        "c": "Een utilistisch argument zou verwijzen naar nut.",
+        "d": "Dan zou het argument verwijzen naar het belang van mensen, nu of later."
+      },
+      "difficulty": 3,
+      "tags": [
+        "casus",
+        "biocentrisme"
+      ],
+      "source": "Les 8, dia 9"
+    },
+    {
+      "id": "h09-q093",
+      "type": "single",
+      "question": "'We mogen de grondstoffen niet uitputten, want onze kleinkinderen hebben evenveel recht op een leefbare planeet als wij.' Bij welk argument past dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maat van de natuur: de mens is zelf natuur"
+        },
+        {
+          "id": "b",
+          "text": "Ecologische bekering"
+        },
+        {
+          "id": "c",
+          "text": "Anthropocentrisme: verantwoordelijkheid voor toekomstige generaties"
+        },
+        {
+          "id": "d",
+          "text": "Biocentrisme: de natuur heeft rechten"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Het beslissende punt is rechtvaardigheid tegenover andere mensen, hier toekomstige generaties.",
+      "optionFeedback": {
+        "a": "Daar is in de uitspraak geen sprake van.",
+        "b": "De uitspraak gaat niet over innerlijke verandering.",
+        "d": "Het argument verwijst naar rechten van mensen, niet van de natuur."
+      },
+      "difficulty": 3,
+      "tags": [
+        "casus",
+        "anthropocentrisme"
+      ],
+      "source": "Les 8, dia 7; Van Tongeren, p. 96"
+    },
+    {
+      "id": "h09-q094",
+      "type": "single",
+      "question": "'Ik eet minder vlees, niet omdat het moet, maar omdat ik ontdekt heb dat een maatvol leven me gelukkiger maakt en ik zelf deel ben van de natuur.' Bij welke benadering past dit het best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anthropocentrisme"
+        },
+        {
+          "id": "b",
+          "text": "Een deontologische plichtethiek"
+        },
+        {
+          "id": "c",
+          "text": "Biocentrisme"
+        },
+        {
+          "id": "d",
+          "text": "De maat van de natuur, uitgewerkt als deugdethiek van de matigheid"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Zelfverwerkelijking, een innerlijke maat, met plezier, en de mens als deel van de natuur: dat is de deugdethische derde weg.",
+      "optionFeedback": {
+        "a": "Er wordt niet verwezen naar andere mensen of toekomstige generaties.",
+        "b": "Er is net geen sprake van 'moeten'.",
+        "c": "De uitspraak gaat niet over rechten of intrinsieke waarde van dieren."
+      },
+      "difficulty": 3,
+      "tags": [
+        "casus",
+        "matigheid",
+        "maat van de natuur"
+      ],
+      "source": "Les 8, dia 13-16"
+    },
+    {
+      "id": "h09-q095",
+      "type": "single",
+      "question": "'Elke generatie moet haar eigen problemen oplossen; waarom zou ik me zorgen maken over mensen die nog niet geboren zijn?' Wat illustreert deze uitspraak?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De kritiek op het anthropocentrische argument"
+        },
+        {
+          "id": "b",
+          "text": "Een argument uit Laudato si'"
+        },
+        {
+          "id": "c",
+          "text": "De kritiek op de maat van de natuur"
+        },
+        {
+          "id": "d",
+          "text": "De kritiek op het biocentrische argument"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Dia 8: 'zijn de anderen (elders of in de toekomst) ons probleem?' Dat is de kwetsbaarheid van een argument dat op collectief eigenbelang steunt.",
+      "optionFeedback": {
+        "b": "Laudato si' benadrukt net verantwoordelijkheid voor anderen.",
+        "c": "Die kritiek gaat over de grenzen van de natuur als norm.",
+        "d": "Die kritiek gaat over de fundering van natuurrechten."
+      },
+      "difficulty": 3,
+      "tags": [
+        "casus",
+        "anthropocentrisme",
+        "kritiek"
+      ],
+      "source": "Les 8, dia 8"
+    },
+    {
+      "id": "h09-q096",
+      "type": "single",
+      "question": "'De grondstoffen raken op? Dan bedenken ingenieurs wel nieuwe technologie. Grenzen zijn er om verlegd te worden.' Wat illustreert deze uitspraak?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het biocentrisme"
+        },
+        {
+          "id": "b",
+          "text": "De kritiek op de maat van de natuur: de grenzen van de natuur als uitdaging voor techniek, vanuit mateloze vrijheid"
+        },
+        {
+          "id": "c",
+          "text": "De deugd van de matigheid"
+        },
+        {
+          "id": "d",
+          "text": "De ecologische bekering"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Dia 12: de maat van de natuur hoeft geen norm op te leggen en kan een uitdaging zijn voor technische innovatie die mateloze vrijheid veronderstelt.",
+      "optionFeedback": {
+        "a": "Er is geen sprake van intrinsieke waarde of rechten van de natuur.",
+        "c": "Dit is net het tegendeel van matigheid.",
+        "d": "Er is geen innerlijke verandering."
+      },
+      "difficulty": 3,
+      "tags": [
+        "casus",
+        "maat van de natuur",
+        "kritiek"
+      ],
+      "source": "Les 8, dia 12"
+    },
+    {
+      "id": "h09-q097",
+      "type": "multiple",
+      "question": "Een bedrijf voert een strikt groen beleid alleen omdat de wet het oplegt en zou het meteen stoppen als de wet verdwijnt. Welke uitspraken passen bij een analyse vanuit de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het illustreert waarom Laudato si' stelt dat wetten op lange termijn onvoldoende zijn"
+        },
+        {
+          "id": "b",
+          "text": "Volgens de les is het gedrag van dit bedrijf het ideaal van matigheid"
+        },
+        {
+          "id": "c",
+          "text": "De wet heeft hier wel degelijk een positief effect, wat de cursusnota's ook erkennen"
+        },
+        {
+          "id": "d",
+          "text": "Dit is geen deugdzaam handelen in de zin van Thomas, omdat de intrinsieke gerichtheid ontbreekt"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Externe dwang levert gedrag op, maar geen deugd. De nota's kiezen een middenpositie: wetten zijn nodig, maar pas duurzaam als ze gedragen worden door overtuiging.",
+      "optionFeedback": {
+        "b": "Zolang men door wetten gedwongen moet worden, is het optimum nog niet bereikt."
+      },
+      "difficulty": 3,
+      "tags": [
+        "casus",
+        "wetten",
+        "motivatie"
+      ],
+      "source": "Les 8, cursusnota's; Les 8, dia 19"
+    },
+    {
+      "id": "h09-q098",
+      "type": "single",
+      "question": "Een student weigert zo strikt elk plastic, elke reis en elke aankoop dat hij voortdurend gestresseerd en schuldbewust is. Hoe beoordeelt de les dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als het ideaal van matigheid volgens Thomas"
+        },
+        {
+          "id": "b",
+          "text": "Als een voorbeeld van ecologische bekering die volledig geslaagd is"
+        },
+        {
+          "id": "c",
+          "text": "Als een uiterste (pijnlijke scrupulositeit): matigheid is niet zo weinig mogelijk, maar de juiste maat, en ook te weinig is ondeugdzaam"
+        },
+        {
+          "id": "d",
+          "text": "Als vergeetachtige oppervlakkigheid"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Het midden ligt tussen pijnlijke scrupulositeit en vergeetachtige oppervlakkigheid. Wie het goede niet met plezier doet, is op zijn best een beginner.",
+      "optionFeedback": {
+        "a": "Thomas vraagt geen totale onthouding en verwacht dat men het goede met plezier doet.",
+        "b": "Het ontbreken van vreugde en de overdrijving wijzen net op een gebrek aan maat.",
+        "d": "Dat is het andere uiterste."
+      },
+      "difficulty": 3,
+      "tags": [
+        "casus",
+        "matigheid",
+        "scrupulositeit"
+      ],
+      "source": "Les 8, dia 15; Van Tongeren, p. 107, 109"
+    },
+    {
+      "id": "h09-q099",
+      "type": "single",
+      "question": "Iemand rijdt dagelijks met de auto voor korte ritten zonder er ooit bij stil te staan wat dat voor het milieu betekent. Welk uiterste illustreert dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pijnlijke scrupulositeit"
+        },
+        {
+          "id": "b",
+          "text": "Heerszucht"
+        },
+        {
+          "id": "c",
+          "text": "Hybris in de zin van wetenschappelijke overmoed"
+        },
+        {
+          "id": "d",
+          "text": "Vergeetachtige oppervlakkigheid"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Het midden in verbruik van natuurlijke bronnen ligt tussen pijnlijke scrupulositeit en een al te vrolijke, vergeetachtige oppervlakkigheid.",
+      "optionFeedback": {
+        "a": "Dat is het tegenovergestelde uiterste: overdreven bezorgdheid.",
+        "b": "Er is geen sprake van over anderen willen heersen.",
+        "c": "Het gaat om gedachteloos verbruik, niet om technische overmoed."
+      },
+      "difficulty": 3,
+      "tags": [
+        "casus",
+        "matigheid"
+      ],
+      "source": "Les 8, dia 15; Van Tongeren, p. 107"
+    },
+    {
+      "id": "h09-q100",
+      "type": "truefalse",
+      "question": "Volgens Van Tongeren is de deugdethiek de enig mogelijke benadering van het milieuprobleem en kan ze alle problemen oplossen.",
+      "correct": [
+        false
+      ],
+      "explanation": "In zijn besluit zegt hij uitdrukkelijk dat hij dat niet wil beweren, maar dat we van de deugdethische traditie wel iets kunnen leren.",
+      "difficulty": 1,
+      "tags": [
+        "Van Tongeren",
+        "besluit"
+      ],
+      "source": "Van Tongeren, p. 111"
+    }
+  ]
+}

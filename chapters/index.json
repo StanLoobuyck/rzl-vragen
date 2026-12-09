@@ -2,8 +2,15 @@
   "format": "rzl-oefenplatform-index",
   "version": 1,
   "chapters": [
+    "hoofdstuk-01-verantwoordelijkheid.json",
     "hoofdstuk-02-gedragscodes-en-normen.json",
+    "hoofdstuk-03-ethische-theorieen-1.json",
+    "hoofdstuk-04-ethische-theorieen-2.json",
+    "hoofdstuk-05-ethische-cyclus.json",
+    "hoofdstuk-06-deugdethiek.json",
+    "hoofdstuk-07-deugdethiek-3.json",
     "hoofdstuk-08-godsgeloof.json",
+    "hoofdstuk-09-matigheid-milieu-schepping.json",
     "hoofdstuk-10-verstandigheid-nederigheid-liefde.json"
   ]
 }

@@ -1,0 +1,3528 @@
+{
+  "format": "rzl-oefenplatform",
+  "version": 1,
+  "chapter": {
+    "id": "h05",
+    "number": 5,
+    "title": "De ethische cyclus",
+    "description": "Morele problemen als slecht gestructureerde problemen, de vijf stappen van de ethische cyclus (Van de Poel & Royakkers) en het collectieve morele gesprek (Habermas, Rawls).",
+    "language": "nl"
+  },
+  "questions": [
+    {
+      "id": "h05-q001",
+      "type": "multiple",
+      "question": "Waarom noemen Van de Poel & Royakkers morele problemen **slecht gestructureerd** (ill-structured)? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er is geen definitieve, eenduidige beschrijving van het probleem."
+        },
+        {
+          "id": "b",
+          "text": "Er bestaat geen enkele aanvaardbare oplossing, dus elk antwoord is even goed."
+        },
+        {
+          "id": "c",
+          "text": "De informatie waarover je beschikt is vaak onzeker of onvolledig."
+        },
+        {
+          "id": "d",
+          "text": "Ze hebben vaste alternatieven, waarvan er telkens precies één juist is."
+        },
+        {
+          "id": "e",
+          "text": "Er zijn meerdere oplossingen mogelijk, elk met hun eigen beperkingen."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explanation": "Een slecht gestructureerd probleem heeft geen definitieve formulering, berust op onzekere of onvolledige informatie en laat meerdere oplossingen toe die elk beperkingen hebben. Daarbij botsen vaak ook belangen.",
+      "optionFeedback": {
+        "b": "Slecht gestructureerd betekent niet onoplosbaar of willekeurig: er zijn wel degelijk betere en slechtere oplossingen.",
+        "d": "Dat is net de omschrijving van een goed gestructureerd probleem, zoals een multiplechoicevraag."
+      },
+      "difficulty": 1,
+      "tags": [
+        "slecht gestructureerde problemen"
+      ],
+      "source": "Les 5a, dia 3; Ethics ch. 5, p. 136"
+    },
+    {
+      "id": "h05-q002",
+      "type": "single",
+      "question": "Met welk soort probleem vergelijken de auteurs morele problemen het liefst?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Met een wiskundig probleem."
+        },
+        {
+          "id": "b",
+          "text": "Met een ontwerpprobleem."
+        },
+        {
+          "id": "c",
+          "text": "Met een multiplechoicevraag."
+        },
+        {
+          "id": "d",
+          "text": "Met een juridisch probleem."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Volgens Caroline Whitbeck lijken morele problemen op ontwerpproblemen: ook daar moet je meerdere, soms botsende eisen tegelijk verzoenen (kosten, efficiëntie, haalbaarheid ...) en is er geen enkele perfecte oplossing.",
+      "optionFeedback": {
+        "a": "Een wiskundig probleem is net goed gestructureerd: alle factoren zijn helder en er is één juist antwoord. De prof gebruikt het als tegenvoorbeeld.",
+        "c": "Morele problemen voorstellen als multiplechoicevraag is volgens Whitbeck precies de fout die je moet vermijden.",
+        "d": "De wet komt in deze les niet als model voor morele problemen naar voren."
+      },
+      "difficulty": 1,
+      "tags": [
+        "slecht gestructureerde problemen",
+        "Whitbeck"
+      ],
+      "source": "Ethics ch. 5, p. 135–136; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q003",
+      "type": "single",
+      "question": "Welke ethicus introduceerde de **ontwerpanalogie** voor morele problemen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Norman Daniels"
+        },
+        {
+          "id": "b",
+          "text": "Caroline Whitbeck"
+        },
+        {
+          "id": "c",
+          "text": "John Rawls"
+        },
+        {
+          "id": "d",
+          "text": "Jürgen Habermas"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Ingenieursethica Caroline Whitbeck vergelijkt het oplossen van morele problemen met ontwerpen: beide zijn slecht gestructureerd en vragen het verzoenen van tegenstrijdige eisen.",
+      "optionFeedback": {
+        "a": "Daniels wordt geciteerd voor het breed reflexief evenwicht, niet voor de ontwerpanalogie.",
+        "c": "Rawls is bekend van de overlappende consensus, niet van de ontwerpanalogie.",
+        "d": "Habermas komt in deze les aan bod in verband met het collectieve morele gesprek, niet met de ontwerpanalogie."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Whitbeck"
+      ],
+      "source": "Ethics ch. 5, p. 135"
+    },
+    {
+      "id": "h05-q004",
+      "type": "single",
+      "question": "Whitbeck verwijt de 'rationeel-funderende' benadering in de ethiek een fundamentele fout. Welke?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze gaat ervan uit dat morele problemen onoplosbaar zijn."
+        },
+        {
+          "id": "b",
+          "text": "Ze verwerpt elke vorm van systematisch nadenken over ethiek."
+        },
+        {
+          "id": "c",
+          "text": "Ze stelt morele problemen voor als multiplechoicevragen en ziet niet dat ze slecht gestructureerd zijn."
+        },
+        {
+          "id": "d",
+          "text": "Ze hecht te veel belang aan creativiteit en te weinig aan principes."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De rationeel-funderende benadering zoekt naar één basisprincipe en kiest dan de beste optie uit een vaste lijst. Zo suggereert ze dat morele problemen goed gestructureerd zijn, en dat is volgens Whitbeck misleidend en onnodig reductief.",
+      "optionFeedback": {
+        "a": "De funderende benadering gaat er net van uit dat je met de juiste principes de ene beste optie kunt kiezen.",
+        "b": "De rationeel-funderende benadering zoekt juist naar één of enkele fundamentele principes; ze is eerder te systematisch-reductief.",
+        "d": "Het omgekeerde: Whitbeck wil net meer ruimte voor creativiteit en het zoeken naar nieuwe oplossingen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Whitbeck",
+        "slecht gestructureerde problemen"
+      ],
+      "source": "Ethics ch. 5, p. 135–136"
+    },
+    {
+      "id": "h05-q005",
+      "type": "single",
+      "question": "Wat is volgens Whitbeck de belangrijkste les die ethici van ontwerpers kunnen leren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voor elk probleem bestaat één optimale oplossing die je met berekeningen kunt vinden."
+        },
+        {
+          "id": "b",
+          "text": "Praktisch probleemoplossen gaat niet alleen over analyseren en kiezen, maar ook over het vinden van nieuwe oplossingen (synthetisch redeneren)."
+        },
+        {
+          "id": "c",
+          "text": "Morele problemen moet je zo snel mogelijk terugbrengen tot een ja/nee-vraag."
+        },
+        {
+          "id": "d",
+          "text": "Je moet een probleem eerst volledig analyseren voor je aan oplossingen begint te denken."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Whitbeck noemt dit 'synthetisch redeneren': ontwerpers zoeken actief naar nieuwe oplossingen, werken met onzekerheden en slagen er vaak in schijnbaar tegenstrijdige eisen tegelijk te vervullen.",
+      "optionFeedback": {
+        "a": "Ontwerpproblemen hebben net meerdere goede oplossingen die niet eenvoudig te rangschikken zijn.",
+        "c": "Dat is de zwart-witstrategie, die volgens de auteurs vaak te simplistisch is.",
+        "d": "Bij ontwerpen lopen analyse en het bedenken van oplossingen net door elkaar; nadenken over oplossingen verduidelijkt het probleem."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Whitbeck",
+        "synthetisch redeneren"
+      ],
+      "source": "Ethics ch. 5, p. 136–137"
+    },
+    {
+      "id": "h05-q006",
+      "type": "truefalse",
+      "question": "Omdat morele problemen slecht gestructureerd zijn, kun je ze het best meteen voorstellen als onoplosbaar.",
+      "correct": [
+        false
+      ],
+      "explanation": "Nee. Morele problemen zijn niet restloos oplosbaar, maar ook niet onoplosbaar. Wie ze vanaf het begin onoplosbaar noemt, blokkeert het creatief zoeken naar oplossingen die conflicterende waarden verzoenen.",
+      "difficulty": 1,
+      "tags": [
+        "slecht gestructureerde problemen"
+      ],
+      "source": "Les 5a, dia 4; Ethics ch. 5, p. 137"
+    },
+    {
+      "id": "h05-q007",
+      "type": "truefalse",
+      "question": "Dat er bij morele problemen nooit één perfect antwoord is, betekent volgens de prof niet dat alle oplossingen even goed zijn.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Zoals er slechte ontwerpen bestaan, zijn er ook slechtere en betere morele keuzes. Een ultieme oplossing die altijd en overal geldt, is er alleen niet.",
+      "difficulty": 1,
+      "tags": [
+        "slecht gestructureerde problemen"
+      ],
+      "source": "Les 5 (transcriptie); Ethics ch. 5, p. 137"
+    },
+    {
+      "id": "h05-q008",
+      "type": "multiple",
+      "question": "Wat is volgens de slides nodig om conflicterende ideeën bij een moreel probleem te verzoenen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eén ethische theorie kiezen en die consequent toepassen."
+        },
+        {
+          "id": "b",
+          "text": "Systematisch reflecteren vanuit verschillende perspectieven, met een (zelf)kritische houding."
+        },
+        {
+          "id": "c",
+          "text": "Het probleem eerst met gezond verstand definiëren en het daarna verfijnen."
+        },
+        {
+          "id": "d",
+          "text": "Nadenken over wat ethiek is, ook al bestaat er geen universeel idee over."
+        },
+        {
+          "id": "e",
+          "text": "Wachten tot alle feiten volledig en zeker bekend zijn."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Dia 4 somt op: reflectie over wat ethiek is (geen universeel idee, wel veel overeenstemming), eerst het probleem definiëren met gezond verstand, het verfijnen, een oplossing zoeken en systematisch reflecteren vanuit verschillende perspectieven met een (zelf)kritische houding.",
+      "optionFeedback": {
+        "a": "Net niet: de beslissing mag niet van één benadering afhangen; verschillende perspectieven zijn nodig.",
+        "e": "Bij morele problemen is informatie zelden volledig of zeker; daarop wachten zou betekenen dat je nooit handelt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "slecht gestructureerde problemen"
+      ],
+      "source": "Les 5a, dia 4"
+    },
+    {
+      "id": "h05-q009",
+      "type": "truefalse",
+      "question": "Volgens de prof is er over wat goed en kwaad is helemaal geen overeenstemming tussen mensen, omdat er geen universeel idee over ethiek bestaat.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Er is geen universeel idee, maar over veel dingen zijn we het wel min of meer eens: niet stelen, anderen niet zonder reden schaden, mensen gelijk behandelen ... We redeneren dus niet in een vacuüm.",
+      "difficulty": 1,
+      "tags": [
+        "slecht gestructureerde problemen"
+      ],
+      "source": "Les 5a, dia 4; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q010",
+      "type": "single",
+      "question": "Wat is volgens de prof vaak het **grootste** probleem bij ethische kwesties in de ingenieurspraktijk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat men zich de morele vraag gewoon niet stelt, of niet luistert naar wie ze stelt."
+        },
+        {
+          "id": "b",
+          "text": "Dat ethische commissies te traag beslissen."
+        },
+        {
+          "id": "c",
+          "text": "Dat ingenieurs te weinig ethische theorieën kennen."
+        },
+        {
+          "id": "d",
+          "text": "Dat er te veel gedragscodes bestaan die elkaar tegenspreken."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De vraag stellen is het belangrijkste begin van elke morele reflectie. Vaak is het probleem dat men de vraag niet stelt, of, zoals in eerdere casussen, dat ingenieurs het probleem wel zagen maar dat anderen in het bedrijf niet wilden luisteren.",
+      "optionFeedback": {
+        "b": "Dat wordt in de les niet als het grootste probleem genoemd.",
+        "c": "De prof benadrukt net dat je geen theorie nodig hebt om te zien dat iets geen goed idee is; gezond verstand brengt je al ver.",
+        "d": "Dat is niet wat de prof hier aankaart."
+      },
+      "difficulty": 2,
+      "tags": [
+        "identificatie",
+        "gezond verstand"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q011",
+      "type": "single",
+      "question": "Waarom vindt de prof een (zelf)kritische houding en de blik van anderen zo belangrijk bij ethische reflectie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat je eigen intuïtie bij ethische vragen geen enkele waarde heeft."
+        },
+        {
+          "id": "b",
+          "text": "Omdat anderen per definitie beter nadenken dan jijzelf."
+        },
+        {
+          "id": "c",
+          "text": "Omdat je na lang aan een project te werken blinde vlekken krijgt voor de negatieve kanten ervan, net zoals peer review in de wetenschap fouten blootlegt."
+        },
+        {
+          "id": "d",
+          "text": "Omdat kritiek van buitenaf een beslissing juridisch afdekt."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De prof vergelijkt het met peer review en doctoraatsjury's: we vinden onze eigen ideeën altijd geweldig en hebben iemand anders nodig die zegt 'heb je daar wel aan gedacht?'.",
+      "optionFeedback": {
+        "a": "Intuïtie en gezond verstand zijn net een goed vertrekpunt; ze moeten alleen kritisch bevraagd worden.",
+        "b": "Het gaat niet om wie beter denkt, maar om het feit dat niemand alle aspecten tegelijk ziet.",
+        "d": "Juridische dekking is niet het punt; het gaat om het verbeteren van het morele oordeel."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kritische houding"
+      ],
+      "source": "Les 5a, dia 4; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q012",
+      "type": "multiple",
+      "question": "Welke twee eigenaardigheden maken morele problemen volgens het boek nog complexer dan gewone ontwerpproblemen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Morele problemen hebben, anders dan ontwerpproblemen, altijd precies twee opties."
+        },
+        {
+          "id": "b",
+          "text": "Om een moreel probleem te herkennen heb je een opvatting nodig van wat moraal en ethiek zijn, en die is deels theorieafhankelijk."
+        },
+        {
+          "id": "c",
+          "text": "Bij morele problemen spelen feiten geen enkele rol."
+        },
+        {
+          "id": "d",
+          "text": "Er bestaat een diversiteit aan redelijke morele opvattingen, die ook blijkt uit de verschillende ethische theorieën."
+        }
+      ],
+      "correct": [
+        "b",
+        "d"
+      ],
+      "explanation": "Ten eerste: welke aspecten van de werkelijkheid moreel relevant zijn, hangt deels af van je theorie (al is er veel gemeenschappelijke grond). Ten tweede: de diversiteit aan theorieën weerspiegelt een diversiteit aan redelijke opvattingen. Toch is niet elke oplossing even goed.",
+      "optionFeedback": {
+        "a": "Dat geldt hoogstens voor sommige dilemma's; de meeste morele problemen laten veel meer opties toe.",
+        "c": "Feiten (ook onzekere en ontbrekende) zijn net een vast onderdeel van de probleemanalyse."
+      },
+      "difficulty": 3,
+      "tags": [
+        "slecht gestructureerde problemen"
+      ],
+      "source": "Ethics ch. 5, p. 137"
+    },
+    {
+      "id": "h05-q013",
+      "type": "single",
+      "question": "Wanneer is een oplossing voor een moreel probleem volgens het boek **beter** dan een andere, ondanks de diversiteit aan redelijke opvattingen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als ze uit één consequent toegepaste ethische theorie volgt."
+        },
+        {
+          "id": "b",
+          "text": "Als ze door de meerderheid van de betrokkenen intuïtief wordt gesteund."
+        },
+        {
+          "id": "c",
+          "text": "Als ze het goedkoopst is voor het bedrijf."
+        },
+        {
+          "id": "d",
+          "text": "Als ze steunt op systematisch redeneren, rekening houdt met verschillende standpunten en theorieën, en voortkomt uit een kritische, reflectieve houding."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De diversiteit aan opvattingen betekent niet dat alles mag. Oplossingen zijn beter als ze gebaseerd zijn op systematisch redeneren, verschillende gezichtspunten en theorieën meenemen en blijk geven van een kritische en reflectieve houding.",
+      "optionFeedback": {
+        "a": "Het boek wil net verschillende standpunten en theorieën in rekening brengen.",
+        "b": "Brede steun kan helpen, maar het boek legt de nadruk op de kwaliteit van de redenering, niet op een stemming.",
+        "c": "Kosten zijn hoogstens een instrumentele waarde en zeggen niets over de morele kwaliteit van een oplossing."
+      },
+      "difficulty": 2,
+      "tags": [
+        "slecht gestructureerde problemen"
+      ],
+      "source": "Ethics ch. 5, p. 137"
+    },
+    {
+      "id": "h05-q014",
+      "type": "single",
+      "question": "Wat is de juiste volgorde van de vijf stappen van de ethische cyclus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Analyse, identificatie van het morele probleem, ethische evaluatie, opties voor actie, reflectie"
+        },
+        {
+          "id": "b",
+          "text": "Identificatie van het morele probleem, analyse, ethische evaluatie, opties voor actie, reflectie"
+        },
+        {
+          "id": "c",
+          "text": "Identificatie van het morele probleem, analyse, opties voor actie, ethische evaluatie, reflectie"
+        },
+        {
+          "id": "d",
+          "text": "Identificatie van het morele probleem, opties voor actie, analyse, reflectie, ethische evaluatie"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De cyclus van Van de Poel & Royakkers: 1) identificatie (formulering) van het morele probleem, 2) analyse, 3) opties voor actie, 4) ethische evaluatie, 5) reflectie. Het proces is iteratief.",
+      "optionFeedback": {
+        "a": "Je begint met het formuleren van het probleem; de analyse volgt pas daarna.",
+        "b": "Je kunt pas ethisch evalueren als er opties zijn om te evalueren.",
+        "d": "Opties bedenk je na de analyse, en de reflectie is de laatste stap, na de ethische evaluatie."
+      },
+      "difficulty": 1,
+      "tags": [
+        "ethische cyclus",
+        "stappen"
+      ],
+      "source": "Les 5a, dia 5; Ethics ch. 5, p. 157–158"
+    },
+    {
+      "id": "h05-q015",
+      "type": "multiple",
+      "question": "Welke uitspraken over de ethische cyclus als geheel zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is een recept dat gegarandeerd tot de moreel beste oplossing leidt."
+        },
+        {
+          "id": "b",
+          "text": "Het is een hulpmiddel om een morele beslissing systematisch te structureren en te verantwoorden."
+        },
+        {
+          "id": "c",
+          "text": "Het is een iteratief proces: je kunt altijd teruggaan naar een eerdere stap."
+        },
+        {
+          "id": "d",
+          "text": "Het is één van meerdere mogelijke modellen; het komt neer op zien, oordelen, handelen."
+        },
+        {
+          "id": "e",
+          "text": "Het is een lineair proces: elke stap wordt één keer doorlopen, in vaste volgorde."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Dia 5: de ethische cirkel is een hulpmiddel om morele problemen op te lossen, iteratief, en één van meerdere modellen (zien – oordelen – handelen). Het is geen garantie op de beste oplossing.",
+      "optionFeedback": {
+        "a": "De prof zegt uitdrukkelijk dat het geen recept is; het boek erkent dat het moeilijk te garanderen is dat de cyclus de beste oplossing oplevert.",
+        "e": "De feedbacklussen in de figuur tonen net dat het iteratief is."
+      },
+      "difficulty": 1,
+      "tags": [
+        "ethische cyclus"
+      ],
+      "source": "Les 5a, dia 5; Ethics ch. 5, p. 137–138"
+    },
+    {
+      "id": "h05-q016",
+      "type": "single",
+      "question": "Met welke drie woorden vat de prof elk model voor ethische probleemoplossing (ook de ethische cyclus) samen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zien – oordelen – handelen"
+        },
+        {
+          "id": "b",
+          "text": "Waarden – deugden – normen"
+        },
+        {
+          "id": "c",
+          "text": "Feiten – normen – sancties"
+        },
+        {
+          "id": "d",
+          "text": "Plannen – uitvoeren – controleren"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Op dia 5 staat tussen haakjes 'zien – oordelen – handelen': gegevens verzamelen, ze beoordelen en conclusies trekken. Volgens de prof komt elk model daarop neer.",
+      "optionFeedback": {
+        "b": "Die begrippen komen bij de deugdethiek aan bod, niet als samenvatting van de cyclus.",
+        "c": "Dat is geen formule die in de les gebruikt wordt.",
+        "d": "Dat klinkt als een kwaliteitscyclus uit het management, niet als de formule uit de les."
+      },
+      "difficulty": 1,
+      "tags": [
+        "ethische cyclus"
+      ],
+      "source": "Les 5a, dia 5"
+    },
+    {
+      "id": "h05-q017",
+      "type": "multiple",
+      "question": "Welke 'shortcuts' wil de ethische cyclus volgens het boek vermijden? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gewoon een mening geven zonder die te rechtvaardigen."
+        },
+        {
+          "id": "b",
+          "text": "Een morele beslissing herleiden tot louter buikgevoel, zonder het probleem te begrijpen."
+        },
+        {
+          "id": "c",
+          "text": "Stakeholders raadplegen voor je een beslissing neemt."
+        },
+        {
+          "id": "d",
+          "text": "Relevante kenmerken van het probleem over het hoofd zien."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Een systematische aanpak is nodig om te vermijden dat een moreel oordeel louter buikgevoel wordt, dat je relevante kenmerken negeert of dat je een standpunt inneemt zonder verantwoording.",
+      "optionFeedback": {
+        "c": "Stakeholders raadplegen is geen shortcut maar een aanbevolen strategie (de coöperatiestrategie)."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ethische cyclus"
+      ],
+      "source": "Ethics ch. 5, p. 137"
+    },
+    {
+      "id": "h05-q018",
+      "type": "truefalse",
+      "question": "De ethische cyclus is onder meer iteratief omdat een moreel probleem vaak pas echt duidelijk wordt als je je in de feiten, de stakeholders en de ethische theorieën verdiept.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Een goede probleemformulering is zelf een iteratief proces dat doorloopt tijdens de andere stappen. Bovendien is een ethisch probleem, net als een ontwerp, nooit definitief 'af'.",
+      "difficulty": 2,
+      "tags": [
+        "ethische cyclus",
+        "iteratief"
+      ],
+      "source": "Ethics ch. 5, p. 138; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q019",
+      "type": "single",
+      "question": "Hoe verklaart de prof dat de ethische cyclus 'nooit een afgerond proces' is?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zoals een ontwerp steeds verbeterd kan worden (nieuwe versies van software of producten), is ook een ethisch probleem nooit definitief opgelost."
+        },
+        {
+          "id": "b",
+          "text": "Omdat ethische theorieën elkaar tegenspreken en je dus nooit een conclusie bereikt."
+        },
+        {
+          "id": "c",
+          "text": "Omdat de reflectiestap verplicht door een externe ethische commissie moet gebeuren."
+        },
+        {
+          "id": "d",
+          "text": "Omdat bedrijven de cyclus om de zoveel jaar wettelijk opnieuw moeten doorlopen."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Problemen veranderen: volgend jaar hebben we andere problemen dan vandaag. Daarom moet je niet alleen de problemen van vandaag oplossen, maar ook een manier leren om met zulke problemen om te gaan.",
+      "optionFeedback": {
+        "b": "De cyclus leidt wel tot een beargumenteerde keuze; die is alleen voorlopig.",
+        "c": "Dat staat nergens in het materiaal.",
+        "d": "Er is geen sprake van een wettelijke verplichting."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ethische cyclus",
+        "iteratief"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q020",
+      "type": "single",
+      "question": "Wat is de software **AGORA** waarnaar het boek verwijst?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een platform waarop klokkenluiders anoniem misstanden kunnen melden."
+        },
+        {
+          "id": "b",
+          "text": "Een webgebaseerde onderwijstool waarmee studenten casussen volgens de stappen van de ethische cyclus analyseren."
+        },
+        {
+          "id": "c",
+          "text": "Een rekenprogramma voor utilitaristische kosten-batenanalyses."
+        },
+        {
+          "id": "d",
+          "text": "Een gedragscode voor Nederlandse ingenieurs."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "AGORA werd ontwikkeld door de drie Nederlandse technische universiteiten (Delft, Eindhoven, Twente). Docenten kiezen uit 'All Possible Steps' de bouwstenen die ze willen laten oefenen. De prof wijst erop dat je de tool zelf kunt bekijken.",
+      "optionFeedback": {
+        "a": "Dat heeft niets met AGORA te maken.",
+        "c": "Een docent kan wel enkel een utilitaristische analyse kiezen, maar AGORA bevat alle stappen van de cyclus.",
+        "d": "AGORA is geen gedragscode maar een onderwijstool."
+      },
+      "difficulty": 1,
+      "tags": [
+        "AGORA"
+      ],
+      "source": "Ethics ch. 5, p. 138; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q021",
+      "type": "single",
+      "question": "Wanneer spreek je volgens de ethische cyclus van een **moreel probleem**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als iemand de wet overtreedt."
+        },
+        {
+          "id": "b",
+          "text": "Als twee of meer positieve morele waarden of normen niet tegelijk volledig gerealiseerd kunnen worden."
+        },
+        {
+          "id": "c",
+          "text": "Als je moet kiezen tussen twee kwaden."
+        },
+        {
+          "id": "d",
+          "text": "Als de feiten over een situatie onzeker zijn."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Een moreel probleem ontstaat wanneer meerdere positieve waarden (bv. veiligheid en privacy, mobiliteit en veiligheid) niet tegelijk volledig te realiseren zijn.",
+      "optionFeedback": {
+        "a": "Een moreel probleem kan zich perfect binnen de wet voordoen (denk aan Gilbane Gold).",
+        "c": "Dat is de omschrijving van een moreel dilemma, niet van een moreel probleem in het algemeen.",
+        "d": "Onzekere feiten maken een probleem moeilijker, maar maken het nog niet moreel."
+      },
+      "difficulty": 1,
+      "tags": [
+        "moreel probleem",
+        "identificatie"
+      ],
+      "source": "Les 5a, dia 6; Ethics ch. 5, p. 138"
+    },
+    {
+      "id": "h05-q022",
+      "type": "multiple",
+      "question": "Welke uitspraken over het onderscheid tussen een **moreel probleem** en een **moreel dilemma** zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het cruciale kenmerk van een dilemma is dat er precies twee opties zijn."
+        },
+        {
+          "id": "b",
+          "text": "Bij een moreel dilemma is elke mogelijke handeling moreel onbevredigend: wat je ook kiest, je doet iets verkeerd."
+        },
+        {
+          "id": "c",
+          "text": "Een moreel dilemma bestaat eigenlijk niet, omdat er altijd een creatieve uitweg is."
+        },
+        {
+          "id": "d",
+          "text": "De meeste morele problemen zijn geen echte dilemma's."
+        },
+        {
+          "id": "e",
+          "text": "Sophie's Choice is een klassiek voorbeeld van een echt moreel dilemma."
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Een dilemma is een keuze tussen kwaden waarbij de handelende persoon tot moreel falen gedoemd lijkt. De meeste morele problemen zijn dat niet; daarom spreekt het boek liever van 'moreel probleem'.",
+      "optionFeedback": {
+        "a": "Volgens het boek is niet het aantal opties cruciaal, maar het feit dat alle opties moreel onbevredigend zijn.",
+        "c": "Sommige morele problemen zijn wel degelijk echte dilemma's; creatieve opties maken ze soms alleen minder dramatisch."
+      },
+      "difficulty": 2,
+      "tags": [
+        "moreel dilemma",
+        "moreel probleem"
+      ],
+      "source": "Les 5a, dia 6; Ethics ch. 5, p. 138–141"
+    },
+    {
+      "id": "h05-q023",
+      "type": "single",
+      "question": "Wat is volgens het boek het **cruciale** kenmerk van een moreel dilemma?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De feiten zijn onbekend of onzeker."
+        },
+        {
+          "id": "b",
+          "text": "Er zijn precies twee handelingsopties."
+        },
+        {
+          "id": "c",
+          "text": "Er zijn meerdere stakeholders met tegengestelde belangen."
+        },
+        {
+          "id": "d",
+          "text": "Alle mogelijke handelingen zijn moreel onbevredigend."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "'Dilemma' betekent oorspronkelijk 'dubbele propositie' (twee opties), maar het eigenlijke kenmerk is dat de persoon, wat ze ook doet, iets verkeerd doet of nalaat wat ze moest doen.",
+      "optionFeedback": {
+        "a": "Dat geldt voor veel morele problemen, maar het is niet wat een dilemma kenmerkt.",
+        "b": "Het woord 'dilemma' verwijst oorspronkelijk naar twee opties, maar het boek zegt dat niet het aantal opties cruciaal is.",
+        "c": "Dat kenmerkt bijna elk moreel probleem, niet specifiek een dilemma."
+      },
+      "difficulty": 2,
+      "tags": [
+        "moreel dilemma"
+      ],
+      "source": "Ethics ch. 5, p. 138–141"
+    },
+    {
+      "id": "h05-q024",
+      "type": "multiple",
+      "question": "Aan welke voorwaarden moet een goede formulering van een moreel probleem (stap 1) voldoen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze zegt duidelijk WAT het probleem is."
+        },
+        {
+          "id": "b",
+          "text": "Ze zegt WIE moet handelen."
+        },
+        {
+          "id": "c",
+          "text": "Ze somt alle stakeholders en hun belangen op."
+        },
+        {
+          "id": "d",
+          "text": "Ze maakt duidelijk WAAROM het een moreel probleem is (het morele aspect)."
+        },
+        {
+          "id": "e",
+          "text": "Ze bevat al de beste handelingsoptie."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Een goede morele vraag zegt wat het probleem is, wie moet handelen en wat het morele karakter van het probleem is. Stakeholders, feiten en waarden komen in stap 2.",
+      "optionFeedback": {
+        "c": "De stakeholders breng je in kaart in stap 2 (analyse), niet in de probleemformulering.",
+        "e": "Een goede formulering laat net ruimte voor het creatief zoeken naar opties in stap 3."
+      },
+      "difficulty": 1,
+      "tags": [
+        "identificatie",
+        "probleemformulering"
+      ],
+      "source": "Les 5a, dia 6; Ethics ch. 5, p. 141"
+    },
+    {
+      "id": "h05-q025",
+      "type": "truefalse",
+      "question": "De voorwaarde 'wie moet handelen' is bij een goede probleemformulering altijd relevant.",
+      "correct": [
+        false
+      ],
+      "explanation": "Niet altijd. Bij een algemene vraag over de morele aanvaardbaarheid van een technologie, zoals 'Onder welke voorwaarden is klonen moreel aanvaardbaar?', is de tweede voorwaarde niet relevant.",
+      "difficulty": 2,
+      "tags": [
+        "probleemformulering"
+      ],
+      "source": "Ethics ch. 5, p. 141"
+    },
+    {
+      "id": "h05-q026",
+      "type": "single",
+      "question": "In de casus Gilbane Gold stelt iemand als probleem: *'Zullen het lood en arseen in het afvalwater van Z-Corp negatieve gezondheidseffecten veroorzaken?'* Waarom is dit geen goede morele probleemformulering?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er wordt niet in vermeld welke stakeholders betrokken zijn."
+        },
+        {
+          "id": "b",
+          "text": "Het is een feitelijke vraag en geen morele vraag."
+        },
+        {
+          "id": "c",
+          "text": "De vraag is te algemeen omdat ze over de hele stad gaat."
+        },
+        {
+          "id": "d",
+          "text": "Het is een praktische vraag over hoe je een gegeven doel bereikt."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De vraag is belangrijk om te weten waarover je spreekt, maar ze voldoet niet aan voorwaarde 3: het morele karakter van het probleem komt er niet in naar voren.",
+      "optionFeedback": {
+        "a": "Stakeholders horen niet in de probleemformulering; die breng je in kaart in stap 2.",
+        "c": "Het probleem is niet de reikwijdte, maar dat het om een feitelijke vraag gaat.",
+        "d": "Dat was het probleem met een andere formulering: 'Hoe kan de stad zowel Z-Corp als Gilbane Gold als bron van welvaart veiligstellen?'"
+      },
+      "difficulty": 2,
+      "tags": [
+        "probleemformulering",
+        "Gilbane Gold"
+      ],
+      "source": "Ethics ch. 5, p. 141"
+    },
+    {
+      "id": "h05-q027",
+      "type": "single",
+      "question": "Waarom is *'Hoe kan de stad Gilbane zowel Z-Corp als Gilbane Gold als bron van welvaart veiligstellen?'* volgens het boek geen goede morele probleemformulering?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is een praktische vraag over hoe je een gegeven doel bereikt, niet een morele vraag over wat te doen gegeven botsende morele overwegingen."
+        },
+        {
+          "id": "b",
+          "text": "Het is een feitelijke vraag over de concentratie zware metalen."
+        },
+        {
+          "id": "c",
+          "text": "De vraag gaat over welvaart, en welvaart is geen morele waarde."
+        },
+        {
+          "id": "d",
+          "text": "Er wordt in de vraag geen actor genoemd die moet handelen."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Een praktische vraag neemt het doel als gegeven en zoekt alleen naar middelen. Een morele vraag gaat over wat je moet doen in het licht van (mogelijk botsende) morele overwegingen.",
+      "optionFeedback": {
+        "b": "Dat was het probleem met de vraag over de gezondheidseffecten van lood en arseen.",
+        "c": "Publiek welzijn staat net in de lijst van relevante waarden bij Gilbane Gold.",
+        "d": "Er wordt wel een actor genoemd (de stad); het eigenlijke probleem is dat het een praktische vraag is."
+      },
+      "difficulty": 2,
+      "tags": [
+        "probleemformulering",
+        "Gilbane Gold"
+      ],
+      "source": "Ethics ch. 5, p. 141"
+    },
+    {
+      "id": "h05-q028",
+      "type": "single",
+      "question": "Welke van deze formuleringen voldoet volgens het boek aan **alle drie** de voorwaarden voor een goede morele probleemformulering in de casus Gilbane Gold?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Is de oude meetmethode voor arseen en lood betrouwbaar?"
+        },
+        {
+          "id": "b",
+          "text": "Moet David Jackson het publiek informeren over de mogelijk te hoge concentraties lood en arseen, ook al vindt het management van Z-Corp het geen ernstig probleem?"
+        },
+        {
+          "id": "c",
+          "text": "Hoe kan de stad Gilbane zowel Z-Corp als Gilbane Gold als bron van welvaart behouden?"
+        },
+        {
+          "id": "d",
+          "text": "Zal de waterzuivering van de stad de grotere hoeveelheden lood en arseen aankunnen?"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Deze vraag zegt wat het probleem is (informeren over te hoge concentraties), wie moet handelen (David) en wat het morele karakter is (eerlijkheid tegenover loyaliteit aan het bedrijf).",
+      "optionFeedback": {
+        "a": "Ook dit is een feitelijke vraag, geen morele.",
+        "c": "Dit is een praktische vraag over middelen voor een gegeven doel.",
+        "d": "Dit is een feitelijke vraag; die hoort bij de onzekere feiten in stap 2."
+      },
+      "difficulty": 2,
+      "tags": [
+        "probleemformulering",
+        "Gilbane Gold"
+      ],
+      "source": "Ethics ch. 5, p. 141"
+    },
+    {
+      "id": "h05-q029",
+      "type": "truefalse",
+      "question": "Volgens het boek moet je in stap 1 meteen een definitieve formulering van het morele probleem vastleggen, zodat de volgende stappen er niet meer aan raken.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Vaak kan dat nog niet, omdat latere analyses (zoals het identificeren van waarden) cruciaal zijn voor een goede formulering. Je begint met een vagere omschrijving en verfijnt die gaandeweg. Ook op dia 6 staat: 'niet definitief'.",
+      "difficulty": 1,
+      "tags": [
+        "probleemformulering",
+        "iteratief"
+      ],
+      "source": "Les 5a, dia 6; Ethics ch. 5, p. 142"
+    },
+    {
+      "id": "h05-q030",
+      "type": "single",
+      "question": "Volgens de prof worden morele problemen vaak pas achteraf herkend. Welk voorbeeld geeft hij daarvan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De Citicorp-toren, waarvan de constructiefout nooit ontdekt werd."
+        },
+        {
+          "id": "b",
+          "text": "De Challenger-ramp, waar niemand vooraf een probleem zag."
+        },
+        {
+          "id": "c",
+          "text": "Het World Wide Web en nu AI, waarvan de ethische gevolgen pas later duidelijk werden."
+        },
+        {
+          "id": "d",
+          "text": "De Ford Pinto, waarvan de ontwerpfout pas na jaren ontdekt werd."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De prof verwijst naar het World Wide Web en naar AI: pas recent beseffen we de enorme ethische gevolgen. Zien dat er een probleem is, is wel het begin van een oplossing.",
+      "optionFeedback": {
+        "a": "De Citicorp-casus komt in deze les niet aan bod en de fout werd wel ontdekt.",
+        "b": "Bij de Challenger zagen ingenieurs het probleem net wel vooraf, maar werd er niet geluisterd.",
+        "d": "Bij de Pinto was de fout bekend; Ford besliste bewust niet in te grijpen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "identificatie"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q031",
+      "type": "multiple",
+      "question": "Welke elementen horen bij de **analyse** van een moreel probleem (stap 2)? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De beste handelingsoptie bepalen."
+        },
+        {
+          "id": "b",
+          "text": "De relevante morele waarden in kaart brengen."
+        },
+        {
+          "id": "c",
+          "text": "Toetsen aan de gedragscode van de beroepsvereniging."
+        },
+        {
+          "id": "d",
+          "text": "Nagaan welke informatie beschikbaar is en welke ontbreekt of onzeker is."
+        },
+        {
+          "id": "e",
+          "text": "De stakeholders en hun belangen identificeren."
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Dia 7: wie zijn de stakeholders, wat zijn de feiten (relevant, onduidelijk, ontbrekend) en wat zijn alle relevante morele waarden? Het bepalen van de beste optie hoort daar niet bij (zie voorbeeldvraag 5).",
+      "optionFeedback": {
+        "a": "Opties bedenken hoort bij stap 3 en de beste kiezen pas bij de evaluatie en reflectie (stap 4 en 5).",
+        "c": "Toetsen aan formele kaders zoals gedragscodes gebeurt in de ethische evaluatie (stap 4)."
+      },
+      "difficulty": 1,
+      "tags": [
+        "analyse"
+      ],
+      "source": "Les 5a, dia 7; Ethics ch. 5, p. 142"
+    },
+    {
+      "id": "h05-q032",
+      "type": "multiple",
+      "question": "Welke vragen over feiten en gegevens horen volgens dia 7 bij de probleemanalyse? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Welke feiten bevestigen mijn intuïtie?"
+        },
+        {
+          "id": "b",
+          "text": "Welke gegevens ontbreken nog?"
+        },
+        {
+          "id": "c",
+          "text": "Welke feiten zijn relevant?"
+        },
+        {
+          "id": "d",
+          "text": "Welke feiten zijn juridisch bewijsbaar?"
+        },
+        {
+          "id": "e",
+          "text": "Welke feiten zijn onduidelijk?"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "Ethische reflectie is volgens de prof pas zinvol als ze steunt op alle relevante gegevens. Daarom vraag je: wat is relevant, wat is onduidelijk en wat ontbreekt nog?",
+      "optionFeedback": {
+        "a": "Net niet: feiten selecteren die je intuïtie bevestigen, is een blinde vlek die de cyclus wil vermijden.",
+        "d": "Juridische bewijsbaarheid is geen criterium uit de les."
+      },
+      "difficulty": 1,
+      "tags": [
+        "analyse",
+        "feiten"
+      ],
+      "source": "Les 5a, dia 7; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q033",
+      "type": "single",
+      "question": "Hoe raadt het boek aan om te gaan met feiten die betwist, onzeker of onbekend zijn?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wacht met beslissen tot alle feiten zeker zijn."
+        },
+        {
+          "id": "b",
+          "text": "Laat ze weg uit de analyse, want enkel zekere feiten zijn relevant."
+        },
+        {
+          "id": "c",
+          "text": "Maak expliciete aannames en formuleer je moreel standpunt eventueel hypothetisch: 'Als x het geval is, dan is A aanvaardbaar; als y het geval is, dan B.'"
+        },
+        {
+          "id": "d",
+          "text": "Neem altijd het slechtst denkbare scenario als uitgangspunt."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Omdat de uiteindelijke keuze kan afhangen van de aannames over feiten, is het verstandig om je standpunt soms in een als-danvorm te formuleren.",
+      "optionFeedback": {
+        "a": "Bij morele problemen moet je vaak handelen voor alles zeker is.",
+        "b": "Betwiste en onzekere feiten zijn zeker niet irrelevant; ze kunnen in latere stappen het verschil maken.",
+        "d": "Het boek stelt geen worstcasebenadering voor, maar expliciete aannames en hypothetische standpunten."
+      },
+      "difficulty": 2,
+      "tags": [
+        "analyse",
+        "feiten"
+      ],
+      "source": "Ethics ch. 5, p. 143"
+    },
+    {
+      "id": "h05-q034",
+      "type": "single",
+      "question": "Hoe definieert het boek **stakeholders**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De aandeelhouders van een bedrijf."
+        },
+        {
+          "id": "b",
+          "text": "De personen die wettelijk aansprakelijk zijn voor een beslissing."
+        },
+        {
+          "id": "c",
+          "text": "Actoren die een belang ('a stake') hebben bij de ontwikkeling van een technologie of bij de keuze die gemaakt wordt."
+        },
+        {
+          "id": "d",
+          "text": "Enkel de mensen die de beslissing nemen."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Stakeholders zijn zowel wie de keuze kan beïnvloeden als wie de gevolgen ervan ondervindt: individuen, groepen, organisaties of de samenleving.",
+      "optionFeedback": {
+        "a": "Aandeelhouders (shareholders) zijn maar één soort stakeholder; de prof maakt dat onderscheid uitdrukkelijk.",
+        "b": "Aansprakelijkheid is iets anders dan een belang hebben.",
+        "d": "Ook wie de gevolgen ondervindt (bv. omwonenden, klanten) is stakeholder."
+      },
+      "difficulty": 1,
+      "tags": [
+        "stakeholders",
+        "analyse"
+      ],
+      "source": "Ethics ch. 5, p. 142–143"
+    },
+    {
+      "id": "h05-q035",
+      "type": "multiple",
+      "question": "Een chemiebedrijf wil een nieuwe productielijn openen die het lokale water kan vervuilen. Wie zijn volgens de lesinhoud mogelijke **stakeholders**? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De aandeelhouders, die een rendement op hun investering verwachten."
+        },
+        {
+          "id": "b",
+          "text": "Niemand buiten het bedrijf, zolang de productielijn binnen de wettelijke normen blijft."
+        },
+        {
+          "id": "c",
+          "text": "De niet-menselijke natuur, zoals het ecosysteem van de rivier."
+        },
+        {
+          "id": "d",
+          "text": "De werknemers, die veilig willen werken."
+        },
+        {
+          "id": "e",
+          "text": "De omwonenden in de ruimere regio, die gezond willen leven."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "De prof noemt het bedrijf, de aandeelhouders, de werknemers, de klanten en de omwonenden, en benadrukt dat ook de niet-menselijke natuur een stakeholder is, al rijst dan de vraag wie haar belangen verdedigt.",
+      "optionFeedback": {
+        "b": "Wie de gevolgen ondervindt, is stakeholder, ongeacht of het bedrijf binnen de wet blijft."
+      },
+      "difficulty": 2,
+      "tags": [
+        "stakeholders",
+        "toepassing"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q036",
+      "type": "truefalse",
+      "question": "Volgens de prof kan ook de niet-menselijke natuur als stakeholder beschouwd worden.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Menselijk technologisch en industrieel handelen heeft overal op aarde invloed, dus ook de natuur heeft een belang. De vraag is dan wel wie haar belangen naar voren brengt en verdedigt.",
+      "difficulty": 1,
+      "tags": [
+        "stakeholders"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q037",
+      "type": "truefalse",
+      "question": "Shareholders en stakeholders zijn volgens de prof synoniemen.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Shareholders (aandeelhouders) zijn de eigenaars van een bedrijf en vormen slechts één groep stakeholders. Stakeholders zijn iedereen met een belang: ook werknemers, klanten, omwonenden en de natuur.",
+      "difficulty": 1,
+      "tags": [
+        "stakeholders"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q038",
+      "type": "multiple",
+      "question": "Welke waarden noemt het boek als relevant in de casus **Gilbane Gold**? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Winstmaximalisatie"
+        },
+        {
+          "id": "b",
+          "text": "Privacy van de werknemers"
+        },
+        {
+          "id": "c",
+          "text": "Eerlijkheid (de waarheid spreken)"
+        },
+        {
+          "id": "d",
+          "text": "Loyaliteit aan het bedrijf"
+        },
+        {
+          "id": "e",
+          "text": "Volksgezondheid"
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "De lijst: volksgezondheid, zorg voor het milieu, publiek welzijn, eerlijkheid, loyaliteit aan het bedrijf en integriteit.",
+      "optionFeedback": {
+        "a": "Winst is hoogstens een instrumentele waarde en staat niet in de lijst. Wel wordt publiek welzijn genoemd.",
+        "b": "Privacy speelt in deze casus geen rol en staat niet in de lijst."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Gilbane Gold",
+        "waarden"
+      ],
+      "source": "Ethics ch. 5, p. 142"
+    },
+    {
+      "id": "h05-q039",
+      "type": "single",
+      "question": "Na het oplijsten van de waarden herformuleert het boek het probleem van Gilbane Gold: *'Wat moet David Jackson doen, gegeven enerzijds volksgezondheid, milieuzorg, eerlijkheid en integriteit, en anderzijds zijn loyaliteit aan het bedrijf en het belang van Z-Corp voor het publieke welzijn?'* Waarom is dit een betere formulering?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze maakt van het probleem een ja/nee-vraag, wat de evaluatie vereenvoudigt."
+        },
+        {
+          "id": "b",
+          "text": "Ze legt meer nadruk op de relevante morele waarden en focust niet op één mogelijke oplossing, zodat er ruimte is om creatief naar opties te zoeken."
+        },
+        {
+          "id": "c",
+          "text": "Ze is korter en daardoor eenvoudiger te beantwoorden."
+        },
+        {
+          "id": "d",
+          "text": "Ze laat het morele aspect weg, zodat het probleem objectiever wordt."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Dit toont het iteratieve karakter: de analyse van waarden in stap 2 verbetert de probleemformulering van stap 1 en opent de weg naar meer opties in stap 3.",
+      "optionFeedback": {
+        "a": "Het omgekeerde: de eerste formulering suggereerde een zwart-witstrategie; deze opent meer opties.",
+        "c": "Ze is net langer; de winst zit in de nadruk op waarden en de openheid voor opties.",
+        "d": "Het morele aspect staat er net explicieter in."
+      },
+      "difficulty": 3,
+      "tags": [
+        "probleemformulering",
+        "Gilbane Gold",
+        "iteratief"
+      ],
+      "source": "Ethics ch. 5, p. 142, 144–145"
+    },
+    {
+      "id": "h05-q040",
+      "type": "multiple",
+      "question": "Welke strategieën om **opties voor actie** te bedenken (stap 3) worden in de les en het boek genoemd? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Klokkenluiden, als uiterste middel."
+        },
+        {
+          "id": "b",
+          "text": "De coöperatiestrategie: alternatieven zoeken door stakeholders te raadplegen."
+        },
+        {
+          "id": "c",
+          "text": "Het breed reflexief evenwicht: de opties met principes en theorieën in evenwicht brengen."
+        },
+        {
+          "id": "d",
+          "text": "De gezond-verstandmethode: de opties afwegen in het licht van de dominante waarde."
+        },
+        {
+          "id": "e",
+          "text": "De zwart-witstrategie: doen we het of doen we het niet?"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Figuur 5.2 noemt bij fase 3: black-and-white strategy, creative middle way solutions, cooperation strategy en whistle blowing. De gezond-verstandmethode en het reflexief evenwicht horen bij stap 4 en 5.",
+      "optionFeedback": {
+        "c": "Dat is de methode van de reflectiestap (stap 5).",
+        "d": "Dat is een (informeel) kader om opties te evalueren in stap 4, geen strategie om ze te bedenken."
+      },
+      "difficulty": 1,
+      "tags": [
+        "opties voor actie"
+      ],
+      "source": "Les 5a, dia 8; Ethics ch. 5, p. 139, 143–144"
+    },
+    {
+      "id": "h05-q041",
+      "type": "single",
+      "question": "Wat is het probleem met de **zwart-witstrategie** bij complexe morele problemen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze houdt te veel rekening met stakeholders."
+        },
+        {
+          "id": "b",
+          "text": "Ze leidt altijd tot klokkenluiden."
+        },
+        {
+          "id": "c",
+          "text": "Ze is moreel verboden volgens de meeste gedragscodes."
+        },
+        {
+          "id": "d",
+          "text": "Ze beschouwt alleen 'de handeling stellen of niet' en negeert andere opties, terwijl opties in werkelijkheid vaak bedacht moeten worden."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De zwart-witstrategie kan nuttig zijn om het probleem te formuleren, maar is vaak te simplistisch. Door nieuwe opties te bedenken kan een schijnbaar onoplosbaar dilemma soms opgelost of minder dramatisch worden.",
+      "optionFeedback": {
+        "a": "Ze houdt eerder te weinig rekening met andere mogelijkheden.",
+        "b": "Klokkenluiden kan één van de twee opties zijn, maar dat is niet het kernprobleem.",
+        "c": "Ze is niet verboden; ze kan zelfs helpen om het probleem beter te begrijpen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "opties voor actie",
+        "zwart-witstrategie"
+      ],
+      "source": "Les 5a, dia 8; Ethics ch. 5, p. 143–144"
+    },
+    {
+      "id": "h05-q042",
+      "type": "truefalse",
+      "question": "Door nieuwe opties voor actie te bedenken, kan een schijnbaar onoplosbaar moreel dilemma soms opgelost of minder dramatisch gemaakt worden.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Daarom is creativiteit in stap 3 zo belangrijk: ze kan opties opleveren die schijnbaar botsende waarden overbruggen.",
+      "difficulty": 1,
+      "tags": [
+        "opties voor actie",
+        "creativiteit"
+      ],
+      "source": "Ethics ch. 5, p. 144"
+    },
+    {
+      "id": "h05-q043",
+      "type": "single",
+      "question": "Waarom noemt de prof ingenieurs bijzonder geschikt voor stap 3 (opties voor actie)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ingenieurs goed zijn in creatieve oplossingen bedenken; soms lost een kleine technische aanpassing tegelijk een groot ethisch probleem op."
+        },
+        {
+          "id": "b",
+          "text": "Omdat ingenieurs de ethische theorieën het best kennen."
+        },
+        {
+          "id": "c",
+          "text": "Omdat ingenieurs gewend zijn ja/nee-beslissingen te nemen."
+        },
+        {
+          "id": "d",
+          "text": "Omdat ingenieurs het laatste woord hebben in bedrijven."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Creatieve oplossingen betekent niet alleen technisch creatief, maar oplossingen die de verschillende waarden optimaal verzoenen. Bij de Ford Pinto had een andere technische oplossing bijvoorbeeld de veiligheid kunnen verhogen zonder het doel los te laten.",
+      "optionFeedback": {
+        "b": "Dat is niet het argument van de prof.",
+        "c": "Net het omgekeerde: de prof wil weg van zwart-witdenken.",
+        "d": "Dat klopt vaak niet, en het is ook niet het argument."
+      },
+      "difficulty": 2,
+      "tags": [
+        "opties voor actie",
+        "creativiteit"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q044",
+      "type": "multiple",
+      "question": "Welke voordelen van **samenwerking en overleg met stakeholders** (coöperatiestrategie) worden genoemd? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Door samen naar het probleem te kijken, kunnen creatieve oplossingen ontstaan die één persoon niet bedenkt."
+        },
+        {
+          "id": "b",
+          "text": "Het maakt een ethische evaluatie overbodig."
+        },
+        {
+          "id": "c",
+          "text": "Het garandeert dat iedereen het uiteindelijk eens is."
+        },
+        {
+          "id": "d",
+          "text": "Het kan leiden tot win-winsituaties waarin niemand er slechter van wordt."
+        },
+        {
+          "id": "e",
+          "text": "Het vergroot het draagvlak voor de beslissing."
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Beslissingen die door één persoon bedacht en genomen worden, zijn meestal niet de beste. Overleg levert inhoudelijk betere beslissingen op, vergroot het draagvlak en kan tot win-winsituaties leiden, al zijn die zelden vanzelfsprekend.",
+      "optionFeedback": {
+        "b": "Ook opties die uit overleg komen, moeten in stap 4 nog ethisch geëvalueerd worden.",
+        "c": "Er blijven altijd verschillen in moreel oordeel; overleg garandeert geen unanimiteit."
+      },
+      "difficulty": 2,
+      "tags": [
+        "opties voor actie",
+        "coöperatiestrategie"
+      ],
+      "source": "Les 5a, dia 8; Ethics ch. 5, p. 144; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q045",
+      "type": "multiple",
+      "question": "Welke uitspraken over **klokkenluiden** als optie in de ethische cyclus zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bedrijven moedigen het aan omdat het hun overlegorganen versterkt."
+        },
+        {
+          "id": "b",
+          "text": "Het kan nodig zijn als menselijke veiligheid of gezondheid op het spel staat en er geen andere opties meer zijn."
+        },
+        {
+          "id": "c",
+          "text": "Het is de beste eerste stap zodra je intern een probleem vaststelt."
+        },
+        {
+          "id": "d",
+          "text": "Het is een strategie die je pas als laatste redmiddel gebruikt."
+        },
+        {
+          "id": "e",
+          "text": "Het brengt meestal grote kosten mee, voor de werknemer én voor de organisatie."
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Klokkenluiden (tegen de wil van de werkgever naar de media of het publiek stappen) is een noodoplossing voor wanneer alle overleg uitgeput is. Het is lovenswaardig, maar kostelijk.",
+      "optionFeedback": {
+        "a": "Bedrijven zien het niet graag, omdat het overleg en samenwerking stopzet.",
+        "c": "Volgens de prof mag het zeker niet de eerste stap zijn; eerst zoek je intern naar oplossingen en overleg."
+      },
+      "difficulty": 2,
+      "tags": [
+        "klokkenluiden",
+        "opties voor actie"
+      ],
+      "source": "Les 5a, dia 8; Ethics ch. 5, p. 144; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q046",
+      "type": "multiple",
+      "question": "In Gilbane Gold stelt het boek, na de herformulering, extra opties voor naast klokkenluiden. Welke? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De productie bij Z-Corp eigenhandig stilleggen tot het probleem opgelost is."
+        },
+        {
+          "id": "b",
+          "text": "Een betere maar goedkope zuiveringsmethode ontwikkelen."
+        },
+        {
+          "id": "c",
+          "text": "Het afvalwater verder verdunnen zodat Z-Corp binnen de normen blijft."
+        },
+        {
+          "id": "d",
+          "text": "Mensen van de stedelijke waterzuivering contacteren om na te gaan hoe ernstig het probleem is."
+        },
+        {
+          "id": "e",
+          "text": "De beroepsvereniging van ingenieurs om advies en hulp vragen."
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "De meeste van deze opties gebruiken de coöperatiestrategie. De vierde is vooral relevant omdat de feiten over de capaciteit van de waterzuivering betwist zijn.",
+      "optionFeedback": {
+        "a": "Die optie noemt het boek niet, en een jonge ingenieur heeft daar ook de bevoegdheid niet voor.",
+        "c": "Dat is net de 'maas in de wet' die het probleem veroorzaakt, geen moreel antwoord erop."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Gilbane Gold",
+        "opties voor actie"
+      ],
+      "source": "Ethics ch. 5, p. 144–145"
+    },
+    {
+      "id": "h05-q047",
+      "type": "single",
+      "question": "Waarom is klokkenluiden in de casus **Highway Safety** (verkeerslichten op kruispunt A of B) volgens het boek niet echt relevant?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de utilitaristische analyse al een duidelijk antwoord geeft."
+        },
+        {
+          "id": "b",
+          "text": "Omdat er geen verborgen misbruik is dat aan het licht gebracht moet worden."
+        },
+        {
+          "id": "c",
+          "text": "Omdat klokkenluiden in de publieke sector verboden is."
+        },
+        {
+          "id": "d",
+          "text": "Omdat David Weber te jong is om klokkenluider te worden."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Klokkenluiden heeft pas zin als er een verborgen misstand is. In de Highway-casus gaat het om een open keuze tussen twee investeringen.",
+      "optionFeedback": {
+        "a": "Het antwoord van één theorie maakt een optie niet irrelevant; het gaat om de afwezigheid van verborgen misbruik.",
+        "c": "Dat beweert het boek niet.",
+        "d": "Leeftijd speelt geen rol."
+      },
+      "difficulty": 2,
+      "tags": [
+        "klokkenluiden",
+        "Highway Safety"
+      ],
+      "source": "Ethics ch. 5, p. 151"
+    },
+    {
+      "id": "h05-q048",
+      "type": "single",
+      "question": "Whitbeck merkt op dat de Highway-casus voorgesteld wordt als een gedwongen keuze tussen kruispunt A en B. Welk alternatief noemt ze?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het geld teruggeven aan de belastingbetaler."
+        },
+        {
+          "id": "b",
+          "text": "Verkeersborden plaatsen op beide kruispunten in plaats van verkeerslichten op één ervan."
+        },
+        {
+          "id": "c",
+          "text": "Een sneeuwploeg kopen met het geld."
+        },
+        {
+          "id": "d",
+          "text": "Een loting houden tussen beide kruispunten."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Dit illustreert de kritiek op de zwart-witstrategie: in werkelijkheid zijn er vaak veel meer keuzes dan de twee die in de casus voorgesteld worden.",
+      "optionFeedback": {
+        "a": "Dat alternatief noemt Whitbeck niet.",
+        "c": "De sneeuwploeg was net vertraagd; daardoor kwam het geld vrij.",
+        "d": "Dat is geen alternatief uit het boek."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Highway Safety",
+        "zwart-witstrategie"
+      ],
+      "source": "Ethics ch. 5, p. 151"
+    },
+    {
+      "id": "h05-q049",
+      "type": "multiple",
+      "question": "Welke kaders gebruik je in de **ethische evaluatie** (stap 4) om de morele aanvaardbaarheid van opties te toetsen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ethische theorieën zoals utilitarisme, Kants theorie en deugdethiek (formeel kader)"
+        },
+        {
+          "id": "b",
+          "text": "De stakeholderanalyse"
+        },
+        {
+          "id": "c",
+          "text": "Intuïtie (informeel kader)"
+        },
+        {
+          "id": "d",
+          "text": "Gedragscodes (formeel kader)"
+        },
+        {
+          "id": "e",
+          "text": "Het breed reflexief evenwicht"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Dia 9: formele kaders (gedragscodes en ethische theorieën) en informele kaders (intuïtie en gezond verstand).",
+      "optionFeedback": {
+        "b": "De stakeholders breng je in kaart in stap 2; ze zijn geen evaluatiekader.",
+        "e": "Dat is de methode van stap 5 (reflectie), waarin je de uitkomsten van de kaders tegen elkaar afweegt."
+      },
+      "difficulty": 1,
+      "tags": [
+        "ethische evaluatie"
+      ],
+      "source": "Les 5a, dia 9; Ethics ch. 5, p. 145"
+    },
+    {
+      "id": "h05-q050",
+      "type": "single",
+      "question": "Welke combinatie hoort volledig bij de **informele** kaders van de ethische evaluatie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gedragscodes en intuïtie"
+        },
+        {
+          "id": "b",
+          "text": "Deugdethiek en zorgethiek"
+        },
+        {
+          "id": "c",
+          "text": "Utilitarisme en gezond verstand"
+        },
+        {
+          "id": "d",
+          "text": "Intuïtie en gezond verstand"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Formeel = gedragscodes en ethische theorieën. Informeel = intuïtie en gezond verstand.",
+      "optionFeedback": {
+        "a": "Gedragscodes zijn een formeel kader.",
+        "b": "Dat zijn allebei ethische theorieën, dus formele kaders.",
+        "c": "Utilitarisme is een ethische theorie en dus een formeel kader."
+      },
+      "difficulty": 1,
+      "tags": [
+        "ethische evaluatie"
+      ],
+      "source": "Les 5a, dia 9; Ethics ch. 5, p. 145"
+    },
+    {
+      "id": "h05-q051",
+      "type": "single",
+      "question": "Wat houdt het **intuïtionistische kader** in de ethische evaluatie in?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je geeft aan welke optie volgens jou intuïtief het meest aanvaardbaar is en je formuleert argumenten voor die uitspraak."
+        },
+        {
+          "id": "b",
+          "text": "Je volgt je buikgevoel zonder het te verantwoorden."
+        },
+        {
+          "id": "c",
+          "text": "Je weegt de opties af in het licht van de relevante waarden en kiest de dominante waarde."
+        },
+        {
+          "id": "d",
+          "text": "Je laat een ethische commissie de knoop doorhakken."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Het intuïtionistische kader is eenvoudig: geef aan wat intuïtief het meest aanvaardbaar is en onderbouw dat met argumenten.",
+      "optionFeedback": {
+        "b": "Ook binnen het intuïtionistische kader moet je argumenten formuleren.",
+        "c": "Dat is de gezond-verstandmethode.",
+        "d": "Dat is geen omschrijving van het intuïtionistische kader."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ethische evaluatie",
+        "intuïtie"
+      ],
+      "source": "Ethics ch. 5, p. 145"
+    },
+    {
+      "id": "h05-q052",
+      "type": "single",
+      "question": "Wat houdt de **gezond-verstandmethode** (common sense method) in?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je weegt de opties af in het licht van de relevante waarden, bepaalt welke waarde dominant is en kiest de optie die die waarde het best dient."
+        },
+        {
+          "id": "b",
+          "text": "Je kiest wat de meerderheid van de bevolking zou kiezen."
+        },
+        {
+          "id": "c",
+          "text": "Je maakt een kosten-batenanalyse in geld."
+        },
+        {
+          "id": "d",
+          "text": "Je past de categorische imperatief toe op elke optie."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Bij de gezond-verstandmethode zoek je de waarde die echt op het spel staat (bv. publieke veiligheid eerder dan winst) en kies je de optie die die dominante waarde het best realiseert.",
+      "optionFeedback": {
+        "b": "Of veel mensen een waarde belangrijk vinden, is één vuistregel om de dominante waarde te bepalen, maar niet de methode zelf.",
+        "c": "Dat is een utilitaristische analyse.",
+        "d": "Dat is het Kantiaanse kader, een formeel kader."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ethische evaluatie",
+        "gezond verstand",
+        "dominante waarde"
+      ],
+      "source": "Ethics ch. 5, p. 145"
+    },
+    {
+      "id": "h05-q053",
+      "type": "multiple",
+      "question": "Welke vuistregels geeft het boek om te bepalen welke waarde **dominant** is? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dominante waarden zijn meestal intrinsieke waarden en niet louter instrumentele waarden."
+        },
+        {
+          "id": "b",
+          "text": "De waarde die het makkelijkst te meten is, is dominant."
+        },
+        {
+          "id": "c",
+          "text": "De waarde van de stakeholder met de meeste macht is dominant."
+        },
+        {
+          "id": "d",
+          "text": "Als meer mensen een waarde belangrijk vinden, is ze waarschijnlijker dominant."
+        }
+      ],
+      "correct": [
+        "a",
+        "d"
+      ],
+      "explanation": "Twee richtlijnen (naar Brady): dominante waarden zijn meestal intrinsiek en niet instrumenteel, en een waarde die meer mensen belangrijk vinden, is waarschijnlijker dominant.",
+      "optionFeedback": {
+        "b": "Meetbaarheid is geen criterium uit het boek.",
+        "c": "Macht bepaalt niet welke waarde dominant is; Habermas zou net zeggen dat macht geen rol mag spelen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "dominante waarde",
+        "intrinsieke waarde"
+      ],
+      "source": "Ethics ch. 5, p. 145"
+    },
+    {
+      "id": "h05-q054",
+      "type": "single",
+      "question": "Wat is het verschil tussen een **intrinsieke** en een **instrumentele** waarde?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een instrumentele waarde is altijd een onwaarde."
+        },
+        {
+          "id": "b",
+          "text": "Een intrinsieke waarde is persoonlijk; een instrumentele waarde is gedeeld door de samenleving."
+        },
+        {
+          "id": "c",
+          "text": "Een intrinsieke waarde is goed op zichzelf; een instrumentele waarde is goed omdat ze helpt iets anders te realiseren."
+        },
+        {
+          "id": "d",
+          "text": "Een intrinsieke waarde is wettelijk vastgelegd; een instrumentele niet."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Intrinsieke waarden zijn goed op zichzelf (bv. gezondheid, veiligheid). Instrumentele waarden zijn goed als middel (bv. geld verdienen). Bij een afweging krijgen intrinsieke waarden meestal voorrang.",
+      "optionFeedback": {
+        "a": "Instrumentele waarden zoals geld verdienen zijn wel degelijk waarden, alleen wegen ze minder zwaar.",
+        "b": "Het onderscheid gaat over goed-op-zich versus goed-als-middel, niet over persoonlijk versus gedeeld.",
+        "d": "Wettelijke verankering heeft niets met dit onderscheid te maken."
+      },
+      "difficulty": 1,
+      "tags": [
+        "intrinsieke waarde",
+        "instrumentele waarde"
+      ],
+      "source": "Les 5a, dia 9; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q055",
+      "type": "multiple",
+      "question": "Een ingenieur moet in de ethische evaluatie kiezen tussen een goedkoper ontwerp (meer winst voor de aandeelhouders) en een veiliger ontwerp. Welke redeneringen sluiten aan bij de richtlijnen uit de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Winst is een onwaarde en speelt dus geen enkele rol in de afweging."
+        },
+        {
+          "id": "b",
+          "text": "Kies de optie die de belangrijkste waarde in deze situatie het best beschermt."
+        },
+        {
+          "id": "c",
+          "text": "Veiligheid en gezondheid zijn intrinsieke waarden en wegen daarom meestal zwaarder dan winst."
+        },
+        {
+          "id": "d",
+          "text": "Omdat de aandeelhouders eigenaar zijn, gaat hun belang altijd voor."
+        },
+        {
+          "id": "e",
+          "text": "Winst is geen onwaarde, maar een instrumentele waarde die in de afweging minder zwaar weegt."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "Volgens dia 9 kies je acties die de belangrijkste waarde beschermen, meestal de intrinsieke. Zo ontstaat een soort hiërarchie van waarden: veiligheid boven winst, zonder dat winst onbelangrijk wordt.",
+      "optionFeedback": {
+        "a": "De prof zegt uitdrukkelijk dat geld verdienen een waarde is, alleen een instrumentele.",
+        "d": "Aandeelhouders zijn maar één groep stakeholders; hun financieel belang is instrumenteel."
+      },
+      "difficulty": 3,
+      "tags": [
+        "intrinsieke waarde",
+        "ethische evaluatie",
+        "toepassing"
+      ],
+      "source": "Les 5a, dia 9; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q056",
+      "type": "truefalse",
+      "question": "Volgens het boek leiden de verschillende ethische kaders in stap 4 normaal gezien tot dezelfde aanbevolen optie.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Verschillende kaders kunnen in een situatie verschillende opties aanbevelen. Juist daarom is er nog een reflectiestap (stap 5) nodig.",
+      "difficulty": 1,
+      "tags": [
+        "ethische evaluatie",
+        "reflectie"
+      ],
+      "source": "Ethics ch. 5, p. 145–146"
+    },
+    {
+      "id": "h05-q057",
+      "type": "single",
+      "question": "Casus Jasmine: ze krijgt extra bouwinspecteurs als ze bepaalde gebouwen volgens de oudere, minder strenge regels laat keuren. Wat zegt een **Kantiaanse** analyse volgens het boek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jasmine moet de beslissing aan de stakeholders overlaten."
+        },
+        {
+          "id": "b",
+          "text": "Jasmine moet akkoord gaan, want met meer inspecteurs worden in totaal meer gebouwen gekeurd."
+        },
+        {
+          "id": "c",
+          "text": "De maxime 'pas minder strenge regels toe als je onder druk staat' kan niet universeel gelden; dan worden regels en het beroep van inspecteur zinloos. Jasmine moet dus weigeren."
+        },
+        {
+          "id": "d",
+          "text": "Jasmine moet akkoord gaan, want een deugdzame directeur is loyaal aan de voorzitter."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Volgens de universaliseerbaarheidstest kan de maxime niet algemeen gelden: als iedereen regels aanpast onder druk, worden regels betekenisloos. Voor Kant zijn de werkelijke gevolgen hier irrelevant.",
+      "optionFeedback": {
+        "a": "Dat is geen Kantiaanse redenering.",
+        "b": "Dat is de handelingsutilitaristische redenering, niet de Kantiaanse.",
+        "d": "Het boek geeft in deze casus geen deugdethische analyse, en loyaliteit is niet het argument."
+      },
+      "difficulty": 3,
+      "tags": [
+        "ethische evaluatie",
+        "Kant",
+        "casus Jasmine"
+      ],
+      "source": "Ethics ch. 5, p. 146"
+    },
+    {
+      "id": "h05-q058",
+      "type": "single",
+      "question": "In dezelfde casus Jasmine: wat is het belangrijkste verschil tussen de Kantiaanse en de utilitaristische benadering, volgens het boek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het utilitarisme houdt geen rekening met de veiligheid van gebouwen."
+        },
+        {
+          "id": "b",
+          "text": "Beide komen tot dezelfde conclusie, maar met andere argumenten."
+        },
+        {
+          "id": "c",
+          "text": "Voor Kant telt enkel het welzijn van Jasmine; voor het utilitarisme het welzijn van iedereen."
+        },
+        {
+          "id": "d",
+          "text": "Voor Kant zijn de werkelijke gevolgen van haar handeling irrelevant; voor het utilitarisme zijn ze net doorslaggevend."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De casus toont hoe verschillende kaders botsen: het handelingsutilitarisme zegt 'akkoord gaan' (meer inspecteurs, betere resultaten), Kant zegt 'weigeren' (de maxime is niet universaliseerbaar).",
+      "optionFeedback": {
+        "a": "Het utilitarisme houdt er wel rekening mee: met meer inspecteurs kunnen meer gebouwen gekeurd worden.",
+        "b": "Ze komen tot tegengestelde conclusies: Kant zegt weigeren, het handelingsutilitarisme zegt akkoord gaan.",
+        "c": "Kant gaat uit van universaliseerbare plichten, niet van het welzijn van Jasmine."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ethische evaluatie",
+        "casus Jasmine",
+        "utilitarisme"
+      ],
+      "source": "Ethics ch. 5, p. 146"
+    },
+    {
+      "id": "h05-q059",
+      "type": "single",
+      "question": "Welke observatie maakt de prof over de rol van formele en informele kaders in echte ethische commissies?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mensen hebben vaak al een intuïtieve voorkeur en zoeken daarna in de formele kaders argumenten om die positie te onderbouwen."
+        },
+        {
+          "id": "b",
+          "text": "In commissies worden enkel formele kaders gebruikt; intuïtie wordt uitgesloten."
+        },
+        {
+          "id": "c",
+          "text": "Formele kaders maken de persoonlijke achtergrond van leden irrelevant."
+        },
+        {
+          "id": "d",
+          "text": "Intuïties spelen in commissies alleen mee bij medische beslissingen."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Het intuïtieve aanvoelen, of zelfs het geweten, is vaak richtinggevend: wie mensen kent, kan voorspellen wat ze zullen zeggen. Het is niet onbelangrijk om dat mee te nemen.",
+      "optionFeedback": {
+        "b": "Volgens de prof zijn informele kaders vaak net richtinggevend.",
+        "c": "Volgens de prof spreken mensen net vanuit hun eigen achtergrond en geweten.",
+        "d": "De prof beperkt dit niet tot medische beslissingen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ethische evaluatie",
+        "intuïtie"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q060",
+      "type": "single",
+      "question": "Welke observatie maakt de prof over hoe ziekenhuizen met ethische vragen omgaan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze laten ethische beslissingen volledig over aan de behandelende arts."
+        },
+        {
+          "id": "b",
+          "text": "Ze werken met één ethicus die het laatste woord heeft."
+        },
+        {
+          "id": "c",
+          "text": "Ze vermijden formele procedures om flexibel te blijven."
+        },
+        {
+          "id": "d",
+          "text": "Ze leggen ethische vragen voor aan een ethische commissie en niet aan één ethisch expert, wat erop wijst dat we collectieve beslissingen kwalitatiever vinden."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Dit voorbeeld leidt naar het collectieve morele gesprek: blijkbaar vinden we collectief genomen ethische beslissingen beter dan individuele.",
+      "optionFeedback": {
+        "a": "Net niet: er is een commissie.",
+        "b": "Volgens de prof gebeurt dat net niet: men spreekt van een ethische commissie, niet van een ethisch expert.",
+        "c": "Commissies proberen net procedures te formaliseren."
+      },
+      "difficulty": 2,
+      "tags": [
+        "collectief moreel gesprek"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q061",
+      "type": "single",
+      "question": "Welke benadering stellen de auteurs voor in de **reflectiestap** (stap 5)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De kosten-batenanalyse"
+        },
+        {
+          "id": "b",
+          "text": "De gulden middenweg"
+        },
+        {
+          "id": "c",
+          "text": "De overlappende consensus"
+        },
+        {
+          "id": "d",
+          "text": "Het breed reflexief evenwicht (wide reflective equilibrium)"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De reflectiestap gebruikt de methode van het breed reflexief evenwicht (Daniels): de verschillende oordelen worden tegen elkaar afgewogen en met elkaar in evenwicht gebracht.",
+      "optionFeedback": {
+        "a": "Dat is een utilitaristisch hulpmiddel in de ethische evaluatie.",
+        "b": "Dat is een begrip uit de deugdethiek van Aristoteles.",
+        "c": "Dat is een begrip van Rawls voor het collectieve gesprek, niet de methode van de reflectiestap."
+      },
+      "difficulty": 1,
+      "tags": [
+        "reflectie",
+        "breed reflexief evenwicht"
+      ],
+      "source": "Les 5a, dia 10; Ethics ch. 5, p. 146"
+    },
+    {
+      "id": "h05-q062",
+      "type": "multiple",
+      "question": "Welke drie soorten morele overtuigingen probeert het **breed reflexief evenwicht** coherent te maken? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De belangen van de stakeholders"
+        },
+        {
+          "id": "b",
+          "text": "Wettelijke bepalingen"
+        },
+        {
+          "id": "c",
+          "text": "Morele principes"
+        },
+        {
+          "id": "d",
+          "text": "Weloverwogen morele oordelen (over concrete gevallen)"
+        },
+        {
+          "id": "e",
+          "text": "Achtergrondtheorieën"
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Het breed reflexief evenwicht zoekt coherentie tussen 1) weloverwogen morele oordelen, 2) morele principes en 3) achtergrondtheorieën. Op de slide: morele acties, morele principes, achterliggende theorieën.",
+      "optionFeedback": {
+        "a": "Belangen komen in de analyse; ze zijn geen laag van het reflexief evenwicht.",
+        "b": "De wet is geen van de drie lagen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "breed reflexief evenwicht"
+      ],
+      "source": "Les 5a, dia 10; Ethics ch. 5, p. 146–147"
+    },
+    {
+      "id": "h05-q063",
+      "type": "single",
+      "question": "Waarom is het opnemen van **achtergrondtheorieën** zo belangrijk in het breed reflexief evenwicht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat achtergrondtheorieën enkel ethische theorieën zijn, en die zijn objectief."
+        },
+        {
+          "id": "b",
+          "text": "Omdat achtergrondtheorieën altijd voorrang krijgen op intuïties."
+        },
+        {
+          "id": "c",
+          "text": "Ze verhinderen dat je gewoon de principes kiest die toevallig bij je oordelen passen, omdat die theorieën ook op andere gevallen van toepassing zijn."
+        },
+        {
+          "id": "d",
+          "text": "Omdat ze het reflectieproces korter maken."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Omdat theorieën ook voor andere gevallen gelden, raken je oordelen met elkaar verbonden. Zo word je gedwongen ze kritisch te onderzoeken en coherentie te zoeken over alle lagen heen.",
+      "optionFeedback": {
+        "a": "Achtergrondtheorieën omvatten ook psychologische en sociologische theorieën.",
+        "b": "Er is geen vaste voorrang; het gaat om coherentie, en soms herzie je net een theorie.",
+        "d": "Ze maken het net breder en grondiger."
+      },
+      "difficulty": 3,
+      "tags": [
+        "breed reflexief evenwicht"
+      ],
+      "source": "Ethics ch. 5, p. 147"
+    },
+    {
+      "id": "h05-q064",
+      "type": "truefalse",
+      "question": "De achtergrondtheorieën in het breed reflexief evenwicht omvatten enkel ethische theorieën.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Ze omvatten ook andere relevante theorieën, zoals psychologische en sociologische theorieën over de mens.",
+      "difficulty": 2,
+      "tags": [
+        "breed reflexief evenwicht"
+      ],
+      "source": "Ethics ch. 5, p. 147"
+    },
+    {
+      "id": "h05-q065",
+      "type": "multiple",
+      "question": "Welke uitspraken over de **reflectiestap** zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je zoekt een overlappende consensus met alle stakeholders."
+        },
+        {
+          "id": "b",
+          "text": "Je gaat na hoe de uitkomst zich verhoudt tot je initiële intuïtie, en waarom."
+        },
+        {
+          "id": "c",
+          "text": "Je overweegt alle mogelijke kaders, zodat de beslissing niet van één benadering afhangt."
+        },
+        {
+          "id": "d",
+          "text": "Na de reflectie is itereren niet meer toegestaan; de beslissing ligt definitief vast."
+        },
+        {
+          "id": "e",
+          "text": "Centraal staat argumenteren, zowel op het niveau van de ethische theorieën als op het niveau van de concrete situatie."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "Dia 10: breed reflexief evenwicht, alle kaders overwegen, argumenteren op twee niveaus, de relatie met de initiële intuïtie en de vraag of alle moreel relevante aspecten behandeld zijn. De prof noemt het een soort kwaliteitscontrole.",
+      "optionFeedback": {
+        "a": "Overlappende consensus (Rawls) hoort bij het collectieve morele gesprek; de reflectiestap is in de eerste plaats een individueel oordeel.",
+        "d": "De cyclus blijft iteratief; de keuze kan bovendien nog herzien worden in gesprek met anderen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "reflectie"
+      ],
+      "source": "Les 5a, dia 10; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q066",
+      "type": "single",
+      "question": "Op welke twee **niveaus** kun je volgens het boek argumenten voor of tegen ethische kaders aanvoeren in de reflectiestap?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Algemene kritiek op de ethische kaders, en kritiek in het licht van de concrete situatie."
+        },
+        {
+          "id": "b",
+          "text": "Het juridische en het morele niveau."
+        },
+        {
+          "id": "c",
+          "text": "Het individuele en het collectieve niveau."
+        },
+        {
+          "id": "d",
+          "text": "Het niveau van feiten en het niveau van waarden."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Niveau 1: bekende algemene kritiek (bv. het utilitarisme negeert plichten en rechten, de deontologie negeert gevolgen). Niveau 2: is die kritiek relevant in deze concrete situatie?",
+      "optionFeedback": {
+        "b": "Dat is geen onderscheid uit dit hoofdstuk.",
+        "c": "Dat onderscheid speelt bij het morele gesprek, niet bij de twee niveaus van argumentatie.",
+        "d": "Feiten en waarden komen in de analyse; de twee niveaus in de reflectie gaan over kritiek op kaders."
+      },
+      "difficulty": 2,
+      "tags": [
+        "reflectie",
+        "argumentatie"
+      ],
+      "source": "Ethics ch. 5, p. 147"
+    },
+    {
+      "id": "h05-q067",
+      "type": "single",
+      "question": "Een bekende algemene kritiek op het utiliteitsbeginsel is dat het verdelingskwesties negeert. Wanneer is die kritiek volgens het boek **minder relevant**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als het om een publieke investering gaat."
+        },
+        {
+          "id": "b",
+          "text": "Nooit; algemene kritiek is altijd even relevant."
+        },
+        {
+          "id": "c",
+          "text": "Als de verschillende opties in de concrete situatie nauwelijks verdelingseffecten hebben."
+        },
+        {
+          "id": "d",
+          "text": "Als de meerderheid van de stakeholders voor de utilitaristische optie is."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Dit is het tweede niveau van argumentatie: je bekijkt of een algemene kritiek op een theorie in deze specifieke situatie echt opgaat.",
+      "optionFeedback": {
+        "a": "Het type investering is niet het criterium.",
+        "b": "Het boek zegt net dat een algemene kritiek in een concreet geval weinig relevant kan zijn.",
+        "d": "Steun van de meerderheid maakt de kritiek niet minder relevant."
+      },
+      "difficulty": 3,
+      "tags": [
+        "reflectie",
+        "argumentatie",
+        "utilitarisme"
+      ],
+      "source": "Ethics ch. 5, p. 147"
+    },
+    {
+      "id": "h05-q068",
+      "type": "multiple",
+      "question": "Welke **reflectievragen** stelt het boek voor op het niveau van de concrete situatie? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Welk ethisch kader levert de meest winstgevende optie op?"
+        },
+        {
+          "id": "b",
+          "text": "Slaagt een ethisch kader erin de moreel relevante kenmerken van de situatie te selecteren, of mist het er?"
+        },
+        {
+          "id": "c",
+          "text": "Geeft een ethisch kader redenen die mijn intuïtieve mening ondersteunen? Zo niet, heb ik andere redenen, of moet ik mijn mening herzien?"
+        },
+        {
+          "id": "d",
+          "text": "Welke stakeholder heeft de meeste invloed op de beslissing?"
+        }
+      ],
+      "correct": [
+        "b",
+        "c"
+      ],
+      "explanation": "De twee vragen gaan over de verhouding tussen kader en intuïtie, en over de vraag of het kader de moreel relevante kenmerken van de situatie vat.",
+      "optionFeedback": {
+        "a": "Winstgevendheid is geen reflectiecriterium.",
+        "d": "Invloed van stakeholders is geen reflectievraag uit het boek."
+      },
+      "difficulty": 2,
+      "tags": [
+        "reflectie"
+      ],
+      "source": "Ethics ch. 5, p. 147"
+    },
+    {
+      "id": "h05-q069",
+      "type": "single",
+      "question": "Wat is het **resultaat** van de reflectiestap (stap 5)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een consensus tussen alle betrokken partijen."
+        },
+        {
+          "id": "b",
+          "text": "Een keuze voor één van de handelingsopties, die beargumenteerd kan worden in relatie tot de verschillende ethische kaders."
+        },
+        {
+          "id": "c",
+          "text": "Een lijst van alle stakeholders en hun belangen."
+        },
+        {
+          "id": "d",
+          "text": "Een nieuwe gedragscode voor het bedrijf."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De reflectie leidt tot een goed beargumenteerde keuze. Die keuze kan wel voorlopig zijn en herzien worden in gesprek met anderen.",
+      "optionFeedback": {
+        "a": "De cyclus focust op het individuele oordeel; consensus hoort bij het collectieve gesprek.",
+        "c": "Dat is het resultaat van de analyse (stap 2).",
+        "d": "Dat is geen doel van de reflectiestap."
+      },
+      "difficulty": 1,
+      "tags": [
+        "reflectie"
+      ],
+      "source": "Ethics ch. 5, p. 147, 155"
+    },
+    {
+      "id": "h05-q070",
+      "type": "single",
+      "question": "Volgens het boek gaat het bij het breed reflexief evenwicht niet zozeer om het evenwicht zelf. Waar gaat het dan wel om?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Om de theorie te vinden die het vaakst gelijk heeft."
+        },
+        {
+          "id": "b",
+          "text": "Om je initiële intuïtie zo goed mogelijk te bevestigen."
+        },
+        {
+          "id": "c",
+          "text": "Om alle stakeholders tevreden te stellen."
+        },
+        {
+          "id": "d",
+          "text": "Om argumenteren voor en tegen verschillende kaders, om zo tot een conclusie te komen die geen enkel kader afzonderlijk zou opleveren."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Volgens de auteurs gaat het om het afwegen van argumenten voor en tegen de kaders, waardoor je een bredere en systematischere overweging maakt.",
+      "optionFeedback": {
+        "a": "Het doel is niet één winnende theorie te vinden.",
+        "b": "Je intuïtie kan net herzien worden.",
+        "c": "Stakeholdertevredenheid is niet het doel van de reflectie."
+      },
+      "difficulty": 2,
+      "tags": [
+        "breed reflexief evenwicht"
+      ],
+      "source": "Ethics ch. 5, p. 147"
+    },
+    {
+      "id": "h05-q071",
+      "type": "single",
+      "question": "In de casus **Highway Safety** heeft David $50 000 voor verkeerslichten op kruispunt A (stad, druk) of B (platteland, rustiger). Welk kruispunt verkiest de **utilitaristische** kosten-batenanalyse?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kruispunt A, en die uitkomst is robuust voor alle prijsschema's."
+        },
+        {
+          "id": "b",
+          "text": "Kruispunt B, maar alleen met het prijsschema van de NHTSA."
+        },
+        {
+          "id": "c",
+          "text": "Geen van beide, omdat de kosten niet binnen een jaar worden terugverdiend."
+        },
+        {
+          "id": "d",
+          "text": "Kruispunt B, omdat het risico per voertuig daar hoger is."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Met alle prijsschema's heeft A het grootste bruto- en nettovoordeel. B zou alleen beter scoren als je mensenlevens negatief zou wegen.",
+      "optionFeedback": {
+        "b": "In alle schema's scoort A beter.",
+        "c": "Volgens de NSC- en NHTSA-schema's worden de kosten wel binnen een jaar terugverdiend.",
+        "d": "Dat is de redenering vanuit eerlijkheid (Kant), niet de utilitaristische."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Highway Safety",
+        "utilitarisme"
+      ],
+      "source": "Ethics ch. 5, p. 152–153"
+    },
+    {
+      "id": "h05-q072",
+      "type": "single",
+      "question": "Waarom zou een **Kantiaanse** benadering in de Highway-casus eerder voor kruispunt B pleiten?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vanuit het gelijkheidspostulaat heeft iedereen recht op hetzelfde beschermingsniveau, en het individuele risico per voertuig is op B hoger."
+        },
+        {
+          "id": "b",
+          "text": "Omdat de tweede categorische imperatief verbiedt mensen op A als middel te gebruiken."
+        },
+        {
+          "id": "c",
+          "text": "Omdat B goedkoper is."
+        },
+        {
+          "id": "d",
+          "text": "Omdat op B in absolute aantallen meer doden vallen."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Kants eerste categorische imperatief impliceert het gelijkheidspostulaat: personen met gelijke zorg en respect behandelen. Wie B nadert, loopt een hoger risico; voor B kiezen vermindert die ongelijkheid.",
+      "optionFeedback": {
+        "b": "Het boek zegt net dat de tweede imperatief moeilijk toe te passen is in deze casus.",
+        "c": "Beide projecten kosten $50 000.",
+        "d": "Op A vallen in absolute aantallen meer doden (2 tegenover 1 per jaar)."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Highway Safety",
+        "Kant"
+      ],
+      "source": "Ethics ch. 5, p. 152"
+    },
+    {
+      "id": "h05-q073",
+      "type": "single",
+      "question": "Wat toont de **gezond-verstandmethode** in de Highway-casus volgens het boek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze kiest eenduidig voor A, omdat veiligheid de dominante waarde is."
+        },
+        {
+          "id": "b",
+          "text": "Ze geeft geen eenduidig antwoord, maar benadrukt dat het afhangt van hoe je de dominante waarde 'veiligheid' interpreteert: in absolute of relatieve aantallen."
+        },
+        {
+          "id": "c",
+          "text": "Ze stelt dat de beslissing niet bij David hoort."
+        },
+        {
+          "id": "d",
+          "text": "Ze kiest eenduidig voor B, omdat eerlijkheid dominant is."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Wie veiligheid absoluut interpreteert (meeste levens gered), kiest A; wie relatief rekent (per voertuig), kiest B. Je moet dus argumenten zoeken voor je interpretatie.",
+      "optionFeedback": {
+        "a": "Met een relatieve interpretatie van veiligheid kom je bij B uit.",
+        "c": "Dat komt naar voren uit de deugdethiek en de beroepscode, niet uit het gezond verstand.",
+        "d": "Het boek neemt veiligheid als dominante waarde, niet eerlijkheid."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Highway Safety",
+        "gezond verstand"
+      ],
+      "source": "Ethics ch. 5, p. 151"
+    },
+    {
+      "id": "h05-q074",
+      "type": "multiple",
+      "question": "Welke inzichten levert het boek op uit de deugdethiek en de beroepscode in de Highway-casus? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een deugdzame ingenieur zou zich kunnen afvragen of het wel wenselijk is dat David deze keuze zelf maakt."
+        },
+        {
+          "id": "b",
+          "text": "De beroepscode verplicht David om voor kruispunt A te kiezen."
+        },
+        {
+          "id": "c",
+          "text": "Volgens de NSPE-code werken ingenieurs enkel binnen hun competentie, en de keuze tussen de locaties vraagt ook morele competentie."
+        },
+        {
+          "id": "d",
+          "text": "David zou de overheid volledig kunnen informeren, zodat zij een bewuste keuze maakt."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Deze kaders leiden tot een herformulering van het probleem ('Is dit wel Davids beslissing?'), wat het iteratieve karakter van de cyclus illustreert.",
+      "optionFeedback": {
+        "b": "De code zegt niets over A of B; ze gaat over het werken binnen je competentie."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Highway Safety",
+        "deugdethiek",
+        "gedragscodes"
+      ],
+      "source": "Ethics ch. 5, p. 152–153"
+    },
+    {
+      "id": "h05-q075",
+      "type": "single",
+      "question": "Iemand vindt kruispunt A het best (a), op basis van 'het grootste geluk voor het grootste aantal' (b) en het utilitarisme (c). Het utilitarisme impliceert ook dat je mensenlevens in geld kunt uitdrukken (d), maar die persoon verwerpt d. Hoe kan die persoon het evenwicht herstellen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Op verschillende manieren: bv. d toch aanvaarden, een andere theorie zoeken die a rechtvaardigt zonder d, of een theorie aannemen die beter past bij het oordeel over mensenlevens en zo misschien a herzien."
+        },
+        {
+          "id": "b",
+          "text": "Enkel door a op te geven, want een oordeel over een concreet geval moet altijd wijken voor een theorie."
+        },
+        {
+          "id": "c",
+          "text": "Door de keuze aan de stakeholders over te laten."
+        },
+        {
+          "id": "d",
+          "text": "Door de incoherentie te negeren, want coherentie is niet belangrijk."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Het boek geeft meerdere uitwegen. Waar het om gaat, is dat het streven naar evenwicht je dwingt tot een bredere en systematischere overweging, met een reeks argumenten en redenen.",
+      "optionFeedback": {
+        "b": "In het breed reflexief evenwicht heeft geen laag automatisch voorrang; je kunt op elk niveau herzien.",
+        "c": "Dat lost de incoherentie in je eigen overtuigingen niet op.",
+        "d": "Coherentie tussen de lagen is net het doel van het reflexief evenwicht."
+      },
+      "difficulty": 3,
+      "tags": [
+        "breed reflexief evenwicht",
+        "Highway Safety"
+      ],
+      "source": "Ethics ch. 5, p. 154–155"
+    },
+    {
+      "id": "h05-q076",
+      "type": "truefalse",
+      "question": "In de Highway-casus toont het boek aan dat enkel het Kantiaanse kader toepassen, zonder rekening te houden met de algemene veiligheid of het publieke nut, weinig zin heeft.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Eerlijkheid opgevat als gelijke absolute veiligheid leidt tot absurde gevolgen, zoals de veiligste persoon minder veilig maken. Omgekeerd is ook het utilitaristische kader alleen te smal; er is een afweging nodig.",
+      "difficulty": 3,
+      "tags": [
+        "Highway Safety",
+        "reflectie"
+      ],
+      "source": "Ethics ch. 5, p. 154"
+    },
+    {
+      "id": "h05-q077",
+      "type": "multiple",
+      "question": "Waarom vullen de auteurs de (vooral individuele) ethische cyclus aan met een **collectief moreel gesprek**? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat kritiek van anderen je eigen oordeel kan verbeteren, bv. als je argumenten over het hoofd zag."
+        },
+        {
+          "id": "b",
+          "text": "Omdat anderen, vooral wie door je keuze getroffen wordt, niet zomaar je individuele conclusie hoeven te aanvaarden."
+        },
+        {
+          "id": "c",
+          "text": "Omdat de ethische cyclus alleen werkt als iedereen tot dezelfde conclusie komt."
+        },
+        {
+          "id": "d",
+          "text": "Omdat je vaak de steun van anderen nodig hebt om moreel effectief te kunnen handelen, zeker in een bedrijf."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Overleg maakt de redenen voor je keuze publiek en stelt ze bloot aan kritiek. Het respecteert ook de morele autonomie van andere stakeholders en maakt het resultaat legitiemer.",
+      "optionFeedback": {
+        "c": "Het boek erkent net dat niet iedereen die de cyclus gebruikt, tot dezelfde conclusie komt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "collectief moreel gesprek"
+      ],
+      "source": "Les 5a, dia 11; Ethics ch. 5, p. 155, 158"
+    },
+    {
+      "id": "h05-q078",
+      "type": "truefalse",
+      "question": "Volgens de prof kunnen meningsverschillen in een moreel gesprek meestal opgelost worden door gewoon beter na te denken, net als bij een wiskundeprobleem.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Anders dan bij wiskunde is het niet zo dat de ene beter heeft nagedacht dan de andere. Verschillen en kritiek zijn net essentieel om het morele oordeel te verbeteren, omdat niemand aan alles tegelijk denkt.",
+      "difficulty": 1,
+      "tags": [
+        "collectief moreel gesprek"
+      ],
+      "source": "Les 5a, dia 11; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q079",
+      "type": "multiple",
+      "question": "Wat stelt **Habermas** over het morele gesprek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deelnemers moeten eerlijk en oprecht zijn en hun standpunt beargumenteren."
+        },
+        {
+          "id": "b",
+          "text": "Het gesprek mag niet beslecht worden op basis van macht of autoriteit, maar op basis van argumenten ('herrschaftsfrei')."
+        },
+        {
+          "id": "c",
+          "text": "Deelnemers moeten vooraf dezelfde filosofische uitgangspunten delen."
+        },
+        {
+          "id": "d",
+          "text": "Morele oordelen worden gelegitimeerd doordat ze het resultaat zijn van een moreel gesprek dat aan bepaalde eisen voldoet."
+        },
+        {
+          "id": "e",
+          "text": "Een beslissing is goed als ze de beste gevolgen heeft voor het grootste aantal."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Volgens Habermas maakt de procedure het verschil: als iedereen gelijk gehoord wordt, eerlijk is en argumenteert, zonder heerschappij, hebben we goede redenen om de uitkomst gegrond te vinden.",
+      "optionFeedback": {
+        "c": "Dat eist Habermas niet; hij eist gelijkheid, oprechtheid en argumenten.",
+        "e": "Dat is het utilitarisme. Volgens Habermas is net niet de uitkomst, maar het gesprek legitimerend."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Habermas",
+        "collectief moreel gesprek"
+      ],
+      "source": "Les 5a, dia 11; Ethics ch. 5, p. 156; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q080",
+      "type": "single",
+      "question": "Wat betekent de term **herrschaftsfrei** bij Habermas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrij van religie: religieuze argumenten zijn uitgesloten."
+        },
+        {
+          "id": "b",
+          "text": "Vrij van emoties: deelnemers mogen enkel rationele argumenten gebruiken."
+        },
+        {
+          "id": "c",
+          "text": "Vrij van heerschappij: het gesprek is niet onderworpen aan macht of hiërarchie, iedereen kan op gelijke voet zijn mening geven."
+        },
+        {
+          "id": "d",
+          "text": "Vrij van regels: het gesprek verloopt zonder procedure."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De prof geeft voorbeelden: je zou niet mogen zwijgen uit angst voor je promotie, een slechter punt of boze vrienden. Iedereen moet eerlijk kunnen zeggen wat hij of zij denkt.",
+      "optionFeedback": {
+        "a": "Dat is niet de betekenis van de term.",
+        "b": "Het gaat om afwezigheid van macht, niet van emoties.",
+        "d": "Habermas stelt net procedurele eisen aan het gesprek."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Habermas"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q081",
+      "type": "single",
+      "question": "Een ingenieur zwijgt tijdens een vergadering over een veiligheidsprobleem omdat ze vreest dat het haar promotie kost. Welke voorwaarde van een goed moreel gesprek volgens **Habermas** wordt hier geschonden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er wordt geen overlappende consensus bereikt."
+        },
+        {
+          "id": "b",
+          "text": "De vergadering telt meer dan acht deelnemers."
+        },
+        {
+          "id": "c",
+          "text": "Er is geen onderscheid gemaakt tussen private en publieke redenen."
+        },
+        {
+          "id": "d",
+          "text": "Het gesprek is niet vrij van macht en hiërarchie, waardoor ze niet eerlijk en oprecht kan zeggen wat ze denkt."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Volgens Habermas mag macht geen rol spelen en moet iedereen eerlijk en oprecht kunnen spreken. Angst voor gevolgen (promotie, punten, reacties van vrienden) zou geen rol mogen spelen.",
+      "optionFeedback": {
+        "a": "Overlappende consensus is een begrip van Rawls, niet van Habermas.",
+        "b": "De prof vermeldt dat groepen boven acht moeilijk communiceren, maar dat is geen voorwaarde van Habermas.",
+        "c": "Dat is een voorwaarde bij Rawls."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Habermas",
+        "toepassing"
+      ],
+      "source": "Les 5a, dia 11; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q082",
+      "type": "single",
+      "question": "Wat verstaat het boek onder een **overlappende consensus** (Rawls)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een unanieme overeenstemming over alle principes en theorieën."
+        },
+        {
+          "id": "b",
+          "text": "Een compromis waarbij iedereen wat toegeeft om tot een beslissing te komen."
+        },
+        {
+          "id": "c",
+          "text": "Overeenstemming op het niveau van morele oordelen, terwijl er onenigheid kan blijven over morele principes en achtergrondtheorieën."
+        },
+        {
+          "id": "d",
+          "text": "Een meerderheidsbeslissing na een stemming."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Bij een overlappende consensus kan elke deelnemer de gezamenlijke conclusie rechtvaardigen vanuit het eigen breed reflexief evenwicht.",
+      "optionFeedback": {
+        "a": "Net niet: de onenigheid over principes en theorieën mag blijven.",
+        "b": "Het boek onderscheidt overlappende consensus uitdrukkelijk van een compromis.",
+        "d": "Een stemming is geen overlappende consensus; elk lid moet de uitkomst zelf kunnen rechtvaardigen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Rawls",
+        "overlappende consensus"
+      ],
+      "source": "Les 5a, dia 12; Ethics ch. 5, p. 156"
+    },
+    {
+      "id": "h05-q083",
+      "type": "single",
+      "question": "Wat is het verschil tussen een **overlappende consensus** en een **compromis**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een compromis vereist overeenstemming over principes; een overlappende consensus niet."
+        },
+        {
+          "id": "b",
+          "text": "Er is geen verschil; beide termen betekenen dat iedereen wat toegeeft."
+        },
+        {
+          "id": "c",
+          "text": "Bij een overlappende consensus kan elke deelnemer de uitkomst rechtvaardigen vanuit het eigen reflexief evenwicht; bij een compromis aanvaard je een uitkomst omdat het het beste is wat je kunt krijgen gezien de voorkeuren van anderen."
+        },
+        {
+          "id": "d",
+          "text": "Een overlappende consensus is enkel mogelijk tussen experts, een compromis tussen leken."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Het verschil zit in de rechtvaardiging: bij overlappende consensus kun je de uitkomst echt vanuit je eigen overtuigingen verdedigen; bij een compromis leg je je erbij neer.",
+      "optionFeedback": {
+        "a": "Een compromis vereist geen overeenstemming over principes; het is een pragmatische aanvaarding.",
+        "b": "Het boek maakt net een duidelijk onderscheid.",
+        "d": "Dat onderscheid wordt nergens gemaakt."
+      },
+      "difficulty": 3,
+      "tags": [
+        "overlappende consensus",
+        "Rawls"
+      ],
+      "source": "Ethics ch. 5, p. 156"
+    },
+    {
+      "id": "h05-q084",
+      "type": "single",
+      "question": "Twee ingenieurs zijn het eens dat kruispunt A de verkeerslichten moet krijgen. De ene steunt dat op het utilitarisme, de andere op een idee van eerlijkheid waarbij een minimaal veiligheidsniveau al op beide kruispunten gehaald wordt. Wat is dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een moreel dilemma"
+        },
+        {
+          "id": "b",
+          "text": "Een compromis"
+        },
+        {
+          "id": "c",
+          "text": "Een herrschaftsfreier Dialog"
+        },
+        {
+          "id": "d",
+          "text": "Een overlappende consensus"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Dit is precies het voorbeeld uit het boek: overeenstemming over het oordeel (A), met verschillende rechtvaardigingen op het niveau van principes en theorieën.",
+      "optionFeedback": {
+        "a": "Er is geen sprake van een keuze tussen twee kwaden.",
+        "b": "Een compromis is een aanvaarding bij gebrek aan beter. Hier rechtvaardigt elk de keuze vanuit de eigen overtuigingen.",
+        "c": "Dat is Habermas' voorwaarde voor het gesprek, niet de naam voor dit soort akkoord."
+      },
+      "difficulty": 3,
+      "tags": [
+        "overlappende consensus",
+        "Highway Safety",
+        "toepassing"
+      ],
+      "source": "Ethics ch. 5, p. 156"
+    },
+    {
+      "id": "h05-q085",
+      "type": "multiple",
+      "question": "Wat maakt volgens **Rawls** een overlappende consensus gemakkelijker bereikbaar? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat één partij als scheidsrechter optreedt."
+        },
+        {
+          "id": "b",
+          "text": "Dat men onderscheid maakt tussen private redenen en publieke redenen."
+        },
+        {
+          "id": "c",
+          "text": "Dat alle partijen een redelijke mate van pluralisme in morele opvattingen aanvaarden."
+        },
+        {
+          "id": "d",
+          "text": "Dat men private redenen zo sterk mogelijk naar voren brengt."
+        },
+        {
+          "id": "e",
+          "text": "Dat men in de discussie zoveel mogelijk focust op publieke redenen."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "Private redenen zijn belangrijk voor hoe ik mijn eigen leven inricht, maar anderen hoeven ze niet te delen. Publieke redenen gelden voor iedereen. Hoe meer de focus op publieke redenen ligt, hoe groter de kans op overlappende consensus.",
+      "optionFeedback": {
+        "a": "Rawls stelt geen scheidsrechter voor.",
+        "d": "Net omgekeerd: de focus moet zoveel mogelijk op publieke redenen liggen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Rawls",
+        "publieke en private redenen"
+      ],
+      "source": "Les 5a, dia 12; Ethics ch. 5, p. 156"
+    },
+    {
+      "id": "h05-q086",
+      "type": "single",
+      "question": "Wat zijn volgens Rawls **private redenen**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Redenen die enkel voor bedrijven gelden."
+        },
+        {
+          "id": "b",
+          "text": "Redenen die belangrijk zijn voor hoe ik mijn eigen leven wil leiden en voor beslissingen die anderen niet rechtstreeks raken; ik erken dat anderen ze niet hoeven te delen."
+        },
+        {
+          "id": "c",
+          "text": "Redenen die voor iedereen gelden."
+        },
+        {
+          "id": "d",
+          "text": "Redenen die geheim moeten blijven voor andere deelnemers."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Publieke redenen zijn redenen waarvan we denken dat ze voor iedereen gelden. In een moreel gesprek richt je je best zoveel mogelijk op die publieke redenen.",
+      "optionFeedback": {
+        "a": "Het gaat niet om de private sector.",
+        "c": "Dat is de omschrijving van publieke redenen.",
+        "d": "Privaat betekent hier niet geheim, maar betrekking hebbend op je eigen levenswijze."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Rawls",
+        "publieke en private redenen"
+      ],
+      "source": "Ethics ch. 5, p. 156"
+    },
+    {
+      "id": "h05-q087",
+      "type": "multiple",
+      "question": "Welke twee procedurele criteria (Van de Poel & Zwart) maken een overlappende consensus volgens het boek waarschijnlijker? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Snelheid: hoe sneller een beslissing valt, hoe groter het draagvlak."
+        },
+        {
+          "id": "b",
+          "text": "Geheimhouding: het debat gebeurt best achter gesloten deuren."
+        },
+        {
+          "id": "c",
+          "text": "Leren: zowel beter leren gegeven doelen te bereiken als leren welke doelen en waarden je moet nastreven."
+        },
+        {
+          "id": "d",
+          "text": "Inclusiviteit en openheid: alle relevante perspectieven worden betrokken en nieuwe overwegingen en partijen kunnen in het debat komen."
+        }
+      ],
+      "correct": [
+        "c",
+        "d"
+      ],
+      "explanation": "Leren maakt het waarschijnlijker dat actoren hun mening herzien. Inclusiviteit en openheid voorkomen dat een consensus bereikt wordt door relevante overwegingen weg te laten.",
+      "optionFeedback": {
+        "a": "Snelheid is geen criterium uit het boek.",
+        "b": "Dat strookt niet met openheid."
+      },
+      "difficulty": 3,
+      "tags": [
+        "overlappende consensus",
+        "leren",
+        "inclusiviteit"
+      ],
+      "source": "Ethics ch. 5, p. 157"
+    },
+    {
+      "id": "h05-q088",
+      "type": "single",
+      "question": "Wat is het verschil tussen **eerste-orde** en **tweede-orde leren**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eerste-orde leren is theoretisch; tweede-orde leren is praktisch."
+        },
+        {
+          "id": "b",
+          "text": "Eerste-orde leren gebeurt individueel; tweede-orde leren gebeurt in groep."
+        },
+        {
+          "id": "c",
+          "text": "Eerste-orde leren gaat over beter leren gegeven doelen te bereiken; tweede-orde leren gaat over welke doelen en morele waarden je moet nastreven."
+        },
+        {
+          "id": "d",
+          "text": "Eerste-orde leren gaat over feiten; tweede-orde leren over theorieën."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Tweede-orde leren gaat het diepst: je leert anders kijken naar wat belangrijk is, wat een overlappende consensus mogelijk kan maken waar dat eerst niet kon.",
+      "optionFeedback": {
+        "a": "Dat onderscheid wordt niet gemaakt.",
+        "b": "Het onderscheid gaat over doelen en middelen, niet over individu en groep.",
+        "d": "Niet helemaal: tweede-orde leren gaat over doelen en waarden."
+      },
+      "difficulty": 2,
+      "tags": [
+        "leren"
+      ],
+      "source": "Ethics ch. 5, p. 157"
+    },
+    {
+      "id": "h05-q089",
+      "type": "multiple",
+      "question": "Welke houdingen vraagt een goed collectief moreel gesprek volgens de slides en de prof? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bereidheid om te leren en je mening te herzien"
+        },
+        {
+          "id": "b",
+          "text": "Een goed onderbouwd eigen moreel standpunt"
+        },
+        {
+          "id": "c",
+          "text": "Je eigen standpunt verdedigen met zo weinig mogelijk toegevingen"
+        },
+        {
+          "id": "d",
+          "text": "Principiële openheid voor andere perspectieven"
+        },
+        {
+          "id": "e",
+          "text": "Vermijden dat je een eigen standpunt inneemt, zodat je neutraal blijft"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Dia 12: bereidheid om te leren en je mening te herzien, principiële openheid voor andere perspectieven, maar ook een goed onderbouwde eigen morele positie.",
+      "optionFeedback": {
+        "c": "De prof contrasteert dat net met de juiste houding: naar een gesprek gaan om te horen wat anderen te zeggen hebben.",
+        "e": "Net niet: je moet ook een goed onderbouwde eigen positie hebben, anders is er geen debat."
+      },
+      "difficulty": 2,
+      "tags": [
+        "collectief moreel gesprek"
+      ],
+      "source": "Les 5a, dia 12; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q090",
+      "type": "truefalse",
+      "question": "Volgens het boek zijn de procedurele benaderingen van Habermas en Rawls onverenigbaar met de ethische cyclus.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De auteurs zien ze als aanvulling: om aan een moreel gesprek deel te nemen, heb je best een goed beargumenteerde eigen mening, en daarvoor is de ethische cyclus net heel nuttig.",
+      "difficulty": 2,
+      "tags": [
+        "collectief moreel gesprek",
+        "ethische cyclus"
+      ],
+      "source": "Ethics ch. 5, p. 157"
+    },
+    {
+      "id": "h05-q091",
+      "type": "multiple",
+      "question": "Welke menselijke kwaliteiten in het morele gesprek benadrukt de prof (PVH), als brug naar de deugdethiek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Loyaliteit aan de leidinggevende"
+        },
+        {
+          "id": "b",
+          "text": "Eerlijkheid"
+        },
+        {
+          "id": "c",
+          "text": "Openheid"
+        },
+        {
+          "id": "d",
+          "text": "Bescheidenheid"
+        },
+        {
+          "id": "e",
+          "text": "Overtuigingskracht"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Dia 12: PVH, belang van menselijke kwaliteiten in het gesprek: eerlijkheid, openheid, bescheidenheid. Dit zijn deugden, het onderwerp van het tweede deel van de les.",
+      "optionFeedback": {
+        "a": "Loyaliteit wordt hier niet genoemd; ze kan zelfs botsen met eerlijkheid in het gesprek.",
+        "e": "Overtuigingskracht wordt niet genoemd; het gaat net om openstaan voor de ander."
+      },
+      "difficulty": 1,
+      "tags": [
+        "collectief moreel gesprek",
+        "deugden"
+      ],
+      "source": "Les 5a, dia 12; Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q092",
+      "type": "single",
+      "question": "Waarom noemt de prof bescheidenheid een belangrijke kwaliteit in het morele gesprek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat bescheidenheid verhindert dat een gesprek te lang duurt."
+        },
+        {
+          "id": "b",
+          "text": "Omdat wie bescheiden is, zich beter aan de mening van de meerderheid aanpast."
+        },
+        {
+          "id": "c",
+          "text": "Omdat je niet alle perspectieven zelf bedacht hebt en anderen ideeën kunnen hebben die even goed of zelfs beter zijn dan de jouwe."
+        },
+        {
+          "id": "d",
+          "text": "Omdat bescheiden deelnemers geen eigen standpunt hoeven te hebben."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De prof wijst erop dat je jezelf die houding moet aanleren: je vraagt je af wat de ander aan interessants en waardevols binnenbrengt.",
+      "optionFeedback": {
+        "a": "Dat is niet het argument.",
+        "b": "Bescheidenheid betekent niet je aanpassen, maar erkennen dat anderen iets waardevols kunnen inbrengen.",
+        "d": "Je moet wel een goed onderbouwde eigen positie hebben."
+      },
+      "difficulty": 2,
+      "tags": [
+        "collectief moreel gesprek",
+        "deugden"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q093",
+      "type": "single",
+      "question": "De prof vertelt over zijn werkervaring in Nederland. Wat illustreert die anekdote?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat Nederlanders minder ethisch handelen dan Vlamingen."
+        },
+        {
+          "id": "b",
+          "text": "Dat consensus enkel mogelijk is als iedereen dezelfde mening heeft."
+        },
+        {
+          "id": "c",
+          "text": "Dat je in een vergadering beter je kaarten tegen de borst houdt."
+        },
+        {
+          "id": "d",
+          "text": "Dat je hard met elkaar van mening kunt verschillen en eerlijk kunt zeggen wat je denkt, maar een gezamenlijk genomen beslissing daarna toch respecteert en verdedigt."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "In Nederland zei men openlijk wat men dacht, ook als dat diametraal tegenover anderen stond. Maar eens de beslissing gevallen was, verdedigde men ze, ook als het niet het eigen initiële idee was.",
+      "optionFeedback": {
+        "a": "Het gaat niet om ethischer handelen, maar om de cultuur van open overleg.",
+        "b": "Het omgekeerde: mensen verdedigden beslissingen waar ze eerst tegen waren.",
+        "c": "Dat beschrijft hij net als het Vlaamse patroon, waar hij minder enthousiast over is."
+      },
+      "difficulty": 2,
+      "tags": [
+        "collectief moreel gesprek"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q094",
+      "type": "single",
+      "question": "Een team stelt vast: 'We weten nog niet of de waterzuivering de verhoogde concentraties lood aankan.' In welke stap van de ethische cyclus hoort deze vaststelling thuis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stap 4: ethische evaluatie"
+        },
+        {
+          "id": "b",
+          "text": "Stap 1: identificatie van het morele probleem"
+        },
+        {
+          "id": "c",
+          "text": "Stap 3: opties voor actie"
+        },
+        {
+          "id": "d",
+          "text": "Stap 2: analyse (onzekere of ontbrekende feiten)"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Relevante, onzekere en ontbrekende feiten in kaart brengen is een vast onderdeel van de probleemanalyse.",
+      "optionFeedback": {
+        "a": "In de evaluatie toets je opties aan kaders; hier wordt een feit als onzeker gemarkeerd.",
+        "b": "De identificatie formuleert wat het morele probleem is, wie moet handelen en waarom. Onzekere feiten in kaart brengen hoort bij de analyse.",
+        "c": "Het contacteren van de waterzuivering zou een optie zijn; het vaststellen dat het feit onzeker is, hoort bij de analyse."
+      },
+      "difficulty": 2,
+      "tags": [
+        "analyse",
+        "toepassing"
+      ],
+      "source": "Les 5a, dia 7; Ethics ch. 5, p. 143"
+    },
+    {
+      "id": "h05-q095",
+      "type": "single",
+      "question": "Een ingenieur vraagt zich af: 'Welke optie zou een Kantiaan aanbevelen, en wat zegt onze beroepscode?' In welke stap van de cyclus bevindt ze zich?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stap 2: analyse"
+        },
+        {
+          "id": "b",
+          "text": "Stap 4: ethische evaluatie"
+        },
+        {
+          "id": "c",
+          "text": "Stap 3: opties voor actie"
+        },
+        {
+          "id": "d",
+          "text": "Stap 5: reflectie"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "In de ethische evaluatie toets je de opties aan formele kaders (ethische theorieën, gedragscodes) en informele kaders (intuïtie, gezond verstand).",
+      "optionFeedback": {
+        "a": "In de analyse breng je stakeholders, feiten en waarden in kaart; je toetst nog geen opties.",
+        "c": "In stap 3 bedenk je opties; het toetsen aan theorieën en codes gebeurt in stap 4.",
+        "d": "In de reflectie weeg je de uitkomsten van de verschillende kaders tegen elkaar af; het toepassen van de kaders zelf is stap 4."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ethische evaluatie",
+        "toepassing"
+      ],
+      "source": "Les 5a, dia 9"
+    },
+    {
+      "id": "h05-q096",
+      "type": "single",
+      "question": "Na een uitgebreide analyse merkt een ingenieur: 'Mijn eerste gevoel was optie A, maar na alle argumenten neig ik naar C. Waarom ben ik van gedachten veranderd, en heb ik niets over het hoofd gezien?' In welke stap zit ze?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stap 5: reflectie"
+        },
+        {
+          "id": "b",
+          "text": "Stap 3: opties voor actie"
+        },
+        {
+          "id": "c",
+          "text": "Stap 4: ethische evaluatie"
+        },
+        {
+          "id": "d",
+          "text": "Stap 1: identificatie van het morele probleem"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De relatie met de initiële intuïtie en de vraag of alle moreel relevante aspecten behandeld zijn, zijn kernvragen van de reflectiestap (dia 10).",
+      "optionFeedback": {
+        "b": "De opties liggen al op tafel; ze reflecteert over haar keuze.",
+        "c": "De evaluatie past de kaders toe; het terugblikken op de initiële intuïtie en de volledigheid hoort bij de reflectie.",
+        "d": "Ze formuleert het probleem niet meer; ze blikt terug op het hele proces."
+      },
+      "difficulty": 2,
+      "tags": [
+        "reflectie",
+        "toepassing"
+      ],
+      "source": "Les 5a, dia 10"
+    },
+    {
+      "id": "h05-q097",
+      "type": "single",
+      "question": "Een projectteam zegt: 'In plaats van te kiezen tussen het product nu lanceren of helemaal niet, kunnen we een beperkte proefversie uitbrengen en ondertussen met de gebruikers overleggen.' Welke stap en strategie zijn dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stap 3: opties voor actie, met een creatieve middenweg en de coöperatiestrategie."
+        },
+        {
+          "id": "b",
+          "text": "Stap 2: analyse van de stakeholders."
+        },
+        {
+          "id": "c",
+          "text": "Stap 4: ethische evaluatie met het intuïtionistische kader."
+        },
+        {
+          "id": "d",
+          "text": "Stap 3: opties voor actie, met de zwart-witstrategie."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Een nieuwe tussenoplossing bedenken die botsende waarden verzoent, en daarbij stakeholders raadplegen, is typisch voor stap 3.",
+      "optionFeedback": {
+        "b": "De gebruikers worden niet in kaart gebracht maar geraadpleegd om een optie uit te werken.",
+        "c": "Er wordt geen optie getoetst aan een kader; er wordt een nieuwe optie bedacht.",
+        "d": "Het team stapt net af van de zwart-witkeuze (wel of niet lanceren)."
+      },
+      "difficulty": 3,
+      "tags": [
+        "opties voor actie",
+        "toepassing"
+      ],
+      "source": "Les 5a, dia 8; Ethics ch. 5, p. 144"
+    },
+    {
+      "id": "h05-q098",
+      "type": "multiple",
+      "question": "Een softwarebedrijf ontwikkelt een app die locatiegegevens verzamelt om verkeersongevallen te voorspellen. Welke uitspraken passen bij een correcte **identificatie** van het morele probleem (stap 1)? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De formulering moet aangeven wie moet handelen, bv. het ontwikkelteam of het management."
+        },
+        {
+          "id": "b",
+          "text": "Het is een moreel dilemma, omdat elke keuze een keuze tussen twee kwaden is."
+        },
+        {
+          "id": "c",
+          "text": "Het is pas een moreel probleem als de app de privacywetgeving overtreedt."
+        },
+        {
+          "id": "d",
+          "text": "Het probleem is moreel omdat veiligheid en privacy, twee positieve waarden, niet tegelijk volledig te realiseren zijn."
+        },
+        {
+          "id": "e",
+          "text": "De formulering mag later nog bijgestuurd worden, als de analyse nieuwe waarden aan het licht brengt."
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Stap 1 vraagt: wat is het probleem, wie moet handelen en waarom is het moreel? Botsende positieve waarden maken het tot een moreel probleem. De formulering is niet definitief.",
+      "optionFeedback": {
+        "b": "Veiligheid en privacy zijn positieve waarden; het gaat om een moreel probleem, geen dilemma in strikte zin.",
+        "c": "Een moreel probleem ontstaat door botsende waarden, ook als de wet niet overtreden wordt."
+      },
+      "difficulty": 3,
+      "tags": [
+        "identificatie",
+        "toepassing",
+        "moreel probleem"
+      ],
+      "source": "Les 5a, dia 6; Ethics ch. 5, p. 141–142"
+    },
+    {
+      "id": "h05-q099",
+      "type": "truefalse",
+      "question": "De prof vindt de ethische cyclus vrij ingewikkeld en procedureel, en zegt dat het volgen ervan op zich geen goede beslissing garandeert, al helpt het om niets uit het oog te verliezen.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. De prof is het eens met de kritiek dat het heel procedureel is. Uit eigen ervaring in commissies weet hij dat het helpt om een stap achteruit te zetten, maar dat procedures alleen geen goede beslissing maken.",
+      "difficulty": 2,
+      "tags": [
+        "ethische cyclus"
+      ],
+      "source": "Les 5 (transcriptie)"
+    },
+    {
+      "id": "h05-q100",
+      "type": "truefalse",
+      "question": "Volgens het boek komen twee mensen die allebei correct de ethische cyclus doorlopen, gegarandeerd tot dezelfde conclusie.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Gezien de aard van morele reflectie en de diversiteit aan kaders is het twijfelachtig dat iedereen tot dezelfde conclusie komt. Daarom is het collectieve morele gesprek een belangrijke aanvulling.",
+      "difficulty": 2,
+      "tags": [
+        "ethische cyclus",
+        "collectief moreel gesprek"
+      ],
+      "source": "Ethics ch. 5, p. 155"
+    }
+  ]
+}

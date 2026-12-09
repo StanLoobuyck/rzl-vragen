@@ -1,0 +1,3414 @@
+{
+  "format": "rzl-oefenplatform",
+  "version": 1,
+  "chapter": {
+    "id": "h01",
+    "number": 1,
+    "title": "Verantwoordelijkheid",
+    "description": "Rol-, morele en professionele verantwoordelijkheid, passieve en actieve verantwoordelijkheid, de Challenger-casus, separatism, technocratie, klokkenluiden en het Collingridge-dilemma.",
+    "language": "nl"
+  },
+  "questions": [
+    {
+      "id": "h01-q001",
+      "type": "multiple",
+      "question": "Welke ontwikkelingen tonen dat de samenleving van ingenieurs steeds meer maatschappelijke en ethische verantwoordelijkheid verwacht? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De ABET-criteria (VS, 2000) eisen dat afgestudeerde ingenieurs 'an understanding of professional and ethical responsibility' hebben."
+        },
+        {
+          "id": "b",
+          "text": "UNESCO publiceerde in 2010 en 2021 rapporten over de rol van ingenieurs in de samenleving."
+        },
+        {
+          "id": "c",
+          "text": "Er verschijnt veel literatuur over engineering ethics, met zelfs een apart tijdschrift (Science and Engineering Ethics)."
+        },
+        {
+          "id": "d",
+          "text": "Beroepsverenigingen van ingenieurs schaften hun gedragscodes af ten voordele van wettelijke normen."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "De les noemt ABET 2000, de UNESCO-rapporten (2010 en 2021) en de groeiende literatuur (handboeken, white papers, het tijdschrift Science and Engineering Ethics) als tekenen van een brede evolutie in de ingenieurswereld.",
+      "optionFeedback": {
+        "d": "Integendeel: professionele organisaties publiceren net steeds meer white papers en codes over ingenieursethiek."
+      },
+      "difficulty": 1,
+      "tags": [
+        "context",
+        "ABET",
+        "UNESCO"
+      ],
+      "source": "Les 1, dia 5"
+    },
+    {
+      "id": "h01-q002",
+      "type": "single",
+      "question": "Wat eist ABET (Engineering Criteria 2000) behalve technische kennis van afgestudeerde ingenieurs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een wettelijk erkende licentie om het beroep uit te oefenen"
+        },
+        {
+          "id": "b",
+          "text": "Inzicht in professionele en ethische verantwoordelijkheid en een brede vorming om de impact van technische oplossingen in een mondiale en maatschappelijke context te begrijpen"
+        },
+        {
+          "id": "c",
+          "text": "Kennis van de Sustainable Development Goals van de VN"
+        },
+        {
+          "id": "d",
+          "text": "Het ondertekenen van een gedragscode van de werkgever"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "ABET vraagt 'an understanding of professional and ethical responsibility' en 'the broad education necessary to understand the impact of engineering solutions in a global and societal context'.",
+      "optionFeedback": {
+        "a": "Licenties komen in het UNESCO-rapport ter sprake bij zelfregulerende beroepen, maar zijn niet wat ABET 2000 eist.",
+        "c": "De SDG's zijn van 2015 en komen uit een ander kader; ABET 2000 spreekt over verantwoordelijkheid en maatschappelijke impact.",
+        "d": "ABET formuleert accreditatiecriteria voor opleidingen, geen verplichting om een bedrijfscode te tekenen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "context",
+        "ABET"
+      ],
+      "source": "Les 1, dia 5"
+    },
+    {
+      "id": "h01-q003",
+      "type": "multiple",
+      "question": "Wat maakt het UNESCO-rapport van 2010 volgens de les bijzonder? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is het eerste rapport dat engineering bekijkt in de context van menselijke, maatschappelijke en culturele ontwikkeling."
+        },
+        {
+          "id": "b",
+          "text": "Het is het eerste internationale rapport over engineering."
+        },
+        {
+          "id": "c",
+          "text": "Het is het eerste rapport dat de 17 Sustainable Development Goals formuleert."
+        },
+        {
+          "id": "d",
+          "text": "Het is het eerste rapport dat een verplichte ethische eed voor ingenieurs invoert."
+        }
+      ],
+      "correct": [
+        "a",
+        "b"
+      ],
+      "explanation": "De docent benadrukt dat het rapport van 2010 voor het eerst wereldwijd beschrijft wat ingenieurs doen, en dat in de bredere context van menselijke, maatschappelijke en culturele ontwikkeling plaatst.",
+      "optionFeedback": {
+        "c": "De SDG's (UN 2030) dateren van later; het rapport van 2021 legt de link met duurzame ontwikkeling.",
+        "d": "Het rapport beschrijft en reflecteert; het voert geen eed of verplichting in."
+      },
+      "difficulty": 1,
+      "tags": [
+        "UNESCO"
+      ],
+      "source": "Les 1, dia 7"
+    },
+    {
+      "id": "h01-q004",
+      "type": "single",
+      "question": "Welke verontrustende vaststelling uit het UNESCO-rapport van 2010 haalt de docent aan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat 10% van de ingenieurs verantwoordelijk is voor 90% van de innovaties"
+        },
+        {
+          "id": "b",
+          "text": "Dat minder dan 10% van de ingenieurs een ethiekvak volgde"
+        },
+        {
+          "id": "c",
+          "text": "Dat ongeveer 90% van de ingenieurs ter wereld werkt voor ongeveer 10% van de bevolking"
+        },
+        {
+          "id": "d",
+          "text": "Dat 90% van de technologische rampen te wijten is aan managementbeslissingen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De docent noemt het een 'ontstellende vaststelling' dat 90% van de ingenieurs bezig is met de problemen van 10% van de wereldbevolking.",
+      "optionFeedback": {
+        "a": "De verhouding gaat over de bevolking die van het werk profiteert, niet over innovatie.",
+        "b": "Dat cijfer wordt niet genoemd; het gaat om voor wie ingenieurs werken.",
+        "d": "Dit wordt nergens beweerd; de Challenger-casus is één voorbeeld, geen statistiek."
+      },
+      "difficulty": 2,
+      "tags": [
+        "UNESCO"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q005",
+      "type": "single",
+      "question": "Welke verschuiving in engineering ethics benoemt het UNESCO-rapport, en maakt de docent tot rode draad van het vak?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een shift van individuele verantwoordelijkheid naar collectieve verantwoordelijkheid van bedrijven"
+        },
+        {
+          "id": "b",
+          "text": "Een shift van morele verantwoordelijkheid naar juridische aansprakelijkheid"
+        },
+        {
+          "id": "c",
+          "text": "Een shift van de handeling naar de actor: niet alleen dilemma's en casussen bestuderen, maar ook de individuele verantwoordelijkheid en ethische gevoeligheid van de ingenieur zelf vormen"
+        },
+        {
+          "id": "d",
+          "text": "Een shift van de actor naar de handeling: weg van de persoon, naar objectieve procedures en regels"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Het rapport zegt dat cursussen lang vooral ethische dilemma's bestudeerden, maar dat andere invalshoeken de individuele verantwoordelijkheid en ethische gevoeligheid van ingenieurs kunnen verbreden. Die beweging van handeling naar actor loopt door tot in de deugdethiek.",
+      "optionFeedback": {
+        "a": "Het rapport wil net de individuele verantwoordelijkheid en gevoeligheid van toekomstige ingenieurs verbreden.",
+        "b": "Juridische aansprakelijkheid is geen doel van het vak; bij Challenger werd niemand veroordeeld en toch was er morele verantwoordelijkheid.",
+        "d": "Dit is precies de omgekeerde richting. Het vak beweegt van regels en casussen naar de handelende persoon."
+      },
+      "difficulty": 2,
+      "tags": [
+        "shift handeling-actor",
+        "UNESCO"
+      ],
+      "source": "Les 1, dia 8; UNESCO 2010, p. 186"
+    },
+    {
+      "id": "h01-q006",
+      "type": "multiple",
+      "question": "Welke uitspraken over ethische reflectie in engineering volgen het UNESCO-rapport en de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat er veel actoren zijn, valt de ethische verantwoordelijkheid van de ingenieur weg."
+        },
+        {
+          "id": "b",
+          "text": "Ethische reflectie is relatief nieuw in engineering."
+        },
+        {
+          "id": "c",
+          "text": "Technologische ontwikkelingen gaan vaak sneller dan de ethische vragen die erover gesteld worden."
+        },
+        {
+          "id": "d",
+          "text": "Technologische ontwikkelingen roepen ethische vragen op, soms met zeer grote gevolgen."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De dia vat samen: ethische reflectie is nieuw, technologie roept ethische vragen op met grote consequenties, en er is meervoudige verantwoordelijkheid. De docent voegt toe dat de techniek sneller gaat dan de vragen (bv. het World Wide Web).",
+      "optionFeedback": {
+        "a": "De les spreekt van meervoudige verantwoordelijkheid; of die van de ingenieur kleiner of groter wordt, blijft een open vraag, maar ze verdwijnt niet."
+      },
+      "difficulty": 1,
+      "tags": [
+        "UNESCO",
+        "meervoudige verantwoordelijkheid"
+      ],
+      "source": "Les 1, dia 8"
+    },
+    {
+      "id": "h01-q007",
+      "type": "single",
+      "question": "De docent vertelt hoe een webcam die toonde of de koffie klaar was, mee aan de basis lag van het internet zoals we het nu kennen. Wat illustreert dat voorbeeld vooral?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat technologische ontwikkelingen ethische vragen en grote maatschappelijke gevolgen kunnen hebben die niemand voorzag of bedoelde"
+        },
+        {
+          "id": "b",
+          "text": "Dat ingenieurs bij kleine projecten geen verantwoordelijkheid dragen"
+        },
+        {
+          "id": "c",
+          "text": "Dat technocratie leidt tot betere technologie"
+        },
+        {
+          "id": "d",
+          "text": "Dat klokkenluiden nodig is bij nieuwe technologie"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Een leuk ingenieursprojectje groeide uit tot iets dat onze manier van denken, samenleven en concentreren grondig veranderde. Technologie roept ethische vragen op, vaak sneller dan we ze stellen.",
+      "optionFeedback": {
+        "b": "Het punt is niet dat er geen verantwoordelijkheid is, maar dat de gevolgen moeilijk te voorzien zijn.",
+        "c": "Het voorbeeld zegt niets over wie het beleid voert.",
+        "d": "Er werd geen misbruik intern verzwegen; het gaat om onvoorziene gevolgen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "UNESCO",
+        "onvoorspelbaarheid"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q008",
+      "type": "multiple",
+      "question": "Welke kaders gebruikt de les om de bredere maatschappelijke verantwoordelijkheid van ingenieurs en bedrijven te situeren? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "People, Planet, Profit (de triple bottom line, 3BL)"
+        },
+        {
+          "id": "b",
+          "text": "Future Proof: een tijdsdimensie die ook aan toekomstige generaties denkt"
+        },
+        {
+          "id": "c",
+          "text": "De Friedman-doctrine: de enige maatschappelijke plicht van een bedrijf is winst maken"
+        },
+        {
+          "id": "d",
+          "text": "De UN 2030 SDG's: People, Prosperity, Planet, Partnership, Peace"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "De les plaatst het UNESCO-rapport naast de 3BL, het idee van Future Proof (intergenerationeel) en de vijf P's van de SDG's. De Friedman-visie is het tegendeel.",
+      "optionFeedback": {
+        "c": "Die visie wijst net weg van bredere maatschappelijke verantwoordelijkheid; ze hoort niet bij deze kaders."
+      },
+      "difficulty": 1,
+      "tags": [
+        "3BL",
+        "SDG",
+        "context"
+      ],
+      "source": "Les 1, dia 7"
+    },
+    {
+      "id": "h01-q009",
+      "type": "single",
+      "question": "Wat voegt 'Future Proof' toe aan de klassieke triple bottom line (People, Planet, Profit)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een economische dimensie: winst op lange termijn in plaats van korte termijn"
+        },
+        {
+          "id": "b",
+          "text": "Een sociale dimensie: vrede en partnerschap tussen volkeren"
+        },
+        {
+          "id": "c",
+          "text": "Een tijdsdimensie: ook rekening houden met toekomstige generaties (intergenerationeel)"
+        },
+        {
+          "id": "d",
+          "text": "Een technologische dimensie: elk product moet updatebaar zijn"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De docent zegt dat er bovenop people, planet en profit een vierde, tijdsdimensie kwam: we moeten ook aan onze kinderen en kleinkinderen denken.",
+      "optionFeedback": {
+        "a": "Profit zit al in de 3BL; Future Proof voegt een tijdsdimensie toe voor de volgende generaties.",
+        "b": "Partnership en Peace zijn de extra P's van de SDG's, niet van Future Proof.",
+        "d": "Future Proof gaat in deze les over generaties, niet over updatebare producten."
+      },
+      "difficulty": 2,
+      "tags": [
+        "3BL",
+        "Future Proof"
+      ],
+      "source": "Les 1, dia 7; transcriptie les 1"
+    },
+    {
+      "id": "h01-q010",
+      "type": "single",
+      "question": "Welke vijf P's horen bij de UN 2030 Sustainable Development Goals zoals in de les voorgesteld?",
+      "options": [
+        {
+          "id": "a",
+          "text": "People, Prosperity, Planet, Policy, Protection"
+        },
+        {
+          "id": "b",
+          "text": "People, Prosperity, Planet, Partnership, Peace"
+        },
+        {
+          "id": "c",
+          "text": "People, Planet, Profit, Prudence, Peace"
+        },
+        {
+          "id": "d",
+          "text": "People, Planet, Profit, Progress, Prosperity"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De SDG's spreken van People, Prosperity (welvaart eerder dan pure winst), Planet, Partnership en Peace. De docent: je kan veel doen voor mens en planeet, maar zonder vrede en samenwerking schiet het niet op.",
+      "optionFeedback": {
+        "a": "Policy en Protection staan er niet in; de sociale P's zijn Partnership en Peace.",
+        "c": "Profit en Prudence staan niet in de vijf P's; de SDG's spreken van Prosperity en Partnership.",
+        "d": "Progress is geen P van de SDG's, en Partnership en Peace ontbreken."
+      },
+      "difficulty": 1,
+      "tags": [
+        "SDG"
+      ],
+      "source": "Les 1, dia 7; transcriptie les 1"
+    },
+    {
+      "id": "h01-q011",
+      "type": "multiple",
+      "question": "Welke vaardigheden en deugden noemde de rector in de openingstoespraak die de les aanhaalt? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Niet alleen leren samenwerken, maar vooral leren concurreren"
+        },
+        {
+          "id": "b",
+          "text": "Niet alleen leren argumenteren, maar ook leren twijfelen"
+        },
+        {
+          "id": "c",
+          "text": "Deugden zoals openheid van geest, nederigheid, vriendelijkheid, verantwoordelijkheidszin en gemeenschapszin"
+        },
+        {
+          "id": "d",
+          "text": "Niet alleen het afdoende antwoord zoeken, maar ook de juiste vraag"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De rector pleit voor luisteren, twijfelen, de juiste vraag zoeken en samenleven, en noemt deugden als openheid van geest, nederigheid, vriendelijkheid, verantwoordelijkheidszin en gemeenschapszin. Dat sluit aan bij de shift naar de actor.",
+      "optionFeedback": {
+        "a": "De rector zei net het omgekeerde: niet alleen leren excelleren, maar ook leren samenleven."
+      },
+      "difficulty": 1,
+      "tags": [
+        "context",
+        "deugden"
+      ],
+      "source": "Les 1, dia 9-10"
+    },
+    {
+      "id": "h01-q012",
+      "type": "single",
+      "question": "Wat beoogt de leerlijn 'Ethiek en integriteit' van de faculteit ingenieurswetenschappen volgens de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Studenten voorbereiden op de rol van klokkenluider"
+        },
+        {
+          "id": "b",
+          "text": "Studenten leren welke wetten en normen gelden zodat ze juridisch niet aansprakelijk zijn"
+        },
+        {
+          "id": "c",
+          "text": "Studenten leren dat ethiek de taak is van managers en politici"
+        },
+        {
+          "id": "d",
+          "text": "Studenten laten kennismaken met ethische vraagstukken, strategieën laten ontwikkelen om ermee om te gaan en een ethisch bewuste houding laten ontwikkelen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Omdat ingenieurs posities met veel verantwoordelijkheid innemen (technisch, veiligheid van het team, impact op mens, maatschappij en milieu), wil de faculteit kennismaking, strategieën en een ethisch bewuste houding.",
+      "optionFeedback": {
+        "a": "Klokkenluiden is een uitzonderlijk, niet-ideaal model; de leerlijn mikt op een bewuste houding.",
+        "b": "Het gaat om ethische vraagstukken en houding, niet enkel om juridische aansprakelijkheid.",
+        "c": "Dat is net de visie van separatism, die de les kritisch bespreekt."
+      },
+      "difficulty": 1,
+      "tags": [
+        "context"
+      ],
+      "source": "Les 1, dia 4"
+    },
+    {
+      "id": "h01-q013",
+      "type": "single",
+      "question": "Wat was de technische oorzaak van de Challenger-ramp (1986)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De rubberen O-ringen in de verbindingen van de Solid Rocket Boosters sloten bij lage temperatuur niet meer goed af"
+        },
+        {
+          "id": "b",
+          "text": "Een explosie in de motoren door verkeerde brandstof"
+        },
+        {
+          "id": "c",
+          "text": "Een softwarefout in de boordcomputer van de shuttle"
+        },
+        {
+          "id": "d",
+          "text": "Een scheur in het hitteschild bij de terugkeer in de atmosfeer"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De O-ringen tussen de segmenten van de boosters (producent Morton Thiokol) werkten slecht bij koude. Gas ontsnapte, vatte vuur en de shuttle ontplofte.",
+      "optionFeedback": {
+        "b": "Gas lekte langs de O-ringen weg en raakte zo de brandstoftank; de brandstof zelf was niet verkeerd.",
+        "c": "De oorzaak lag bij de afdichting van de Solid Rocket Boosters, niet bij de software.",
+        "d": "De shuttle ontplofte kort na de lancering, niet bij terugkeer."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Challenger"
+      ],
+      "source": "Les 1, dia 13-14; Ethics ch. 1, p. 7-8"
+    },
+    {
+      "id": "h01-q014",
+      "type": "single",
+      "question": "Welke volgorde van gebeurtenissen in de Challenger-casus is juist?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Boisjoly stapt naar de pers → NASA stelt de lancering uit → management decision → lancering"
+        },
+        {
+          "id": "b",
+          "text": "Projectgroep spreekt van een 'red flag' → Boisjoly schrijft memo → NASA beslist zelf om niet te overleggen → lancering"
+        },
+        {
+          "id": "c",
+          "text": "Boisjoly uit zijn bezorgdheid (jan 1985) → memo aan het management (jul 1985) → projectgroep spreekt van een 'red flag' → overleg NASA-Thiokol en 'management decision' → lancering (28 jan 1986)"
+        },
+        {
+          "id": "d",
+          "text": "Memo aan NASA (jan 1985) → Boisjoly uit zijn bezorgdheid (jul 1985) → lancering → projectgroep spreekt van een 'red flag'"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Dia 14 geeft de tijdlijn: jan 1985 bezorgdheid Boisjoly, jul 1985 memo, projectgroep 'red flag', advies niet onder 11 °C, overleg met de producent, management decision, NASA volgt het advies.",
+      "optionFeedback": {
+        "a": "Boisjoly ging vóór de ramp niet naar de pers; hij bleef binnen de interne kanalen.",
+        "b": "Er was wel degelijk overleg tussen NASA en Thiokol; en de projectgroep kwam er na de memo.",
+        "d": "Boisjoly uitte eerst zijn bezorgdheid en schreef pas daarna de memo, en die ging naar het management van Morton Thiokol."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Challenger"
+      ],
+      "source": "Les 1, dia 14"
+    },
+    {
+      "id": "h01-q015",
+      "type": "single",
+      "question": "Wat gebeurde er volgens het handboek tijdens de onderbreking van het telefoonoverleg op de vooravond van de lancering?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De ingenieurs van Thiokol overtuigden het management om de lancering uit te stellen"
+        },
+        {
+          "id": "b",
+          "text": "Boisjoly ondertekende alsnog een positief advies onder druk"
+        },
+        {
+          "id": "c",
+          "text": "NASA besliste zelf om de temperatuurgrens van 11 °C op te heffen"
+        },
+        {
+          "id": "d",
+          "text": "De general manager van Thiokol sprak van een 'management decision'; vier managers stemden zonder de ingenieurs en gaven een positief advies"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Toen de verbinding verbroken was, zei de general manager dat er een 'management decision' moest komen. De vier managers stemden onder elkaar, zonder ingenieurs, en Thiokol gaf een positief advies dat NASA meteen volgde.",
+      "optionFeedback": {
+        "a": "Het omgekeerde gebeurde: het management negeerde het advies van de ingenieurs.",
+        "b": "Boisjoly hield vast aan zijn negatieve advies; het management besliste zonder hem.",
+        "c": "Het positieve advies kwam van Thiokol; NASA volgde het daarna zonder verdere vragen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Challenger"
+      ],
+      "source": "Ethics ch. 1, p. 8"
+    },
+    {
+      "id": "h01-q016",
+      "type": "single",
+      "question": "Wat was volgens het handboek en de les de kernfout van NASA rond de bewijslast?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er bestond bij NASA geen enkele norm over veiligheidsbewijzen"
+        },
+        {
+          "id": "b",
+          "text": "NASA eiste dat Thiokol bewees dat de O-ringen veilig waren, terwijl dat onmogelijk was"
+        },
+        {
+          "id": "c",
+          "text": "NASA vertrouwde op computersimulaties in plaats van testen"
+        },
+        {
+          "id": "d",
+          "text": "De bewijslast werd omgekeerd: wie tegen de lancering was, moest bewijzen dat ze onveilig was, terwijl NASA's eigen norm was dat bewezen moest worden dat de vlucht veilig was"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De officiële NASA-norm was 'bewijs dat het veilig is'. In het overleg werd dat 'het is niet bewezen dat het onveilig is'. Daardoor is aan de voorwaarde 'fout' (normovertreding) voldaan.",
+      "optionFeedback": {
+        "a": "Die norm bestond wel; het probleem is dat men ze overtrad.",
+        "b": "Dat was net de officiële norm, en die werd niet gevolgd.",
+        "c": "Daarover gaat de casus niet; het gaat over wie wat moest bewijzen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Challenger",
+        "bewijslast",
+        "laakbaarheid"
+      ],
+      "source": "Les 1, dia 16 (notities); Ethics ch. 1, p. 8 en 11"
+    },
+    {
+      "id": "h01-q017",
+      "type": "multiple",
+      "question": "Welke factoren speelden mee in de beslissing om de Challenger toch te lanceren? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Morton Thiokol wilde een nieuw contract met NASA binnenhalen."
+        },
+        {
+          "id": "b",
+          "text": "De lancering was al meerdere keren uitgesteld en er was veel media-aandacht, onder meer omdat een lerares meevloog."
+        },
+        {
+          "id": "c",
+          "text": "Boisjoly had zijn bezwaren in het overleg ingetrokken."
+        },
+        {
+          "id": "d",
+          "text": "Nieuwe testen hadden aangetoond dat de O-ringen ook bij vorst betrouwbaar waren."
+        }
+      ],
+      "correct": [
+        "a",
+        "b"
+      ],
+      "explanation": "Het handboek en de docent noemen commerciële druk (contractverlenging voor Thiokol) en tijds- en publieksdruk bij NASA (eerdere uitstellen, media, de schooljuf McAuliffe).",
+      "optionFeedback": {
+        "c": "Boisjoly bleef bij zijn bezwaren; het management besliste zonder de ingenieurs.",
+        "d": "Er waren geen testen bij zulke lage temperaturen; men wist net niet of het veilig was."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Challenger",
+        "vrijheid van handelen"
+      ],
+      "source": "Ethics ch. 1, p. 8 en 12; transcriptie les 1"
+    },
+    {
+      "id": "h01-q018",
+      "type": "truefalse",
+      "question": "Na de Challenger-ramp werden de verantwoordelijke ingenieurs en managers strafrechtelijk veroordeeld.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Voor de ingenieurs van Morton Thiokol had de ramp geen juridische gevolgen en niemand werd echt veroordeeld. Dat neemt niet weg dat er morele verantwoordelijkheid was: juridische aansprakelijkheid en morele laakbaarheid vallen niet samen.",
+      "difficulty": 1,
+      "tags": [
+        "Challenger",
+        "aansprakelijkheid"
+      ],
+      "source": "Ethics ch. 1, p. 9; transcriptie les 1"
+    },
+    {
+      "id": "h01-q019",
+      "type": "single",
+      "question": "Welke conclusie trok de presidentiële onderzoekscommissie na de Challenger-ramp volgens het handboek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat ingenieurs voortaan geen inspraak meer mochten hebben in lanceringsbeslissingen"
+        },
+        {
+          "id": "b",
+          "text": "Dat de ramp volledig te wijten was aan een onvoorspelbaar materiaaldefect"
+        },
+        {
+          "id": "c",
+          "text": "Dat Morton Thiokol zijn contract met NASA moest verliezen"
+        },
+        {
+          "id": "d",
+          "text": "Dat de ramp te wijten was aan gebrekkige communicatie bij NASA, en dat een cultuur nodig was die transparantie en het melden van problemen aanmoedigt"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De commissie wees op inadequate communicatie en pleitte voor een verandering van systeem en ethos met meer transparantie. Het programma lag twee jaar stil en ingenieurs kregen meer zeggenschap.",
+      "optionFeedback": {
+        "a": "Het omgekeerde: ingenieurs kregen meer inspraak en konden een vlucht laten stoppen.",
+        "b": "De risico's waren net gekend; de commissie wees op gebrekkige communicatie.",
+        "c": "Thiokol behield zijn contract en hielp het O-ringprobleem oplossen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Challenger"
+      ],
+      "source": "Ethics ch. 1, p. 8-9"
+    },
+    {
+      "id": "h01-q020",
+      "type": "truefalse",
+      "question": "Bij de Challenger-ramp was het probleem met de O-ringen niet alleen voorzienbaar: de betrokkenen wisten het ook echt.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. De docent benadrukt dat Boisjoly, het management van Thiokol en NASA allemaal op de hoogte waren van de risico's bij lage temperatuur. Daarom is aan de voorwaarde van voorzienbaarheid ruim voldaan.",
+      "difficulty": 1,
+      "tags": [
+        "Challenger",
+        "voorzienbaarheid"
+      ],
+      "source": "Transcriptie les 1; Ethics ch. 1, p. 12"
+    },
+    {
+      "id": "h01-q021",
+      "type": "single",
+      "question": "Welk ander voorbeeld noemt de docent waarin ingenieurs herhaaldelijk waarschuwden en een hoofdingenieur ontslag nam omdat hij er niet verantwoordelijk voor wilde zijn?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De Deltawerken van Johan van Veen"
+        },
+        {
+          "id": "b",
+          "text": "De Ford Pinto"
+        },
+        {
+          "id": "c",
+          "text": "De Titan-duikboot, gemaakt van glasvezel, die implodeerde op weg naar de Titanic"
+        },
+        {
+          "id": "d",
+          "text": "De ontwikkeling van Teflon bij DuPont"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Bij de Titan waarschuwden ingenieurs dat glasvezel niet geschikt was; een hoofdingenieur nam ontslag. Het voorbeeld toont opnieuw een botsing tussen de rol van expert en die van werknemer.",
+      "optionFeedback": {
+        "a": "Van Veen waarschuwde wel, maar nam geen ontslag; de Deltawerken kwamen er na de ramp van 1953.",
+        "b": "De Ford Pinto komt later in het vak aan bod bij de ethische theorieën, niet als voorbeeld van een ingenieur die ontslag nam.",
+        "d": "Teflon illustreert onvoorspelbaarheid en het Collingridge-dilemma, geen ontslag van een ingenieur."
+      },
+      "difficulty": 2,
+      "tags": [
+        "rolverantwoordelijkheid",
+        "casus"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q022",
+      "type": "single",
+      "question": "Hoe definieert de les professionele verantwoordelijkheid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als de verantwoordelijkheid die een ingenieur heeft tegenover zijn werkgever, los van zijn persoonlijke moraal"
+        },
+        {
+          "id": "b",
+          "text": "Als de wettelijke aansprakelijkheid die een ingenieur draagt voor zijn ontwerpen"
+        },
+        {
+          "id": "c",
+          "text": "Als de verantwoordelijkheid die volgt uit de gedragscode van de beroepsvereniging, ongeacht de rol"
+        },
+        {
+          "id": "d",
+          "text": "Als rolverantwoordelijkheid plus morele verantwoordelijkheid: de verantwoordelijkheid vanuit je rol als professional, voor zover die binnen de grenzen blijft van wat moreel toelaatbaar is"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Dia 15: professionele verantwoordelijkheid = rolverantwoordelijkheid + morele verantwoordelijkheid. Het handboek voegt toe: 'in as far it stays within the limits of what is morally allowed'.",
+      "optionFeedback": {
+        "a": "Dat is enkel rolverantwoordelijkheid als werknemer; de morele component ontbreekt.",
+        "b": "Aansprakelijkheid is een juridisch begrip; professionele verantwoordelijkheid is breder en moreel begrensd.",
+        "c": "Codes kunnen rollen vastleggen, maar de definitie vertrekt van de rol als professional, begrensd door wat moreel toelaatbaar is."
+      },
+      "difficulty": 1,
+      "tags": [
+        "professionele verantwoordelijkheid"
+      ],
+      "source": "Les 1, dia 15; Ethics ch. 1, p. 10"
+    },
+    {
+      "id": "h01-q023",
+      "type": "multiple",
+      "question": "Welke uitspraken over rolverantwoordelijkheid zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rolverantwoordelijkheid gaat altijd voor op morele verantwoordelijkheid."
+        },
+        {
+          "id": "b",
+          "text": "Ze is gebaseerd op de rol die je in een bepaalde situatie hebt of speelt."
+        },
+        {
+          "id": "c",
+          "text": "Rollen kunnen formeel vastgelegd zijn (wet, contract, gedragscode) maar ook informeel (familie, vrienden)."
+        },
+        {
+          "id": "d",
+          "text": "Iemand heeft vaak meerdere rollen tegelijk, waarvan de verantwoordelijkheden kunnen botsen."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Het handboek definieert rolverantwoordelijkheid als 'the responsibility that is based on the role one has or plays in a certain situation'. Iemand is tegelijk werknemer, expert, collega, ouder... en die rollen kunnen botsen.",
+      "optionFeedback": {
+        "a": "Nee: morele verantwoordelijkheid kan rollen net begrenzen. Sommige rollen (bv. maffioso) brengen immorele verplichtingen mee."
+      },
+      "difficulty": 1,
+      "tags": [
+        "rolverantwoordelijkheid"
+      ],
+      "source": "Les 1, dia 15; Ethics ch. 1, p. 9-10"
+    },
+    {
+      "id": "h01-q024",
+      "type": "single",
+      "question": "Waarop is morele verantwoordelijkheid gebaseerd?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Op de taakomschrijving in je arbeidscontract"
+        },
+        {
+          "id": "b",
+          "text": "Op wat de wet je verplicht te doen"
+        },
+        {
+          "id": "c",
+          "text": "Op wat je leidinggevende van je verwacht"
+        },
+        {
+          "id": "d",
+          "text": "Op waarden, normen en morele verplichtingen, en ze kan verder reiken dan je rollen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Morele verantwoordelijkheid steunt op morele normen, waarden en plichten. Ze kan verder gaan dan je rol (Boisjoly's zorg voor de astronauten) en ze kan rollen ook begrenzen.",
+      "optionFeedback": {
+        "a": "Dat is een bron van rolverantwoordelijkheid.",
+        "b": "Wettelijke verplichtingen horen bij aansprakelijkheid; morele verantwoordelijkheid is breder dan de wet.",
+        "c": "Dat is opnieuw rolverantwoordelijkheid (als werknemer)."
+      },
+      "difficulty": 1,
+      "tags": [
+        "morele verantwoordelijkheid"
+      ],
+      "source": "Les 1, dia 15; Ethics ch. 1, p. 10"
+    },
+    {
+      "id": "h01-q025",
+      "type": "single",
+      "question": "Boisjoly had in de Challenger-casus een conflict tussen twee rollen. Welke?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zijn rol als manager en zijn rol als klokkenluider"
+        },
+        {
+          "id": "b",
+          "text": "Zijn rol als werknemer (loyaal zijn, luisteren naar het management) en zijn rol als ingenieur-expert (technisch correct en veilig adviseren)"
+        },
+        {
+          "id": "c",
+          "text": "Zijn rol als burger en zijn rol als familielid"
+        },
+        {
+          "id": "d",
+          "text": "Zijn rol als NASA-medewerker en zijn rol als medewerker van Thiokol"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Als werknemer werd van hem loyaliteit verwacht; als ingenieur moest hij technisch verantwoord advies geven, wat volgens hem een negatief advies betekende. Dat is een klassiek rollenconflict.",
+      "optionFeedback": {
+        "a": "Boisjoly was geen manager, en hij werd vóór de ramp geen klokkenluider.",
+        "c": "Die rollen speelden geen centrale rol; het conflict lag binnen zijn werk.",
+        "d": "Boisjoly werkte voor Morton Thiokol, niet voor NASA."
+      },
+      "difficulty": 2,
+      "tags": [
+        "rolverantwoordelijkheid",
+        "Challenger"
+      ],
+      "source": "Ethics ch. 1, p. 10; transcriptie les 1"
+    },
+    {
+      "id": "h01-q026",
+      "type": "truefalse",
+      "question": "Volgens het handboek kan morele verantwoordelijkheid rolverantwoordelijkheid ook beperken, omdat sommige rollen immorele verplichtingen met zich meebrengen.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Het handboek en de docent geven het voorbeeld van de maffioso: wie in zo'n rol terechtkomt die indruist tegen zijn ethische overtuigingen, kan die rol beter niet (meer) opnemen.",
+      "difficulty": 2,
+      "tags": [
+        "morele verantwoordelijkheid",
+        "rolverantwoordelijkheid"
+      ],
+      "source": "Ethics ch. 1, p. 10; transcriptie les 1"
+    },
+    {
+      "id": "h01-q027",
+      "type": "single",
+      "question": "Een bio-ingenieur weigert mee te werken aan een onderzoek naar het levenseinde omdat dat tegen haar overtuiging ingaat, hoewel het binnen haar takenpakket valt. Welke vorm van verantwoordelijkheid speelt hier het sterkst?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rolverantwoordelijkheid"
+        },
+        {
+          "id": "b",
+          "text": "Passieve verantwoordelijkheid"
+        },
+        {
+          "id": "c",
+          "text": "Laakbaarheid"
+        },
+        {
+          "id": "d",
+          "text": "Morele verantwoordelijkheid"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De docent geeft precies zo'n voorbeeld: studenten die weigeren aan bepaald onderzoek mee te werken omdat het niet strookt met hun eigen morele inzichten. Dat is morele verantwoordelijkheid die de rol begrenst.",
+      "optionFeedback": {
+        "a": "Haar rol vraagt net dat ze meewerkt; de weigering komt van elders.",
+        "b": "Passief gaat over verantwoording achteraf, terwijl zij vooraf een keuze maakt.",
+        "c": "Laakbaarheid is terecht de schuld krijgen voor iets wat fout liep; hier is niets misgelopen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "morele verantwoordelijkheid",
+        "casus"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q028",
+      "type": "single",
+      "question": "Een ingenieur-arts ontdekt dat veel onderzoek in zijn vakgroep statistisch niet deugt. Zijn professor zegt dat hij moet zwijgen omdat het om belangrijke collega's gaat. Wat illustreert dit voorbeeld van de docent?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Separatism: ieder zijn eigen verantwoordelijkheid, dus geen probleem"
+        },
+        {
+          "id": "b",
+          "text": "De spanning tussen zijn rolverantwoordelijkheid als expert (die ziet dat de analyses ondermaats zijn) en de druk vanuit zijn positie in de hiërarchie"
+        },
+        {
+          "id": "c",
+          "text": "Het Collingridge-dilemma: de gevolgen van het onderzoek waren niet te voorspellen"
+        },
+        {
+          "id": "d",
+          "text": "Technocratie: de expert neemt de beslissingen over"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Als expert in statistiek zag hij dat de analyses waardeloos waren, maar zijn carrière stond op het spel. De docent: zulke situaties komen vaker voor dan je denkt, wees erop voorbereid.",
+      "optionFeedback": {
+        "a": "Het voorbeeld toont net dat zwijgen niet probleemloos is.",
+        "c": "Het gaat niet om onvoorspelbare gevolgen van technologie, maar om wat hij als expert al ziet.",
+        "d": "Hier krijgt de expert net geen stem."
+      },
+      "difficulty": 3,
+      "tags": [
+        "rolverantwoordelijkheid",
+        "casus"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q029",
+      "type": "single",
+      "question": "Wat kenmerkt passieve verantwoordelijkheid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze geldt enkel voor managers, niet voor uitvoerende ingenieurs"
+        },
+        {
+          "id": "b",
+          "text": "Ze is voorwaarts gericht: gewenste gevolgen realiseren en ongewenste vermijden"
+        },
+        {
+          "id": "c",
+          "text": "Ze is achterwaarts gericht: ze speelt nadat er iets (ongewensts) gebeurd is, en je moet je keuzes kunnen verantwoorden"
+        },
+        {
+          "id": "d",
+          "text": "Ze betekent dat je niets doet en de verantwoordelijkheid aan anderen laat"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Passieve verantwoordelijkheid is 'backward-looking': na de feiten moet je kunnen uitleggen waarom je zo handelde. Vormen ervan zijn accountability, laakbaarheid en aansprakelijkheid.",
+      "optionFeedback": {
+        "a": "Iedere betrokkene kan achteraf ter verantwoording geroepen worden.",
+        "b": "Dat is actieve verantwoordelijkheid.",
+        "d": "'Passief' verwijst naar het moment (achteraf), niet naar niets doen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "passieve verantwoordelijkheid"
+      ],
+      "source": "Les 1, dia 16; Ethics ch. 1, p. 10"
+    },
+    {
+      "id": "h01-q030",
+      "type": "single",
+      "question": "De docent wijst als taalkundige op het woord 'ver-antwoord-elijkheid' en 'respons-ibility'. Wat wil hij daarmee duidelijk maken?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat verantwoordelijkheid betekent dat je kan antwoorden op de vraag waarom je iets zo gedaan hebt: verantwoording afleggen (accountability)"
+        },
+        {
+          "id": "b",
+          "text": "Dat je enkel verantwoordelijk bent voor wat je zelf gezegd hebt"
+        },
+        {
+          "id": "c",
+          "text": "Dat verantwoordelijkheid altijd gedeeld is tussen meerdere actoren"
+        },
+        {
+          "id": "d",
+          "text": "Dat verantwoordelijkheid in de eerste plaats een juridisch begrip is"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Verantwoorden is kunnen antwoorden op het 'waarom'. Dat is de basis van passieve verantwoordelijkheid: accountability, achteraf verantwoording kunnen afleggen.",
+      "optionFeedback": {
+        "b": "Het gaat om handelen en beslissingen, ook om niet-handelen.",
+        "c": "Dat is waar, maar dat leidt hij niet uit de etymologie af.",
+        "d": "Hij verbindt het woord net met het kunnen antwoorden en uitleggen, niet met de wet."
+      },
+      "difficulty": 1,
+      "tags": [
+        "accountability",
+        "passieve verantwoordelijkheid"
+      ],
+      "source": "Les 1, dia 16; transcriptie les 1"
+    },
+    {
+      "id": "h01-q031",
+      "type": "multiple",
+      "question": "Welke uitspraken over accountability en laakbaarheid zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Laakbaarheid vereist dat iemand juridisch veroordeeld is."
+        },
+        {
+          "id": "b",
+          "text": "Accountability en laakbaarheid zijn synoniemen."
+        },
+        {
+          "id": "c",
+          "text": "Accountability betekent dat je achteraf verantwoording moet kunnen afleggen tegenover anderen."
+        },
+        {
+          "id": "d",
+          "text": "Laakbaarheid (blameworthiness) betekent dat iemand terecht de schuld kan krijgen voor zijn handelingen of de gevolgen ervan."
+        }
+      ],
+      "correct": [
+        "c",
+        "d"
+      ],
+      "explanation": "Beide zijn vormen van passieve verantwoordelijkheid. Het handboek: als je geen bevredigende verantwoording kan geven, ben je laakbaar, op voorwaarde dat aan de vier voorwaarden voldaan is.",
+      "optionFeedback": {
+        "a": "Laakbaarheid is een moreel begrip; bij Challenger werd niemand veroordeeld, maar er was wel morele verantwoordelijkheid.",
+        "b": "Je kan ter verantwoording geroepen worden zonder laakbaar te zijn, bv. als je een goede verantwoording kan geven."
+      },
+      "difficulty": 2,
+      "tags": [
+        "accountability",
+        "laakbaarheid"
+      ],
+      "source": "Les 1, dia 16; Ethics ch. 1, p. 11 en 28"
+    },
+    {
+      "id": "h01-q032",
+      "type": "multiple",
+      "question": "Wat zijn de vier voorwaarden om iemand moreel laakbaar te noemen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voorzienbaarheid van de gevolgen"
+        },
+        {
+          "id": "b",
+          "text": "Causaal verband tussen het handelen (of niet-handelen) en het gevolg"
+        },
+        {
+          "id": "c",
+          "text": "Vrijheid van handelen"
+        },
+        {
+          "id": "d",
+          "text": "Fout: er is een norm overtreden"
+        },
+        {
+          "id": "e",
+          "text": "Opzet: de persoon wilde de schade veroorzaken"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Laakbaarheid vraagt: fout (normovertreding), causaal verband, voorzienbaarheid en vrijheid van handelen. De mate van laakbaarheid hangt af van de mate waarin aan die voorwaarden voldaan is.",
+      "optionFeedback": {
+        "e": "Opzet is geen voorwaarde. Ook wie niet wilde schaden, kan laakbaar zijn als de gevolgen voorzienbaar waren."
+      },
+      "difficulty": 1,
+      "tags": [
+        "laakbaarheid"
+      ],
+      "source": "Les 1, dia 16; Ethics ch. 1, p. 11"
+    },
+    {
+      "id": "h01-q033",
+      "type": "single",
+      "question": "Over welke soort normen kan het bij de voorwaarde 'fout' (wrong-doing) gaan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enkel over normen die de persoon zelf ondertekend heeft"
+        },
+        {
+          "id": "b",
+          "text": "Enkel over technische normen zoals industriestandaarden"
+        },
+        {
+          "id": "c",
+          "text": "Over wettelijke normen, normen binnen de organisatie en morele normen"
+        },
+        {
+          "id": "d",
+          "text": "Enkel over wettelijke normen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Het handboek: de norm kan in de wet liggen of gebruikelijk zijn in de organisatie (zoals NASA's veiligheidsnorm), maar het boek is vooral geïnteresseerd in morele normen.",
+      "optionFeedback": {
+        "a": "Een norm hoeft niet ondertekend te zijn om te gelden.",
+        "b": "Technische normen kunnen meespelen, maar de voorwaarde is breder.",
+        "d": "Het handboek noemt ook organisatienormen en vooral morele normen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "laakbaarheid",
+        "fout"
+      ],
+      "source": "Ethics ch. 1, p. 11"
+    },
+    {
+      "id": "h01-q034",
+      "type": "multiple",
+      "question": "Welke uitspraken over de voorwaarde 'causaal verband' zijn correct volgens het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een causale bijdrage is meestal geen voldoende voorwaarde: vaak zijn meerdere bijdragen nodig om het gevolg te veroorzaken."
+        },
+        {
+          "id": "b",
+          "text": "Enkel wie de laatste beslissing nam, heeft causaal bijgedragen."
+        },
+        {
+          "id": "c",
+          "text": "Ook nalaten (niet handelen) kan een causale bijdrage zijn, zoals de lancering niet tegenhouden."
+        },
+        {
+          "id": "d",
+          "text": "Als het gevolg ook zonder jouw bijdrage was gebeurd, ben je toch altijd causaal betrokken."
+        }
+      ],
+      "correct": [
+        "a",
+        "c"
+      ],
+      "explanation": "Het handboek: niet alleen handelen maar ook nalaten telt, en een causale bijdrage is meestal een noodzakelijk ingrediënt in de keten, geen voldoende oorzaak op zich.",
+      "optionFeedback": {
+        "b": "Zowel het NASA-projectteam als het Thiokol-management droegen causaal bij, omdat beide de lancering konden uitstellen.",
+        "d": "Een causale bijdrage is net een noodzakelijk element in de keten: zonder die bijdrage was het gevolg niet opgetreden."
+      },
+      "difficulty": 2,
+      "tags": [
+        "laakbaarheid",
+        "causaal verband"
+      ],
+      "source": "Ethics ch. 1, p. 11"
+    },
+    {
+      "id": "h01-q035",
+      "type": "single",
+      "question": "Wat houdt de voorwaarde 'voorzienbaarheid' precies in?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat de gevolgen in een gedragscode beschreven stonden"
+        },
+        {
+          "id": "b",
+          "text": "Dat de persoon de gevolgen redelijkerwijs kon kennen, en dat men verwacht dat hij al het redelijke deed om ze te leren kennen"
+        },
+        {
+          "id": "c",
+          "text": "Dat de persoon de gevolgen met zekerheid wist"
+        },
+        {
+          "id": "d",
+          "text": "Dat de gevolgen wetenschappelijk bewezen waren"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Je kan niemand verantwoordelijk houden als het totaal onredelijk is te verwachten dat hij de gevolgen kende. Maar je moet wel je literatuur kennen: 'ik wist niet dat het smolt op die temperatuur' is geen excuus als het in de tabellen staat.",
+      "optionFeedback": {
+        "a": "Voorzienbaarheid gaat over wat je kon weten, niet over wat in een code staat.",
+        "c": "Zekerheid is niet nodig; het volstaat dat de gevolgen redelijkerwijs te kennen waren.",
+        "d": "Bij Challenger was er geen sluitend bewijs dat de lancering onveilig was, en toch was aan voorzienbaarheid voldaan."
+      },
+      "difficulty": 2,
+      "tags": [
+        "laakbaarheid",
+        "voorzienbaarheid"
+      ],
+      "source": "Ethics ch. 1, p. 12; transcriptie les 1"
+    },
+    {
+      "id": "h01-q036",
+      "type": "single",
+      "question": "Een ingenieur wordt onder druk gezet: als hij niet meewerkt aan een project, verliest hij zijn kans op promotie. Hoe beoordeelt het handboek zijn verantwoordelijkheid als hij meewerkt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hij is volledig verantwoordelijk, want druk speelt nooit een rol"
+        },
+        {
+          "id": "b",
+          "text": "Hij blijft verantwoordelijk, maar omdat hij niet helemaal vrij was, is zijn verantwoordelijkheid iets kleiner"
+        },
+        {
+          "id": "c",
+          "text": "Hij is niet verantwoordelijk, want hij handelde onder dwang"
+        },
+        {
+          "id": "d",
+          "text": "Alleen zijn leidinggevende is verantwoordelijk"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Echte dwang (een pistool tegen je hoofd) heft verantwoordelijkheid op. Sterke druk doet dat niet, maar vermindert ze wel. Zo zag het handboek ook Boisjoly: de negatieve persoonlijke gevolgen verminderden zijn verantwoordelijkheid.",
+      "optionFeedback": {
+        "a": "Het handboek erkent dat druk de verantwoordelijkheid kan verminderen.",
+        "c": "Strikt genomen is dit geen dwang: hij kan nog anders handelen.",
+        "d": "Verantwoordelijkheid kan gedeeld zijn; de druk van de leidinggevende neemt die van de ingenieur niet weg."
+      },
+      "difficulty": 3,
+      "tags": [
+        "laakbaarheid",
+        "vrijheid van handelen"
+      ],
+      "source": "Ethics ch. 1, p. 12-13; transcriptie les 1"
+    },
+    {
+      "id": "h01-q037",
+      "type": "truefalse",
+      "question": "Volgens het handboek had geen van de partijen in de Challenger-casus (NASA, Thiokol, Boisjoly) vrijheid van handelen, omdat ze allemaal onder zware druk stonden.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De druk was er wel (uitstellen, publiek, contracten, ontslagrisico), maar waarschijnlijk niet sterk genoeg om te zeggen dat ze geen vrijheid hadden: ze hadden anders kunnen handelen. Bij Boisjoly kan je wel argumenteren dat de verwachte persoonlijke gevolgen zijn verantwoordelijkheid verminderden.",
+      "difficulty": 2,
+      "tags": [
+        "Challenger",
+        "vrijheid van handelen"
+      ],
+      "source": "Ethics ch. 1, p. 12-13"
+    },
+    {
+      "id": "h01-q038",
+      "type": "single",
+      "question": "Een ingenieur gebruikte isolatie die niet aan de brandveiligheidsnorm voldeed, maar er brak nooit brand uit. Welke voorwaarde voor laakbaarheid voor schade ontbreekt hier duidelijk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fout"
+        },
+        {
+          "id": "b",
+          "text": "Voorzienbaarheid"
+        },
+        {
+          "id": "c",
+          "text": "Causaal verband met schade: er is geen schadelijk gevolg waaraan de fout bijdroeg"
+        },
+        {
+          "id": "d",
+          "text": "Vrijheid van handelen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Zonder gevolg is er geen schade om laakbaar voor te zijn. Wel bestaat er aansprakelijkheid voor de normovertreding: de docent vertelt dat het bedrijf daarvoor aansprakelijk was, hoewel er geen ramp gebeurde.",
+      "optionFeedback": {
+        "a": "Er is wel een norm overtreden (de brandveiligheidsnorm).",
+        "b": "Dat ondermaatse isolatie een brandrisico geeft, is voorzienbaar.",
+        "d": "Niets wijst erop dat hij onder dwang handelde."
+      },
+      "difficulty": 3,
+      "tags": [
+        "laakbaarheid",
+        "casus"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q039",
+      "type": "single",
+      "question": "Na een vechtpartij overlijdt iemand, maar het onderzoek toont aan dat de dood door een andere oorzaak kwam dan de klappen. Welke voorwaarde voor laakbaarheid voor het overlijden ontbreekt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fout"
+        },
+        {
+          "id": "b",
+          "text": "Causaal verband"
+        },
+        {
+          "id": "c",
+          "text": "Voorzienbaarheid"
+        },
+        {
+          "id": "d",
+          "text": "Vrijheid van handelen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De docent gebruikt dit voorbeeld: het overlijden gebeurde wel na de feiten, maar als het niet door de klappen kwam, is er geen causaal verband en dus geen laakbaarheid voor dat gevolg.",
+      "optionFeedback": {
+        "a": "Klappen uitdelen is wel een normovertreding; het probleem ligt bij de oorzaak van het overlijden.",
+        "c": "Ook als het voorzienbaar was, blijft de vraag of de klappen het overlijden veroorzaakten.",
+        "d": "Niets wijst op dwang."
+      },
+      "difficulty": 2,
+      "tags": [
+        "laakbaarheid",
+        "causaal verband"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q040",
+      "type": "single",
+      "question": "Een ontwikkelaar kon met de beste beschikbare kennis onmogelijk weten dat een materiaal onder zeer specifieke omstandigheden zou falen. Welke voorwaarde voor laakbaarheid is dan niet vervuld?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrijheid van handelen"
+        },
+        {
+          "id": "b",
+          "text": "Fout"
+        },
+        {
+          "id": "c",
+          "text": "Voorzienbaarheid"
+        },
+        {
+          "id": "d",
+          "text": "Causaal verband"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Als iemand aantoont dat hij het met de beste kennis niet kon voorzien, ontbreekt voorzienbaarheid. Let op: wie de beschikbare literatuur niet kent, kan zich daar niet achter verschuilen.",
+      "optionFeedback": {
+        "a": "Hij koos vrij; het gaat om kennis, niet om dwang.",
+        "b": "Misschien was er ook geen fout, maar het voorbeeld draait om wat hij kon weten.",
+        "d": "Het materiaal faalde wel door zijn keuze; het causaal verband is er."
+      },
+      "difficulty": 2,
+      "tags": [
+        "laakbaarheid",
+        "voorzienbaarheid"
+      ],
+      "source": "Transcriptie les 1; Ethics ch. 1, p. 12"
+    },
+    {
+      "id": "h01-q041",
+      "type": "truefalse",
+      "question": "Als aan één van de vier voorwaarden voor laakbaarheid helemaal niet voldaan is, is iemand niet laakbaar; de mate waarin aan de voorwaarden voldaan is, bepaalt hoe laakbaar iemand is.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. De vier voorwaarden moeten vervuld zijn. Het handboek voegt toe dat de mate van laakbaarheid afhangt van de mate waarin ze vervuld zijn (bv. druk vermindert de vrijheid en dus de verantwoordelijkheid).",
+      "difficulty": 2,
+      "tags": [
+        "laakbaarheid"
+      ],
+      "source": "Ethics ch. 1, p. 11"
+    },
+    {
+      "id": "h01-q042",
+      "type": "multiple",
+      "question": "Pas de vier voorwaarden voor laakbaarheid toe op de Challenger-casus. Welke uitspraken volgen het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De druk op Boisjoly kan zijn verantwoordelijkheid verminderen, zonder dat zijn vrijheid van handelen helemaal wegvalt."
+        },
+        {
+          "id": "b",
+          "text": "Zowel het NASA-projectteam als het Thiokol-management droegen causaal bij, want beide konden de lancering uitstellen."
+        },
+        {
+          "id": "c",
+          "text": "Aan voorzienbaarheid is niet voldaan, want er was geen sluitend wetenschappelijk bewijs dat de lancering onveilig was."
+        },
+        {
+          "id": "d",
+          "text": "Aan de voorwaarde 'fout' is voldaan: NASA overtrad haar eigen norm dat bewezen moest worden dat een vlucht veilig was."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Het handboek overloopt de vier voorwaarden aan de hand van Challenger: normovertreding (omgekeerde bewijslast), causale bijdrage van NASA en Thiokol, voorzienbaarheid (iedereen kende het risico) en vrijheid (druk, maar geen dwang).",
+      "optionFeedback": {
+        "c": "Het handboek zegt net dat ook zonder sluitend bewijs alle partijen het gevaar kenden, dus voorzienbaarheid is vervuld."
+      },
+      "difficulty": 3,
+      "tags": [
+        "laakbaarheid",
+        "Challenger"
+      ],
+      "source": "Ethics ch. 1, p. 11-13"
+    },
+    {
+      "id": "h01-q043",
+      "type": "single",
+      "question": "Welk onderscheid maakt de docent tussen aansprakelijkheid en laakbaarheid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er is geen verschil; het zijn twee woorden voor accountability"
+        },
+        {
+          "id": "b",
+          "text": "Aansprakelijkheid is moreel, laakbaarheid juridisch"
+        },
+        {
+          "id": "c",
+          "text": "Aansprakelijkheid gaat over de toekomst, laakbaarheid over het verleden"
+        },
+        {
+          "id": "d",
+          "text": "Aansprakelijkheid is vaak een wettelijk begrip (en kan bv. verzekerd of afgedekt zijn); laakbaarheid is het morele tegenstuk: je hebt echt iets verkeerd gedaan"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De docent zoekt het woord 'aansprakelijkheid' en zegt dat het eerder legaal is. Vertaald naar het morele spreekt hij van laakbaarheid. Bij Challenger: geen juridische gevolgen, wel morele verantwoordelijkheid.",
+      "optionFeedback": {
+        "a": "De docent maakt het onderscheid expliciet.",
+        "b": "Het is omgekeerd.",
+        "c": "Beide zijn vormen van passieve, achterwaartse verantwoordelijkheid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "aansprakelijkheid",
+        "laakbaarheid"
+      ],
+      "source": "Transcriptie les 1; Ethics ch. 1, p. 10"
+    },
+    {
+      "id": "h01-q044",
+      "type": "single",
+      "question": "Wat is actieve verantwoordelijkheid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verantwoording afleggen nadat er iets misgelopen is"
+        },
+        {
+          "id": "b",
+          "text": "Verantwoordelijkheid vóór er iets gebeurd is: gewenste gevolgen realiseren en ongewenste gevolgen zoveel mogelijk vermijden"
+        },
+        {
+          "id": "c",
+          "text": "De plicht om een klokkenluider te worden zodra je een probleem ziet"
+        },
+        {
+          "id": "d",
+          "text": "Het actief zoeken naar wie de schuld draagt na een ramp"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Actieve verantwoordelijkheid is voorwaarts gericht: zorgen dat het goede gerealiseerd wordt en het slechte vermeden, al vanaf het begin van een project.",
+      "optionFeedback": {
+        "a": "Dat is passieve verantwoordelijkheid (accountability).",
+        "c": "Klokkenluiden is een uiterste middel, geen definitie van actieve verantwoordelijkheid.",
+        "d": "Schuld zoeken hoort bij laakbaarheid, een vorm van passieve verantwoordelijkheid."
+      },
+      "difficulty": 1,
+      "tags": [
+        "actieve verantwoordelijkheid"
+      ],
+      "source": "Les 1, dia 17; Ethics ch. 1, p. 13"
+    },
+    {
+      "id": "h01-q045",
+      "type": "multiple",
+      "question": "Welke uitspraken over actieve verantwoordelijkheid volgen het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze gaat niet alleen over negatieve effecten van technologie voorkomen, maar ook over positieve effecten realiseren."
+        },
+        {
+          "id": "b",
+          "text": "Ze vraagt dat de ingenieur alle beleidsbeslissingen zelf neemt."
+        },
+        {
+          "id": "c",
+          "text": "Ze draait niet in de eerste plaats om schuld, maar vraagt een positieve houding of karaktereigenschap (een deugd)."
+        },
+        {
+          "id": "d",
+          "text": "Ze is enkel van toepassing als er al iets misgelopen is."
+        }
+      ],
+      "correct": [
+        "a",
+        "c"
+      ],
+      "explanation": "Het handboek: actieve verantwoordelijkheid 'is not primarily about blame but requires a certain positive attitude or character trait', wat filosofen deugden noemen. Hier zit al de kiem van de deugdethiek.",
+      "optionFeedback": {
+        "b": "Dat zou technocratie zijn; actieve verantwoordelijkheid vraagt zorg en houding, geen overname van het beleid.",
+        "d": "Dat is net passieve verantwoordelijkheid; actief speelt vooraf."
+      },
+      "difficulty": 2,
+      "tags": [
+        "actieve verantwoordelijkheid",
+        "deugden"
+      ],
+      "source": "Ethics ch. 1, p. 13"
+    },
+    {
+      "id": "h01-q046",
+      "type": "multiple",
+      "question": "Welke kenmerken van actieve verantwoordelijkheid noemt Mark Bovens (1998) volgens het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pas handelen als er juridische aansprakelijkheid dreigt"
+        },
+        {
+          "id": "b",
+          "text": "Autonomie: zelfstandig morele beslissingen kunnen nemen"
+        },
+        {
+          "id": "c",
+          "text": "Altijd de instructies van de werkgever volgen"
+        },
+        {
+          "id": "d",
+          "text": "Een adequate waarneming van dreigende normovertredingen"
+        },
+        {
+          "id": "e",
+          "text": "Aandacht voor de gevolgen"
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Bovens noemt vijf kenmerken: adequate waarneming van dreigende normovertredingen, aandacht voor de gevolgen, autonomie, gedrag op basis van een toetsbare en consistente code, en rolverplichtingen ernstig nemen.",
+      "optionFeedback": {
+        "a": "Actieve verantwoordelijkheid speelt vooraf en gaat verder dan het juridische.",
+        "c": "Bovens noemt rolverplichtingen ernstig nemen, maar ook autonomie; blind volgen hoort er niet bij."
+      },
+      "difficulty": 2,
+      "tags": [
+        "actieve verantwoordelijkheid",
+        "Bovens"
+      ],
+      "source": "Ethics ch. 1, p. 13"
+    },
+    {
+      "id": "h01-q047",
+      "type": "single",
+      "question": "Welke twee kenmerken hebben idealen volgens het handboek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze motiveren en inspireren wie ze heeft, en ze streven naar een optimum of maximum (en zijn daarom vaak nooit helemaal bereikt)"
+        },
+        {
+          "id": "b",
+          "text": "Ze worden door de werkgever opgelegd en zijn voor iedereen gelijk"
+        },
+        {
+          "id": "c",
+          "text": "Ze zijn altijd moreel goed en altijd haalbaar"
+        },
+        {
+          "id": "d",
+          "text": "Ze zijn wettelijk afdwingbaar en meetbaar"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Idealen zijn 'ideas or strivings which are particularly motivating and inspiring' en 'aim at achieving an optimum or maximum'. Professionele idealen zijn nauw verbonden met het beroep.",
+      "optionFeedback": {
+        "b": "Idealen kunnen persoonlijk, sociaal of professioneel zijn; ze worden niet opgelegd.",
+        "c": "Het handboek toont net dat sommige idealen niet altijd moreel lovenswaardig zijn, en dat idealen vaak niet volledig haalbaar zijn.",
+        "d": "Idealen zijn net strevingen, geen afdwingbare normen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "idealen"
+      ],
+      "source": "Ethics ch. 1, p. 13-14"
+    },
+    {
+      "id": "h01-q048",
+      "type": "multiple",
+      "question": "Welke drie professionele idealen van ingenieurs bespreken de les en het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Effectiviteit en efficiëntie"
+        },
+        {
+          "id": "b",
+          "text": "Winstmaximalisatie voor de werkgever"
+        },
+        {
+          "id": "c",
+          "text": "Technologisch enthousiasme"
+        },
+        {
+          "id": "d",
+          "text": "Menselijk welzijn (met onder meer veiligheid)"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Dia 17 plaatst actieve verantwoordelijkheid in de context van de idealen van de ingenieur: technologisch enthousiasme (intrinsieke motivatie), effectiviteit en efficiëntie, en menselijk welzijn met veiligheid.",
+      "optionFeedback": {
+        "b": "Geld verdienen kan een persoonlijk ideaal zijn, maar het hoort niet bij de drie professionele idealen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "idealen"
+      ],
+      "source": "Les 1, dia 17; Ethics ch. 1, p. 14-20"
+    },
+    {
+      "id": "h01-q049",
+      "type": "single",
+      "question": "Waarom gebruiken het handboek en de docent Wernher von Braun als voorbeeld bij technologisch enthousiasme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Om te tonen dat klokkenluiden een hoge prijs heeft"
+        },
+        {
+          "id": "b",
+          "text": "Om te tonen dat technologisch enthousiasme op zich niet slecht is, maar dat het de sociale en ethische gevolgen van technologie kan doen vergeten"
+        },
+        {
+          "id": "c",
+          "text": "Om te tonen dat efficiëntie tot ontmenselijking kan leiden"
+        },
+        {
+          "id": "d",
+          "text": "Om te tonen dat technologisch enthousiasme altijd tot morele vooruitgang leidt"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Von Braun wilde vooral zijn raketten bouwen, eerst voor het naziregime (de V2, gebouwd door kampgevangenen), later voor het Amerikaanse ruimteprogramma. Zijn enthousiasme maakte hem onverschillig voor de gevolgen.",
+      "optionFeedback": {
+        "a": "Von Braun was geen klokkenluider; hij nam een ondergeschikte rol aan om zijn raketten te kunnen bouwen.",
+        "c": "Dat is het punt van het Taylorisme, bij het ideaal van efficiëntie.",
+        "d": "Het voorbeeld toont net het gevaar van dat ideaal."
+      },
+      "difficulty": 2,
+      "tags": [
+        "idealen",
+        "technologisch enthousiasme",
+        "Von Braun"
+      ],
+      "source": "Ethics ch. 1, p. 14-16; transcriptie les 1"
+    },
+    {
+      "id": "h01-q050",
+      "type": "truefalse",
+      "question": "Volgens het handboek en de docent is technologisch enthousiasme op zich moreel verkeerd.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Intrinsieke motivatie is positief en de docent noemt het een geweldige kwaliteit. Het gevaar is dat je de negatieve effecten en sociale randvoorwaarden over het hoofd ziet (bv. Google Earth en privacy, of Von Braun).",
+      "difficulty": 1,
+      "tags": [
+        "technologisch enthousiasme"
+      ],
+      "source": "Ethics ch. 1, p. 14; transcriptie les 1"
+    },
+    {
+      "id": "h01-q051",
+      "type": "single",
+      "question": "Welk voorbeeld geeft het handboek van technologisch enthousiasme waarbij ontwikkelaars morele vragen over privacy en veiligheid uit het oog verloren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De Deltawerken"
+        },
+        {
+          "id": "b",
+          "text": "Het Taylorisme"
+        },
+        {
+          "id": "c",
+          "text": "Teflon"
+        },
+        {
+          "id": "d",
+          "text": "Google Earth"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De ontwikkelaars van Google Earth waren zo gedreven door de technische uitdaging dat ze vragen rond privacy (de tuin van je buren) en veiligheid (terroristen) niet overwogen.",
+      "optionFeedback": {
+        "a": "De Deltawerken horen bij het ideaal van menselijk welzijn en veiligheid (Johan van Veen).",
+        "b": "Het Taylorisme is het voorbeeld bij effectiviteit en efficiëntie.",
+        "c": "Teflon illustreert de onvoorspelbaarheid van technologie en het Collingridge-dilemma."
+      },
+      "difficulty": 2,
+      "tags": [
+        "technologisch enthousiasme"
+      ],
+      "source": "Ethics ch. 1, p. 14"
+    },
+    {
+      "id": "h01-q052",
+      "type": "single",
+      "question": "Hoe definieert het handboek effectiviteit en efficiëntie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Effectiviteit is de verhouding tussen resultaat en kosten; efficiëntie is de mate waarin een doel bereikt wordt"
+        },
+        {
+          "id": "b",
+          "text": "Effectiviteit is snel werken; efficiëntie is goed werken"
+        },
+        {
+          "id": "c",
+          "text": "Beide betekenen hetzelfde: zo weinig mogelijk kosten"
+        },
+        {
+          "id": "d",
+          "text": "Effectiviteit is de mate waarin een vastgelegd doel bereikt wordt; efficiëntie is de verhouding tussen het bereikte doel en de vereiste inspanning"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Effectiviteit: 'the extent to which an established goal is achieved'. Efficiëntie: 'the ratio between the goal achieved and the effort required'. De docent: maximale baten, minimale kosten.",
+      "optionFeedback": {
+        "a": "De definities zijn omgewisseld.",
+        "b": "Dat zijn alledaagse betekenissen, niet de definities uit het handboek.",
+        "c": "Het handboek onderscheidt ze duidelijk."
+      },
+      "difficulty": 1,
+      "tags": [
+        "effectiviteit en efficiëntie"
+      ],
+      "source": "Ethics ch. 1, p. 16"
+    },
+    {
+      "id": "h01-q053",
+      "type": "multiple",
+      "question": "Waarom is het ideaal van effectiviteit en efficiëntie volgens het handboek en de les niet moreel neutraal? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Effectiviteit en efficiëntie veronderstellen een extern doel, en dat doel kan goed of slecht zijn."
+        },
+        {
+          "id": "b",
+          "text": "Doorgedreven optimalisatie kan tot ontmenselijkende arbeid leiden, zoals bij het Taylorisme of de voorbeelden uit de autoproductie."
+        },
+        {
+          "id": "c",
+          "text": "Ook de keuze van wat je als input meet, is waardegeladen (bv. efficiënt in kosten maar niet in energie)."
+        },
+        {
+          "id": "d",
+          "text": "Omdat efficiëntie niet meetbaar is."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Efficiëntie lijkt objectief en geeft ingenieurs gezag, maar het doel kan zelfs oorlog of genocide zijn (Eichmann was trots op zijn 'efficiëntie'). Wat je meet, is ook een waardekeuze.",
+      "optionFeedback": {
+        "d": "Efficiëntie is net vaak meetbaar en kwantificeerbaar; daarom lijkt ze objectief en neutraal."
+      },
+      "difficulty": 2,
+      "tags": [
+        "effectiviteit en efficiëntie",
+        "Taylorisme"
+      ],
+      "source": "Ethics ch. 1, p. 16-18; transcriptie les 1"
+    },
+    {
+      "id": "h01-q054",
+      "type": "single",
+      "question": "Wie was Frederick W. Taylor volgens het handboek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een ingenieur die de Deltawerken ontwierp"
+        },
+        {
+          "id": "b",
+          "text": "Een Amerikaanse werktuigkundig ingenieur, grondlegger van de efficiëntiebeweging en het 'scientific management' (Taylorisme)"
+        },
+        {
+          "id": "c",
+          "text": "De bedenker van het Collingridge-dilemma"
+        },
+        {
+          "id": "d",
+          "text": "De ingenieur die bij Morton Thiokol voor de O-ringen waarschuwde"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Taylor analyseerde met tijd- en bewegingsstudies elke handeling in het productieproces om die zo efficiënt mogelijk te maken. Hij vond ook dat ingenieurs de beste managers zouden zijn.",
+      "optionFeedback": {
+        "a": "Dat was Johan van Veen.",
+        "c": "Dat was David Collingridge (1980).",
+        "d": "Dat was Roger Boisjoly."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Taylorisme",
+        "effectiviteit en efficiëntie"
+      ],
+      "source": "Ethics ch. 1, p. 16-18"
+    },
+    {
+      "id": "h01-q055",
+      "type": "single",
+      "question": "De docent beschrijft een autofabriek waar één werknemer de hele dag enkel de bovenste plakband van een plastic hoes rond autozetels trekt, omdat dat het meest efficiënt is. Welk punt wil hij maken?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat efficiëntie altijd ethisch goed is omdat auto's goedkoper worden"
+        },
+        {
+          "id": "b",
+          "text": "Dat dit een voorbeeld is van technocratie"
+        },
+        {
+          "id": "c",
+          "text": "Dat technologisch enthousiasme de gevolgen doet vergeten"
+        },
+        {
+          "id": "d",
+          "text": "Dat het ideaal van efficiëntie niet ethisch neutraal is: het kan meer mensen helpen, maar ook leiden tot ontmenselijkende arbeid"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Net als bij Taylor kan doorgedreven specialisatie de productie verhogen maar het werk elke vreugde ontnemen. Efficiëntie is dus niet vanzelf moreel goed.",
+      "optionFeedback": {
+        "a": "Hij erkent het voordeel, maar wijst net op de schaduwzijde.",
+        "b": "Het gaat om productieoptimalisatie, niet om wie het beleid bepaalt.",
+        "c": "Het voorbeeld gaat over efficiëntie, niet over enthousiasme voor nieuwe technologie."
+      },
+      "difficulty": 3,
+      "tags": [
+        "effectiviteit en efficiëntie",
+        "casus"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q056",
+      "type": "multiple",
+      "question": "Welke uitspraken over het ideaal van menselijk welzijn zijn correct volgens het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is moreel neutraal, net zoals effectiviteit en efficiëntie."
+        },
+        {
+          "id": "b",
+          "text": "Veel professionele codes zeggen dat ingenieurs 'the safety, health and welfare of the public' voorop moeten stellen."
+        },
+        {
+          "id": "c",
+          "text": "Het is moreel nauwelijks betwistbaar en heeft daarom een andere status dan de andere twee idealen."
+        },
+        {
+          "id": "d",
+          "text": "Welke waarden eronder vallen, verschilt per specialisatie: bij software gaat het meer om privacy en betrouwbaarheid."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Menselijk welzijn (met veiligheid, gezondheid, milieu, duurzaamheid) is het moreel meest verdedigbare ideaal en hoort daarom bij de professionele verantwoordelijkheid van ingenieurs.",
+      "optionFeedback": {
+        "a": "Het handboek zegt net dat dit ideaal toont dat de ingenieurspraktijk niet moreel neutraal is."
+      },
+      "difficulty": 2,
+      "tags": [
+        "menselijk welzijn",
+        "idealen"
+      ],
+      "source": "Ethics ch. 1, p. 18-21"
+    },
+    {
+      "id": "h01-q057",
+      "type": "single",
+      "question": "Welke ingenieur gebruikt het handboek als voorbeeld van het ideaal van veiligheid en menselijk welzijn?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Roger Boisjoly"
+        },
+        {
+          "id": "b",
+          "text": "Johan van Veen, de vader van de Deltawerken, die al vóór de ramp van 1953 waarschuwde dat de dijken te laag waren"
+        },
+        {
+          "id": "c",
+          "text": "Wernher von Braun"
+        },
+        {
+          "id": "d",
+          "text": "Frederick Taylor"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Van Veen waarschuwde jaren voor te lage dijken (zijn bijnaam was 'Cassandra'), maar zijn waarschuwingen werden stilgehouden. Na de watersnood van 1953 kwamen de Deltawerken.",
+      "optionFeedback": {
+        "a": "Boisjoly is de ingenieur uit de Challenger-casus; het handboek gebruikt hem bij rollen en separatism.",
+        "c": "Von Braun is het voorbeeld van technologisch enthousiasme en van de 'hired gun'.",
+        "d": "Taylor is het voorbeeld van effectiviteit en efficiëntie, en van technocratie."
+      },
+      "difficulty": 2,
+      "tags": [
+        "menselijk welzijn",
+        "Van Veen"
+      ],
+      "source": "Ethics ch. 1, p. 19-20"
+    },
+    {
+      "id": "h01-q058",
+      "type": "truefalse",
+      "question": "Volgens het handboek zijn technologisch enthousiasme en effectiviteit/efficiëntie nooit moreel verwerpelijk, omdat het professionele idealen zijn.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Die twee idealen zijn niet altijd lovenswaardig en kunnen zelfs immoreel worden als ze in dienst staan van immorele doelen. Ze dragen bovendien het gevaar in zich dat je de morele dimensie van technologie vergeet.",
+      "difficulty": 2,
+      "tags": [
+        "idealen"
+      ],
+      "source": "Ethics ch. 1, p. 21 en 28-29"
+    },
+    {
+      "id": "h01-q059",
+      "type": "single",
+      "question": "Wat bedoelt de docent met het 'problem of many hands'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat ingenieurs met veel collega's betere beslissingen nemen"
+        },
+        {
+          "id": "b",
+          "text": "Dat alleen de persoon met de meeste macht verantwoordelijk is"
+        },
+        {
+          "id": "c",
+          "text": "Dat grote projecten te veel arbeidskrachten vragen"
+        },
+        {
+          "id": "d",
+          "text": "Hoe meer mensen verantwoordelijk zijn, hoe minder iedereen zich afzonderlijk verantwoordelijk voelt"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Verantwoordelijkheid is altijd gedeeld. Bij NASA zag je het: 'geef ons een handtekening dat het oké is, dan stellen wij geen vragen meer'. Zo wordt verantwoordelijkheid afgewimpeld.",
+      "optionFeedback": {
+        "a": "Het probleem is net dat verantwoordelijkheid verwatert.",
+        "b": "Het probleem is dat het moeilijk wordt om aan te wijzen wie verantwoordelijk is.",
+        "c": "Het gaat om verantwoordelijkheid, niet om personeel."
+      },
+      "difficulty": 1,
+      "tags": [
+        "many hands",
+        "gedeelde verantwoordelijkheid"
+      ],
+      "source": "Transcriptie les 1; Ethics ch. 1, p. 3"
+    },
+    {
+      "id": "h01-q060",
+      "type": "single",
+      "question": "Wat onderscheidt technocratie van separatism?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Technocratie geeft de beslissingsmacht aan de experts; separatism houdt het beleid bij politiek en management en laat de ingenieur enkel technische input leveren"
+        },
+        {
+          "id": "b",
+          "text": "Separatism ontkent elke morele verantwoordelijkheid, technocratie niet"
+        },
+        {
+          "id": "c",
+          "text": "Technocratie legt de morele verantwoordelijkheid bij de ingenieurs, separatism bij de stakeholders"
+        },
+        {
+          "id": "d",
+          "text": "Separatism is democratisch, technocratie is dat niet"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Het kernverschil is wie beslist. Bij technocratie besturen de experts; bij separatism leveren ingenieurs technische input en nemen managers en politici de waardebeslissingen. Dit was voorbeeldvraag 1 voor het examen.",
+      "optionFeedback": {
+        "b": "Separatism verdeelt verantwoordelijkheid ('ieder de zijne'); het ontkent ze niet.",
+        "c": "Separatism legt de waardebeslissingen bij management en politiek, niet bij stakeholders.",
+        "d": "Technocratie wordt wel ondemocratisch genoemd, maar het kernverschil is wie beslist, niet dat separatism democratisch zou zijn."
+      },
+      "difficulty": 2,
+      "tags": [
+        "separatism",
+        "technocratie"
+      ],
+      "source": "Les 1, dia 18; Voorbeeldvragen 2025-2026, vraag 1"
+    },
+    {
+      "id": "h01-q061",
+      "type": "multiple",
+      "question": "Welke uitspraken over separatism zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wetenschappers en ingenieurs leveren de technische input; management en politieke organen nemen de waardebeslissingen."
+        },
+        {
+          "id": "b",
+          "text": "Het tripartiete model onderscheidt drie segmenten: beleidsmakers en managers, ontwerpende ingenieurs en gebruikers."
+        },
+        {
+          "id": "c",
+          "text": "Het gevaar is dat de ingenieur een 'hired gun' wordt die elke opdracht zonder morele scrupules uitvoert."
+        },
+        {
+          "id": "d",
+          "text": "De ingenieur draagt de volledige verantwoordelijkheid voor het gebruik van zijn ontwerp."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Separatism (Goldberg): 'scientists and engineers should apply the technical inputs, but appropriate management and political organs should make the value decisions'. Het tripartiete model beperkt de verantwoordelijkheid van de ingenieur tot de technische keuzes.",
+      "optionFeedback": {
+        "d": "Volgens het tripartiete model is de ingenieur enkel verantwoordelijk voor de technische creatie, niet voor het gebruik."
+      },
+      "difficulty": 2,
+      "tags": [
+        "separatism",
+        "tripartiete model"
+      ],
+      "source": "Les 1, dia 18; Ethics ch. 1, p. 21-22"
+    },
+    {
+      "id": "h01-q062",
+      "type": "single",
+      "question": "'Once the rockets go up, who cares where they come down? That's not my department, said Wernher von Braun.' Welk model illustreert dit liedje van Tom Lehrer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Technocratie: de ingenieur neemt de beleidsbeslissingen over"
+        },
+        {
+          "id": "b",
+          "text": "Klokkenluiden: de ingenieur maakt misbruiken extern bekend"
+        },
+        {
+          "id": "c",
+          "text": "Separatism: de ingenieur als 'hired gun' die zich niet verantwoordelijk voelt voor het gebruik van zijn werk"
+        },
+        {
+          "id": "d",
+          "text": "Constructive Technology Assessment: stakeholders betrekken bij het ontwerp"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Het handboek gebruikt het lied om de gevaarlijke kant van separatism te tonen: wie enkel de technische kant ziet, wordt onverschillig voor de sociale gevolgen en de bedoelingen van de opdrachtgever.",
+      "optionFeedback": {
+        "a": "Von Braun aanvaardde net een ondergeschikte rol; hij wilde geen beleid voeren.",
+        "b": "Von Braun deed niets van dien aard.",
+        "d": "CTA betrekt net stakeholders; Von Braun was onverschillig voor de gevolgen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "separatism",
+        "Von Braun"
+      ],
+      "source": "Ethics ch. 1, p. 22"
+    },
+    {
+      "id": "h01-q063",
+      "type": "single",
+      "question": "Na de ramp zei Boisjoly: 'I had my say, and I never [would] take [away] any management right to take the input of an engineer and then make a decision based upon that input.' Bij welk model past deze houding volgens het handboek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Constructive Technology Assessment"
+        },
+        {
+          "id": "b",
+          "text": "Technocratie"
+        },
+        {
+          "id": "c",
+          "text": "Klokkenluiden"
+        },
+        {
+          "id": "d",
+          "text": "Separatism"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Het handboek citeert Boisjoly om separatism te introduceren: de ingenieur geeft zijn technische input en laat de waardebeslissing aan het management.",
+      "optionFeedback": {
+        "a": "CTA gaat over technologiebeoordeling parallel aan het ontwerp, niet over deze houding.",
+        "b": "Boisjoly erkent net het recht van het management om te beslissen.",
+        "c": "Hij bleef binnen de interne kanalen en zegt dat er niets meer te doen viel."
+      },
+      "difficulty": 3,
+      "tags": [
+        "separatism",
+        "Challenger"
+      ],
+      "source": "Ethics ch. 1, p. 21"
+    },
+    {
+      "id": "h01-q064",
+      "type": "single",
+      "question": "Een ingenieur zegt: 'Ik ontwerp een jachtgeweer. Als iemand daar zijn partner mee doodschiet, is dat niet mijn verantwoordelijkheid.' Welk model verwoordt deze ingenieur?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Separatism"
+        },
+        {
+          "id": "b",
+          "text": "Professionele verantwoordelijkheid"
+        },
+        {
+          "id": "c",
+          "text": "Technocratie"
+        },
+        {
+          "id": "d",
+          "text": "Klokkenluiden"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Dit is het voorbeeld van de docent bij separatism: ieder zijn verantwoordelijkheid (beleid, ontwikkeling, gebruik). De docent vraagt hoever je dat kan doortrekken, bv. bij wapenverkoop aan 'bevriende regimes'.",
+      "optionFeedback": {
+        "b": "Hij houdt net geen rekening met de morele kant van zijn rol.",
+        "c": "Hij claimt geen beslissingsmacht over beleid; hij beperkt net zijn verantwoordelijkheid.",
+        "d": "Er wordt niets aan de buitenwereld gemeld."
+      },
+      "difficulty": 2,
+      "tags": [
+        "separatism",
+        "casus"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q065",
+      "type": "single",
+      "question": "De docent verwijst naar een rechtszaak waarin TikTok aansprakelijk werd gesteld omdat zijn algoritmes bewust verslavend zijn geprogrammeerd. Wat toont dit voorbeeld over separatism?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat gebruikers nooit verantwoordelijk zijn voor hun gebruik"
+        },
+        {
+          "id": "b",
+          "text": "Dat technocratie de beste oplossing is voor sociale media"
+        },
+        {
+          "id": "c",
+          "text": "Dat de grens van 'ieder zijn verantwoordelijkheid' ophoudt als de ontwikkelaar weet en bedoelt dat de technologie zo werkt"
+        },
+        {
+          "id": "d",
+          "text": "Dat separatism altijd juridisch beschermd is"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Een bedrijf kan zeggen dat gebruikers maar wat meer karakter moeten hebben, maar als bewezen is dat de verslaving erin geprogrammeerd zit, legt de rechter de verantwoordelijkheid bij de ontwikkelaar. Hetzelfde geldt voor de voedingsindustrie.",
+      "optionFeedback": {
+        "a": "De docent zegt niet dat gebruikers nooit verantwoordelijkheid hebben; de vraag is waar de grens ligt.",
+        "b": "Technocratie komt in dit voorbeeld niet aan bod.",
+        "d": "Het voorbeeld toont net dat het afschuiven van verantwoordelijkheid naar de gebruiker niet altijd standhoudt."
+      },
+      "difficulty": 3,
+      "tags": [
+        "separatism",
+        "casus"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q066",
+      "type": "multiple",
+      "question": "Welke bezwaren tegen technocratie noemen de les en het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ingenieurs hebben geen bijzondere expertise over welke doelen nagestreefd moeten worden of welk risico aanvaardbaar is."
+        },
+        {
+          "id": "b",
+          "text": "Het is paternalistisch: experts beslissen voor anderen in de veronderstelling dat zij beter weten wat goed is voor hen."
+        },
+        {
+          "id": "c",
+          "text": "Het is ondemocratisch: grote groepen worden niet betrokken bij of vertegenwoordigd in de besluitvorming."
+        },
+        {
+          "id": "d",
+          "text": "Het leidt altijd tot minder efficiënte oplossingen."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Het handboek noemt twee bezwaren: geen unieke expertise over waarden en doelen (de 'technocratic fallacy') en het ondemocratische, paternalistische karakter, dat de morele autonomie van mensen miskent.",
+      "optionFeedback": {
+        "d": "De docent geeft net toe dat er wellicht efficiëntiewinst zou zijn; het probleem is of het wenselijk is."
+      },
+      "difficulty": 2,
+      "tags": [
+        "technocratie",
+        "paternalisme"
+      ],
+      "source": "Les 1, dia 18; Ethics ch. 1, p. 22-23"
+    },
+    {
+      "id": "h01-q067",
+      "type": "single",
+      "question": "Wie stelde volgens het handboek voor dat ingenieurs de rol van managers en politici zouden overnemen, wat neerkomt op technocratie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Richard De George"
+        },
+        {
+          "id": "b",
+          "text": "Frederick Taylor"
+        },
+        {
+          "id": "c",
+          "text": "David Collingridge"
+        },
+        {
+          "id": "d",
+          "text": "Wernher von Braun"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Het handboek stelt Taylor voor als alternatief voor de 'hired gun': ingenieurs zouden op basis van hun technisch inzicht bedrijven en de samenleving besturen. Dat is regering door experts.",
+      "optionFeedback": {
+        "a": "De George formuleerde richtlijnen voor klokkenluiden.",
+        "c": "Collingridge beschreef het dilemma rond het sturen van technologie.",
+        "d": "Von Braun aanvaardde net de ondergeschikte rol van de ingenieur."
+      },
+      "difficulty": 2,
+      "tags": [
+        "technocratie",
+        "Taylorisme"
+      ],
+      "source": "Ethics ch. 1, p. 22"
+    },
+    {
+      "id": "h01-q068",
+      "type": "single",
+      "question": "Wat is paternalisme volgens het handboek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Beslissingen (ook morele) nemen voor anderen in de veronderstelling dat je beter weet wat goed is voor hen dan zijzelf"
+        },
+        {
+          "id": "b",
+          "text": "Een cultuur van intern overleg tussen ingenieurs en managers"
+        },
+        {
+          "id": "c",
+          "text": "Beslissingen overlaten aan de meerderheid van de stakeholders"
+        },
+        {
+          "id": "d",
+          "text": "Verantwoordelijkheid afschuiven naar de gebruiker"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Paternalisme ontkent dat mensen het recht hebben hun eigen leven vorm te geven en botst zo met hun morele autonomie. De docent: 'Trust me, I know what I'm doing'.",
+      "optionFeedback": {
+        "b": "Dat is het alternatief dat de docent aanbeveelt, geen paternalisme.",
+        "c": "Dat is eerder het democratische tegendeel.",
+        "d": "Dat hoort eerder bij separatism."
+      },
+      "difficulty": 1,
+      "tags": [
+        "paternalisme",
+        "technocratie"
+      ],
+      "source": "Ethics ch. 1, p. 23; transcriptie les 1"
+    },
+    {
+      "id": "h01-q069",
+      "type": "single",
+      "question": "Een groep ingenieurs zegt: 'Al dat politieke gepraat is tijdverlies. Laat de experts beslissen of er een brug of een tunnel komt; wij kunnen de gevolgen het best berekenen.' Welk model en welk probleem horen daarbij?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Klokkenluiden; het probleem is de hoge persoonlijke prijs"
+        },
+        {
+          "id": "b",
+          "text": "Separatism; het probleem is dat de ingenieur zijn verantwoordelijkheid afschuift"
+        },
+        {
+          "id": "c",
+          "text": "Technocratie; het probleem is dat dit ondemocratisch en paternalistisch is en dat efficiëntie niet de enige waarde is"
+        },
+        {
+          "id": "d",
+          "text": "Professionele verantwoordelijkheid; er is geen probleem"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Dit is technocratie: beleid door experts. De docent geeft toe dat het aantrekkelijk klinkt, maar wat wenselijk is voor een samenleving kan je niet aan experts alleen vragen (bv. vakbonden over menswaardig werk).",
+      "optionFeedback": {
+        "a": "Er wordt niets extern gemeld.",
+        "b": "Deze ingenieurs willen net zelf beslissen; dat is het omgekeerde van separatism.",
+        "d": "Het model claimt beleidsmacht die ingenieurs niet toekomt."
+      },
+      "difficulty": 3,
+      "tags": [
+        "technocratie",
+        "casus"
+      ],
+      "source": "Les 1, dia 18; transcriptie les 1"
+    },
+    {
+      "id": "h01-q070",
+      "type": "single",
+      "question": "Hoe definieert het handboek klokkenluiden (whistle-blowing)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elk lek van vertrouwelijke bedrijfsinformatie naar de pers"
+        },
+        {
+          "id": "b",
+          "text": "Een probleem melden aan je directe leidinggevende"
+        },
+        {
+          "id": "c",
+          "text": "Een anonieme klacht indienen bij een beroepsvereniging over een collega"
+        },
+        {
+          "id": "d",
+          "text": "Het bekendmaken van misbruiken in je eigen organisatie, zonder toestemming van je oversten, om die misbruiken te verhelpen en/of het publiek te waarschuwen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Het handboek (naar Martin en Schinzinger): disclosure of abuses in a company by an employee, without consent of superiors, to remedy them and/or warn the public. Misbruiken zijn breed: veiligheid, milieu, fraude, corruptie, intimidatie...",
+      "optionFeedback": {
+        "a": "Klokkenluiden heeft een specifiek doel: misbruiken verhelpen of het publiek waarschuwen.",
+        "b": "Intern melden is net de eerste stap vóór klokkenluiden; klokkenluiden gebeurt zonder toestemming van de oversten.",
+        "c": "Dat kan een kanaal zijn, maar de definitie gaat over misbruiken in je organisatie en het doel ervan."
+      },
+      "difficulty": 1,
+      "tags": [
+        "klokkenluider"
+      ],
+      "source": "Ethics ch. 1, p. 24"
+    },
+    {
+      "id": "h01-q071",
+      "type": "multiple",
+      "question": "Onder welke omstandigheden is klokkenluiden volgens de docent eventueel te verantwoorden? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er is een ernstig gevaar, bv. voor de volksgezondheid of het milieu."
+        },
+        {
+          "id": "b",
+          "text": "Het probleem werd intern al meermaals aangekaart, maar intern wordt het niet opgelost."
+        },
+        {
+          "id": "c",
+          "text": "Je bent het oneens met een strategische keuze van het management."
+        },
+        {
+          "id": "d",
+          "text": "Je hebt reden om te denken dat je melding effectief verandering kan brengen."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "De docent: klokkenluiden mag nooit de eerste oplossing zijn. Pas bij groot gevaar, na herhaalde interne meldingen zonder resultaat en met kans op effect is het verdedigbaar, en dan nog met een hoge prijs.",
+      "optionFeedback": {
+        "c": "Een meningsverschil is geen ernstig gevaar; meteen naar buiten stappen is volgens de docent geen goed idee."
+      },
+      "difficulty": 2,
+      "tags": [
+        "klokkenluider"
+      ],
+      "source": "Les 1, dia 18; transcriptie les 1"
+    },
+    {
+      "id": "h01-q072",
+      "type": "multiple",
+      "question": "Welke richtlijnen van Richard De George voor wanneer klokkenluiden moreel vereist is, staan in het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De persoon heeft eerst de pers gecontacteerd om publieke steun te verzamelen."
+        },
+        {
+          "id": "b",
+          "text": "De organisatie zal via haar product of beleid ernstige schade toebrengen aan het publiek."
+        },
+        {
+          "id": "c",
+          "text": "Er is goede reden om aan te nemen dat het onthullen de schade (waarschijnlijk) zal voorkomen tegen een redelijke kost."
+        },
+        {
+          "id": "d",
+          "text": "De persoon heeft de dreiging gemeld aan zijn directe overste en concludeert dat die niets doeltreffends zal doen."
+        },
+        {
+          "id": "e",
+          "text": "De persoon heeft bewijs dat een redelijke, onpartijdige waarnemer zou overtuigen."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "De George noemt vijf richtlijnen: ernstige schade, gemeld aan de overste zonder resultaat, interne procedures uitgeput, overtuigend bewijs, en een redelijke kans dat onthullen de schade voorkomt.",
+      "optionFeedback": {
+        "a": "Integendeel: De George vraagt eerst de interne procedures zoveel mogelijk uit te putten."
+      },
+      "difficulty": 3,
+      "tags": [
+        "klokkenluider",
+        "De George"
+      ],
+      "source": "Ethics ch. 1, p. 24"
+    },
+    {
+      "id": "h01-q073",
+      "type": "multiple",
+      "question": "Waarom is klokkenluiden volgens het handboek en de les geen bevredigend algemeen model voor de spanning tussen ingenieurs en managers? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zodra de klok geluid wordt, is de communicatie tussen managers en professionals verstoord, wat de doeltreffendheid beperkt."
+        },
+        {
+          "id": "b",
+          "text": "Klokkenluiden is wettelijk verboden."
+        },
+        {
+          "id": "c",
+          "text": "Klokkenluiders worden nooit als helden gezien."
+        },
+        {
+          "id": "d",
+          "text": "Klokkenluiders betalen vaak een zeer hoge prijs (ontslag, moeilijk nieuw werk, verlies van vrienden), en het is de vraag of je dat van een gewone professional mag verwachten."
+        }
+      ],
+      "correct": [
+        "a",
+        "d"
+      ],
+      "explanation": "Beter is een cultuur waarin ingenieurs morele vragen vroeg en constructief kunnen bespreken. Wie zich gehoord voelt, heeft veel minder reden om klokkenluider te worden.",
+      "optionFeedback": {
+        "b": "Dat zegt het handboek niet; het gaat om de prijs en de doeltreffendheid.",
+        "c": "De docent zegt dat ze soms wel als helden worden onthaald; het blijft toch geen ideaal model."
+      },
+      "difficulty": 2,
+      "tags": [
+        "klokkenluider",
+        "overlegcultuur"
+      ],
+      "source": "Les 1, dia 18; Ethics ch. 1, p. 24-25"
+    },
+    {
+      "id": "h01-q074",
+      "type": "single",
+      "question": "Wat beveelt de les aan als beter alternatief voor klokkenluiden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strengere wetgeving die klokkenluiders zwaarder straft"
+        },
+        {
+          "id": "b",
+          "text": "Een cultuur van intern overleg waarin iedereen zijn verantwoordelijkheid kan opnemen en zich gehoord voelt"
+        },
+        {
+          "id": "c",
+          "text": "Een strikte scheiding tussen technische input en beleid"
+        },
+        {
+          "id": "d",
+          "text": "Alle beslissingen overlaten aan de ingenieurs"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Dia 18: 'niet ideaal, beter: cultuur van intern overleg'. Het handboek: ingenieurs moeten morele vragen herkennen en constructief met andere partijen bespreken.",
+      "optionFeedback": {
+        "a": "De les wil klokkenluiders niet straffen; ze wil voorkomen dat klokkenluiden nodig is.",
+        "c": "Dat is separatism, dat de les kritisch bekijkt.",
+        "d": "Dat is technocratie, met haar eigen bezwaren."
+      },
+      "difficulty": 1,
+      "tags": [
+        "klokkenluider",
+        "overlegcultuur"
+      ],
+      "source": "Les 1, dia 18; Ethics ch. 1, p. 25"
+    },
+    {
+      "id": "h01-q075",
+      "type": "single",
+      "question": "Inez Austin weigerde in 1990 bij Westinghouse Hanford een plan goed te keuren om radioactief afval over te pompen, kreeg daarna slechte evaluaties en werd later ontslagen. Wat illustreert deze casus in het handboek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Klokkenluiden en de zware persoonlijke prijs die klokkenluiders vaak betalen"
+        },
+        {
+          "id": "b",
+          "text": "Het ideaal van efficiëntie"
+        },
+        {
+          "id": "c",
+          "text": "Het Collingridge-dilemma"
+        },
+        {
+          "id": "d",
+          "text": "Technocratie"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Austin kreeg een prijs van de AAAS voor haar moed, maar verloor na een tweede melding toch haar baan. Het handboek gebruikt haar als voorbeeld van een klokkenluider.",
+      "optionFeedback": {
+        "b": "Haar motief was veiligheid, niet efficiëntie.",
+        "c": "De casus gaat niet over het sturen van een nieuwe technologie, maar over het melden van een veiligheidsrisico.",
+        "d": "Austin nam geen beleid over; ze weigerde iets goed te keuren om veiligheidsredenen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "klokkenluider",
+        "casus"
+      ],
+      "source": "Ethics ch. 1, p. 23"
+    },
+    {
+      "id": "h01-q076",
+      "type": "single",
+      "question": "In de Bay Area (San Francisco) waarschuwden ingenieurs dat een nieuw spoorsysteem onveilig was, en ze stapten uiteindelijk naar hogere instanties. Bij welk model plaatst de docent dit voorbeeld?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Technocratie"
+        },
+        {
+          "id": "b",
+          "text": "Separatism"
+        },
+        {
+          "id": "c",
+          "text": "Technology Assessment"
+        },
+        {
+          "id": "d",
+          "text": "Klokkenluiden"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De docent gebruikt het voorbeeld eerst bij vrijheid van handelen (druk op je carrière) en verwijst er later naar bij de rol van de klokkenluider.",
+      "optionFeedback": {
+        "a": "Ze wilden het beleid niet overnemen, maar een gevaar melden.",
+        "b": "Ze legden zich net niet neer bij de beslissing van anderen.",
+        "c": "Het gaat om ingenieurs die buiten de normale lijn melden, niet om een beoordelingsmethode."
+      },
+      "difficulty": 2,
+      "tags": [
+        "klokkenluider",
+        "casus"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q077",
+      "type": "truefalse",
+      "question": "Volgens het handboek is klokkenluiden soms onvermijdelijk, maar is het onwenselijk om de beroepsethiek van ingenieurs uitsluitend daarvan te laten afhangen.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Klokkenluiders worden vaak als moreel lovenswaardig gezien, maar als algemeen kader is het onbevredigend: het vraagt grote offers en verstoort de communicatie.",
+      "difficulty": 2,
+      "tags": [
+        "klokkenluider"
+      ],
+      "source": "Ethics ch. 1, p. 24-25"
+    },
+    {
+      "id": "h01-q078",
+      "type": "multiple",
+      "question": "Welke situaties passen bij de drie modellen? Duid de juiste koppelingen aan. Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een ingenieur levert enkel een technisch rapport en laat de keuze tussen brug en tunnel volledig aan de politiek: separatism."
+        },
+        {
+          "id": "b",
+          "text": "Een ingenieur die na herhaalde interne meldingen een giftige lozing aan de overheid meldt: klokkenluiden."
+        },
+        {
+          "id": "c",
+          "text": "Een regering die volledig uit technische en economische experts bestaat en zonder inspraak beslist: technocratie."
+        },
+        {
+          "id": "d",
+          "text": "Een ingenieur die een probleem eerst intern bespreekt in een open overlegcultuur: klokkenluiden."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Separatism = ieder zijn vakje, technocratie = experts besturen, klokkenluiden = intern probleem extern bekendmaken. Intern overleg is het ideaal dat klokkenluiden overbodig moet maken.",
+      "optionFeedback": {
+        "d": "Intern overleg is net het alternatief voor klokkenluiden; klokkenluiden is extern melden zonder toestemming."
+      },
+      "difficulty": 3,
+      "tags": [
+        "separatism",
+        "technocratie",
+        "klokkenluider"
+      ],
+      "source": "Les 1, dia 18"
+    },
+    {
+      "id": "h01-q079",
+      "type": "single",
+      "question": "Wat is een 'actor' volgens het handboek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elke persoon of groep die kan beslissen hoe te handelen en die volgens die beslissing kan handelen; een bedrijf wel, een losse menigte meestal niet"
+        },
+        {
+          "id": "b",
+          "text": "Iedereen die belang heeft bij een technologie"
+        },
+        {
+          "id": "c",
+          "text": "Elke groep mensen, ook een spontane menigte"
+        },
+        {
+          "id": "d",
+          "text": "Enkel ingenieurs en managers"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Een actor is 'any person or group that can make a decision how to act and that can act on that decision'. Een bedrijf heeft een raad van bestuur die kan beslissen; een menigte niet.",
+      "optionFeedback": {
+        "b": "Dat is de definitie van een stakeholder.",
+        "c": "Een menigte kan meestal niet als geheel beslissen en handelen.",
+        "d": "Ook gebruikers, regulatoren, vakbonden, onderwijsinstellingen... zijn actoren."
+      },
+      "difficulty": 2,
+      "tags": [
+        "sociale context",
+        "actoren"
+      ],
+      "source": "Ethics ch. 1, p. 25"
+    },
+    {
+      "id": "h01-q080",
+      "type": "multiple",
+      "question": "Welke actoren spelen volgens de les een rol in de sociale context van technologische ontwikkeling? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vakorganisaties, lobbygroepen, vakbonden en onderwijs"
+        },
+        {
+          "id": "b",
+          "text": "Managers, ingenieurs en bedrijven"
+        },
+        {
+          "id": "c",
+          "text": "Enkel de ingenieur, want hij ontwerpt de technologie"
+        },
+        {
+          "id": "d",
+          "text": "Gebruikers en regulatoren (overheden)"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Dia 19 somt de vele actoren op en voegt er de stakeholders aan toe. Het proces is bovendien onvoorspelbaar.",
+      "optionFeedback": {
+        "c": "Het punt van de les is net dat er vele actoren zijn."
+      },
+      "difficulty": 1,
+      "tags": [
+        "sociale context",
+        "actoren"
+      ],
+      "source": "Les 1, dia 19; Ethics ch. 1, p. 25"
+    },
+    {
+      "id": "h01-q081",
+      "type": "single",
+      "question": "Wat onderscheidt stakeholders van andere actoren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stakeholders hebben een belang bij een technologie, maar kunnen de richting ervan niet noodzakelijk beïnvloeden, zoals omwonenden van een geplande kerncentrale"
+        },
+        {
+          "id": "b",
+          "text": "Stakeholders zijn altijd overheden die regels opleggen"
+        },
+        {
+          "id": "c",
+          "text": "Stakeholders zijn de aandeelhouders van het bedrijf"
+        },
+        {
+          "id": "d",
+          "text": "Stakeholders zijn de ontwikkelaars van de technologie"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Stakeholders zijn actoren 'that have an interest (a stake) in the development of a technology'. Moreel tellen ze mee, ook als ze machteloos zijn. De docent noemt de buren van een nieuwe fabriek.",
+      "optionFeedback": {
+        "b": "Dat zijn regulatoren.",
+        "c": "In deze les betekent 'stake' een belang; het gaat niet om aandeelhouders.",
+        "d": "Ontwikkelaars sturen de technologie net wel."
+      },
+      "difficulty": 2,
+      "tags": [
+        "stakeholders",
+        "sociale context"
+      ],
+      "source": "Ethics ch. 1, p. 26; transcriptie les 1"
+    },
+    {
+      "id": "h01-q082",
+      "type": "single",
+      "question": "Wat houdt het Collingridge-dilemma (1980) in?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Efficiëntie en menselijk welzijn zijn nooit tegelijk te realiseren"
+        },
+        {
+          "id": "b",
+          "text": "Ingenieurs moeten kiezen tussen loyaliteit aan hun werkgever en veiligheid van het publiek"
+        },
+        {
+          "id": "c",
+          "text": "In een vroege fase zijn de gevolgen van een technologie niet te voorspellen; zodra de gevolgen duidelijk zijn, is het zeer moeilijk om de richting van de ontwikkeling nog te veranderen"
+        },
+        {
+          "id": "d",
+          "text": "Hoe meer mensen bij een project betrokken zijn, hoe minder iemand zich verantwoordelijk voelt"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Een dubbele klem: vroeg te weinig kennis over de gevolgen, laat te weinig macht om bij te sturen, omdat de technologie dan diep ingebed is in de samenleving.",
+      "optionFeedback": {
+        "a": "Daarover gaat het dilemma niet.",
+        "b": "Dat is een rollenconflict zoals bij Boisjoly, niet het Collingridge-dilemma.",
+        "d": "Dat is het problem of many hands."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Collingridge"
+      ],
+      "source": "Les 1, dia 19; Ethics ch. 1, p. 27-28"
+    },
+    {
+      "id": "h01-q083",
+      "type": "multiple",
+      "question": "Welke uitspraken over het Collingridge-dilemma zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In een laat stadium is de technologie zo ingebed dat de richting moeilijk te veranderen is."
+        },
+        {
+          "id": "b",
+          "text": "Het dilemma is opgelost door Technology Assessment, dat alle gevolgen vroeg voorspelt."
+        },
+        {
+          "id": "c",
+          "text": "In een vroeg stadium zijn de gevolgen van technologie moeilijk te voorspellen."
+        },
+        {
+          "id": "d",
+          "text": "Het dilemma toont dat ingenieurs geen morele verantwoordelijkheid dragen voor technologie."
+        }
+      ],
+      "correct": [
+        "a",
+        "c"
+      ],
+      "explanation": "Collingridge beschrijft de dubbele klem van het sturen van technologie. De docent: zodra kennis er is, kan je ze niet meer 'niet kennen'; de geest is uit de fles.",
+      "optionFeedback": {
+        "b": "Het handboek zegt net dat vroege voorspelling vaak niet mogelijk bleek; daarom ontstond het dilemma.",
+        "d": "De les laat net open of de verantwoordelijkheid kleiner of groter wordt; ze verdwijnt niet."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Collingridge"
+      ],
+      "source": "Les 1, dia 19; Ethics ch. 1, p. 27-28"
+    },
+    {
+      "id": "h01-q084",
+      "type": "single",
+      "question": "Hoe illustreert Teflon het Collingridge-dilemma?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Teflon toont dat ingenieurs alle gevolgen kunnen voorspellen als ze genoeg testen"
+        },
+        {
+          "id": "b",
+          "text": "Teflon werd bewust ontwikkeld voor anti-aanbakpannen en had geen onverwachte toepassingen"
+        },
+        {
+          "id": "c",
+          "text": "Niemand kon bij de ontdekking voorzien waarvoor het allemaal gebruikt zou worden (van de atoombom tot pannen), en toen gezondheidsrisico's van de gebruikte stoffen opdoken, was het al wijdverspreid"
+        },
+        {
+          "id": "d",
+          "text": "Teflon is een voorbeeld van klokkenluiden bij DuPont"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Teflon werd bij toeval ontdekt, eerst gebruikt voor de atoombom en pas later voor pannen. Dat was niet te voorzien. Toen de risico's (PFOA, PFAS) zichtbaar werden, was het eigenlijk al te laat.",
+      "optionFeedback": {
+        "a": "Het voorbeeld toont net de onvoorspelbaarheid van technologie.",
+        "b": "Teflon werd per toeval ontdekt bij onderzoek naar een koelmiddel en eerst militair gebruikt.",
+        "d": "In de les is Teflon een voorbeeld van onvoorspelbaarheid, niet van klokkenluiden."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Collingridge",
+        "Teflon"
+      ],
+      "source": "Ethics ch. 1, p. 26-27; transcriptie les 1"
+    },
+    {
+      "id": "h01-q085",
+      "type": "single",
+      "question": "Wat is het idee achter Constructive Technology Assessment (CTA)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De beoordeling van technologie volledig overlaten aan ingenieurs"
+        },
+        {
+          "id": "b",
+          "text": "Technologiebeoordeling gebeurt parallel aan de ontwikkeling en wordt teruggekoppeld naar het ontwerp, met meer actoren, belangen en waarden, en meer inspraak voor stakeholders"
+        },
+        {
+          "id": "c",
+          "text": "Technologie pas beoordelen nadat ze op de markt is"
+        },
+        {
+          "id": "d",
+          "text": "Elke nieuwe technologie verbieden tot alle gevolgen gekend zijn"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "CTA is een van de bekendste antwoorden op het Collingridge-dilemma: beoordelen terwijl je ontwikkelt, en het ontwerpproces verbreden.",
+      "optionFeedback": {
+        "a": "Dat is eerder technocratie; CTA verbreedt net het aantal betrokkenen.",
+        "c": "Dan stuit je precies op het probleem van Collingridge: de technologie ligt al vast.",
+        "d": "Dat is onmogelijk, omdat de gevolgen vroeg niet te kennen zijn."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Collingridge",
+        "CTA"
+      ],
+      "source": "Ethics ch. 1, p. 28"
+    },
+    {
+      "id": "h01-q086",
+      "type": "multiple",
+      "question": "De les eindigt met de vraag of de sociale context (vele actoren, onvoorspelbaarheid) de verantwoordelijkheid van de ingenieur kleiner of groter maakt. Welke argumenten geeft het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kleiner: omdat de gevolgen onvoorspelbaar zijn, hoeft de ingenieur er niet over na te denken."
+        },
+        {
+          "id": "b",
+          "text": "Groter: de ingenieur moet rekening houden met een hele reeks stakeholders en hun belangen en met hen in gesprek gaan."
+        },
+        {
+          "id": "c",
+          "text": "Groter: de ingenieur moet als technocraat zelf beslissen wat goed is voor de samenleving."
+        },
+        {
+          "id": "d",
+          "text": "Kleiner: de ingenieur is maar één van de vele actoren en kan de ontwikkeling en haar gevolgen niet alleen bepalen."
+        }
+      ],
+      "correct": [
+        "b",
+        "d"
+      ],
+      "explanation": "Het handboek ziet beide kanten: het vermindert de verantwoordelijkheid (één actor onder velen) en breidt ze uit (stakeholders betrekken). De docent laat de vraag bewust open, maar vraagt bewustzijn.",
+      "optionFeedback": {
+        "a": "De docent besluit net: laat ons ons daarvan bewust zijn en erover nadenken.",
+        "c": "Het handboek zegt net dat ingenieurs niet als technocraten geïsoleerd mogen beslissen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Collingridge",
+        "sociale context",
+        "meervoudige verantwoordelijkheid"
+      ],
+      "source": "Les 1, dia 19; Ethics ch. 1, p. 28"
+    },
+    {
+      "id": "h01-q087",
+      "type": "truefalse",
+      "question": "Volgens de docent kan je een technologische ontwikkeling, eens ze er is, terugdraaien door de kennis ervan te laten verdwijnen.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De docent zegt net: eens de kennis er is, kan je ze niet meer 'niet kennen'. De geest is uit de fles (bv. algoritmes, AI). Daarna rest enkel reguleren, en dat is precies het Collingridge-probleem.",
+      "difficulty": 1,
+      "tags": [
+        "Collingridge"
+      ],
+      "source": "Transcriptie les 1"
+    },
+    {
+      "id": "h01-q088",
+      "type": "multiple",
+      "question": "Welke ideeën staan in de UNESCO-tekst over engineering ethics (p. 185-186)? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ingenieurs werknemers zijn, is er geen ruimte voor ethiek in hun werk."
+        },
+        {
+          "id": "b",
+          "text": "Engineering ethics is een nieuw, nog niet volgroeid domein van gecontextualiseerde ethiek."
+        },
+        {
+          "id": "c",
+          "text": "Ingenieursethiek kan op verschillende schalen bekeken worden: micro (individu), mezzo (groep, beroepsorganisatie, bedrijf) en macro (de planeet)."
+        },
+        {
+          "id": "d",
+          "text": "Ingenieurs zijn verantwoordelijk omdat wie de keuzes moet maken, vertrouwen in hen stelt."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De UNESCO-tekst beschrijft engineering ethics als een jong veld, onderscheidt micro-, mezzo- en macroniveau en stelt dat ingenieurs verantwoordelijk zijn omdat beslissers op hen vertrouwen.",
+      "optionFeedback": {
+        "a": "De tekst noemt dat argument, maar betwijfelt of hun vrijheid binnen organisaties echt zo klein is."
+      },
+      "difficulty": 3,
+      "tags": [
+        "UNESCO"
+      ],
+      "source": "UNESCO 2010, p. 185-186"
+    },
+    {
+      "id": "h01-q089",
+      "type": "single",
+      "question": "De UNESCO-tekst zegt: 'One cannot be held accountable for something about which one is ignorant.' Welke nuance voegt de tekst toe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Onwetendheid is nooit een excuus, zelfs als niemand het kon weten"
+        },
+        {
+          "id": "b",
+          "text": "Onwetendheid ontslaat ingenieurs altijd van verantwoordelijkheid"
+        },
+        {
+          "id": "c",
+          "text": "Sommige vormen van onwetendheid zijn moreel minder aanvaardbaar dan andere: ingenieurs hebben waarschijnlijk de morele plicht om niet onwetend of onverschillig te zijn over de doelen waaraan ze werken"
+        },
+        {
+          "id": "d",
+          "text": "Enkel managers moeten de doelen van een project kennen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Dit sluit aan bij de voorwaarde van voorzienbaarheid: je bent niet laakbaar voor wat je niet kon weten, maar je mag je niet verschuilen achter onwetendheid die je zelf in stand houdt.",
+      "optionFeedback": {
+        "a": "Dat gaat te ver; het principe van de tekst blijft dat je niet verantwoordelijk bent voor wat je echt niet kon weten.",
+        "b": "De tekst nuanceert dat net.",
+        "d": "De tekst legt die plicht ook bij ingenieurs."
+      },
+      "difficulty": 3,
+      "tags": [
+        "UNESCO",
+        "voorzienbaarheid"
+      ],
+      "source": "UNESCO 2010, p. 185"
+    },
+    {
+      "id": "h01-q090",
+      "type": "single",
+      "question": "Welke definitie van ethiek van Paul Ricoeur haalt de UNESCO-tekst aan bij de taak van ingenieurs om de structuren waarin ze werken te verbeteren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ethiek als 'de studie van de regels van een beroepsgroep'"
+        },
+        {
+          "id": "b",
+          "text": "Ethiek als 'het streven naar het goede leven met en voor anderen in rechtvaardige instellingen'"
+        },
+        {
+          "id": "c",
+          "text": "Ethiek als 'handelen volgens een maxime die je als algemene wet kan willen'"
+        },
+        {
+          "id": "d",
+          "text": "Ethiek als 'het grootste geluk voor het grootste aantal'"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Naast het uiterste middel van klokkenluiden noemt de tekst een minder spectaculaire plicht: bijdragen aan eerlijkere en verantwoordelijkere instellingen. Dat past bij Ricoeurs 'aim of the good life with and for others in just institutions'.",
+      "optionFeedback": {
+        "a": "Dat is eerder een omschrijving van beroepscodes.",
+        "c": "Dat is de categorische imperatief van Kant.",
+        "d": "Dat is de utilitaristische formule, niet die van Ricoeur."
+      },
+      "difficulty": 3,
+      "tags": [
+        "UNESCO",
+        "Ricoeur"
+      ],
+      "source": "UNESCO 2010, p. 185"
+    },
+    {
+      "id": "h01-q091",
+      "type": "multiple",
+      "question": "Welke elementen uit de Challenger-casus tonen hoe verantwoordelijkheid werd afgeschoven of verwaterde (problem of many hands)? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Boisjoly schreef een memo aan het management van Thiokol."
+        },
+        {
+          "id": "b",
+          "text": "De vier managers van Thiokol stemden onder elkaar, zonder de ingenieurs."
+        },
+        {
+          "id": "c",
+          "text": "Het O-ringprobleem werd niet doorgegeven aan het hogere management van NASA."
+        },
+        {
+          "id": "d",
+          "text": "NASA vroeg een handtekening van Thiokol dat de lancering kon en stelde daarna geen vragen meer."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De docent: NASA legde de verantwoordelijkheid bij de toeleverancier, 'wat nooit een goed idee is'. Het handboek vermeldt dat de managers zonder ingenieurs stemden en dat het probleem NASA's hogere niveau nooit bereikte.",
+      "optionFeedback": {
+        "a": "Met die memo nam Boisjoly net zijn verantwoordelijkheid op; hij schoof niets af."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Challenger",
+        "many hands"
+      ],
+      "source": "Ethics ch. 1, p. 8; transcriptie les 1"
+    },
+    {
+      "id": "h01-q092",
+      "type": "multiple",
+      "question": "Welke van de volgende zijn voorbeelden van actieve (en niet van passieve) verantwoordelijkheid? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een risicoanalyse maken vóór een nieuw materiaal in productie gaat"
+        },
+        {
+          "id": "b",
+          "text": "Na een ramp nagaan of aan de vier voorwaarden voor laakbaarheid voldaan is"
+        },
+        {
+          "id": "c",
+          "text": "Na een ongeval aan een onderzoekscommissie uitleggen waarom je een bepaalde ontwerpkeuze maakte"
+        },
+        {
+          "id": "d",
+          "text": "Bij de start van een ontwerp nagaan hoe een product misbruikt zou kunnen worden en dat proberen te voorkomen"
+        },
+        {
+          "id": "e",
+          "text": "Omwonenden al vroeg in het ontwerp van een fabriek betrekken"
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Actief = vooruitkijken: gewenste gevolgen realiseren en ongewenste vermijden. Passief = achteraf: verantwoording afleggen en laakbaarheid beoordelen.",
+      "optionFeedback": {
+        "b": "Dat is beoordelen achteraf, dus passieve verantwoordelijkheid.",
+        "c": "Dat is verantwoording afleggen achteraf: passieve verantwoordelijkheid (accountability)."
+      },
+      "difficulty": 3,
+      "tags": [
+        "actieve verantwoordelijkheid",
+        "passieve verantwoordelijkheid"
+      ],
+      "source": "Les 1, dia 16-17"
+    },
+    {
+      "id": "h01-q093",
+      "type": "multiple",
+      "question": "Koppel elk voorbeeld aan het juiste professionele ideaal. Welke koppelingen kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een ingenieur wil per se als eerste een technische uitdaging oplossen, ongeacht waarvoor het resultaat gebruikt wordt: technologisch enthousiasme."
+        },
+        {
+          "id": "b",
+          "text": "Een ingenieur ontwerpt een snellere raket omdat hij gefascineerd is door raketten: menselijk welzijn."
+        },
+        {
+          "id": "c",
+          "text": "Een ingenieur waarschuwt jarenlang dat de dijken te laag zijn: menselijk welzijn (veiligheid)."
+        },
+        {
+          "id": "d",
+          "text": "Een ingenieur analyseert elke handeling aan een assemblagelijn om meer stuks per uur te halen: effectiviteit en efficiëntie."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Technologisch enthousiasme is de drang om technische uitdagingen aan te gaan (Von Braun, Google Earth). Effectiviteit en efficiëntie gaan over doelbereik en verhouding tot inspanning (Taylor). Menselijk welzijn gaat over veiligheid, gezondheid en duurzaamheid (Van Veen).",
+      "optionFeedback": {
+        "b": "Fascinatie voor de techniek zelf is technologisch enthousiasme, zoals bij Von Braun."
+      },
+      "difficulty": 3,
+      "tags": [
+        "idealen"
+      ],
+      "source": "Ethics ch. 1, p. 14-21"
+    },
+    {
+      "id": "h01-q094",
+      "type": "multiple",
+      "question": "Een ingenieur ziet dat haar bedrijf giftige stoffen loost. Welke stappen moet ze volgens De George en de docent eerst gezet hebben voor klokkenluiden verdedigbaar wordt? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eerst anoniem naar de pers stappen om te zien hoe het publiek reageert"
+        },
+        {
+          "id": "b",
+          "text": "Het probleem gemeld hebben aan haar directe overste, met duidelijke uitleg over het gevaar"
+        },
+        {
+          "id": "c",
+          "text": "De andere interne procedures zoveel mogelijk benut hebben, bv. hoger in de organisatie gaan"
+        },
+        {
+          "id": "d",
+          "text": "Zorgen dat ze bewijs heeft dat een redelijke, onpartijdige waarnemer zou overtuigen"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De George vraagt ernstige schade, melding aan de overste, uitgeputte interne procedures, overtuigend bewijs en kans op succes. De docent: als je direct de krant belt, is dat geen goed idee.",
+      "optionFeedback": {
+        "a": "Naar de pers stappen is volgens de docent zeker niet de eerste stap; eerst moet het intern aangekaart zijn."
+      },
+      "difficulty": 3,
+      "tags": [
+        "klokkenluider",
+        "De George",
+        "casus"
+      ],
+      "source": "Ethics ch. 1, p. 24; transcriptie les 1"
+    },
+    {
+      "id": "h01-q095",
+      "type": "multiple",
+      "question": "De docent vertelt over een kennis die in een lobbygroep van de auto-industrie zit. Welke uitspraken over de actoren in dat voorbeeld zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vakbonden komen op voor goede, gezonde arbeidsomstandigheden van wie het werk uitvoert."
+        },
+        {
+          "id": "b",
+          "text": "Lobbygroepen bekijken nieuwe veiligheidsregels vanuit de industrie, bv. wat die kosten en hoe de winstmarge kan blijven."
+        },
+        {
+          "id": "c",
+          "text": "Regulatoren denken na over welke technologie goed is voor de samenleving als geheel."
+        },
+        {
+          "id": "d",
+          "text": "Stakeholders bepalen altijd de richting van de technologische ontwikkeling."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Technologie ontstaat in een veld van actoren met vaak tegengestelde belangen: regulatoren, lobbygroepen, vakbonden, onderwijs en onderzoek, beroepsverenigingen (bv. Engineers Europe) en stakeholders.",
+      "optionFeedback": {
+        "d": "Stakeholders hebben een belang, maar kunnen de richting niet noodzakelijk beïnvloeden."
+      },
+      "difficulty": 2,
+      "tags": [
+        "sociale context",
+        "actoren"
+      ],
+      "source": "Transcriptie les 1; Ethics ch. 1, p. 25-26"
+    }
+  ]
+}
