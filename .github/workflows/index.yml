@@ -1,0 +1,32 @@
+name: Index bijwerken
+
+on:
+  push:
+    branches: [main]
+    paths: ['chapters/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: chapters/index.json opnieuw maken
+        run: |
+          node -e '
+            const fs = require("fs");
+            const chapters = fs.readdirSync("chapters").filter(f => f.toLowerCase().endsWith(".json") && f !== "index.json").sort();
+            fs.writeFileSync("chapters/index.json", JSON.stringify({ format: "rzl-oefenplatform-index", version: 1, chapters }, null, 2) + "\n");
+            console.log(chapters.length + " hoofdstukken");
+          '
+      - name: Committen als er iets veranderd is
+        run: |
+          if git diff --quiet chapters/index.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add chapters/index.json
+          git commit -m "Index bijgewerkt"
+          git push

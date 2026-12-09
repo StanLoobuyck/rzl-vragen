@@ -1,0 +1,3563 @@
+{
+  "format": "rzl-oefenplatform",
+  "version": 1,
+  "chapter": {
+    "id": "h08",
+    "number": 8,
+    "title": "Godsgeloof",
+    "description": "De goede wil bij Augustinus en Thomas, levensbeschouwing en religie, verlies van transcendentie, kritiek op het theïstische godsbeeld, religiekritiek in het monotheïsme en godsgeloof als antwoord op de gegevenheid.",
+    "language": "nl"
+  },
+  "questions": [
+    {
+      "id": "h08-q001",
+      "type": "single",
+      "question": "Wat ontbreekt volgens de les in de **klassieke** deugdethiek (bv. Aristoteles) om echt van een goed mens te spreken?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een stelsel van universele regels die voor iedereen gelden"
+        },
+        {
+          "id": "b",
+          "text": "Het daadwerkelijk *willen* en kiezen van het goede, niet alleen het kennen en nastreven ervan"
+        },
+        {
+          "id": "c",
+          "text": "Een streven naar het goede"
+        },
+        {
+          "id": "d",
+          "text": "Een correcte kennis van wat het goede is"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De goede mens weet goed te denken en het goede na te streven, maar wat nog mist is het goede *willen*: actiever dan er alleen naar streven, niet alleen de keuzes kennen maar ook kiezen.",
+      "optionFeedback": {
+        "a": "Universele regels horen bij de plichtethiek, niet bij wat volgens deze les in de deugdethiek ontbreekt.",
+        "c": "Ook het streven naar het goede zat al in de klassieke visie; wie het goede kent, streeft ernaar.",
+        "d": "Kennis van het goede is net wat de klassieke ethiek wél al centraal zet: de goede mens weet goed te denken."
+      },
+      "difficulty": 1,
+      "tags": [
+        "wil",
+        "deugdethiek"
+      ],
+      "source": "Les 7, dia 2; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q002",
+      "type": "single",
+      "question": "Hoe verklaart de **klassieke oudheid** volgens de les het kwade handelen van een mens?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als het gevolg van maatschappelijke structuren"
+        },
+        {
+          "id": "b",
+          "text": "Als een moedwillige opstand tegen het goede"
+        },
+        {
+          "id": "c",
+          "text": "Als een gebrek aan inzicht of een vergissing"
+        },
+        {
+          "id": "d",
+          "text": "Als het gevolg van de erfzonde"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "In de klassieke visie geldt: wie het goede kent, zal ernaar streven. Kwaad is dan in wezen onwetendheid of een vergissing in het oordeel.",
+      "optionFeedback": {
+        "a": "Die verklaring komt in deze les niet voor.",
+        "b": "Dat is net de nieuwe visie van Augustinus, in tegenstelling tot de klassieke oudheid.",
+        "d": "De leer van de erfzonde hoort bij Augustinus, niet bij de klassieke oudheid."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Augustinus",
+        "kwaad"
+      ],
+      "source": "Les 7, dia 3; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q003",
+      "type": "single",
+      "question": "Wat is volgens **Augustinus** de meest adequate verklaring voor kwaad handelen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een vrije, bewuste keuze die ingaat tegen het goede dat men kent"
+        },
+        {
+          "id": "b",
+          "text": "Een noodzakelijk onderdeel van de kosmische orde dat voor evenwicht zorgt"
+        },
+        {
+          "id": "c",
+          "text": "Een verkeerde inschatting van wat werkelijk goed is"
+        },
+        {
+          "id": "d",
+          "text": "Sociale structuren die mensen verhinderen het goede te doen"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Augustinus ontdekt de vrije wil: de mens kan zelf kiezen en zich dus ook bewust van het goede afkeren. Kwaad is een moedwillige opstand tegen het goede.",
+      "optionFeedback": {
+        "b": "Augustinus ziet kwaad niet als noodzakelijk evenwicht, maar als moedwillige afwijzing van het goede.",
+        "c": "Dat is de klassieke verklaring (gebrek aan inzicht) waar Augustinus zich net tegen afzet.",
+        "d": "Augustinus legt de oorzaak in de wil van de mens zelf, niet in sociale structuren."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Augustinus",
+        "kwaad",
+        "vrije wil"
+      ],
+      "source": "Les 7, dia 3; voorbeeldvraag 2026"
+    },
+    {
+      "id": "h08-q004",
+      "type": "multiple",
+      "question": "Welke uitspraken over Augustinus' visie op de **vrije wil** zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kwaad is een moedwillige opstand tegen het goede, terwijl men weet dat dit onverstandig is en geen vervulling brengt"
+        },
+        {
+          "id": "b",
+          "text": "Wie het goede werkelijk kent, kan niet meer kwaad doen"
+        },
+        {
+          "id": "c",
+          "text": "De vrije wil is een ontdekking van Aristoteles die Augustinus overneemt"
+        },
+        {
+          "id": "d",
+          "text": "De vrije wil stelt de mens in staat zelf te kiezen"
+        },
+        {
+          "id": "e",
+          "text": "De vrije wil maakt het mogelijk zich van het goede af te keren"
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Augustinus (354-430) ontdekt de vrije wil: de mens kan kiezen, dus ook tegen het goede. Kwaad is moedwillige opstand, terwijl men weet dat het onverstandig is en geen vervulling brengt.",
+      "optionFeedback": {
+        "b": "Dat is de klassieke positie; Augustinus stelt net dat men tegen beter weten in kwaad kan doen.",
+        "c": "De les noemt de vrije wil uitdrukkelijk de ontdekking van Augustinus; de klassieke filosofie miste dit."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Augustinus",
+        "vrije wil"
+      ],
+      "source": "Les 7, dia 3; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q005",
+      "type": "truefalse",
+      "question": "Volgens Augustinus is de goede wil het enige dat echt goed is, omdat alle andere vermogens (zoals verstand of talent) misbruikt kunnen worden.",
+      "correct": [
+        true
+      ],
+      "explanation": "Verstand of talent kun je ten goede en ten kwade gebruiken. De wil om het goede te doen is op zichzelf goed; deugdzaam zijn is van goede wil zijn.",
+      "difficulty": 1,
+      "tags": [
+        "Augustinus",
+        "goede wil"
+      ],
+      "source": "Les 7, dia 4; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q006",
+      "type": "single",
+      "question": "Hoe ontstaat volgens Augustinus een **goede wil**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Door gewoontevorming en oefening, zoals bij Aristoteles"
+        },
+        {
+          "id": "b",
+          "text": "Als een geschenk of genade van Godswege, niet door het verstand"
+        },
+        {
+          "id": "c",
+          "text": "Door rationeel inzicht in wat goed is"
+        },
+        {
+          "id": "d",
+          "text": "Door wetten die de mens tot het goede dwingen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De goede wil kan niet door het verstand gevormd worden. Augustinus ziet haar als een gave die de mens ontvangt: een genade van God.",
+      "optionFeedback": {
+        "a": "Oefening is de klassieke weg naar deugd; voor de goede wil verwijst Augustinus naar een gave.",
+        "c": "Als de goede wil uit inzicht voortkwam, zou kennis automatisch tot goed handelen leiden, en dat is net niet zo.",
+        "d": "De rol van de wet wordt in de les aan Thomas van Aquino gekoppeld, niet aan Augustinus' antwoord op deze vraag."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Augustinus",
+        "genade",
+        "goede wil"
+      ],
+      "source": "Les 7, dia 4; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q007",
+      "type": "multiple",
+      "question": "Welke uitspraken passen bij **Thomas van Aquino** zoals hij in de les besproken wordt? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De mens heeft hulp van buitenaf nodig om het goede ook effectief te doen"
+        },
+        {
+          "id": "b",
+          "text": "De menselijke wil is altijd al op het goede gericht"
+        },
+        {
+          "id": "c",
+          "text": "De wet is er vooral om de mens te leren wat goed is, want dat kan hij zelf niet inzien"
+        },
+        {
+          "id": "d",
+          "text": "De wet helpt ons om rechtvaardig te handelen"
+        },
+        {
+          "id": "e",
+          "text": "Het ultieme doel wordt ontvangen van God, niet zelf verworven"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Thomas (1225-1274) ziet de wil als op het goede gericht, maar met nood aan hulp van buitenaf: de wet (voor de rechtvaardigheid) en een gave van God (voor het ultieme doel).",
+      "optionFeedback": {
+        "c": "Volgens Thomas kunnen mensen grotendeels zelf inzien wat goed is; de wet zet hen ertoe aan het ook te doen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Thomas van Aquino",
+        "wil",
+        "wet"
+      ],
+      "source": "Les 7, dia 4; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q008",
+      "type": "single",
+      "question": "De docent illustreert Thomas' visie met het **verkeersreglement**. Wat wil dat voorbeeld duidelijk maken?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Regels zijn de bron van wat goed is: iets is goed omdat de wet het zegt"
+        },
+        {
+          "id": "b",
+          "text": "Mensen zijn van nature slecht en moeten met straffen in toom gehouden worden"
+        },
+        {
+          "id": "c",
+          "text": "Zonder verkeersreglement zouden we niet weten wat veilig rijden is"
+        },
+        {
+          "id": "d",
+          "text": "We weten al dat te snel rijden gevaarlijk is, maar de wet helpt ons om dat goede ook effectief te doen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Wetten zijn er niet in de eerste plaats om te bepalen wat goed is, maar om mensen ertoe aan te zetten het goede ook effectief te doen.",
+      "optionFeedback": {
+        "a": "Dat is niet Thomas' punt; de wet bepaalt niet wat goed is, maar ondersteunt het doen ervan.",
+        "b": "Thomas is net positief: de wil is op het goede gericht. De wet is een extra duwtje, geen teken van slechtheid.",
+        "c": "Het punt is net dat we het reglement niet nodig hebben om te wéten wat veilig is."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Thomas van Aquino",
+        "wet"
+      ],
+      "source": "transcriptie Les 7; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q009",
+      "type": "multiple",
+      "question": "Waarin verschillen **Augustinus** en **Thomas van Aquino** volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Augustinus legt de nadruk op de neiging van de mens om van het goede af te wijken"
+        },
+        {
+          "id": "b",
+          "text": "Alleen Thomas ziet de goede wil uiteindelijk als iets wat van God komt"
+        },
+        {
+          "id": "c",
+          "text": "Augustinus meent dat kwaad uit onwetendheid voortkomt, Thomas dat het uit de wil komt"
+        },
+        {
+          "id": "d",
+          "text": "Thomas is positiever: de wil is van nature op het goede gericht, al heeft ze hulp van buitenaf nodig"
+        }
+      ],
+      "correct": [
+        "a",
+        "d"
+      ],
+      "explanation": "Beide zien de goede wil uiteindelijk als gegeven door God. Augustinus benadrukt de structurele neiging tot afwijking (zonde, erfzonde); Thomas vertrekt van een wil die op het goede gericht is, met hulp van buitenaf (wet, gave van God).",
+      "optionFeedback": {
+        "b": "Ook Augustinus ziet de goede wil als een genade van God; daarin zijn ze het eens.",
+        "c": "Augustinus is net degene die kwaad koppelt aan de wil (moedwillige opstand)."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Augustinus",
+        "Thomas van Aquino"
+      ],
+      "source": "Les 7, dia 3-4; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q010",
+      "type": "truefalse",
+      "question": "Volgens de les bewijst het feit dat mensen vaak tegen beter weten in handelen, dat kennis en streven alleen niet volstaan om goed te handelen.",
+      "correct": [
+        true
+      ],
+      "explanation": "Mensen doen wat ze zelf verkeerd vinden en laten na wat ze juist vinden. Daarom moet het element van de wil, het daadwerkelijk willen van het goede, worden toegevoegd.",
+      "difficulty": 1,
+      "tags": [
+        "wil"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q011",
+      "type": "single",
+      "question": "Een student weet dat spieken oneerlijk is, beseft dat het hem op termijn niets oplevert en doet het toch. Welke interpretatie sluit het best aan bij **Augustinus**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hij heeft zich vergist in wat goed is; met meer uitleg zou hij het niet meer doen"
+        },
+        {
+          "id": "b",
+          "text": "Hij kiest moedwillig tegen het goede dat hij kent: een uiting van de vrije wil die zich van het goede kan afkeren"
+        },
+        {
+          "id": "c",
+          "text": "Hij volgt een regel die niet universaliseerbaar is"
+        },
+        {
+          "id": "d",
+          "text": "Zijn handeling is moreel neutraal zolang niemand schade lijdt"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Kwaad is bij Augustinus geen vergissing maar een bewuste keuze tegen het goede, terwijl men weet dat het onverstandig is en geen vervulling brengt.",
+      "optionFeedback": {
+        "a": "Dat is de klassieke interpretatie (gebrek aan inzicht). De casus zegt net dat hij weet dat het verkeerd is.",
+        "c": "Dat is een plichtethische (Kantiaanse) toets, niet Augustinus' analyse van de wil.",
+        "d": "Augustinus beoordeelt niet op gevolgen; de kern is de wil die zich tegen het gekende goede keert."
+      },
+      "difficulty": 3,
+      "tags": [
+        "Augustinus",
+        "casus"
+      ],
+      "source": "Les 7, dia 3"
+    },
+    {
+      "id": "h08-q012",
+      "type": "single",
+      "question": "Welke rol speelt de **leer van de erfzonde** volgens de cursusnota's in Augustinus' denken?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze verklaart waarom mensen van nature onwetend zijn over het goede"
+        },
+        {
+          "id": "b",
+          "text": "Ze moet verklaren waarom het fenomeen universeel is: iets in de mens zorgt ervoor dat we het goede dat we kennen en willen toch niet doen"
+        },
+        {
+          "id": "c",
+          "text": "Ze toont aan dat de mens geen vrije wil heeft"
+        },
+        {
+          "id": "d",
+          "text": "Ze vervangt de genade: wie de erfzonde erkent, heeft geen hulp van God meer nodig"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Augustinus ziet een structurele spanning in de mens: gericht op het goede, maar met een neiging om ervan af te wijken. De erfzonde moet de universaliteit daarvan verklaren.",
+      "optionFeedback": {
+        "a": "Het gaat niet om onwetendheid; de mens kent het goede en doet het toch niet.",
+        "c": "Augustinus is net degene die de vrije wil ontdekt; de erfzonde ontkent die niet.",
+        "d": "Integendeel: net omdat de mens zo verdeeld is, is de goede wil een gave die hij ontvangt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Augustinus",
+        "zonde"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q013",
+      "type": "multiple",
+      "question": "Welke elementen behoren tot een **levensbeschouwing** zoals de les die definieert? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Opvattingen over de zin en betekenis van het leven"
+        },
+        {
+          "id": "b",
+          "text": "Opvattingen over wat goed en waardevol is"
+        },
+        {
+          "id": "c",
+          "text": "Een visie op het ultieme doel van ons handelen"
+        },
+        {
+          "id": "d",
+          "text": "Een beeld van de mens"
+        },
+        {
+          "id": "e",
+          "text": "Geloof in een transcendente werkelijkheid"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Een levensbeschouwing is een geheel van opvattingen over zin en betekenis van het leven, het mensbeeld, wat goed en waardevol is, en het ultieme doel van ons handelen.",
+      "optionFeedback": {
+        "e": "Geloof in transcendentie is wat een *religie* toevoegt; een levensbeschouwing hoeft dat niet te hebben."
+      },
+      "difficulty": 1,
+      "tags": [
+        "levensbeschouwing"
+      ],
+      "source": "Les 7, dia 5; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q014",
+      "type": "single",
+      "question": "Waarom noemt de les levensbeschouwing de **grondslag van ethiek**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat levensbeschouwingen vaste regels opleggen waaruit ethiek wordt afgeleid"
+        },
+        {
+          "id": "b",
+          "text": "Omdat ze het mensbeeld, de bron van normativiteit en de visie op wat goed leven is levert"
+        },
+        {
+          "id": "c",
+          "text": "Omdat levensbeschouwingen statisch zijn en dus stabiele normen garanderen"
+        },
+        {
+          "id": "d",
+          "text": "Omdat ethiek zonder religie onmogelijk is"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Wat iemand als goed en waardevol ziet, hangt af van zijn mens- en wereldbeeld. Daarom is levensbeschouwing de grondslag van ethiek: mensbeeld, bron van normativiteit en wat het betekent goed te leven.",
+      "optionFeedback": {
+        "a": "Het gaat niet om afgeleide regels, maar om de achterliggende visie op mens en goed leven.",
+        "c": "De cursusnota's zeggen net dat levensbeschouwingen zich voortdurend ontwikkelen.",
+        "d": "Een levensbeschouwing hoeft niet religieus te zijn; ook niet-religieuze levensbeschouwingen zijn grondslag van ethiek."
+      },
+      "difficulty": 2,
+      "tags": [
+        "levensbeschouwing",
+        "ethiek"
+      ],
+      "source": "Les 7, dia 5; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q015",
+      "type": "single",
+      "question": "De docent gebruikt **euthanasie** als voorbeeld. Wat illustreert dat voorbeeld?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat verschillende mensbeelden (individuele autonomie versus relationele verbondenheid) tot verschillende ethische conclusies leiden"
+        },
+        {
+          "id": "b",
+          "text": "Dat ethische vragen los van levensbeschouwing kunnen worden opgelost"
+        },
+        {
+          "id": "c",
+          "text": "Dat de wet bepaalt wat ethisch goed is"
+        },
+        {
+          "id": "d",
+          "text": "Dat religieuze mensen altijd tegen euthanasie zijn"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Is de mens in de eerste plaats een autonoom individu, of wezenlijk verbonden met anderen die de gevolgen mee dragen? Dat verschil in mensbeeld leidt tot andere standpunten.",
+      "optionFeedback": {
+        "b": "Het voorbeeld toont net het omgekeerde: levensbeschouwing bepaalt mee de ethische conclusie.",
+        "c": "De rol van de wet staat hier niet ter discussie.",
+        "d": "Het voorbeeld gaat over mensbeelden, niet over een vaste religieuze positie."
+      },
+      "difficulty": 2,
+      "tags": [
+        "levensbeschouwing",
+        "mensbeeld",
+        "casus"
+      ],
+      "source": "cursusnota's Les 7; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q016",
+      "type": "single",
+      "question": "Wat onderscheidt een **religie** van andere levensbeschouwingen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het hebben van opvattingen over wat goed en waardevol is"
+        },
+        {
+          "id": "b",
+          "text": "Het nadenken over de zin van het leven"
+        },
+        {
+          "id": "c",
+          "text": "Het hebben van een mensbeeld"
+        },
+        {
+          "id": "d",
+          "text": "Het geloof in transcendentie: iets wat het menselijke bestaan overstijgt"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Religie is een levensbeschouwing met geloof in transcendentie, in monotheïstische tradities God genoemd.",
+      "optionFeedback": {
+        "a": "Ook dat heeft elke levensbeschouwing, religieus of niet.",
+        "b": "Zinvragen horen bij elke levensbeschouwing.",
+        "c": "Elke levensbeschouwing heeft een mensbeeld."
+      },
+      "difficulty": 1,
+      "tags": [
+        "religie",
+        "transcendentie"
+      ],
+      "source": "Les 7, dia 6; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q017",
+      "type": "multiple",
+      "question": "Welke kenmerken heeft een religie volgens de les doorgaans **sterker** dan een niet-religieuze levensbeschouwing? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een gemeenschap"
+        },
+        {
+          "id": "b",
+          "text": "Een wetenschappelijk bewijs voor haar uitgangspunten"
+        },
+        {
+          "id": "c",
+          "text": "Grondteksten"
+        },
+        {
+          "id": "d",
+          "text": "Rituelen en symbolen"
+        },
+        {
+          "id": "e",
+          "text": "Tradities"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Naast het geloof in transcendentie hebben religies meer dan andere levensbeschouwingen grondteksten, tradities, rituelen en symbolen en een gemeenschap.",
+      "optionFeedback": {
+        "b": "Religie steunt net niet op wetenschappelijk bewijs; de les benadrukt dat geloof een keuze is."
+      },
+      "difficulty": 1,
+      "tags": [
+        "religie"
+      ],
+      "source": "Les 7, dia 6"
+    },
+    {
+      "id": "h08-q018",
+      "type": "multiple",
+      "question": "Welke uitspraken over levensbeschouwing en religie zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een religie is een bijzondere vorm van levensbeschouwing"
+        },
+        {
+          "id": "b",
+          "text": "Iedereen heeft een levensbeschouwing, ook al is die vaak impliciet"
+        },
+        {
+          "id": "c",
+          "text": "Levensbeschouwingen ontwikkelen zich onder invloed van nieuwe ervaringen en inzichten"
+        },
+        {
+          "id": "d",
+          "text": "Enkel religieuze levensbeschouwingen bieden een mensbeeld en opvattingen over goed en kwaad"
+        },
+        {
+          "id": "e",
+          "text": "In monotheïstische tradities heet de transcendente werkelijkheid het universum"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Iedereen heeft (vaak impliciet) antwoorden op zinvragen. Religie is een levensbeschouwing met geloof in transcendentie. Levensbeschouwingen zijn geen statische systemen.",
+      "optionFeedback": {
+        "d": "Elke levensbeschouwing heeft een mensbeeld en een visie op wat goed is; dat is net de definitie.",
+        "e": "In monotheïstische tradities wordt de transcendentie God genoemd."
+      },
+      "difficulty": 2,
+      "tags": [
+        "levensbeschouwing",
+        "religie"
+      ],
+      "source": "Les 7, dia 5-6; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q019",
+      "type": "truefalse",
+      "question": "Volgens de cursusnota's is lid zijn van een religieuze gemeenschap in de huidige westerse context eerder een bewuste keuze geworden dan iets vanzelfsprekends.",
+      "correct": [
+        true
+      ],
+      "explanation": "Vroeger was het vanzelfsprekend deel uit te maken van een religieuze gemeenschap; vandaag is dat, door de secularisatie, veeleer een bewuste keuze.",
+      "difficulty": 1,
+      "tags": [
+        "secularisatie",
+        "religie"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q020",
+      "type": "single",
+      "question": "Wat betekent **transcendentie** in de context van deze les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een werkelijkheid die het direct waarneembare, menselijke bestaan overstijgt"
+        },
+        {
+          "id": "b",
+          "text": "Het geheel van opvattingen over zin en betekenis van het leven"
+        },
+        {
+          "id": "c",
+          "text": "De beperking van het leven tot wat empirisch waarneembaar is"
+        },
+        {
+          "id": "d",
+          "text": "Het verlies van religieuze betekenis in de samenleving"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Transcendentie verwijst naar wat het menselijke bestaan en het empirisch waarneembare overstijgt; in monotheïstische tradities is dat God.",
+      "optionFeedback": {
+        "b": "Dat is de definitie van een levensbeschouwing.",
+        "c": "Dat is net immanentie, het tegendeel van transcendentie.",
+        "d": "Dat is secularisatie."
+      },
+      "difficulty": 1,
+      "tags": [
+        "transcendentie",
+        "immanentie"
+      ],
+      "source": "Les 7, dia 6; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q021",
+      "type": "single",
+      "question": "Wat is volgens de les de voornaamste oorzaak van het **verlies van transcendentie** vandaag?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een bewuste wil van de mens om autonoom te zijn en zich van God los te maken"
+        },
+        {
+          "id": "b",
+          "text": "Een nieuwe, wetenschappelijke (empirische en rationele) benadering van de werkelijkheid"
+        },
+        {
+          "id": "c",
+          "text": "Het wegvallen van alle zingeving in de moderne samenleving"
+        },
+        {
+          "id": "d",
+          "text": "Een beslissing van de kerken om zich uit de samenleving terug te trekken"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Het leven is herleid tot immanentie, niet door een autonomiewil van de mens, maar door een nieuwe benadering van de werkelijkheid: wetenschappelijk, empirisch en rationeel.",
+      "optionFeedback": {
+        "a": "De slide zegt uitdrukkelijk: niet het gevolg van de autonomiewil van de mens.",
+        "c": "Secularisatie betekent volgens de les net geen zinverlies.",
+        "d": "Daar spreekt de les niet over."
+      },
+      "difficulty": 2,
+      "tags": [
+        "transcendentieverlies",
+        "secularisatie"
+      ],
+      "source": "Les 7, dia 7; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q022",
+      "type": "truefalse",
+      "question": "Het verlies van transcendentie is volgens de les vooral het gevolg van een opstand van de mens die autonoom wilde zijn tegenover God.",
+      "correct": [
+        false
+      ],
+      "explanation": "De docent benadrukt dat het net niet om een autonomiewil gaat, maar om een nieuwe, wetenschappelijke benadering van de werkelijkheid.",
+      "difficulty": 1,
+      "tags": [
+        "transcendentieverlies"
+      ],
+      "source": "Les 7, dia 7; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q023",
+      "type": "single",
+      "question": "Wat bedoelt de les met de natuur als **\"warehouse\"**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De natuur is vol mysterie en onvoorspelbaar gevaar"
+        },
+        {
+          "id": "b",
+          "text": "De natuur wordt gezien als iets heiligs dat men moet bewaren"
+        },
+        {
+          "id": "c",
+          "text": "De natuur wordt gezien als een voorraad van materialen en energie die de mens kan gebruiken en omvormen"
+        },
+        {
+          "id": "d",
+          "text": "De natuur is de plaats waar God het duidelijkst zichtbaar is"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "In de wetenschappelijke benadering wordt de natuur een soort stockageruimte vol grondstoffen en energie: min of meer het uitgangspunt van de ingenieurswetenschap.",
+      "optionFeedback": {
+        "a": "Zo werd de werkelijkheid vroeger gezien, vóór de wetenschappelijke benadering.",
+        "b": "Dat is net het omgekeerde: het warehouse-beeld hoort bij de desacralisering.",
+        "d": "Het warehouse-beeld verwijst net niet meer naar iets wat ons overstijgt."
+      },
+      "difficulty": 1,
+      "tags": [
+        "warehouse",
+        "desacralisering"
+      ],
+      "source": "Les 7, dia 7; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q024",
+      "type": "multiple",
+      "question": "Welke elementen horen volgens de les bij de nieuwe, moderne benadering van de werkelijkheid? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De werkelijkheid wordt empirisch en rationeel benaderd"
+        },
+        {
+          "id": "b",
+          "text": "De mens ziet zichzelf als meester en bezitter (beheerser) van de werkelijkheid"
+        },
+        {
+          "id": "c",
+          "text": "Natuurfenomenen worden verklaard als ingrijpen van God of goden"
+        },
+        {
+          "id": "d",
+          "text": "De natuur wordt een \"warehouse\", wat leidt tot desacralisering van de wereld"
+        },
+        {
+          "id": "e",
+          "text": "Secularisatie"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "De wetenschappelijke blik maakt de werkelijkheid inzichtelijk en beheersbaar. Gevolgen: de natuur als warehouse, desacralisering, de mens als meester en bezitter, secularisatie.",
+      "optionFeedback": {
+        "c": "Dat is net de oudere visie die door de wetenschappelijke benadering verdwijnt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "transcendentieverlies",
+        "secularisatie",
+        "warehouse"
+      ],
+      "source": "Les 7, dia 7; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q025",
+      "type": "single",
+      "question": "Betekent secularisatie volgens de les dat het leven **zinloos** is geworden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ja, maar enkel voor wie niet religieus is"
+        },
+        {
+          "id": "b",
+          "text": "Nee, omdat secularisatie in Vlaanderen niet voorkomt"
+        },
+        {
+          "id": "c",
+          "text": "Ja: zonder transcendentie is er geen grond meer voor zin"
+        },
+        {
+          "id": "d",
+          "text": "Nee: ook in de immanentie kan men werken aan een betere wereld, bv. met het eigen creatieve vermogen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Secularisatie betekent niet zinverlies: men kan ook binnen een immanente visie zin vinden, in kennis, creativiteit of een betere samenleving (bv. als ingenieur).",
+      "optionFeedback": {
+        "a": "Ook niet-religieuze mensen kunnen volgens de les zin vinden, bv. in kennis of creativiteit.",
+        "b": "Secularisatie is in onze samenleving wel degelijk sterk aanwezig.",
+        "c": "De les zegt uitdrukkelijk dat secularisatie geen zinverlies betekent."
+      },
+      "difficulty": 1,
+      "tags": [
+        "secularisatie",
+        "zingeving"
+      ],
+      "source": "Les 7, dia 7; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q026",
+      "type": "multiple",
+      "question": "Welke factoren noemt de les als redenen voor de **teloorgang van de traditionele godsvoorstelling**? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "God is niet meer nodig als oorzakelijke hypothese"
+        },
+        {
+          "id": "b",
+          "text": "Religie die tot fanatisme en geweld leidt"
+        },
+        {
+          "id": "c",
+          "text": "Het verdwijnen van elke vorm van zingeving"
+        },
+        {
+          "id": "d",
+          "text": "De ontvoogding van de mens"
+        },
+        {
+          "id": "e",
+          "text": "Het probleem van het lijden"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "De traditionele godsvoorstelling komt onder druk door wetenschap (God niet meer nodig als verklaring), het lijden, religieus fanatisme en de ontvoogding (autonomie) van de mens.",
+      "optionFeedback": {
+        "c": "Secularisatie betekent volgens de les geen zinverlies."
+      },
+      "difficulty": 2,
+      "tags": [
+        "godsvoorstelling",
+        "secularisatie"
+      ],
+      "source": "Les 7, dia 7; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q027",
+      "type": "single",
+      "question": "Waarom maakt het **probleem van het lijden** de traditionele godsvoorstelling moeilijk houdbaar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de Bijbel nergens over lijden spreekt"
+        },
+        {
+          "id": "b",
+          "text": "Omdat lijden bewijst dat er meerdere goden zijn"
+        },
+        {
+          "id": "c",
+          "text": "Omdat de wetenschap het lijden volledig heeft opgelost"
+        },
+        {
+          "id": "d",
+          "text": "Omdat het moeilijk te verzoenen is dat een almachtige en goede God onschuldig lijden zou toelaten"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Het bestaan van kwaad en onschuldig lijden is moeilijk te rijmen met een almachtige én goede God, wat de traditionele godsvoorstelling verder ter discussie stelt.",
+      "optionFeedback": {
+        "a": "De Bijbel spreekt wel over lijden, bv. in het boek Job.",
+        "b": "Dat argument komt in de les niet voor.",
+        "c": "De wetenschap heeft het lijden niet opgelost; de docent wijst er net op dat er nog veel lijden is."
+      },
+      "difficulty": 1,
+      "tags": [
+        "lijden",
+        "godsvoorstelling"
+      ],
+      "source": "Les 7, dia 7; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q028",
+      "type": "truefalse",
+      "question": "Volgens de docent is er op zich niets verkeerd met de empirische, rationele omgang met de werkelijkheid; ze maakt ons werk als ingenieur net mogelijk.",
+      "correct": [
+        true
+      ],
+      "explanation": "De docent herhaalt meermaals dat er niets mis is met dat wereldbeeld. Het heeft enorme vooruitgang gebracht, maar wel de traditionele godsvoorstelling onder druk gezet.",
+      "difficulty": 1,
+      "tags": [
+        "wetenschap",
+        "transcendentieverlies"
+      ],
+      "source": "transcriptie Les 7"
+    },
+    {
+      "id": "h08-q029",
+      "type": "single",
+      "question": "Wat betekent **desacralisering** van de wereld?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fenomenen die vroeger als uiting van een transcendente werkelijkheid werden gezien, worden nu wetenschappelijk verklaard"
+        },
+        {
+          "id": "b",
+          "text": "Het afbreken van kerken en heilige plaatsen"
+        },
+        {
+          "id": "c",
+          "text": "De overgang van polytheïsme naar monotheïsme"
+        },
+        {
+          "id": "d",
+          "text": "Het herontdekken van het heilige in de natuur"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De wereld wordt ontdaan van het heilige: wat vroeger als ingrijpen van God of goden gold, wordt nu binnen een wetenschappelijk kader verklaard.",
+      "optionFeedback": {
+        "b": "Het gaat om een andere manier van kijken naar de werkelijkheid, niet om gebouwen.",
+        "c": "Dat is een andere evolutie die later in de les besproken wordt.",
+        "d": "Dat is het omgekeerde van desacralisering."
+      },
+      "difficulty": 2,
+      "tags": [
+        "desacralisering"
+      ],
+      "source": "Les 7, dia 7; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q030",
+      "type": "multiple",
+      "question": "Welke uitspraken over de **traditionele (theïstische) godsvoorstelling** zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is een eeuwenoude, onveranderde voorstelling die teruggaat tot de Bijbel"
+        },
+        {
+          "id": "b",
+          "text": "Ze ontstond vooral in de 18e-19e eeuw als reactie op de moderniteit"
+        },
+        {
+          "id": "c",
+          "text": "God wordt een kosmisch principe en een onderdeel van een wereldbeeld"
+        },
+        {
+          "id": "d",
+          "text": "God wordt hierin vooral als nabij en betrokken ervaren"
+        },
+        {
+          "id": "e",
+          "text": "God wordt steeds meer transcendent, als ultieme verklarende grond"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "Het theïsme (18e-19e eeuw) maakt van God de ultieme verklarende grond, een kosmisch principe binnen een wereldbeeld: een verschraald godsbeeld zonder betrokkenheid.",
+      "optionFeedback": {
+        "a": "De les noemt deze voorstelling net een relatief recente constructie die ver afstaat van de bijbelse God.",
+        "d": "Het theïsme leidt tot een verlies van immanentie en betrokkenheid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "theïsme",
+        "godsvoorstelling"
+      ],
+      "source": "Les 7, dia 8; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q031",
+      "type": "single",
+      "question": "Waarom spreekt de les van een **verschraald godsbeeld**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat God te veel menselijke trekjes krijgt"
+        },
+        {
+          "id": "b",
+          "text": "Omdat er te veel verschillende goden worden vereerd"
+        },
+        {
+          "id": "c",
+          "text": "Omdat God niet meer transcendent genoeg wordt voorgesteld"
+        },
+        {
+          "id": "d",
+          "text": "Omdat God abstract en ver weg wordt en zijn immanentie en betrokkenheid op het menselijke bestaan verliest"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "In het theïsme is God heel transcendent maar weinig betrokken: een theoretisch element in een verklarend model, ver van de (mede)lijdende, betrokken God van de Bijbel.",
+      "optionFeedback": {
+        "a": "Het probleem is net het omgekeerde: God wordt te abstract.",
+        "b": "Het gaat om het monotheïstische theïsme, niet om polytheïsme.",
+        "c": "God wordt in het theïsme net steeds transcendenter voorgesteld, maar minder betrokken."
+      },
+      "difficulty": 2,
+      "tags": [
+        "theïsme",
+        "verschraald godsbeeld"
+      ],
+      "source": "Les 7, dia 8; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q032",
+      "type": "single",
+      "question": "Wat drukt de metafoor van God als **horlogemaker** uit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "God heeft het universum ontworpen en op gang gebracht, maar grijpt nadien niet meer in"
+        },
+        {
+          "id": "b",
+          "text": "God grijpt voortdurend in de wereld in om haar te herstellen"
+        },
+        {
+          "id": "c",
+          "text": "God is de mens zelf die de techniek beheerst"
+        },
+        {
+          "id": "d",
+          "text": "God is een persoon met wie je een gesprek kunt hebben"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Le dieu horloger: God maakt en windt het uurwerk op, waarna de werkelijkheid autonoom volgens haar eigen wetten functioneert.",
+      "optionFeedback": {
+        "b": "De horlogemaker grijpt net niet meer in; het uurwerk loopt vanzelf.",
+        "c": "Die interpretatie komt in de les niet voor.",
+        "d": "Dat beeld hoort bij de bijbelse God, niet bij de abstracte horlogemaker."
+      },
+      "difficulty": 1,
+      "tags": [
+        "horlogemaker",
+        "theïsme"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q033",
+      "type": "single",
+      "question": "Wat is de kern van de kritiek op de voorstelling van God als **horlogemaker**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze reduceert God tot een element binnen een menselijke verklaring en ondermijnt zo zijn transcendentie"
+        },
+        {
+          "id": "b",
+          "text": "Ze maakt moreel handelen onmogelijk zonder externe autoriteit"
+        },
+        {
+          "id": "c",
+          "text": "Ze sluit onvoldoende aan bij empirische wetenschappelijke bevindingen"
+        },
+        {
+          "id": "d",
+          "text": "Ze vereenvoudigt de religieuze traditie tot mythische beelden"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "God wordt een object van denken in een rationele wereldverklaring, een ontbrekend puzzelstuk, en verliest daardoor net zijn transcendentie.",
+      "optionFeedback": {
+        "b": "Die kritiek komt in de les niet voor.",
+        "c": "Het theologische punt is niet dat het beeld empirisch fout is, maar dat God zo een object van verklaring wordt.",
+        "d": "Het horlogemakersbeeld is net niet mythisch, maar abstract en rationeel."
+      },
+      "difficulty": 2,
+      "tags": [
+        "horlogemaker",
+        "kritiek"
+      ],
+      "source": "Les 7, dia 9; voorbeeldvraag 2026"
+    },
+    {
+      "id": "h08-q034",
+      "type": "single",
+      "question": "Volgens de les begon de abstrahering van het godsbeeld al bij de **kerkvaders** in de laatantieke periode. Wat probeerden zij te doen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een wetenschappelijk bewijs voor Gods bestaan leveren"
+        },
+        {
+          "id": "b",
+          "text": "Het polytheïsme opnieuw invoeren"
+        },
+        {
+          "id": "c",
+          "text": "De Griekse filosofie volledig verwerpen ten voordele van de Bijbel"
+        },
+        {
+          "id": "d",
+          "text": "Het bijbelse denken (een singuliere relatie tussen God en mens) verzoenen met de Griekse filosofie (universele denkcategorieën)"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De kerkvaders wilden de God van de bijbelse verhalen verbinden met de universele categorieën van de Griekse filosofie.",
+      "optionFeedback": {
+        "a": "Dat is niet wat de les over de kerkvaders zegt.",
+        "b": "Daar is geen sprake van.",
+        "c": "Ze wilden beide net verbinden, niet de filosofie verwerpen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kerkvaders",
+        "Griekse filosofie"
+      ],
+      "source": "Les 7, dia 8; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q035",
+      "type": "multiple",
+      "question": "Wat was volgens de les het **gevolg** van de synthese die de kerkvaders maakten? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er ontstond een dubbelzinnig godsbegrip: een persoonlijke God geïdentificeerd met een abstract principe"
+        },
+        {
+          "id": "b",
+          "text": "De God van de Bijbel werd gelijkgesteld met het eeuwig subsisterende Zijn"
+        },
+        {
+          "id": "c",
+          "text": "God werd voortaan voorgesteld als een vrouwelijke godheid naast een mannelijke"
+        },
+        {
+          "id": "d",
+          "text": "God werd een abstracte categorie, ver van de (mede)lijdende, betrokken God"
+        },
+        {
+          "id": "e",
+          "text": "De Bijbel werd voortaan uitsluitend letterlijk-historisch gelezen"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Door de bijbelse God gelijk te stellen met het eeuwig subsisterende Zijn van de Griekse filosofie, werd God al vroeg een abstracte, weinig betrokken categorie.",
+      "optionFeedback": {
+        "c": "Dat komt niet voor; de les noemt wel oude inscripties over God en zijn vrouw, maar in de context van het polytheïsme.",
+        "e": "Daar spreekt de les niet over."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kerkvaders",
+        "abstracte God"
+      ],
+      "source": "Les 7, dia 8; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q036",
+      "type": "single",
+      "question": "Hoe wordt God in de **bijbelse verhalen** volgens de les voorgesteld, in tegenstelling tot het theïsme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als een onpersoonlijke energie die alles doordringt"
+        },
+        {
+          "id": "b",
+          "text": "Als een betrokken persoon die zich tot concrete mensen richt en met hen een relatie aangaat"
+        },
+        {
+          "id": "c",
+          "text": "Als het eerste puzzelstuk in een causale verklaring van de werkelijkheid"
+        },
+        {
+          "id": "d",
+          "text": "Als een abstract, universeel principe"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "In de Bijbel is God een actief personage dat spreekt met Mozes en David, betrokken op het leven van individuele mensen.",
+      "optionFeedback": {
+        "a": "De bijbelse God heeft net persoonskenmerken.",
+        "c": "Dat is net het theïstische beeld.",
+        "d": "Dat is de Griekse filosofie, niet de bijbelse verhalen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "bijbels godsbeeld",
+        "relationeel"
+      ],
+      "source": "Les 7, dia 8; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q037",
+      "type": "truefalse",
+      "question": "De traditionele godsvoorstelling die vandaag onder druk staat, is volgens de les in de geschiedenis van het denken een relatief recente constructie van de laatste twee à drie eeuwen.",
+      "correct": [
+        true
+      ],
+      "explanation": "Ze ontwikkelde zich vooral in de laatste twee à drie eeuwen als reactie op de moderniteit, al liggen de wortels ervan bij de kerkvaders.",
+      "difficulty": 2,
+      "tags": [
+        "theïsme",
+        "godsvoorstelling"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q038",
+      "type": "multiple",
+      "question": "Welke filosofen noemen de cursusnota's als mede-vormgevers van het **empirisch en rationeel wereldbeeld** van de moderniteit? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Descartes"
+        },
+        {
+          "id": "b",
+          "text": "Augustinus"
+        },
+        {
+          "id": "c",
+          "text": "Kant"
+        },
+        {
+          "id": "d",
+          "text": "Thomas van Aquino"
+        },
+        {
+          "id": "e",
+          "text": "Aristoteles"
+        }
+      ],
+      "correct": [
+        "a",
+        "c"
+      ],
+      "explanation": "De cursusnota's noemen Descartes en Kant: zij stelden het menselijk subject en het kritisch denken centraal, vanaf de 16e eeuw.",
+      "optionFeedback": {
+        "b": "Augustinus is een laatantieke denker (354-430), lang vóór de moderniteit.",
+        "d": "Thomas is een middeleeuwse denker (1225-1274).",
+        "e": "Aristoteles hoort bij de klassieke oudheid."
+      },
+      "difficulty": 1,
+      "tags": [
+        "moderniteit"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q039",
+      "type": "single",
+      "question": "Hoe verhoudt het theïsme zich tot **causaliteit**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Causaliteit wordt als illusie afgedaan"
+        },
+        {
+          "id": "b",
+          "text": "God wordt voorgesteld als het eerste beginpunt van een causale keten, een eerste oorzaak die alles in gang zette"
+        },
+        {
+          "id": "c",
+          "text": "God wordt gezien als de oorzaak van elk afzonderlijk natuurfenomeen, zonder natuurwetten"
+        },
+        {
+          "id": "d",
+          "text": "God en causaliteit hebben in het theïsme niets met elkaar te maken"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "In een wereld van oorzaken en natuurwetten werd God het eerste beginpunt of de eerste oorzaak: dat wat we niet meer causaal kunnen verklaren.",
+      "optionFeedback": {
+        "a": "Het theïsme past God net in een causale verklaring in.",
+        "c": "Het theïsme aanvaardt net natuurwetten; God staat alleen aan het begin van de keten.",
+        "d": "God wordt net de ultieme verklarende grond in een causale keten."
+      },
+      "difficulty": 2,
+      "tags": [
+        "theïsme",
+        "causaliteit"
+      ],
+      "source": "cursusnota's Les 7; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q040",
+      "type": "multiple",
+      "question": "De les noemt twee soorten kritiek op het abstracte godsbeeld. Welke zijn dat? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kritiek vanuit de kunst: het beeld is te weinig esthetisch"
+        },
+        {
+          "id": "b",
+          "text": "Natuurwetenschappelijke en filosofische kritiek: \"God is niet nodig voor het denken\""
+        },
+        {
+          "id": "c",
+          "text": "Kritiek vanuit theologie en filosofie zelf: \"dit is geen adequaat godsbeeld\""
+        },
+        {
+          "id": "d",
+          "text": "Kritiek vanuit de politiek: religie moet uit het publieke leven verdwijnen"
+        }
+      ],
+      "correct": [
+        "b",
+        "c"
+      ],
+      "explanation": "Enerzijds is God als verklarende hypothese overbodig (natuurwetenschap, filosofie). Anderzijds zeggen theologie en filosofie zelf dat het geen adequaat godsbeeld is.",
+      "optionFeedback": {
+        "a": "Dat komt in de les niet voor.",
+        "d": "Die kritiek komt in de les niet aan bod."
+      },
+      "difficulty": 1,
+      "tags": [
+        "kritiek",
+        "godsbeeld"
+      ],
+      "source": "Les 7, dia 9; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q041",
+      "type": "single",
+      "question": "Waarom verliest God volgens de theologische kritiek net zijn **transcendentie** wanneer hij als verklarende grond wordt gezien?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat transcendentie per definitie wetenschappelijk meetbaar moet zijn"
+        },
+        {
+          "id": "b",
+          "text": "Omdat hij een object van menselijk denken wordt dat in een rationele wereldverklaring moet passen"
+        },
+        {
+          "id": "c",
+          "text": "Omdat hij dan te dicht bij de mens komt te staan"
+        },
+        {
+          "id": "d",
+          "text": "Omdat de wetenschap bewezen heeft dat God niet bestaat"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Transcendentie betekent dat God niet in menselijke categorieën gevat kan worden. Als God een ontbrekend puzzelstuk wordt, past hij in een immanent kader en is hij niet langer transcendent.",
+      "optionFeedback": {
+        "a": "Transcendentie overstijgt net het empirisch meetbare.",
+        "c": "Het probleem is niet nabijheid, maar dat God een radertje in een verklaring wordt.",
+        "d": "De les beweert dat nergens; het gaat om een begripsmatig probleem."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kritiek",
+        "transcendentie"
+      ],
+      "source": "Les 7, dia 9; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q042",
+      "type": "single",
+      "question": "Wat gebeurt er volgens de les met een God die gezien wordt als verklaring van wat (nog) niet verklaard kan worden, naarmate de wetenschap vordert?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er verandert niets, omdat wetenschap en geloof altijd gescheiden waren"
+        },
+        {
+          "id": "b",
+          "text": "Hij wordt automatisch meer betrokken op het menselijke leven"
+        },
+        {
+          "id": "c",
+          "text": "Zijn rol krimpt: hoe meer we kunnen verklaren, hoe kleiner de plaats voor God"
+        },
+        {
+          "id": "d",
+          "text": "Zijn rol groeit, omdat elke ontdekking nieuwe vragen oproept"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Wie God koppelt aan wat nog onverklaard is, ziet die God krimpen met elke nieuwe verklaring. Daarom moet het godsbegrip los van zijn verklarende functie gedacht worden.",
+      "optionFeedback": {
+        "a": "Het theïsme koppelde God net aan wetenschappelijke verklaring; daarom krimpt hij mee.",
+        "b": "Het theïstische godsbeeld wordt net steeds abstracter en minder betrokken.",
+        "d": "De les stelt net dat de plaats voor zo'n God steeds kleiner wordt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kritiek",
+        "verklaring"
+      ],
+      "source": "cursusnota's Les 7; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q043",
+      "type": "single",
+      "question": "Een astronome die onderzoek doet naar exoplaneten noemt zich gelovig, maar zegt dat God geen rol speelt in haar wetenschappelijk werk. Hoe interpreteert de les dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze is inconsequent: wie gelooft, moet God ook in de wetenschap gebruiken"
+        },
+        {
+          "id": "b",
+          "text": "Ze gelooft eigenlijk in de horlogemaker-God"
+        },
+        {
+          "id": "c",
+          "text": "Ze bewijst dat geloof en wetenschap in conflict zijn"
+        },
+        {
+          "id": "d",
+          "text": "Ze onderscheidt een wetenschappelijke benadering (verklaren) van een existentiële of religieuze benadering (betekenis, verhouding)"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Sommige wetenschappers zijn gelovig zonder God een rol te geven in hun verklaringen. Wetenschap gaat over verklaring, geloof over betekenis en verhouding.",
+      "optionFeedback": {
+        "a": "De les ziet dit net als een coherente houding: beide perspectieven werken op verschillende niveaus.",
+        "b": "Ze geeft God net geen verklarende rol, wat het horlogemakersbeeld wél doet.",
+        "c": "Ze toont net dat ze elkaar niet hoeven uit te sluiten."
+      },
+      "difficulty": 3,
+      "tags": [
+        "wetenschap",
+        "geloof",
+        "casus"
+      ],
+      "source": "cursusnota's Les 7; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q044",
+      "type": "truefalse",
+      "question": "Volgens de les besluit de theologische kritiek dat er in een wetenschappelijk wereldbeeld geen ruimte meer is voor transcendentie.",
+      "correct": [
+        false
+      ],
+      "explanation": "De conclusie is net dat we in een veranderd wereldbeeld anders en adequater over transcendentie moeten nadenken, niet dat transcendentie onmogelijk is.",
+      "difficulty": 2,
+      "tags": [
+        "kritiek",
+        "transcendentie"
+      ],
+      "source": "Les 7, dia 9"
+    },
+    {
+      "id": "h08-q045",
+      "type": "multiple",
+      "question": "Welke uitspraken geven correct weer wat de les besluit na de kritiek op het theïstische godsbeeld? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het spreken over God moet losgemaakt worden van louter verklarende functies"
+        },
+        {
+          "id": "b",
+          "text": "De horlogemaker-God blijft het meest adequate godsbeeld voor de moderne mens"
+        },
+        {
+          "id": "c",
+          "text": "God moet niet langer gedacht worden als oorzaak binnen dezelfde orde van werkelijkheid als natuurfenomenen"
+        },
+        {
+          "id": "d",
+          "text": "Men moet terugkeren naar een voorwetenschappelijk wereldbeeld"
+        },
+        {
+          "id": "e",
+          "text": "Er is nood om in een veranderd wereldbeeld anders en adequater over transcendentie na te denken"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explanation": "Na de kritiek zoekt de les een nieuw denken over transcendentie, dat niet concurreert met wetenschap maar een andere dimensie belicht.",
+      "optionFeedback": {
+        "b": "De les bekritiseert dit beeld net als inadequaat.",
+        "d": "Het wetenschappelijke wereldbeeld is volgens de docent waardevol en blijvend."
+      },
+      "difficulty": 2,
+      "tags": [
+        "kritiek",
+        "transcendentie"
+      ],
+      "source": "Les 7, dia 9; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q046",
+      "type": "multiple",
+      "question": "Wat kenmerkt volgens de les **niet-monotheïstische** (polytheïstische) religies? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze kennen een strikte claim dat er maar één ware God is"
+        },
+        {
+          "id": "b",
+          "text": "Ze gaan niet primair over het geloven in een waarheid"
+        },
+        {
+          "id": "c",
+          "text": "Tegenstrijdige mythen vormen een fundamenteel probleem dat opgelost moet worden"
+        },
+        {
+          "id": "d",
+          "text": "Men leeft met verhalen zonder dat die bewijsbaar moeten zijn"
+        },
+        {
+          "id": "e",
+          "text": "Er is vaak syncretisme: goden uit verschillende culturen kunnen gelijkgesteld of gecombineerd worden"
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "In polytheïstische tradities functioneren mythen als zinvolle kaders, niet als bewijsbare waarheden. Goden kunnen probleemloos gecombineerd worden (syncretisme).",
+      "optionFeedback": {
+        "a": "Dat is net het nieuwe element van het monotheïsme.",
+        "c": "Tegenstrijdige verhalen vormen in die tradities net geen probleem."
+      },
+      "difficulty": 2,
+      "tags": [
+        "polytheïsme",
+        "syncretisme"
+      ],
+      "source": "Les 7, dia 10; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q047",
+      "type": "single",
+      "question": "In welke volgorde verloopt volgens de les de historische evolutie naar het monotheïsme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Polytheïsme, dan monolatrie, dan monotheïsme"
+        },
+        {
+          "id": "b",
+          "text": "Monotheïsme, dan monolatrie, dan polytheïsme"
+        },
+        {
+          "id": "c",
+          "text": "Polytheïsme, dan monotheïsme, dan monolatrie"
+        },
+        {
+          "id": "d",
+          "text": "Monolatrie, dan polytheïsme, dan monotheïsme"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Er is een geleidelijke evolutie, zichtbaar in de Hebreeuwse traditie: van polytheïsme over monolatrie naar strikt monotheïsme.",
+      "optionFeedback": {
+        "b": "Dat is de omgekeerde volgorde.",
+        "c": "Monolatrie gaat aan het strikte monotheïsme vooraf.",
+        "d": "Monolatrie is de tussenstap tussen polytheïsme en monotheïsme, niet het beginpunt."
+      },
+      "difficulty": 1,
+      "tags": [
+        "monotheïsme",
+        "monolatrie"
+      ],
+      "source": "Les 7, dia 10; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q048",
+      "type": "single",
+      "question": "Wat betekent **monolatrie**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Geloven dat er slechts één God werkelijk bestaat"
+        },
+        {
+          "id": "b",
+          "text": "Meerdere goden tegelijk vereren"
+        },
+        {
+          "id": "c",
+          "text": "Goden uit verschillende culturen met elkaar gelijkstellen"
+        },
+        {
+          "id": "d",
+          "text": "Slechts één god vereren, zonder het bestaan van andere goden te ontkennen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Bij monolatrie mogen er zoveel goden bestaan als ze willen, maar men aanbidt er slechts één. Pas in het monotheïsme bestaan de andere goden niet meer.",
+      "optionFeedback": {
+        "a": "Dat is strikt monotheïsme.",
+        "b": "Dat is polytheïsme.",
+        "c": "Dat is syncretisme."
+      },
+      "difficulty": 1,
+      "tags": [
+        "monolatrie"
+      ],
+      "source": "Les 7, dia 10; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q049",
+      "type": "single",
+      "question": "Welk **nieuw element** brengt het monotheïsme volgens de les binnen ten opzichte van polytheïstische religies?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het gebruik van verhalen en rituelen"
+        },
+        {
+          "id": "b",
+          "text": "De idee dat er maar één ware God is, waardoor geloof ook een waarheidsclaim wordt"
+        },
+        {
+          "id": "c",
+          "text": "Het samenvoegen van goden uit verschillende culturen"
+        },
+        {
+          "id": "d",
+          "text": "Het idee dat goden bewezen moeten worden met wetenschap"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Monotheïstische religies hebben ook verhalen en praktijken, maar voegen de claim toe dat er maar één ware God is. Dat brengt noodzakelijk kritiek met zich mee.",
+      "optionFeedback": {
+        "a": "Ook polytheïstische religies kennen verhalen en rituelen; monotheïsme deelt dat met hen.",
+        "c": "Dat is syncretisme, typisch voor polytheïsme.",
+        "d": "Daar gaat het niet om."
+      },
+      "difficulty": 2,
+      "tags": [
+        "monotheïsme",
+        "waarheidsclaim"
+      ],
+      "source": "Les 7, dia 10; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q050",
+      "type": "multiple",
+      "question": "Welke vormen van kritiek volgen volgens de les uit het monotheïsme? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kritiek op andere goden, die als niet-goden worden gezien"
+        },
+        {
+          "id": "b",
+          "text": "Een verbod op elke vorm van kritiek op het eigen godsbeeld"
+        },
+        {
+          "id": "c",
+          "text": "Kritiek op de eigen religiositeit: niets van wat we denken dat God is, is ook werkelijk God"
+        },
+        {
+          "id": "d",
+          "text": "Kritiek die enkel van buitenaf, vanuit de wetenschap, kan komen"
+        },
+        {
+          "id": "e",
+          "text": "Kritiek als fundamentele houding in alle denken"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explanation": "Door de waarheidsclaim ontstaat kritiek op andere goden, maar vooral zelfkritiek: in naam van God moet elk idee over God in vraag gesteld worden. Kritiek wordt een fundamentele houding.",
+      "optionFeedback": {
+        "b": "Het omgekeerde: in naam van God moet elk idee over God in vraag gesteld worden.",
+        "d": "De les benadrukt net dat de kritiek intern is, inherent aan het monotheïsme."
+      },
+      "difficulty": 2,
+      "tags": [
+        "religiekritiek",
+        "monotheïsme"
+      ],
+      "source": "Les 7, dia 10; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q051",
+      "type": "single",
+      "question": "Waarom is religiekritiek volgens de les **inherent** aan het monotheïsme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat religiekritiek alleen door atheïsten wordt geformuleerd"
+        },
+        {
+          "id": "b",
+          "text": "Omdat God het menselijke denken overstijgt, zodat geen enkele menselijke voorstelling hem volledig vat"
+        },
+        {
+          "id": "c",
+          "text": "Omdat monotheïstische religies hun gelovigen verbieden na te denken"
+        },
+        {
+          "id": "d",
+          "text": "Omdat het monotheïsme God reduceert tot een rationele hypothese"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Als God werkelijk transcendent is, is elk godsbeeld principieel ontoereikend. Daarom moet elk beeld van God bekritiseerd kunnen worden.",
+      "optionFeedback": {
+        "a": "De les toont net dat de kritiek uit de religie zelf komt.",
+        "c": "Het omgekeerde: monotheïsme vraagt net een permanente kritische houding.",
+        "d": "Dat is de kritiek op het theïsme, niet de reden waarom kritiek inherent is aan het monotheïsme."
+      },
+      "difficulty": 2,
+      "tags": [
+        "religiekritiek",
+        "transcendentie"
+      ],
+      "source": "Les 7, dia 10; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q052",
+      "type": "single",
+      "question": "Wat houdt **negatieve theologie** in?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kritiek op religie vanuit de natuurwetenschap"
+        },
+        {
+          "id": "b",
+          "text": "Een theologie die enkel het kwaad en de zonde bestudeert"
+        },
+        {
+          "id": "c",
+          "text": "Een theologie die het bestaan van God ontkent"
+        },
+        {
+          "id": "d",
+          "text": "Het idee dat men over God eerder kan zeggen wat Hij niet is dan wat Hij wel is"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Omdat God elk menselijk concept overstijgt, valt niets wat we over God zeggen samen met God zelf. Je kunt eerder zeggen wat God niet is.",
+      "optionFeedback": {
+        "a": "Negatieve theologie komt uit de religieuze traditie zelf.",
+        "b": "Daar heeft de term niets mee te maken.",
+        "c": "Negatieve theologie ontkent God niet; ze erkent dat menselijke begrippen God niet vatten."
+      },
+      "difficulty": 1,
+      "tags": [
+        "negatieve theologie"
+      ],
+      "source": "cursusnota's Les 7; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q053",
+      "type": "single",
+      "question": "Wat is volgens de cursusnota's het gevaar wanneer een godsbeeld niet langer bekritiseerd wordt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het maakt wetenschap onmogelijk"
+        },
+        {
+          "id": "b",
+          "text": "Het wordt een afgod: een menselijke constructie die ten onrechte als absoluut wordt beschouwd"
+        },
+        {
+          "id": "c",
+          "text": "Het wordt te abstract om nog te begrijpen"
+        },
+        {
+          "id": "d",
+          "text": "Het leidt automatisch tot polytheïsme"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "In naam van Gods transcendentie moet elk godsbeeld bekritiseerd kunnen worden, omdat het anders een afgod dreigt te worden.",
+      "optionFeedback": {
+        "a": "Dat zegt de les niet.",
+        "c": "Het gevaar dat de nota's noemen is afgoderij, niet onbegrijpelijkheid.",
+        "d": "Dat verband wordt niet gelegd."
+      },
+      "difficulty": 2,
+      "tags": [
+        "religiekritiek",
+        "afgod"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q054",
+      "type": "truefalse",
+      "question": "Volgens sommige denkers zou de kritische houding binnen het monotheïsme hebben bijgedragen aan de ontwikkeling van kritisch, wetenschappelijk en academisch denken.",
+      "correct": [
+        true
+      ],
+      "explanation": "Het idee dat er waarheid bestaat en dat menselijke opvattingen daaraan getoetst moeten worden, zou de opkomst van kritisch denken mee mogelijk gemaakt hebben. De nota's voegen toe dat dit moeilijk sluitend te bewijzen is.",
+      "difficulty": 2,
+      "tags": [
+        "religiekritiek",
+        "wetenschap"
+      ],
+      "source": "cursusnota's Les 7; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q055",
+      "type": "truefalse",
+      "question": "Het idee dat religie in de eerste plaats bestaat uit het als waar aannemen van proposities, is volgens de cursusnota's een relatief moderne interpretatie van geloof.",
+      "correct": [
+        true
+      ],
+      "explanation": "In veel tradities ligt de nadruk niet op waarheidsclaims maar op het leven met verhalen en symbolen. Geloof als het aannemen van proposities is een moderne interpretatie.",
+      "difficulty": 3,
+      "tags": [
+        "polytheïsme",
+        "geloof"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q056",
+      "type": "multiple",
+      "question": "Iemand zegt: \"Religie is gewoon blind dogma's volgen; gelovigen stellen nooit iets in vraag.\" Welke elementen uit de les spreken dit tegen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het theïsme maakte van God een kosmisch principe"
+        },
+        {
+          "id": "b",
+          "text": "Polytheïstische religies kennen syncretisme"
+        },
+        {
+          "id": "c",
+          "text": "In de Bijbel worden zowel de gemeenschap als haar leiders herhaaldelijk bekritiseerd"
+        },
+        {
+          "id": "d",
+          "text": "Religiekritiek is inherent aan het monotheïsme"
+        },
+        {
+          "id": "e",
+          "text": "Negatieve theologie stelt dat elk menselijk godsbeeld ontoereikend is"
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "De les benadrukt dat religie niet herleid kan worden tot onkritische aanvaarding van doctrines: zelfkritiek, de bijbelse kritiek en negatieve theologie tonen het omgekeerde.",
+      "optionFeedback": {
+        "a": "Dat beschrijft een godsbeeld, maar weerlegt niet het idee dat gelovigen niets in vraag stellen.",
+        "b": "Dat klopt op zich, maar zegt niets over zelfkritiek binnen religie en weerlegt de uitspraak dus niet."
+      },
+      "difficulty": 3,
+      "tags": [
+        "religiekritiek",
+        "casus"
+      ],
+      "source": "Les 7, dia 10-13; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q057",
+      "type": "multiple",
+      "question": "Welke bijbelse voorbeelden van **(zelf)kritiek** worden in de les besproken? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De profeet Natan die koning David confronteert (2 Samuël 12)"
+        },
+        {
+          "id": "b",
+          "text": "Het boek Job als reactie tegen daad-gevolgdenken"
+        },
+        {
+          "id": "c",
+          "text": "De profeet Jesaja die offers en feesten afwijst zolang er onrecht is"
+        },
+        {
+          "id": "d",
+          "text": "Paulus' zelfkritiek in de brief aan de Romeinen"
+        },
+        {
+          "id": "e",
+          "text": "De parabel van de verloren zoon"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De les toont zelfkritiek bij de profeten (Jesaja 1), in de geschiedschrijving (Natan en David), in de wijsheidsliteratuur (Job) en bij Paulus (Romeinen 7).",
+      "optionFeedback": {
+        "e": "Die parabel komt in deze les niet aan bod als voorbeeld van zelfkritiek."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Bijbel",
+        "zelfkritiek"
+      ],
+      "source": "Les 7, dia 11-13"
+    },
+    {
+      "id": "h08-q058",
+      "type": "single",
+      "question": "Wat is de kern van de kritiek van de profeet **Jesaja** (Jesaja 1,10-17)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De sabbat moet strenger worden nageleefd"
+        },
+        {
+          "id": "b",
+          "text": "Het volk vereert andere goden"
+        },
+        {
+          "id": "c",
+          "text": "Men brengt te weinig offers aan God"
+        },
+        {
+          "id": "d",
+          "text": "Religieuze rituelen zijn zinloos als ze niet samengaan met rechtvaardigheid en zorg voor de kwetsbaren"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "God zegt via Jesaja: houd op met zinloze offergaven, zoek het recht, bescherm wezen en weduwen. Religie wordt ondergeschikt gemaakt aan moreel handelen.",
+      "optionFeedback": {
+        "a": "Ook feesten, nieuwemaan en sabbat worden afgewezen zolang er wangedrag is.",
+        "b": "Het punt is niet afgoderij, maar ritueel zonder recht.",
+        "c": "God zegt net dat hij genoeg heeft van de offers."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Jesaja",
+        "profeten",
+        "zelfkritiek"
+      ],
+      "source": "Les 7, dia 11; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q059",
+      "type": "single",
+      "question": "Wat illustreert het verhaal van **Natan en koning David** (2 Samuël 12) volgens de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat koningen boven de morele wet staan"
+        },
+        {
+          "id": "b",
+          "text": "Dat God de mens straft volgens een strikt daad-gevolgschema"
+        },
+        {
+          "id": "c",
+          "text": "Dat rijkdom een teken is van Gods zegen"
+        },
+        {
+          "id": "d",
+          "text": "Dat zelfs de belangrijkste koning in de bijbelse teksten zelf scherp bekritiseerd wordt om moreel verwerpelijk gedrag"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Natan vertelt een casus over een rijke man die het enige lammetje van een arme steelt. David veroordeelt hem, waarop Natan zegt: \"Die man, dat bent u!\" De traditie idealiseert zichzelf niet.",
+      "optionFeedback": {
+        "a": "Natan confronteert David net: \"Die man, dat bent u!\"",
+        "b": "Daad-gevolgdenken wordt in de les besproken bij Job, als iets wat bekritiseerd wordt.",
+        "c": "Het verhaal bekritiseert net de rijke man die het lammetje van de arme neemt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "David",
+        "Natan",
+        "zelfkritiek"
+      ],
+      "source": "Les 7, dia 12; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q060",
+      "type": "single",
+      "question": "Waartegen reageert het boek **Job** volgens de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tegen daad-gevolgdenken: de idee dat goed handelen automatisch tot voorspoed leidt en kwaad tot straf"
+        },
+        {
+          "id": "b",
+          "text": "Tegen het polytheïsme van de omliggende volkeren"
+        },
+        {
+          "id": "c",
+          "text": "Tegen het offeren van dieren"
+        },
+        {
+          "id": "d",
+          "text": "Tegen de vrije wil"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Job is een rechtvaardig mens die toch alles verliest. Het boek ondergraaft een transactionele visie op de relatie met God.",
+      "optionFeedback": {
+        "b": "Job wordt in de les gekoppeld aan daad-gevolgdenken, niet aan polytheïsme.",
+        "c": "Dat is de kritiek van Jesaja.",
+        "d": "Daar gaat het boek Job in deze les niet over."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Job",
+        "daad-gevolg"
+      ],
+      "source": "Les 7, dia 13; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q061",
+      "type": "truefalse",
+      "question": "Het boek Job leert volgens de les dat de relatie tussen mens en God transactioneel is: wie goed doet, krijgt goed terug.",
+      "correct": [
+        false
+      ],
+      "explanation": "Het omgekeerde: Job reageert net tegen daad-gevolgdenken. De relatie met God is niet transactioneel.",
+      "difficulty": 1,
+      "tags": [
+        "Job",
+        "daad-gevolg"
+      ],
+      "source": "Les 7, dia 13"
+    },
+    {
+      "id": "h08-q062",
+      "type": "single",
+      "question": "Paulus schrijft in Romeinen 7: *\"Ik wíl het goede wel, maar het goede doen kan ik niet.\"* Met welk eerder thema van de les sluit dit aan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De problematiek van de wil: het goede kennen en willen volstaat niet om het ook te doen"
+        },
+        {
+          "id": "b",
+          "text": "Het syncretisme van polytheïstische religies"
+        },
+        {
+          "id": "c",
+          "text": "De natuur als warehouse"
+        },
+        {
+          "id": "d",
+          "text": "De horlogemaker-God die niet ingrijpt"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Paulus beschrijft hoe hij het goede wil maar het kwade doet. Dat grijpt terug op Augustinus' analyse van de wil en toont religieuze zelfkritiek.",
+      "optionFeedback": {
+        "b": "Daar heeft deze tekst niets mee te maken.",
+        "c": "Dat thema hoort bij de moderne benadering van de werkelijkheid.",
+        "d": "Paulus spreekt over zijn eigen morele falen, niet over een godsbeeld."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Paulus",
+        "wil",
+        "zelfkritiek"
+      ],
+      "source": "Les 7, dia 13; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q063",
+      "type": "multiple",
+      "question": "Welke uitspraken over de bijbelse voorbeelden van zelfkritiek zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Job wordt beloond omdat hij rechtvaardig is, wat daad-gevolgdenken bevestigt"
+        },
+        {
+          "id": "b",
+          "text": "Paulus erkent zijn eigen feilbaarheid"
+        },
+        {
+          "id": "c",
+          "text": "Natan prijst David voor zijn rechtvaardige oordeel over de rijke man"
+        },
+        {
+          "id": "d",
+          "text": "Bij Jesaja wordt religie radicaal ondergeschikt gemaakt aan moreel handelen"
+        },
+        {
+          "id": "e",
+          "text": "Het verhaal van David toont dat de traditie haar eigen helden niet idealiseert"
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "De voorbeelden tonen dat religieuze teksten zelf kritisch zijn: op rituelen zonder recht, op machthebbers, op simplistische moraal en op zichzelf.",
+      "optionFeedback": {
+        "a": "Job lijdt net ondanks zijn rechtvaardigheid; het boek gaat in tegen daad-gevolgdenken.",
+        "c": "Natan keert het oordeel tegen David zelf: \"Die man, dat bent u!\""
+      },
+      "difficulty": 2,
+      "tags": [
+        "Bijbel",
+        "zelfkritiek"
+      ],
+      "source": "Les 7, dia 11-13; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q064",
+      "type": "single",
+      "question": "Wat is volgens de cursusnota's de **centrale conclusie** uit de traditie van religieuze zelfkritiek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alleen de Bijbel bevat een adequaat godsbeeld"
+        },
+        {
+          "id": "b",
+          "text": "Religie moet volledig vervangen worden door wetenschap"
+        },
+        {
+          "id": "c",
+          "text": "Geen enkel godsbeeld is definitief of onaantastbaar; de vraag naar de adequaatheid ervan moet telkens opnieuw gesteld worden"
+        },
+        {
+          "id": "d",
+          "text": "Kritiek op religie is een teken van ongeloof"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Geen enkel godsbeeld is definitief. Dat is des te relevanter nu de wetenschap steeds meer verklaart wat vroeger religieus geïnterpreteerd werd.",
+      "optionFeedback": {
+        "a": "Ook bijbelse beelden zijn menselijke voorstellingen die kritisch bekeken moeten worden.",
+        "b": "De les pleit niet voor vervanging, maar voor een ander denken over transcendentie.",
+        "d": "De les toont net dat kritiek bij het geloof zelf hoort."
+      },
+      "difficulty": 2,
+      "tags": [
+        "religiekritiek"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q065",
+      "type": "single",
+      "question": "Wat is het uitgangspunt van het nieuwe denken over transcendentie in de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "God als eerste oorzaak van het universum"
+        },
+        {
+          "id": "b",
+          "text": "De natuur als warehouse die de mens kan beheersen"
+        },
+        {
+          "id": "c",
+          "text": "De gegevenheid: het leven en de werkelijkheid overkomen ons, niemand is oorsprong van zichzelf"
+        },
+        {
+          "id": "d",
+          "text": "Een wetenschappelijk bewijs dat God bestaat"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De les vertrekt van de gegevenheid (op basis van Ignace Verhack): we zijn aan onszelf gegeven, het leven overkomt ons.",
+      "optionFeedback": {
+        "a": "Dat is het bekritiseerde theïstische model.",
+        "b": "Dat is het moderne wereldbeeld waarbinnen transcendentie verloren ging.",
+        "d": "De les zegt net dat er geen logische of verklarende argumenten zijn."
+      },
+      "difficulty": 1,
+      "tags": [
+        "gegevenheid",
+        "transcendentie"
+      ],
+      "source": "Les 7, dia 14; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q066",
+      "type": "single",
+      "question": "Op het werk van welke denker baseert de docent zich voor het nieuwe denken over transcendentie (\"Wat bedoelen wij wanneer wij 'God' zeggen?\")?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thomas van Aquino"
+        },
+        {
+          "id": "b",
+          "text": "Immanuel Kant"
+        },
+        {
+          "id": "c",
+          "text": "Ignace Verhack"
+        },
+        {
+          "id": "d",
+          "text": "Augustinus"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De cursusnota's verwijzen naar Ignace Verhack, *Wat bedoelen wij wanneer wij 'God' zeggen?* (2011).",
+      "optionFeedback": {
+        "a": "Thomas komt aan bod bij de deugden van de wil, niet als bron voor dit deel.",
+        "b": "Kant wordt genoemd als vormgever van het moderne wereldbeeld, niet als bron voor dit deel.",
+        "d": "Augustinus komt aan bod bij de vrije wil."
+      },
+      "difficulty": 1,
+      "tags": [
+        "Verhack",
+        "gegevenheid"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q067",
+      "type": "multiple",
+      "question": "Hoe kan men volgens de les de **gegevenheid** van de werkelijkheid lezen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als een morele plicht die iedereen op dezelfde manier moet aanvaarden"
+        },
+        {
+          "id": "b",
+          "text": "Als toeval of noodlot"
+        },
+        {
+          "id": "c",
+          "text": "Als gegeven, geschenk of gunst: het is goed dat er iets is en dat ik er ben"
+        },
+        {
+          "id": "d",
+          "text": "Als een wetenschappelijk bewezen gave van God"
+        }
+      ],
+      "correct": [
+        "b",
+        "c"
+      ],
+      "explanation": "De werkelijkheid kan gelezen worden als toe-val/noodlot of als gegeven/geschenk. Dat zijn twee uitersten; ons antwoord kan er ergens tussen liggen.",
+      "optionFeedback": {
+        "a": "De docent benadrukt dat er geen moreel juist of verkeerd antwoord is.",
+        "d": "Er bestaan geen dwingende argumenten; het blijft een keuze."
+      },
+      "difficulty": 1,
+      "tags": [
+        "gegevenheid"
+      ],
+      "source": "Les 7, dia 14; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q068",
+      "type": "single",
+      "question": "Op welke basis kiest iemand volgens de les hoe hij de gegevenheid van de werkelijkheid leest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is een eigen beslissing of keuze: er is geen evidentie en geen logisch, verklarend of moreel argument dat dwingt"
+        },
+        {
+          "id": "b",
+          "text": "Op basis van wetenschappelijke evidentie"
+        },
+        {
+          "id": "c",
+          "text": "Op basis van een logisch bewijs uit de filosofie"
+        },
+        {
+          "id": "d",
+          "text": "Op basis van een morele plicht"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Hoe we de werkelijkheid lezen, is een eigen keuze die mee bepaald wordt door (en bepaalt) hoe we onszelf zien. Beide lezingen zijn rationeel mogelijk, geen van beide is dwingend.",
+      "optionFeedback": {
+        "b": "De slide zegt uitdrukkelijk: geen evidentie.",
+        "c": "Er zijn geen logische of verklarende argumenten voor.",
+        "d": "Er zijn ook geen morele argumenten die de keuze afdwingen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "gegevenheid",
+        "keuze"
+      ],
+      "source": "Les 7, dia 14; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q069",
+      "type": "single",
+      "question": "Wat is **godsgeloof** in essentie volgens de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het rationeel bewijzen dat de werkelijkheid een geschenk is"
+        },
+        {
+          "id": "b",
+          "text": "Het opvolgen van de regels van een religieuze gemeenschap"
+        },
+        {
+          "id": "c",
+          "text": "Een \"ja\" zeggen aan de ontoegankelijke oorsprong van de gegevenheid en zich daaraan toevertrouwen"
+        },
+        {
+          "id": "d",
+          "text": "Het aanvaarden van God als beste verklaring voor het ontstaan van het universum"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Godsgeloof is een nieuwe beslissing: ja zeggen aan de ontoegankelijke oorsprong van de gegevenheid, en zich toevertrouwen aan die goede oorsprong waarin ik aan mezelf gegeven ben.",
+      "optionFeedback": {
+        "a": "Er bestaat geen dwingend bewijs; godsgeloof is een beslissing.",
+        "b": "Dat is niet de kern die de les naar voren schuift.",
+        "d": "Godsgeloof is uitdrukkelijk geen verklaring van al wat is."
+      },
+      "difficulty": 1,
+      "tags": [
+        "godsgeloof",
+        "gegevenheid"
+      ],
+      "source": "Les 7, dia 15; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q070",
+      "type": "multiple",
+      "question": "Waarom mag God volgens de les **niet** opgevat worden als een verklaring van al wat is? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een verklaring is toegankelijk voor ons denken, en dus niet transcendent"
+        },
+        {
+          "id": "b",
+          "text": "Omdat verklaringen altijd fout zijn"
+        },
+        {
+          "id": "c",
+          "text": "Omdat de wetenschap alles al verklaard heeft"
+        },
+        {
+          "id": "d",
+          "text": "Een verklaring verdwijnt zodra er een betere verklaring komt"
+        }
+      ],
+      "correct": [
+        "a",
+        "d"
+      ],
+      "explanation": "Een verklaring is toegankelijk en verdwijnt als er een betere verklaring komt. Een God-als-verklaring zou dus niet transcendent zijn en zou verdampen met de vooruitgang.",
+      "optionFeedback": {
+        "b": "Verklaringen zijn niet fout; ze zijn alleen geen goede plaats voor God.",
+        "c": "De les beweert niet dat alles verklaard is; het punt is dat een verklaring van een andere orde is dan transcendentie."
+      },
+      "difficulty": 2,
+      "tags": [
+        "godsgeloof",
+        "verklaring"
+      ],
+      "source": "Les 7, dia 15; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q071",
+      "type": "multiple",
+      "question": "Welke uitspraken over godsgeloof zoals de les het voorstelt zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De oorsprong van de gegevenheid blijft ontoegankelijk"
+        },
+        {
+          "id": "b",
+          "text": "Het geeft een wetenschappelijk antwoord op de vraag waar exoplaneten vandaan komen"
+        },
+        {
+          "id": "c",
+          "text": "Het vervangt wetenschappelijke verklaringen waar die tekortschieten"
+        },
+        {
+          "id": "d",
+          "text": "Het is een nieuwe beslissing in hoe we het leven lezen, niet afdwingbaar"
+        },
+        {
+          "id": "e",
+          "text": "God wordt relationeel gedacht"
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Godsgeloof is geen verklaring maar een toevertrouwen aan een ontoegankelijke, goede oorsprong. Daarin is God principieel relationeel.",
+      "optionFeedback": {
+        "b": "De docent geeft net het voorbeeld dat geloven in God niets zegt over de oorsprong van exoplaneten.",
+        "c": "Dat is het bekritiseerde model van God als ontbrekend puzzelstuk."
+      },
+      "difficulty": 2,
+      "tags": [
+        "godsgeloof"
+      ],
+      "source": "Les 7, dia 15; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q072",
+      "type": "single",
+      "question": "Waarom wordt God in het monotheïsme volgens de cursusnota's als een **persoon** gedacht en niet als een abstracte kracht of energie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat bewezen is dat God een lichaam heeft"
+        },
+        {
+          "id": "b",
+          "text": "Omdat de kerkvaders God abstract wilden maken"
+        },
+        {
+          "id": "c",
+          "text": "Omdat mensen het gemakkelijkst relaties onderhouden met personen, en godsgeloof een relationele verhouding tot de werkelijkheid is"
+        },
+        {
+          "id": "d",
+          "text": "Omdat abstracte krachten in strijd zijn met de wetenschap"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Een relationele verhouding denken we typisch in de vorm van een persoon. Daarom worden aan het goddelijke persoonskenmerken toegeschreven, wetend dat ook dat een beperkte voorstelling is.",
+      "optionFeedback": {
+        "a": "De nota's zeggen net dat het om een (menselijk beperkte) voorstelling gaat.",
+        "b": "De kerkvaders maakten God net abstracter; dat is het tegendeel.",
+        "d": "Dat argument wordt niet gegeven."
+      },
+      "difficulty": 3,
+      "tags": [
+        "relationeel",
+        "godsbeeld"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q073",
+      "type": "multiple",
+      "question": "Welke **gevolgen** van godsgeloof als antwoord op de gegevenheid noemt de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De gave wordt in dankbaarheid erkend"
+        },
+        {
+          "id": "b",
+          "text": "De transcendente oorsprong wordt gelezen als een ontmoeting, als iets relationeels"
+        },
+        {
+          "id": "c",
+          "text": "Een blijvend verlangen naar een ontmoeting die ontsnapt, omdat de oorsprong ontoegankelijk is"
+        },
+        {
+          "id": "d",
+          "text": "De gave wordt ook een opgave: de werkelijkheid ook veranderen"
+        },
+        {
+          "id": "e",
+          "text": "Een beperking van de vrijheid door onderwerping aan een externe autoriteit"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Gevolgen: relationele ontmoeting, dankbaarheid, blijvend verlangen, en de gave wordt opgave. Bovendien is het geen beperking van vrijheid.",
+      "optionFeedback": {
+        "e": "De les zegt uitdrukkelijk dat godsgeloof geen beperking van vrijheid is."
+      },
+      "difficulty": 2,
+      "tags": [
+        "godsgeloof",
+        "gevolgen"
+      ],
+      "source": "Les 7, dia 16; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q074",
+      "type": "single",
+      "question": "Wat bedoelt de les met \"**de gave wordt ook opgave**\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Men moet de werkelijkheid laten zoals ze is, omdat ze een geschenk is"
+        },
+        {
+          "id": "b",
+          "text": "Wie een gave ontvangt, moet die teruggeven aan God"
+        },
+        {
+          "id": "c",
+          "text": "Wat ons als goed gegeven is, roept op om de werkelijkheid ook te veranderen en te verbeteren, want ze is niet af"
+        },
+        {
+          "id": "d",
+          "text": "Godsgeloof verplicht om afstand te doen van techniek"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De werkelijkheid is niet af: er is veel lijden en ellende. Wie haar als gave ontvangt, voelt zich geroepen haar te verbeteren, bv. met ingenieurswetenschap.",
+      "optionFeedback": {
+        "a": "Het omgekeerde: de gave roept op om de werkelijkheid te verbeteren.",
+        "b": "Het gaat niet om teruggeven, maar om verantwoordelijkheid voor de werkelijkheid.",
+        "d": "De docent zegt net dat ingenieurswetenschap kan helpen de werkelijkheid ten goede te veranderen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "gave en opgave"
+      ],
+      "source": "Les 7, dia 16; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q075",
+      "type": "truefalse",
+      "question": "Volgens de les is godsgeloof een beperking van de menselijke vrijheid, omdat men zich onderwerpt aan iets wat ons overstijgt.",
+      "correct": [
+        false
+      ],
+      "explanation": "De les zegt dat godsgeloof geen beperking van vrijheid is: het is zich in vrijheid loslaten in iets goeds dat ons overstijgt.",
+      "difficulty": 1,
+      "tags": [
+        "godsgeloof",
+        "vrijheid"
+      ],
+      "source": "Les 7, dia 16"
+    },
+    {
+      "id": "h08-q076",
+      "type": "single",
+      "question": "Waarom leidt godsgeloof volgens de les tot een **blijvend verlangen**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de oorsprong van de gegevenheid ontoegankelijk is en de ontmoeting ons blijft ontsnappen"
+        },
+        {
+          "id": "b",
+          "text": "Omdat de wetenschap het antwoord binnenkort zal vinden"
+        },
+        {
+          "id": "c",
+          "text": "Omdat godsgeloof verplicht tot steeds meer rituelen"
+        },
+        {
+          "id": "d",
+          "text": "Omdat gelovigen ontevreden zijn met het leven"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Omdat de transcendente oorsprong ontoegankelijk blijft, blijven mensen ernaar verlangen. Daardoor zijn ze vaak rusteloze godszoekers of zinzoekers.",
+      "optionFeedback": {
+        "b": "Geen enkele wetenschappelijke verklaring zal volgens de docent uitleggen waarom iets gegeven is.",
+        "c": "Dat heeft niets met dit verlangen te maken.",
+        "d": "Het verlangen staat naast dankbaarheid, niet tegenover tevredenheid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "godsgeloof",
+        "verlangen"
+      ],
+      "source": "Les 7, dia 16; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q077",
+      "type": "single",
+      "question": "Iemand zegt: \"Ik heb mijn leven niet gekozen en ik zie geen reden om er dankbaar voor te zijn.\" Hoe zou de docent hierop reageren, in de lijn van de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die persoon heeft het theïstische godsbeeld nog niet begrepen"
+        },
+        {
+          "id": "b",
+          "text": "Die persoon handelt immoreel"
+        },
+        {
+          "id": "c",
+          "text": "Die persoon redeneert logisch fout, want de werkelijkheid is aantoonbaar een geschenk"
+        },
+        {
+          "id": "d",
+          "text": "Dat is een mogelijke lezing van de gegevenheid; er is geen logisch of moreel dwingend antwoord, het is een persoonlijke keuze"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De werkelijkheid lezen als toeval of als geschenk is een individuele keuze. Niemand kan zeggen hoe je moet reageren; er is geen logisch of moreel verplicht antwoord.",
+      "optionFeedback": {
+        "a": "Dankbaarheid heeft hier niets te maken met het theïstische godsbeeld.",
+        "b": "De docent zegt uitdrukkelijk dat er geen moreel juist of verkeerd antwoord is.",
+        "c": "De les zegt net dat geen van beide lezingen dwingend kan worden aangetoond."
+      },
+      "difficulty": 3,
+      "tags": [
+        "gegevenheid",
+        "casus"
+      ],
+      "source": "Les 7, dia 14; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q078",
+      "type": "single",
+      "question": "Welke uitspraak past **niet** bij godsgeloof zoals Verhack het in de les voorstelt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Godsgeloof is zich toevertrouwen aan een goede oorsprong waarin ik aan mezelf gegeven ben"
+        },
+        {
+          "id": "b",
+          "text": "Godsgeloof is zich in vrijheid loslaten in iets goeds dat ons overstijgt"
+        },
+        {
+          "id": "c",
+          "text": "God is de beste beschikbare hypothese voor wat de wetenschap nog niet kan verklaren"
+        },
+        {
+          "id": "d",
+          "text": "De werkelijkheid wordt niet beperkt tot iets dat in mijn verlangen past"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "God als hypothese voor het onverklaarde is net het bekritiseerde model. Verhacks benadering is niet verklarend, maar ontvangend en relationeel.",
+      "optionFeedback": {
+        "a": "Dit past wél: het is de kern van godsgeloof volgens de les.",
+        "b": "Dit past wél: godsgeloof is geen beperking van vrijheid.",
+        "d": "Dit past wél: het staat op de slide over de gevolgen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "godsgeloof",
+        "verklaring"
+      ],
+      "source": "Les 7, dia 15-16"
+    },
+    {
+      "id": "h08-q079",
+      "type": "truefalse",
+      "question": "Volgens de les kunnen zowel de lezing van de werkelijkheid als toeval als de lezing als geschenk rationeel verdedigd worden, maar geen van beide kan dwingend worden aangetoond.",
+      "correct": [
+        true
+      ],
+      "explanation": "Beide interpretaties zijn rationeel mogelijk; de keuze is existentieel en heeft wel gevolgen voor hoe je je eigen leven en de zin ervan ziet.",
+      "difficulty": 2,
+      "tags": [
+        "gegevenheid",
+        "keuze"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q080",
+      "type": "single",
+      "question": "Hoe verandert volgens de les de verhouding tot de natuur wanneer men de werkelijkheid als **gave** leest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De natuur wordt nog meer een warehouse, want het is een geschenk om te gebruiken"
+        },
+        {
+          "id": "b",
+          "text": "De wereld is niet louter een verzameling middelen (warehouse), maar ook iets wat ontvangen en gewaardeerd kan worden"
+        },
+        {
+          "id": "c",
+          "text": "Er verandert niets aan de verhouding tot de natuur"
+        },
+        {
+          "id": "d",
+          "text": "De natuur wordt volledig onaantastbaar en mag niet meer gebruikt worden"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "In plaats van de wereld enkel als middelen te zien die naar eigen inzicht benut worden, wordt ze erkend als gegeven dat ontvangen en gewaardeerd kan worden, met een opgave om ze te verbeteren.",
+      "optionFeedback": {
+        "a": "Het gave-perspectief stelt net de puur instrumentele kijk in vraag.",
+        "c": "De les ziet net een fundamentele verschuiving.",
+        "d": "De gave wordt ook opgave: de werkelijkheid mag en moet verbeterd worden."
+      },
+      "difficulty": 3,
+      "tags": [
+        "gave en opgave",
+        "warehouse"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q081",
+      "type": "multiple",
+      "question": "Hoe koppelt de les het godsgeloof terug aan de **deugdethiek**? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deugden worden overbodig zodra men gelooft"
+        },
+        {
+          "id": "b",
+          "text": "Het gaat niet om een verklarend model, maar om een lezing van het overstijgende, van-elders-komende van ethisch handelen"
+        },
+        {
+          "id": "c",
+          "text": "Deugd wordt gezien als iets wat ook \"ontvangen\" wordt (zie Thomas van Aquino)"
+        },
+        {
+          "id": "d",
+          "text": "Godsgeloof verklaart wetenschappelijk hoe deugden in het brein ontstaan"
+        },
+        {
+          "id": "e",
+          "text": "Er is een verschuiving van zin-geving naar zin-ontvangen"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "Deugd wordt ontvangen, niet louter verworven. Het is geen verklarend model maar een lezing van het overstijgende in ethisch handelen: van zin-geving naar zin-ontvangen.",
+      "optionFeedback": {
+        "a": "De les keert net terug naar specifieke deugden, binnen een theologie van gegevenheid.",
+        "d": "De les zegt uitdrukkelijk: niet een verklarend model."
+      },
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek",
+        "zin-ontvangen"
+      ],
+      "source": "Les 7, dia 17; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q082",
+      "type": "single",
+      "question": "Wat betekent de verschuiving **van zin-geving naar zin-ontvangen**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het leven heeft geen zin meer"
+        },
+        {
+          "id": "b",
+          "text": "Zin is iets wat de wetenschap kan meten"
+        },
+        {
+          "id": "c",
+          "text": "De mens moet zelf alle zin in zijn leven construeren"
+        },
+        {
+          "id": "d",
+          "text": "Zin wordt niet enkel door de mens zelf gemaakt, maar ook ontvangen als gave van elders"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "In plaats van de werkelijkheid te manipuleren om er zelf zin aan te geven, kan men het leven als gave zien en betekenis ook ontvangen.",
+      "optionFeedback": {
+        "a": "De verschuiving gaat over hoe zin tot stand komt, niet over zinverlies.",
+        "b": "Daar gaat de verschuiving niet over.",
+        "c": "Dat is net zin-geving, het vertrekpunt van de verschuiving."
+      },
+      "difficulty": 2,
+      "tags": [
+        "zin-ontvangen",
+        "deugdethiek"
+      ],
+      "source": "Les 7, dia 17"
+    },
+    {
+      "id": "h08-q083",
+      "type": "truefalse",
+      "question": "Volgens de les is de theologische kijk op deugd (deugd als \"ontvangen\") een wetenschappelijk verklarend model van hoe ethisch handelen werkt.",
+      "correct": [
+        false
+      ],
+      "explanation": "De slide zegt uitdrukkelijk: niet een verklarend model, wel een lezing van het overstijgende, van-elders-komende van ethisch handelen.",
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek"
+      ],
+      "source": "Les 7, dia 17"
+    },
+    {
+      "id": "h08-q084",
+      "type": "single",
+      "question": "Welke lijn verbindt het begin en het einde van deze les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het warehouse-beeld van de natuur dat Thomas al verdedigde"
+        },
+        {
+          "id": "b",
+          "text": "De goede wil die volgens Augustinus en Thomas een gave is, sluit aan bij de lezing van de werkelijkheid als gegevenheid en gave"
+        },
+        {
+          "id": "c",
+          "text": "De horlogemaker-God die zowel Augustinus als Verhack verdedigen"
+        },
+        {
+          "id": "d",
+          "text": "Het polytheïsme als ideale vorm van religie"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De les start bij de goede wil als genade en eindigt bij de deugd als iets ontvangen: beide lezen het ethische als iets wat van elders komt, binnen een theologie van gegevenheid.",
+      "optionFeedback": {
+        "a": "Thomas verdedigde geen warehouse-beeld; dat hoort bij de moderniteit.",
+        "c": "Geen van beiden verdedigt dat beeld; Verhack bekritiseert het.",
+        "d": "De les presenteert het polytheïsme niet als ideaal."
+      },
+      "difficulty": 3,
+      "tags": [
+        "deugdethiek",
+        "gegevenheid",
+        "goede wil"
+      ],
+      "source": "Les 7, dia 4, 17"
+    },
+    {
+      "id": "h08-q085",
+      "type": "multiple",
+      "question": "Koppel de begrippen correct. Welke combinaties zijn juist? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Monolatrie: één god vereren zonder andere goden te ontkennen"
+        },
+        {
+          "id": "b",
+          "text": "Syncretisme: goden uit verschillende culturen gelijkstellen of combineren"
+        },
+        {
+          "id": "c",
+          "text": "Desacralisering: het herontdekken van het heilige in de natuur"
+        },
+        {
+          "id": "d",
+          "text": "Theïsme: God als betrokken, medelijdende persoon"
+        },
+        {
+          "id": "e",
+          "text": "Immanentie: het leven herleid tot de eigen, waarneembare sfeer"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Immanentie, monolatrie en syncretisme zijn correct omschreven. Desacralisering en theïsme betekenen ongeveer het tegendeel van wat hier staat.",
+      "optionFeedback": {
+        "c": "Desacralisering is het omgekeerde: de wereld wordt ontdaan van het heilige.",
+        "d": "Het theïsme maakt God net abstract en weinig betrokken."
+      },
+      "difficulty": 2,
+      "tags": [
+        "begrippen"
+      ],
+      "source": "Les 7, dia 7-10; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q086",
+      "type": "single",
+      "question": "Een ingenieur zegt: \"Ik geloof in God omdat de wetenschap nog niet kan verklaren hoe de oerknal begon.\" Hoe beoordeelt de les deze redenering?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze is een voorbeeld van monolatrie"
+        },
+        {
+          "id": "b",
+          "text": "Ze is een voorbeeld van negatieve theologie"
+        },
+        {
+          "id": "c",
+          "text": "Ze maakt van God een ontbrekend puzzelstuk in een verklaring; zo'n God krimpt met elke nieuwe ontdekking en verliest zijn transcendentie"
+        },
+        {
+          "id": "d",
+          "text": "Ze is het model van godsgeloof dat de les verdedigt"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Dit is het theïstische model: God als verklaring voor wat (nog) niet verklaard is. Volgens de les is dat geen adequaat godsbeeld.",
+      "optionFeedback": {
+        "a": "Monolatrie heeft hier niets mee te maken.",
+        "b": "Negatieve theologie zegt wat God niet is; deze redenering zegt net wat God verklaart.",
+        "d": "De les verdedigt net een niet-verklarend godsgeloof."
+      },
+      "difficulty": 3,
+      "tags": [
+        "kritiek",
+        "verklaring",
+        "casus"
+      ],
+      "source": "Les 7, dia 9, 15"
+    },
+    {
+      "id": "h08-q087",
+      "type": "multiple",
+      "question": "Welke uitspraken geven correct weer hoe de les staat tegenover de **wetenschap**? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het wetenschappelijke wereldbeeld brengt enorme voordelen en maakt het werk van ingenieurs mogelijk"
+        },
+        {
+          "id": "b",
+          "text": "Wetenschap en godsgeloof opereren op verschillende niveaus: verklaring versus betekenis en verhouding"
+        },
+        {
+          "id": "c",
+          "text": "De wetenschap heeft aangetoond dat God niet bestaat"
+        },
+        {
+          "id": "d",
+          "text": "Wetenschap is volgens de docent schadelijk en moet beperkt worden"
+        },
+        {
+          "id": "e",
+          "text": "Het wetenschappelijke wereldbeeld heeft mee geleid tot verlies van transcendentie en secularisatie"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "De docent waardeert het wetenschappelijke wereldbeeld, erkent dat het de traditionele godsvoorstelling ondergroef, en zoekt een godsgeloof dat er niet mee concurreert.",
+      "optionFeedback": {
+        "c": "Dat beweert de les niet; ze stelt dat God niet nodig is als verklarende hypothese.",
+        "d": "De docent zegt herhaaldelijk dat er niets verkeerd is met de wetenschappelijke benadering."
+      },
+      "difficulty": 2,
+      "tags": [
+        "wetenschap",
+        "transcendentie"
+      ],
+      "source": "cursusnota's Les 7; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q088",
+      "type": "truefalse",
+      "question": "Volgens de les beschouwt de moderne mens zich, door zijn empirie en rationaliteit, als beheerser van de werkelijkheid, wat ons vandaag ook tegen grenzen doet botsen.",
+      "correct": [
+        true
+      ],
+      "explanation": "De mens is erg goed geworden in het beheersen van de natuur, maar de impact van die beheersing is gigantisch, tot de mogelijkheid van zelfvernietiging toe.",
+      "difficulty": 2,
+      "tags": [
+        "meester en bezitter",
+        "transcendentieverlies"
+      ],
+      "source": "Les 7, dia 7; transcriptie Les 7"
+    },
+    {
+      "id": "h08-q089",
+      "type": "single",
+      "question": "Welke uitspraak over **transcendentie** past het best bij de theologische kritiek in de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als God volledig begrepen kan worden binnen menselijke categorieën, is hij niet langer transcendent"
+        },
+        {
+          "id": "b",
+          "text": "Transcendentie is een begrip uit het polytheïsme"
+        },
+        {
+          "id": "c",
+          "text": "Transcendentie betekent dat God het verst weg is in de causale keten"
+        },
+        {
+          "id": "d",
+          "text": "Transcendentie is hetzelfde als wat de wetenschap nog niet weet"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Transcendentie betekent dat God niet in menselijke categorieën gevat kan worden. Een God als laatste verklaring wordt ingepast in een immanent kader.",
+      "optionFeedback": {
+        "b": "Transcendentie is een kenmerk van religie in het algemeen, in het monotheïsme God.",
+        "c": "Dat is net hoe het theïsme transcendentie (verkeerd) begrijpt.",
+        "d": "Transcendentie kan net niet herleid worden tot wat nog onverklaard is."
+      },
+      "difficulty": 3,
+      "tags": [
+        "transcendentie",
+        "kritiek"
+      ],
+      "source": "cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q090",
+      "type": "multiple",
+      "question": "Plaats deze godsvoorstellingen in de juiste historische lijn zoals de les ze beschrijft. Welke uitspraken kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het abstracte godsbeeld is pas in de 20e eeuw ontstaan, zonder voorgeschiedenis"
+        },
+        {
+          "id": "b",
+          "text": "De laatantieke kerkvaders verbonden die God met het eeuwig subsisterende Zijn"
+        },
+        {
+          "id": "c",
+          "text": "Verhack stelt voor terug te keren naar de horlogemaker-God"
+        },
+        {
+          "id": "d",
+          "text": "Het theïsme van de 18e-19e eeuw maakte God tot een kosmisch principe en ultieme verklarende grond"
+        },
+        {
+          "id": "e",
+          "text": "De bijbelse verhalen tonen een singuliere, betrokken God"
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Van de betrokken bijbelse God, over de synthese met de Griekse filosofie bij de kerkvaders, naar het abstracte theïsme, en daarna de zoektocht naar een nieuw denken over transcendentie.",
+      "optionFeedback": {
+        "a": "Het begon volgens de les al bij de kerkvaders en werd uitgewerkt in het theïsme.",
+        "c": "Verhack stelt net een niet-verklarend, relationeel godsgeloof voor."
+      },
+      "difficulty": 3,
+      "tags": [
+        "godsvoorstelling",
+        "geschiedenis"
+      ],
+      "source": "Les 7, dia 8-15"
+    },
+    {
+      "id": "h08-q091",
+      "type": "multiple",
+      "question": "Welke uitspraken zijn voorbeelden van een **theïstisch** (verklarend) godsbeeld zoals de les het bekritiseert? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"God is het ontbrekende puzzelstuk dat onze rationele verklaring van de werkelijkheid sluitend maakt.\""
+        },
+        {
+          "id": "b",
+          "text": "\"Ik vertrouw me toe aan een goede oorsprong die ik niet ken, en ben dankbaar dat ik er ben.\""
+        },
+        {
+          "id": "c",
+          "text": "\"Wat ik ook over God denk, het valt nooit samen met God zelf.\""
+        },
+        {
+          "id": "d",
+          "text": "\"God is de eerste oorzaak die het universum in gang zette en het daarna liet lopen.\""
+        },
+        {
+          "id": "e",
+          "text": "\"Waar de natuurkunde ophoudt te verklaren, begint het domein van God.\""
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Het theïsme maakt van God een eerste oorzaak, een kosmisch principe of het ontbrekende stuk in een verklaring. De laatste twee uitspraken passen bij Verhack en bij negatieve theologie.",
+      "optionFeedback": {
+        "b": "Dit is net het relationele, niet-verklarende godsgeloof dat de les voorstelt.",
+        "c": "Dit is negatieve theologie en zelfkritiek, geen theïstisch verklaringsmodel."
+      },
+      "difficulty": 3,
+      "tags": [
+        "theïsme",
+        "casus"
+      ],
+      "source": "Les 7, dia 8-10, 15"
+    },
+    {
+      "id": "h08-q092",
+      "type": "multiple",
+      "question": "Welke uitspraken tonen een houding die de les koppelt aan het lezen van de werkelijkheid als **gave**? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"Ik blijf zoeken naar de oorsprong van alles, ook al weet ik dat ik die nooit helemaal zal vatten.\""
+        },
+        {
+          "id": "b",
+          "text": "\"Alles is puur toeval; er valt niets te ontvangen of te danken.\""
+        },
+        {
+          "id": "c",
+          "text": "\"Omdat de wereld me gegeven is, wil ik als ingenieur helpen haar te verbeteren.\""
+        },
+        {
+          "id": "d",
+          "text": "\"Ik besef dat ik mijn leven niet verdiend heb, en ik ben er dankbaar voor.\""
+        },
+        {
+          "id": "e",
+          "text": "\"De natuur is een voorraad grondstoffen die ik naar eigen goeddunken mag gebruiken.\""
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Wie de werkelijkheid als gave leest, reageert met dankbaarheid, een opgave om de wereld te verbeteren en een blijvend verlangen naar de ontoegankelijke oorsprong.",
+      "optionFeedback": {
+        "b": "Dat is de andere lezing van de gegevenheid: als toe-val of noodlot.",
+        "e": "Dat is het warehouse-beeld, net het tegendeel van de werkelijkheid als gave ontvangen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "gave en opgave",
+        "casus"
+      ],
+      "source": "Les 7, dia 14-16"
+    },
+    {
+      "id": "h08-q093",
+      "type": "multiple",
+      "question": "Welke uitspraken over **monotheïsme en polytheïsme** zijn correct volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Polytheïstische religies zijn per definitie exclusief en verdragen geen andere goden"
+        },
+        {
+          "id": "b",
+          "text": "Monotheïsme ontstond in één keer, zonder tussenstappen"
+        },
+        {
+          "id": "c",
+          "text": "Ook monotheïstische religies gaan in de eerste plaats over verhalen en praktijken die zin geven en gemeenschap stichten"
+        },
+        {
+          "id": "d",
+          "text": "In de Hebreeuwse traditie zijn sporen te zien van een evolutie van polytheïsme naar monotheïsme"
+        },
+        {
+          "id": "e",
+          "text": "Door de claim van één ware God krijgt geloof het karakter van een waarheidsclaim"
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Monotheïsme deelt met polytheïsme het belang van verhalen en praktijken, maar voegt de claim van één ware God toe. Die idee groeide geleidelijk, zoals de Hebreeuwse traditie toont.",
+      "optionFeedback": {
+        "a": "Ze zijn net weinig exclusief: syncretisme is er gewoon.",
+        "b": "Er was een geleidelijke evolutie, met monolatrie als tussenstap."
+      },
+      "difficulty": 2,
+      "tags": [
+        "monotheïsme",
+        "polytheïsme"
+      ],
+      "source": "Les 7, dia 10; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q094",
+      "type": "multiple",
+      "question": "Welke uitspraken over de **wil** bij Augustinus en Thomas zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Volgens beiden volstaat rationeel inzicht om goed te handelen"
+        },
+        {
+          "id": "b",
+          "text": "Volgens Thomas is de wil van nature op het kwade gericht"
+        },
+        {
+          "id": "c",
+          "text": "Volgens Thomas is de wet een hulp van buitenaf om rechtvaardig te handelen"
+        },
+        {
+          "id": "d",
+          "text": "Volgens Augustinus kan een mens bewust kiezen tegen het goede dat hij kent"
+        },
+        {
+          "id": "e",
+          "text": "Beiden zien de goede wil uiteindelijk als iets wat van God komt"
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Augustinus legt de nadruk op de vrije wil die zich kan afkeren; Thomas op een wil die op het goede gericht is maar hulp nodig heeft. Beiden zien de goede wil als gave van God.",
+      "optionFeedback": {
+        "a": "Net niet: beiden stellen dat kennis alleen niet volstaat.",
+        "b": "Thomas is positiever: de wil is altijd al op het goede gericht."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Augustinus",
+        "Thomas van Aquino",
+        "wil"
+      ],
+      "source": "Les 7, dia 3-4; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q095",
+      "type": "multiple",
+      "question": "Welke uitspraken zijn in de lijn van de les **onjuist**? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Godsgeloof kan volgens de les niet logisch worden afgedwongen"
+        },
+        {
+          "id": "b",
+          "text": "Secularisatie betekent dat het leven zinloos is geworden"
+        },
+        {
+          "id": "c",
+          "text": "Het theïstische godsbeeld is identiek aan de God van de Bijbel"
+        },
+        {
+          "id": "d",
+          "text": "Een religie is een levensbeschouwing met geloof in transcendentie"
+        },
+        {
+          "id": "e",
+          "text": "Religiekritiek komt uitsluitend van buiten de religie"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "Secularisatie is geen zinverlies, het theïsme staat ver van de betrokken bijbelse God, en religiekritiek is net inherent aan het monotheïsme.",
+      "optionFeedback": {
+        "a": "Deze uitspraak is juist: godsgeloof is een beslissing, geen logische conclusie.",
+        "d": "Deze uitspraak is juist: zo definieert de les religie."
+      },
+      "difficulty": 3,
+      "tags": [
+        "begrippen"
+      ],
+      "source": "Les 7, dia 6-10, 15"
+    },
+    {
+      "id": "h08-q096",
+      "type": "multiple",
+      "question": "Een vriendin zegt: \"Ik ben niet religieus, maar ik wil mijn leven wijden aan klimaattechnologie omdat ik geloof dat de wereld beter kan.\" Welke uitspraken passen bij de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Haar houding toont dat secularisatie geen zinverlies hoeft te betekenen"
+        },
+        {
+          "id": "b",
+          "text": "Haar houding is een voorbeeld van monolatrie"
+        },
+        {
+          "id": "c",
+          "text": "Ze heeft een levensbeschouwing, met opvattingen over wat goed en waardevol is"
+        },
+        {
+          "id": "d",
+          "text": "Ook in de immanentie kan men met het eigen creatieve vermogen werken aan een betere wereld"
+        },
+        {
+          "id": "e",
+          "text": "Omdat ze niet in transcendentie gelooft, heeft ze volgens de les geen ethische grondslag"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Iedereen heeft een levensbeschouwing. Ook zonder transcendentie kan men zin vinden en aan een betere wereld werken, bv. als ingenieur.",
+      "optionFeedback": {
+        "b": "Monolatrie gaat over het vereren van één god; daar is hier geen sprake van.",
+        "e": "Ook een niet-religieuze levensbeschouwing is grondslag van ethiek."
+      },
+      "difficulty": 3,
+      "tags": [
+        "levensbeschouwing",
+        "secularisatie",
+        "casus"
+      ],
+      "source": "Les 7, dia 5, 7; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q097",
+      "type": "multiple",
+      "question": "Welke uitspraken geven correct weer waarom de les aandacht besteedt aan **bijbelse teksten** als Jesaja, 2 Samuël 12, Job en Romeinen 7? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze tonen dat religieuze tradities zichzelf niet idealiseren"
+        },
+        {
+          "id": "b",
+          "text": "Ze bewijzen historisch dat God bestaat"
+        },
+        {
+          "id": "c",
+          "text": "Ze tonen dat het daad-gevolgdenken de kern van de Bijbel is"
+        },
+        {
+          "id": "d",
+          "text": "Ze tonen dat (zelf)kritiek al in de religieuze grondteksten zelf aanwezig is"
+        },
+        {
+          "id": "e",
+          "text": "Ze ondersteunen de stelling dat religiekritiek inherent is aan het monotheïsme"
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "De bijbelse voorbeelden illustreren dat kritiek op rituelen, leiders, simplistische moraal en zichzelf al in de grondteksten zit.",
+      "optionFeedback": {
+        "b": "Daar dienen de teksten in deze les niet voor.",
+        "c": "Job reageert net tegen daad-gevolgdenken."
+      },
+      "difficulty": 2,
+      "tags": [
+        "Bijbel",
+        "religiekritiek"
+      ],
+      "source": "Les 7, dia 10-13; cursusnota's Les 7"
+    },
+    {
+      "id": "h08-q098",
+      "type": "multiple",
+      "question": "Welke uitspraken over **godsgeloof en verklaring** zijn correct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een verklaring verdwijnt zodra er een betere verklaring komt"
+        },
+        {
+          "id": "b",
+          "text": "Geen wetenschappelijke verklaring zal volgens de docent uitleggen waarom iets gegeven is"
+        },
+        {
+          "id": "c",
+          "text": "Wie gelooft, heeft geen wetenschappelijke verklaringen meer nodig"
+        },
+        {
+          "id": "d",
+          "text": "Godsgeloof is de beste verklaring voor het ontstaan van het leven"
+        },
+        {
+          "id": "e",
+          "text": "Een verklaring is toegankelijk voor ons denken"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Godsgeloof is niet verklarend maar ontvangend. Verklaringen zijn toegankelijk en vervangbaar; de vraag waarom er iets gegeven is, beantwoordt geen wetenschap.",
+      "optionFeedback": {
+        "c": "Wetenschap en geloof werken op verschillende niveaus; geloof vervangt de wetenschap niet.",
+        "d": "Godsgeloof is volgens de les uitdrukkelijk geen verklaring."
+      },
+      "difficulty": 2,
+      "tags": [
+        "godsgeloof",
+        "verklaring"
+      ],
+      "source": "Les 7, dia 15; transcriptie Les 7"
+    }
+  ]
+}

@@ -1,0 +1,3324 @@
+{
+  "format": "rzl-oefenplatform",
+  "version": 1,
+  "chapter": {
+    "id": "h10",
+    "number": 10,
+    "title": "Verstandigheid, nederigheid en liefde",
+    "description": "Handelen in onzekerheid, engineering als normatieve praktijk, prudentia, nederigheid en caritas, en wat als het misgaat (Job en vergeving).",
+    "language": "nl"
+  },
+  "questions": [
+    {
+      "id": "h10-q001",
+      "type": "single",
+      "question": "Op welk artikel steunt de les over handelen in onzekerheid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "*Matigheid en zorg voor het milieu* van Van Tongeren"
+        },
+        {
+          "id": "b",
+          "text": "*Designing in Times of Uncertainty* (2022) van Jan Peter Bergen en Zoë Robaey"
+        },
+        {
+          "id": "c",
+          "text": "*Laudato Si'* van paus Franciscus"
+        },
+        {
+          "id": "d",
+          "text": "*After Virtue* van Alasdair MacIntyre"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Van Tongeren is de bron voor de les over matigheid, niet voor deze les.",
+        "c": "Laudato Si' hoort bij de les over matigheid en milieu, niet bij handelen in onzekerheid.",
+        "d": "MacIntyre levert het begrip 'normatieve praktijk', maar het vertrekpunt van de les is het artikel van Bergen en Robaey."
+      },
+      "explanation": "De les vertrekt van het artikel *Designing in Times of Uncertainty* (2022) van de Nederlandse filosofen Bergen en Robaey, met de COVID-19-pandemie als aanleiding.",
+      "difficulty": 1,
+      "tags": [
+        "bergen-robaey",
+        "onzekerheid"
+      ],
+      "source": "Les 9, dia 2; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q002",
+      "type": "multiple",
+      "question": "Welke bronnen van morele handelingsonzekerheid voor ingenieurs noemen Bergen en Robaey? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is onbepaald hoe actoren later met de technologie zullen omgaan."
+        },
+        {
+          "id": "b",
+          "text": "Kennis ontstaat vaak pas wanneer men effectief handelt."
+        },
+        {
+          "id": "c",
+          "text": "Er zijn 'onbekende onbekenden': effecten die men zelfs niet als mogelijkheid had overwogen."
+        },
+        {
+          "id": "d",
+          "text": "Wetten en codes verbieden ingenieurs om onder onzekerheid te handelen."
+        },
+        {
+          "id": "e",
+          "text": "Ingenieurs kennen te weinig ethische theorieën om een keuze te maken."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "Dat staat nergens in het materiaal; integendeel, niet handelen is vaak geen optie.",
+        "e": "Het probleem is niet een gebrek aan theoriekennis, maar dat de werkelijkheid zelf onzeker is: kennis, effecten, gebruik en waarden liggen niet vast."
+      },
+      "explanation": "Bergen en Robaey noemen onder meer: kennis die pas door handelen ontstaat, de indeterminatie van complexe handelingsketens, onbekende onbekenden, onbepaaldheid van actoren, onduidelijke voorrang tussen waarden en veranderende waardeoordelen.",
+      "difficulty": 1,
+      "tags": [
+        "onzekerheid",
+        "bergen-robaey"
+      ],
+      "source": "Les 9, dia 3"
+    },
+    {
+      "id": "h10-q003",
+      "type": "single",
+      "question": "Wat bedoelt men met 'onbekende onbekenden'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Risico's die bewust verzwegen worden door het bedrijf."
+        },
+        {
+          "id": "b",
+          "text": "Gevolgen die men niet alleen niet kan voorspellen, maar die men zelfs niet als mogelijk scenario had overwogen."
+        },
+        {
+          "id": "c",
+          "text": "Stakeholders die niet gekend zijn bij de start van een project."
+        },
+        {
+          "id": "d",
+          "text": "Scenario's waarvan men weet dat ze kunnen optreden, maar niet welk ervan zich zal voordoen."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Het gaat niet om verzwijgen, maar om wat principieel nog niet gekend of bedacht kan worden.",
+        "c": "Het begrip slaat op onvoorziene effecten en gevolgen, niet op onbekende personen.",
+        "d": "Dat is de 'gewone' onzekerheid over welk scenario zich ontwikkelt. Onbekende onbekenden gaan verder: men weet niet eens welke scenario's mogelijk zijn."
+      },
+      "explanation": "Onbekende onbekenden zijn een diepere vorm van onzekerheid: het gaat om het niet weten welke scenario's überhaupt mogelijk zijn.",
+      "difficulty": 2,
+      "tags": [
+        "onzekerheid",
+        "onbekende-onbekenden"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q004",
+      "type": "single",
+      "question": "Welk voorbeeld illustreert in de les vooral dat het onbepaald is hoe actoren later met een technologie zullen omgaan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het jaarlijkse griepvaccin met een wachttijd na de prik."
+        },
+        {
+          "id": "b",
+          "text": "De Ford Pinto: een kosten-batenanalyse over een brandgevaarlijke tank."
+        },
+        {
+          "id": "c",
+          "text": "De koffiebranderij Ray & Jules die op zonne-energie brandt."
+        },
+        {
+          "id": "d",
+          "text": "Het Haber-Boschproces: ontwikkeld voor kunstmest, later ook gebruikt voor wapens in de Eerste Wereldoorlog."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Dat voorbeeld gaat over aanvaardbaar risico, niet over onvoorzien gebruik.",
+        "b": "De Pinto werd in deze les hooguit vermeld bij veranderende waardeoordelen en risicotolerantie, niet als voorbeeld van onvoorzien gebruik.",
+        "c": "Ray & Jules illustreert de spanning tussen interne en externe goederen."
+      },
+      "explanation": "Het Haber-Boschproces werd ontwikkeld om ammoniak voor kunstmest te maken, maar werd ook ingezet voor wapens: een toepassing ver buiten de bedoeling van de ontwikkelaars.",
+      "difficulty": 1,
+      "tags": [
+        "onzekerheid",
+        "haber-bosch"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q005",
+      "type": "multiple",
+      "question": "Welke voorbeelden worden in de les gebruikt om te tonen dat technologie gebruikt wordt op manieren die de ontwikkelaars niet voorzagen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sociale media, die als communicatiemiddel bedoeld waren maar sociale en politieke processen diep beïnvloeden."
+        },
+        {
+          "id": "b",
+          "text": "Aspirine, dat later voor heel andere doeleinden gebruikt werd."
+        },
+        {
+          "id": "c",
+          "text": "De Challenger-ramp."
+        },
+        {
+          "id": "d",
+          "text": "Het Haber-Boschproces."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "optionFeedback": {
+        "c": "De Challenger komt in deze les niet aan bod als voorbeeld van onvoorzien gebruik."
+      },
+      "explanation": "Haber-Bosch, medicatie zoals aspirine en sociale media tonen dat technologieën toepassingen en effecten krijgen die buiten de oorspronkelijke intentie liggen.",
+      "difficulty": 1,
+      "tags": [
+        "onzekerheid",
+        "voorbeelden"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q006",
+      "type": "single",
+      "question": "Naast epistemische onzekerheid is er volgens de les ook morele onzekerheid. Wat houdt die in?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het is niet altijd duidelijk welke waarde voorrang moet krijgen (bv. veiligheid of efficiëntie), en waardeoordelen veranderen in de tijd."
+        },
+        {
+          "id": "b",
+          "text": "Ingenieurs zijn moreel onbetrouwbaar zolang er geen gedragscode is."
+        },
+        {
+          "id": "c",
+          "text": "Men weet niet hoe een materiaal zich onder belasting zal gedragen."
+        },
+        {
+          "id": "d",
+          "text": "Ethische theorieën spreken elkaar tegen, dus is elke keuze even goed."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Morele onzekerheid gaat over conflicterende en veranderende waarden, niet over de betrouwbaarheid van ingenieurs.",
+        "c": "Dat is epistemische (kennis)onzekerheid, geen morele onzekerheid.",
+        "d": "Dat is relativisme. De les stelt niet dat elke keuze even goed is, alleen dat de afweging niet vastligt."
+      },
+      "explanation": "Ingenieurs handelen niet waardevrij: waarden als veiligheid, efficiëntie, kosten en duurzaamheid botsen, en wat aanvaardbaar is (bv. risicotolerantie) verschuift doorheen de tijd.",
+      "difficulty": 2,
+      "tags": [
+        "onzekerheid",
+        "waarden"
+      ],
+      "source": "Les 9, dia 3; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q007",
+      "type": "truefalse",
+      "question": "Volgens Bergen en Robaey is niet handelen in onzekere situaties de veiligste, moreel neutrale keuze.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Niet handelen is vaak geen optie en is zelf ook een morele keuze met eigen gevolgen, zoals de COVID-19-pandemie toonde.",
+      "difficulty": 1,
+      "tags": [
+        "onzekerheid",
+        "niet-handelen"
+      ],
+      "source": "Les 9, dia 3"
+    },
+    {
+      "id": "h10-q008",
+      "type": "truefalse",
+      "question": "Dat waardeoordelen veranderen in de tijd (bv. risicotolerantie) is een van de redenen waarom ingenieurs moreel onzeker handelen.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Wat vandaag aanvaardbaar lijkt, kan later anders beoordeeld worden; daardoor is het moeilijk definitieve morele richtlijnen vast te leggen.",
+      "difficulty": 1,
+      "tags": [
+        "onzekerheid",
+        "waarden"
+      ],
+      "source": "Les 9, dia 3"
+    },
+    {
+      "id": "h10-q009",
+      "type": "single",
+      "question": "Een team ontwerpt een nieuwe medische sensor. Pas tijdens de eerste testen blijkt het materiaal zich anders te gedragen dan de berekeningen voorspelden. Welke bron van onzekerheid uit de les illustreert dit het best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Veranderende waardeoordelen."
+        },
+        {
+          "id": "b",
+          "text": "Onbepaaldheid van actoren."
+        },
+        {
+          "id": "c",
+          "text": "Kolonisatie door externe goederen."
+        },
+        {
+          "id": "d",
+          "text": "Kennis ontstaat pas wanneer men handelt."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Er verandert hier geen waardeoordeel; het gaat om kennis over het materiaal.",
+        "b": "Het gaat hier niet over hoe gebruikers de sensor zullen inzetten, maar over technische kennis die pas door testen ontstaat.",
+        "c": "Kolonisatie gaat over winst of macht die interne goederen verdringen, niet over kennisonzekerheid."
+      },
+      "explanation": "Men weet vaak pas echt hoe iets werkt wanneer men het ontwikkelt en test; berekeningen vooraf blijven onzeker.",
+      "difficulty": 3,
+      "tags": [
+        "onzekerheid",
+        "casus"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q010",
+      "type": "single",
+      "question": "Van wie komt de term 'normatieve praktijk' waarmee Bergen en Robaey engineering typeren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zoë Robaey"
+        },
+        {
+          "id": "b",
+          "text": "Immanuel Kant"
+        },
+        {
+          "id": "c",
+          "text": "Alasdair MacIntyre"
+        },
+        {
+          "id": "d",
+          "text": "Thomas van Aquino"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Robaey gebruikt de term, maar ontleent hem aan MacIntyre.",
+        "b": "Kant hoort bij de plichtethiek; de term komt van MacIntyre, een grondlegger van de hedendaagse deugdethiek.",
+        "d": "Thomas levert de begrippen prudentia en caritas, niet de term 'normatieve praktijk'."
+      },
+      "explanation": "De term 'normatieve praktijk' komt van Alasdair MacIntyre, een van de grondleggers van de hedendaagse deugdethiek.",
+      "difficulty": 1,
+      "tags": [
+        "macintyre",
+        "normatieve-praktijk"
+      ],
+      "source": "Les 9, dia 4"
+    },
+    {
+      "id": "h10-q011",
+      "type": "single",
+      "question": "Waarom is engineering volgens de les een *normatieve* praktijk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ze louter beschrijft hoe de natuur werkt."
+        },
+        {
+          "id": "b",
+          "text": "Omdat ingenieurs gebonden zijn aan wettelijke normen en ISO-standaarden."
+        },
+        {
+          "id": "c",
+          "text": "Omdat bedrijven winst nodig hebben om te overleven."
+        },
+        {
+          "id": "d",
+          "text": "Omdat ze steeds gericht is op het verbeteren van de werkelijkheid, wat een oordeel over wat 'beter' is veronderstelt."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Net het omgekeerde: engineering is geen louter beschrijvende activiteit maar wil verbeteren.",
+        "b": "Normen in de zin van standaarden zijn niet het punt; het gaat om de gerichtheid op het goede en op verbetering.",
+        "c": "Winst is een extern goed van instituties, niet wat engineering normatief maakt."
+      },
+      "explanation": "Engineering draagt bij aan het goed van mensen en gemeenschappen. Wie iets wil verbeteren, veronderstelt een visie op wat 'beter' is: dat is een normatief oordeel.",
+      "difficulty": 2,
+      "tags": [
+        "normatieve-praktijk"
+      ],
+      "source": "Les 9, dia 4; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q012",
+      "type": "multiple",
+      "question": "Welke voorbeelden zijn volgens de les *interne* goederen van engineering? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zorgvuldigheid"
+        },
+        {
+          "id": "b",
+          "text": "Winst"
+        },
+        {
+          "id": "c",
+          "text": "Excellentie"
+        },
+        {
+          "id": "d",
+          "text": "Reputatie"
+        },
+        {
+          "id": "e",
+          "text": "Veiligheid"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "optionFeedback": {
+        "b": "Winst is een extern goed, waarop instituties zoals bedrijven gericht zijn.",
+        "d": "Reputatie is een extern goed, waar bijvoorbeeld universiteiten sterk op gericht zijn."
+      },
+      "explanation": "Interne goederen zijn inherent aan de praktijk zelf: veiligheid, zorgvuldigheid, excellentie, betrouwbaarheid. Winst, macht en reputatie zijn externe goederen.",
+      "difficulty": 1,
+      "tags": [
+        "interne-goederen",
+        "macintyre"
+      ],
+      "source": "Les 9, dia 4"
+    },
+    {
+      "id": "h10-q013",
+      "type": "multiple",
+      "question": "Welke uitspraken over de verhouding tussen praktijken en instituties kloppen volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Instituties zijn gericht op externe goederen zoals winst en reputatie."
+        },
+        {
+          "id": "b",
+          "text": "Instituties zijn overbodig zodra ingenieurs deugdzaam zijn."
+        },
+        {
+          "id": "c",
+          "text": "Instituties kunnen daardoor de praktijk bedreigen die ze zelf dragen."
+        },
+        {
+          "id": "d",
+          "text": "Bij universiteiten spelen externe goederen geen rol."
+        },
+        {
+          "id": "e",
+          "text": "Een praktijk heeft instituties zoals bedrijven en universiteiten nodig om gerealiseerd te worden."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "optionFeedback": {
+        "b": "Praktijken hebben instituties nodig; deugden schaffen ze niet af maar beschermen de interne goederen ertegen.",
+        "d": "Ook universiteiten zijn gericht op externe goederen: reputatie, zichtbaarheid, onderzoeksfinanciering."
+      },
+      "explanation": "Praktijken hebben instituties nodig, maar die volgen de logica van externe goederen. Daardoor ontstaat een structurele spanning: ze bedreigen de praktijk die ze dragen.",
+      "difficulty": 2,
+      "tags": [
+        "instituties",
+        "macintyre"
+      ],
+      "source": "Les 9, dia 4; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q014",
+      "type": "single",
+      "question": "Welke rol krijgen deugden in het verhaal van interne en externe goederen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze zorgen ervoor dat de institutie maximale winst haalt."
+        },
+        {
+          "id": "b",
+          "text": "Ze maken interne goederen overbodig."
+        },
+        {
+          "id": "c",
+          "text": "Ze beschermen de interne goederen van de praktijk tegen 'kolonisatie' door winst of macht."
+        },
+        {
+          "id": "d",
+          "text": "Ze vervangen de instituties door persoonlijke idealen."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Dat is net het gevaar: deugden beschermen tegen het overwicht van externe goederen.",
+        "b": "Deugden staan net in dienst van de interne goederen.",
+        "d": "Instituties blijven nodig; deugden beschermen de praktijk binnen die instituties."
+      },
+      "explanation": "Deugden helpen voorkomen dat kwaliteit, veiligheid en integriteit worden opgeofferd aan winst, reputatie of macht.",
+      "difficulty": 1,
+      "tags": [
+        "deugden",
+        "kolonisatie"
+      ],
+      "source": "Les 9, dia 4"
+    },
+    {
+      "id": "h10-q015",
+      "type": "single",
+      "question": "Welk voorbeeld gebruikte de docent om de spanning tussen interne en externe goederen te illustreren?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het Haber-Boschproces."
+        },
+        {
+          "id": "b",
+          "text": "De ontwikkeling van mRNA-vaccins."
+        },
+        {
+          "id": "c",
+          "text": "Het vervalste 'evangelie van de vrouw van Jezus'."
+        },
+        {
+          "id": "d",
+          "text": "De Leuvense koffiebranderij Ray & Jules, die duurzaam en fairtrade wil werken maar ook winst moet maken."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Dat illustreert onvoorzien gebruik van technologie.",
+        "b": "Die casus illustreert handelen in onzekerheid en phronesis.",
+        "c": "Dat voorbeeld illustreert epistemische hoogmoed."
+      },
+      "explanation": "Ray & Jules heeft sterke interne idealen (duurzaamheid, eerlijke handel), maar moet competitief blijven: de druk van externe goederen kan die idealen onder druk zetten.",
+      "difficulty": 1,
+      "tags": [
+        "interne-goederen",
+        "voorbeelden"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q016",
+      "type": "truefalse",
+      "question": "De spanning tussen interne en externe goederen is volgens de les een uitzonderlijk probleem dat alleen in slecht geleide bedrijven voorkomt.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De spanning is niet uitzonderlijk maar constitutief voor engineering als praktijk: elke praktijk heeft instituties nodig die op externe goederen gericht zijn.",
+      "difficulty": 2,
+      "tags": [
+        "interne-goederen",
+        "instituties"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q017",
+      "type": "single",
+      "question": "Een ingenieur in een start-up merkt dat de directie een veiligheidstest wil schrappen om een lancering met een grote investeerder te halen. In de termen van MacIntyre gaat het hier om ...",
+      "options": [
+        {
+          "id": "a",
+          "text": "een botsing tussen twee interne goederen."
+        },
+        {
+          "id": "b",
+          "text": "een situatie waarin deugden geen rol spelen, omdat de institutie beslist."
+        },
+        {
+          "id": "c",
+          "text": "externe goederen (winst, investering) die een intern goed (veiligheid) dreigen te koloniseren."
+        },
+        {
+          "id": "d",
+          "text": "een normaal gevolg van phronesis, die altijd het snelste resultaat kiest."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Investering en winst zijn externe goederen, geen interne goederen van de praktijk.",
+        "b": "Volgens de les zijn deugden juist dan nodig om de interne goederen te beschermen.",
+        "d": "Phronesis is gericht op het moreel goede; louter resultaatgericht handelen is net astutia."
+      },
+      "explanation": "Veiligheid is een intern goed; de druk van de investeerder vertegenwoordigt externe goederen. Deugden moeten de praktijk beschermen tegen die kolonisatie.",
+      "difficulty": 3,
+      "tags": [
+        "kolonisatie",
+        "casus"
+      ],
+      "source": "Les 9, dia 4"
+    },
+    {
+      "id": "h10-q018",
+      "type": "multiple",
+      "question": "Waarom past deugdethiek volgens de les goed bij engineering? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze maakt het oordeel van de ingenieur zelf overbodig."
+        },
+        {
+          "id": "b",
+          "text": "Ze ziet engineering als een normatieve praktijk."
+        },
+        {
+          "id": "c",
+          "text": "Ze levert een vaste rekenregel om elke beslissing te nemen."
+        },
+        {
+          "id": "d",
+          "text": "Ze appelleert aan de interne motivatie van de ingenieur om bij te dragen aan het goed van mensen en excellentie na te streven."
+        },
+        {
+          "id": "e",
+          "text": "Ze leert verantwoord handelen met onvolledige kennis."
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "optionFeedback": {
+        "a": "Omgekeerd: het oordeelsvermogen van de ingenieur zelf staat centraal.",
+        "c": "Een rekenregel hoort eerder bij het utilitarisme; deugdethiek steunt net op oordeelsvermogen omdat regels en berekeningen tekortschieten."
+      },
+      "explanation": "Deugdethiek richt zich op karakter en oordeelsvermogen. In een onzekere praktijk, waar regels en berekeningen niet volstaan, is dat bijzonder relevant.",
+      "difficulty": 2,
+      "tags": [
+        "deugdethiek"
+      ],
+      "source": "Les 9, dia 5"
+    },
+    {
+      "id": "h10-q019",
+      "type": "single",
+      "question": "Waarop steunt volgens de les het oordeelsvermogen van de ingenieur in onzekere situaties?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Op persoonlijke vorming en deugd, met phronesis (verstandigheid) als centrum."
+        },
+        {
+          "id": "b",
+          "text": "Op de gedragscode van het bedrijf."
+        },
+        {
+          "id": "c",
+          "text": "Op een volledige kosten-batenanalyse."
+        },
+        {
+          "id": "d",
+          "text": "Op het oordeel van de meerderheid van de stakeholders."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Codes en regels bieden niet altijd houvast; daarom is persoonlijk oordeel nodig.",
+        "c": "Bij fundamentele onzekerheid ontbreken net de gegevens om zo'n analyse te maken.",
+        "d": "De les legt het accent op het gevormde oordeel van de ingenieur zelf."
+      },
+      "explanation": "Het oordeelsvermogen komt voort uit persoonlijke vorming en deugd; centraal daarin staat phronesis, in het Latijn prudentia.",
+      "difficulty": 1,
+      "tags": [
+        "oordeelsvermogen",
+        "phronesis"
+      ],
+      "source": "Les 9, dia 5"
+    },
+    {
+      "id": "h10-q020",
+      "type": "multiple",
+      "question": "Waarom is de ontwikkeling van mRNA-vaccins tijdens COVID-19 paradigmatisch voor ontwikkeling in onzekerheid? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er was onvolledige kennis: geen langetermijndata en geen zicht op neveneffecten."
+        },
+        {
+          "id": "b",
+          "text": "Er waren duidelijke procedures die vastlegden wanneer men van regels mocht afwijken."
+        },
+        {
+          "id": "c",
+          "text": "De gevolgen waren exact voorspelbaar dankzij modellen."
+        },
+        {
+          "id": "d",
+          "text": "Er was normatieve ambiguïteit: hoeveel risico is aanvaardbaar, individueel risico tegenover collectieve baten."
+        },
+        {
+          "id": "e",
+          "text": "Er was tijdsdwang: geen tijd voor de normale ontwikkeltijden."
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "optionFeedback": {
+        "b": "Net niet: er waren geen regels die bepaalden wanneer het verantwoord was van de regels af te wijken.",
+        "c": "De gevolgen waren slechts beperkt voorspelbaar; daarom was er geen utilitaire calculus mogelijk."
+      },
+      "explanation": "In de vaccincasus kwamen tijdsdwang, onvolledige kennis en normatieve ambiguïteit samen, terwijl er geen vaste procedures of berekeningen beschikbaar waren.",
+      "difficulty": 1,
+      "tags": [
+        "covid",
+        "onzekerheid"
+      ],
+      "source": "Les 9, dia 6"
+    },
+    {
+      "id": "h10-q021",
+      "type": "multiple",
+      "question": "Waarom schoten de klassieke ethische benaderingen tekort in de vaccincasus? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een deontologische aanpak faalde: er waren geen vastgestelde procedures voor wanneer men van de protocollen mocht afwijken."
+        },
+        {
+          "id": "b",
+          "text": "Ethiek speelde geen rol omdat het een louter technisch probleem was."
+        },
+        {
+          "id": "c",
+          "text": "Deugdethiek was niet bruikbaar omdat experten geen ervaring hadden met vaccins."
+        },
+        {
+          "id": "d",
+          "text": "Een utilitaire calculus was onmogelijk: de gevolgen waren niet voorspelbaar."
+        }
+      ],
+      "correct": [
+        "a",
+        "d"
+      ],
+      "optionFeedback": {
+        "b": "De afweging tussen individueel risico en collectieve baten is diep ethisch, niet louter technisch.",
+        "c": "Experten konden net steunen op ervaring met andere vaccins en virussen; de casus vraagt hun phronesis."
+      },
+      "explanation": "Er waren geen regels over hoe regels mochten worden overtreden, en de gegevens voor een kosten-batenberekening ontbraken. Wat overbleef was het oordeel van experten.",
+      "difficulty": 2,
+      "tags": [
+        "covid",
+        "theorieen"
+      ],
+      "source": "Les 9, dia 6; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q022",
+      "type": "single",
+      "question": "Wat vroeg de vaccincasus volgens Bergen en Robaey uiteindelijk van experten?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strikte toepassing van de bestaande testprotocollen."
+        },
+        {
+          "id": "b",
+          "text": "Sluwheid (astutia) om zo snel mogelijk resultaat te boeken."
+        },
+        {
+          "id": "c",
+          "text": "Praktische wijsheid (phronesis)."
+        },
+        {
+          "id": "d",
+          "text": "Een nauwkeurige utilitaristische berekening."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Strikt volgen zou de pandemie laten uitbreiden; afwijken kon net verantwoord zijn.",
+        "b": "Astutia is louter resultaatgericht; de casus vraagt een oordeel dat op het goede gericht is.",
+        "d": "Daarvoor ontbraken de gegevens."
+      },
+      "explanation": "Wanneer regels en berekeningen geen houvast bieden, blijft het gevormde oordeel van concrete actoren over: phronesis.",
+      "difficulty": 1,
+      "tags": [
+        "covid",
+        "phronesis"
+      ],
+      "source": "Les 9, dia 6"
+    },
+    {
+      "id": "h10-q023",
+      "type": "truefalse",
+      "question": "In de vaccincasus kon afwijken van de gevestigde testprotocollen een rationele en moreel verantwoorde beslissing zijn.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. De les benadrukt dat het niet volgen van gevestigde regels verantwoord kan zijn wanneer de omstandigheden daartoe noodzaken, temeer omdat niets doen geen aanvaardbare optie was.",
+      "difficulty": 2,
+      "tags": [
+        "covid",
+        "regels"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q024",
+      "type": "truefalse",
+      "question": "De onzekerheid in de vaccincasus was symmetrisch: niet alleen de langetermijneffecten van de vaccins, ook die van het virus zelf (bv. long COVID) waren onbekend.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Ook de risico's van niet-handelen waren moeilijk te voorspellen; men moest beslissen zonder volledige kennis van baten én risico's.",
+      "difficulty": 2,
+      "tags": [
+        "covid",
+        "onzekerheid"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q025",
+      "type": "single",
+      "question": "Wat bedoelt de les met 'normatieve ambiguïteit' in de vaccincasus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verschillende landen hadden verschillende wetten."
+        },
+        {
+          "id": "b",
+          "text": "De vaccins werden voor andere doeleinden gebruikt dan voorzien."
+        },
+        {
+          "id": "c",
+          "text": "Men wist niet welke vaccintechnologie technisch zou werken."
+        },
+        {
+          "id": "d",
+          "text": "Het is onduidelijk hoeveel individueel risico aanvaardbaar is in ruil voor collectieve baten."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Het gaat om een ethische afweging, niet om juridische verschillen.",
+        "b": "Dat is onbepaaldheid van actoren, een ander soort onzekerheid.",
+        "c": "Dat is kennisonzekerheid, niet normatieve ambiguïteit."
+      },
+      "explanation": "Zelfs als vaccinatie op populatieniveau voordelen biedt, blijft de vraag hoe men collectieve baten afweegt tegen mogelijke individuele nadelen. Dat is een ethische, geen technische vraag.",
+      "difficulty": 2,
+      "tags": [
+        "covid",
+        "normatieve-ambiguiteit"
+      ],
+      "source": "Les 9, dia 6"
+    },
+    {
+      "id": "h10-q026",
+      "type": "single",
+      "question": "Een overheid moet beslissen over een nieuw beschermingsmiddel tegen een snel verspreidende ziekte. Er zijn geen langetermijngegevens en de regels zeggen niets over uitzonderlijke omstandigheden. Welke houding sluit het best aan bij de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wachten tot alle langetermijndata beschikbaar zijn, want niet handelen is moreel neutraal."
+        },
+        {
+          "id": "b",
+          "text": "Zo snel mogelijk handelen, ongeacht de risico's, omdat het resultaat telt."
+        },
+        {
+          "id": "c",
+          "text": "Experten wegen op basis van ervaring met verwante gevallen de risico's en baten af en hakken weloverwogen de knoop door."
+        },
+        {
+          "id": "d",
+          "text": "De beslissing volledig laten afhangen van een computermodel dat de totale baten berekent."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Niet handelen is zelf een morele keuze met gevolgen.",
+        "b": "Dat is roekeloosheid of astutia, niet verstandigheid.",
+        "d": "Bij gebrek aan gegevens kan zo'n berekening niet nauwkeurig zijn; het vraagt oordeelsvermogen."
+      },
+      "explanation": "De situatie lijkt op de vaccincasus: regels en berekeningen volstaan niet, dus is het gevormde oordeel (phronesis) van experten nodig, tussen verlamming en roekeloosheid in.",
+      "difficulty": 3,
+      "tags": [
+        "covid",
+        "phronesis",
+        "casus"
+      ],
+      "source": "Les 9, dia 6; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q027",
+      "type": "single",
+      "question": "Hoe definieert Thomas van Aquino prudentia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "*Vir admirandae patientiae*: een man van bewonderenswaardig geduld."
+        },
+        {
+          "id": "b",
+          "text": "*Forma virtutum*: de vorm van alle deugden."
+        },
+        {
+          "id": "c",
+          "text": "*Docilitas*: de bereidheid om te leren."
+        },
+        {
+          "id": "d",
+          "text": "*Recta ratio agibilium*: het juiste oordeel over wat gedaan moet worden."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Dat is het etiket dat de traditie aan Job gaf.",
+        "b": "Dat is Thomas' omschrijving van caritas (liefde), niet van prudentia.",
+        "c": "Docilitas is een bestanddeel van prudentia, niet de definitie ervan."
+      },
+      "explanation": "Thomas definieert prudentia als recta ratio agibilium, het juiste oordeel met betrekking tot wat gedaan moet worden.",
+      "difficulty": 1,
+      "tags": [
+        "prudentia",
+        "thomas"
+      ],
+      "source": "Les 9, dia 7"
+    },
+    {
+      "id": "h10-q028",
+      "type": "single",
+      "question": "Welke begrippen verwijzen naar dezelfde deugd?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prudentia, astutia, sluwheid, slimheid"
+        },
+        {
+          "id": "b",
+          "text": "Phronesis, prudentia, verstandigheid, praktische wijsheid"
+        },
+        {
+          "id": "c",
+          "text": "Phronesis, caritas, liefde, verstandigheid"
+        },
+        {
+          "id": "d",
+          "text": "Prudentia, docilitas, memoria, nederigheid"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Astutia (sluwheid) wordt net van prudentia onderscheiden.",
+        "c": "Caritas is liefde, een andere deugd die het waarom bepaalt.",
+        "d": "Docilitas, memoria en nederigheid zijn bestanddelen van prudentia, geen synoniemen."
+      },
+      "explanation": "Phronesis (Grieks) = prudentia (Latijn) = verstandigheid of praktische wijsheid. De vertaling 'voorzichtigheid' is misleidend in de dagelijkse betekenis.",
+      "difficulty": 1,
+      "tags": [
+        "prudentia",
+        "begrippen"
+      ],
+      "source": "Les 9, dia 5 en 7"
+    },
+    {
+      "id": "h10-q029",
+      "type": "multiple",
+      "question": "Welke uitspraken over prudentia kloppen volgens Thomas van Aquino? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze is een intellectuele deugd, maar gericht op praktisch handelen."
+        },
+        {
+          "id": "b",
+          "text": "Ze is nodig om de andere deugden te actualiseren."
+        },
+        {
+          "id": "c",
+          "text": "Ze bepaalt het ultieme doel en criterium van het morele leven."
+        },
+        {
+          "id": "d",
+          "text": "Ze is niet zomaar een deugd, maar het structurele centrum van alle moreel handelen."
+        },
+        {
+          "id": "e",
+          "text": "Ze is altijd contextueel gericht."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d",
+        "e"
+      ],
+      "optionFeedback": {
+        "c": "Dat is de rol van caritas; prudentia bepaalt wat er concreet gedaan moet worden."
+      },
+      "explanation": "Prudentia is het structurele centrum: een intellectuele deugd gericht op het concrete handelen, altijd contextueel, en nodig om rechtvaardigheid, moed of matigheid effectief in daden om te zetten.",
+      "difficulty": 2,
+      "tags": [
+        "prudentia",
+        "thomas"
+      ],
+      "source": "Les 9, dia 7"
+    },
+    {
+      "id": "h10-q030",
+      "type": "single",
+      "question": "Waarom noemt men prudentia het 'structurele centrum' van de deugden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ze van nature aanwezig is en niet aangeleerd moet worden."
+        },
+        {
+          "id": "b",
+          "text": "Zonder het juiste oordeel over wat hier en nu te doen is, blijven de andere deugden op het niveau van intenties."
+        },
+        {
+          "id": "c",
+          "text": "Omdat ze bepaalt waarom men het goede doet."
+        },
+        {
+          "id": "d",
+          "text": "Omdat ze de enige deugd is die door Aristoteles erkend werd."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Thomas benadrukt dat prudentia door oefening en ervaring wordt aangeleerd.",
+        "c": "Het waarom en waartoe is de rol van caritas.",
+        "d": "Daar gaat het niet om; het punt is haar rol als brug tussen weten en handelen."
+      },
+      "explanation": "Prudentia vormt de brug tussen weten en handelen. Rechtvaardig willen zijn is waardevol, maar zonder te kunnen bepalen wat rechtvaardig handelen hier inhoudt, blijft het abstract.",
+      "difficulty": 2,
+      "tags": [
+        "prudentia",
+        "structureel-centrum"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q031",
+      "type": "single",
+      "question": "Wat is het fundamentele verschil tussen prudentia en astutia (sluwheid)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Astutia veronderstelt docilitas en memoria, prudentia niet."
+        },
+        {
+          "id": "b",
+          "text": "Prudentia is een deugd van het verstand; astutia een deugd van de wil."
+        },
+        {
+          "id": "c",
+          "text": "Prudentia zoekt efficiënte middelen; astutia zoekt het goede doel."
+        },
+        {
+          "id": "d",
+          "text": "Prudentia is waarheidsgericht en geordend op het moreel goede; astutia is louter resultaatgericht en instrumenteel."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Docilitas en memoria zijn net bestanddelen van prudentia.",
+        "b": "Astutia is geen deugd; het verschil zit in de gerichtheid op het moreel goede.",
+        "c": "Omgekeerd: astutia is gericht op efficiënt resultaat, prudentia op het goede."
+      },
+      "explanation": "Beide gaan over keuzes en middelen, maar astutia vraagt niet of het doel goed is. Prudentia is waardegerichte besluitvorming.",
+      "difficulty": 2,
+      "tags": [
+        "prudentia",
+        "astutia"
+      ],
+      "source": "Les 9, dia 7"
+    },
+    {
+      "id": "h10-q032",
+      "type": "single",
+      "question": "Een manager vindt een slimme juridische constructie om een milieuregel te omzeilen en zo veel kosten te besparen. Hoe beoordeel je dit volgens Thomas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als caritas: hij handelt uit zorg voor het bedrijf."
+        },
+        {
+          "id": "b",
+          "text": "Als nederigheid: hij erkent de grenzen van de regel."
+        },
+        {
+          "id": "c",
+          "text": "Als astutia: strategisch bekwaam en resultaatgericht, maar niet gericht op het moreel goede."
+        },
+        {
+          "id": "d",
+          "text": "Als prudentia: hij vindt het juiste middel om zijn doel te bereiken."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Caritas is gerichtheid op het goede van anderen, niet louter op winst.",
+        "b": "Nederigheid gaat over het erkennen van de eigen feilbaarheid, niet over regels omzeilen.",
+        "d": "Prudentia is steeds gericht op het moreel goede, niet alleen op het efficiënt bereiken van een doel."
+      },
+      "explanation": "Iemand kan uiterst bekwaam en strategisch zijn, maar als die bekwaamheid losstaat van morele oriëntatie, spreekt men van astutia, niet van prudentia.",
+      "difficulty": 3,
+      "tags": [
+        "astutia",
+        "casus"
+      ],
+      "source": "Les 9, dia 7; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q033",
+      "type": "single",
+      "question": "Tussen welke twee uitersten ligt verstandigheid volgens de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Onderdanigheid en hoogmoed."
+        },
+        {
+          "id": "b",
+          "text": "Deontologie en utilitarisme."
+        },
+        {
+          "id": "c",
+          "text": "Roekeloosheid (handelen zonder reflectie) en verlammende angst (niet durven handelen)."
+        },
+        {
+          "id": "d",
+          "text": "Gierigheid en verkwisting."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Dat gaat eerder over nederigheid; bovendien is hoogmoed het tegendeel van nederigheid, niet een uiterste van verstandigheid.",
+        "b": "Dat zijn ethische theorieën, geen houdingen.",
+        "d": "Dat is het klassieke voorbeeld van vrijgevigheid als midden, niet van verstandigheid."
+      },
+      "explanation": "Prudentia betekent niet passiviteit maar een evenwichtige afweging: geen roekeloosheid en geen verlamming uit angst voor fouten.",
+      "difficulty": 2,
+      "tags": [
+        "prudentia",
+        "midden"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q034",
+      "type": "truefalse",
+      "question": "De Latijnse term prudentia betekent in deze les vooral voorzichtigheid in de zin van liever niets ondernemen wanneer het onzeker is.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. De vertaling 'voorzichtigheid' is misleidend. Prudentia is vooruitziend en doordacht handelen, niet passiviteit; ze maakt het juist mogelijk om wél te handelen.",
+      "difficulty": 2,
+      "tags": [
+        "prudentia",
+        "misvatting"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q035",
+      "type": "truefalse",
+      "question": "Volgens Thomas van Aquino is prudentia in wezen aangeleerd: ze groeit door oefening en ervaring, zoals een habitus.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Sommige mensen lijken er intuïtief sterker in, maar zoals alle deugden ontstaat ze door herhaald handelen, niet door louter redeneren.",
+      "difficulty": 1,
+      "tags": [
+        "prudentia",
+        "habitus"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q036",
+      "type": "multiple",
+      "question": "Waarom is prudentia volgens dia 'Prudentia in context' niet voldoende op zichzelf? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wat moreel goed is, wordt ingegeven door rechtvaardigheid, matigheid, moed en liefde."
+        },
+        {
+          "id": "b",
+          "text": "Als intellectuele deugd heeft ze omgekeerd ook de deugden van de wil nodig."
+        },
+        {
+          "id": "c",
+          "text": "Ze is ondergeschikt aan astutia."
+        },
+        {
+          "id": "d",
+          "text": "Ze veronderstelt bestanddelen zoals leerbaarheid, ervaring en epistemische nederigheid."
+        },
+        {
+          "id": "e",
+          "text": "Ze kan alleen werken als er duidelijke regels zijn."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "optionFeedback": {
+        "c": "Astutia is geen deugd; prudentia wordt er net van onderscheiden.",
+        "e": "Prudentia is net nodig waar regels tekortschieten."
+      },
+      "explanation": "Prudentia bepaalt hoe men handelt, maar het doel komt van de deugden van de wil. Zonder die deugden is ze 'blind': ze weet hoe, maar niet waartoe.",
+      "difficulty": 2,
+      "tags": [
+        "prudentia",
+        "deugden-van-de-wil"
+      ],
+      "source": "Les 9, dia 8"
+    },
+    {
+      "id": "h10-q037",
+      "type": "single",
+      "question": "Welke uitspraak vat de wederzijdse afhankelijkheid tussen prudentia en de andere deugden het best samen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De andere deugden hebben prudentia nodig om zich concreet te realiseren, en prudentia heeft de inhoudelijke oriëntatie van die deugden nodig."
+        },
+        {
+          "id": "b",
+          "text": "Prudentia en de andere deugden staan volledig los van elkaar."
+        },
+        {
+          "id": "c",
+          "text": "Prudentia heeft de andere deugden niet nodig, want ze is het centrum."
+        },
+        {
+          "id": "d",
+          "text": "De andere deugden zijn overbodig als men voldoende prudentia heeft."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "De les benadrukt net hun samenhang.",
+        "c": "Centrum betekent niet zelfvoorzienend: zonder de deugden van de wil is prudentia blind.",
+        "d": "Prudentia bepaalt niet het morele doel; daarvoor zijn de andere deugden nodig."
+      },
+      "explanation": "Het is een wederzijdse afhankelijkheid: prudentia actualiseert de andere deugden, en die geven prudentia haar richting.",
+      "difficulty": 2,
+      "tags": [
+        "prudentia",
+        "samenhang"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q038",
+      "type": "multiple",
+      "question": "Welke bestanddelen veronderstelt prudentia volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(Epistemische) nederigheid"
+        },
+        {
+          "id": "b",
+          "text": "Forma virtutum"
+        },
+        {
+          "id": "c",
+          "text": "Astutia (sluwheid)"
+        },
+        {
+          "id": "d",
+          "text": "Docilitas (leerbaarheid)"
+        },
+        {
+          "id": "e",
+          "text": "Memoria (erkenning van ervaring)"
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "optionFeedback": {
+        "b": "Dat is de omschrijving van caritas als vorm van alle deugden.",
+        "c": "Astutia is het tegenbeeld van prudentia, geen bestanddeel."
+      },
+      "explanation": "Prudentia veronderstelt docilitas, memoria en epistemische nederigheid.",
+      "difficulty": 1,
+      "tags": [
+        "bestanddelen",
+        "docilitas",
+        "memoria"
+      ],
+      "source": "Les 9, dia 8"
+    },
+    {
+      "id": "h10-q039",
+      "type": "single",
+      "question": "Wat betekent docilitas als bestanddeel van prudentia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het vermogen om snel resultaat te boeken."
+        },
+        {
+          "id": "b",
+          "text": "Gehoorzaamheid aan wie hiërarchisch hoger staat."
+        },
+        {
+          "id": "c",
+          "text": "Het onthouden van regels en procedures."
+        },
+        {
+          "id": "d",
+          "text": "De bereidheid om te leren, uit eigen ervaring en uit die van anderen."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Dat past bij astutia, niet bij docilitas.",
+        "b": "Docilitas is geen onderdanigheid, maar openheid voor inzicht.",
+        "c": "Dat lijkt eerder op memoria, en dan nog gaat memoria over ervaring, niet over regels."
+      },
+      "explanation": "Docilitas is leerbaarheid: openheid om te leren. Wie niet wil leren, komt moeilijk tot een goed oordeel.",
+      "difficulty": 1,
+      "tags": [
+        "docilitas"
+      ],
+      "source": "Les 9, dia 8; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q040",
+      "type": "single",
+      "question": "Wat betekent memoria als bestanddeel van prudentia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De herinnering aan Gods liefde."
+        },
+        {
+          "id": "b",
+          "text": "De erkenning van de waarde van ervaring, eigen ervaring en die van anderen, als referentiekader."
+        },
+        {
+          "id": "c",
+          "text": "Het vergeten van fouten om verder te kunnen."
+        },
+        {
+          "id": "d",
+          "text": "Het feitelijke geheugen voor cijfers en formules."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Dat verwart memoria met de achtergrond van caritas.",
+        "c": "Net omgekeerd: ervaringen, ook fouten, worden meegenomen.",
+        "d": "Het gaat niet om feitenkennis, maar om het meenemen van ervaring in het oordeel."
+      },
+      "explanation": "Memoria is de erkenning van ervaring: wat men zelf en anderen eerder hebben meegemaakt, vormt een essentieel kader voor beslissingen.",
+      "difficulty": 1,
+      "tags": [
+        "memoria"
+      ],
+      "source": "Les 9, dia 8; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q041",
+      "type": "single",
+      "question": "Een ervaren ingenieur raadpleegt voor een nieuw brugontwerp de rapporten over eerdere instortingen elders in de wereld. Welk bestanddeel van prudentia toont hij vooral?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Caritas"
+        },
+        {
+          "id": "b",
+          "text": "Astutia"
+        },
+        {
+          "id": "c",
+          "text": "Kolonisatie"
+        },
+        {
+          "id": "d",
+          "text": "Memoria"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Caritas bepaalt het waarom van het handelen, niet het gebruik van ervaring.",
+        "b": "Astutia is louter resultaatgerichte sluwheid, geen bestanddeel van prudentia.",
+        "c": "Kolonisatie is het verdringen van interne door externe goederen."
+      },
+      "explanation": "Hij neemt de ervaring van anderen mee in zijn oordeel: dat is memoria, de erkenning van ervaring.",
+      "difficulty": 3,
+      "tags": [
+        "memoria",
+        "casus"
+      ],
+      "source": "Les 9, dia 8"
+    },
+    {
+      "id": "h10-q042",
+      "type": "truefalse",
+      "question": "Epistemische nederigheid ligt volgens de les ook aan de basis van de wetenschappelijke praktijk, waarin hypotheses getoetst en bijgestuurd worden.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Het besef dat men nooit volledige kennis heeft en open moet blijven voor correctie, is in de wetenschap expliciet ingebed.",
+      "difficulty": 2,
+      "tags": [
+        "nederigheid",
+        "wetenschap"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q043",
+      "type": "multiple",
+      "question": "Wat is nederigheid volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Onderdanigheid tegenover wie hoger in de hiërarchie staat."
+        },
+        {
+          "id": "b",
+          "text": "Correcte zelfkennis."
+        },
+        {
+          "id": "c",
+          "text": "Openstaan voor verbetering en ervaring."
+        },
+        {
+          "id": "d",
+          "text": "Aanvaarden dat het eigen oordeel feilbaar is."
+        },
+        {
+          "id": "e",
+          "text": "Jezelf systematisch kleiner maken dan je bent."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Nederigheid is uitdrukkelijk geen onderdanigheid.",
+        "e": "Nederigheid is geen zelfvermindering of laag zelfbeeld, maar een realistisch zelfbeeld."
+      },
+      "explanation": "Nederigheid is geen onderdanigheid of zelfvermindering, maar zelfkennis: weten dat je feilbaar bent en openstaan voor correctie.",
+      "difficulty": 1,
+      "tags": [
+        "nederigheid"
+      ],
+      "source": "Les 9, dia 9"
+    },
+    {
+      "id": "h10-q044",
+      "type": "single",
+      "question": "Wat is volgens de les het omgekeerde van epistemische nederigheid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Twijfel."
+        },
+        {
+          "id": "b",
+          "text": "Epistemische hoogmoed: overschatting van het eigen weten en afsluiten voor correctie."
+        },
+        {
+          "id": "c",
+          "text": "Sluwheid (astutia)."
+        },
+        {
+          "id": "d",
+          "text": "Onderdanigheid."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Twijfel en openheid passen net bij nederigheid.",
+        "c": "Astutia is het tegenbeeld van prudentia, niet van nederigheid.",
+        "d": "Onderdanigheid is een misverstand over nederigheid, niet haar tegendeel."
+      },
+      "explanation": "Het omgekeerde van nederigheid is epistemische hoogmoed: het eigen weten overschatten en zich in onzekere processen afsluiten voor correctie.",
+      "difficulty": 1,
+      "tags": [
+        "nederigheid",
+        "hoogmoed"
+      ],
+      "source": "Les 9, dia 9"
+    },
+    {
+      "id": "h10-q045",
+      "type": "multiple",
+      "question": "Welke uitspraken over epistemische hoogmoed kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze is een noodzakelijke voorwaarde voor verstandigheid."
+        },
+        {
+          "id": "b",
+          "text": "Ze komt alleen voor bij mensen met weinig kennis."
+        },
+        {
+          "id": "c",
+          "text": "Ze heeft vooral te maken met een houding tegenover kennis, niet met intellectuele capaciteiten."
+        },
+        {
+          "id": "d",
+          "text": "Ze sluit iemand af voor correctie in onzekere processen."
+        },
+        {
+          "id": "e",
+          "text": "Ze is een overschatting van het eigen weten."
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "optionFeedback": {
+        "a": "Omgekeerd: nederigheid is de voorwaarde voor verstandigheid; hoogmoed leidt tot verkeerde beslissingen.",
+        "b": "Hoogmoed heeft weinig met intellectuele capaciteiten te maken; ook (en soms vooral) ervaren experts lopen het risico."
+      },
+      "explanation": "Epistemische hoogmoed is een fundamentele houding: men overschat zijn kennis en sluit zich af voor andere perspectieven, wat leren en bijsturen verhindert.",
+      "difficulty": 2,
+      "tags": [
+        "hoogmoed"
+      ],
+      "source": "Les 9, dia 9; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q046",
+      "type": "single",
+      "question": "Waarom maakt nederigheid volgens de les een juiste waarneming mogelijk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ze een houding van ontvankelijkheid is: wie niet alles vanuit het eigen kader bekijkt, ziet aspecten van een probleem die anders buiten beeld blijven."
+        },
+        {
+          "id": "b",
+          "text": "Omdat nederige mensen meer gegevens verzamelen."
+        },
+        {
+          "id": "c",
+          "text": "Omdat nederige mensen altijd het oordeel van anderen volgen."
+        },
+        {
+          "id": "d",
+          "text": "Omdat nederigheid alle onzekerheid wegneemt."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Het gaat niet om de hoeveelheid gegevens, maar om de houding van ontvankelijkheid.",
+        "c": "Dat zou onderdanigheid zijn, wat nederigheid niet is.",
+        "d": "Nederigheid neemt onzekerheid niet weg; ze erkent die net."
+      },
+      "explanation": "Wie erkent niet de oorsprong te zijn van wat hij weet en kan, staat open voor inzichten 'van buitenaf'. Zonder die houding neemt men sommige aspecten gewoon niet waar.",
+      "difficulty": 2,
+      "tags": [
+        "nederigheid",
+        "waarneming"
+      ],
+      "source": "Les 9, dia 9; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q047",
+      "type": "truefalse",
+      "question": "Nederigheid houdt volgens de les ook in dat men erkent niet zelf de oorsprong te zijn van wat men weet en kan.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Kennis wordt wel verworven door studie en ervaring, maar men beschouwt zichzelf niet als absoluut referentiepunt. Dat is een fundamentele houding van ontvankelijkheid.",
+      "difficulty": 1,
+      "tags": [
+        "nederigheid",
+        "ontvankelijkheid"
+      ],
+      "source": "Les 9, dia 9"
+    },
+    {
+      "id": "h10-q048",
+      "type": "single",
+      "question": "Welk voorbeeld gaf de docent van epistemische hoogmoed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De experten die de COVID-19-vaccins goedkeurden."
+        },
+        {
+          "id": "b",
+          "text": "Een Amerikaanse onderzoeker die bleef volhouden dat het 'evangelie van de vrouw van Jezus' authentiek was, ook nadat bleek dat het om moderne inkt ging."
+        },
+        {
+          "id": "c",
+          "text": "De ingenieurs van het Haber-Boschproces."
+        },
+        {
+          "id": "d",
+          "text": "Job, die God voor de rechtbank daagde."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Zij illustreren net phronesis in onzekerheid.",
+        "c": "Dat voorbeeld gaat over onvoorzien gebruik van technologie.",
+        "d": "Job wordt aan het einde net geprezen; hij is geen voorbeeld van epistemische hoogmoed in deze les."
+      },
+      "explanation": "De onderzoeker weigerde zijn fout toe te geven ondanks overtuigend bewijs: een schoolvoorbeeld van afsluiten voor correctie.",
+      "difficulty": 2,
+      "tags": [
+        "hoogmoed",
+        "voorbeelden"
+      ],
+      "source": "Les 9 (lesvoorbeeld, samenvatting Van Hecke)"
+    },
+    {
+      "id": "h10-q049",
+      "type": "multiple",
+      "question": "Waarom is het volgens de les in de praktijk vaak moeilijk om fouten toe te geven? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoe meer ervaring men heeft, hoe sterker men geïnvesteerd is in eerdere beslissingen of theorieën."
+        },
+        {
+          "id": "b",
+          "text": "In veel contexten is er weinig tolerantie voor (publieke) fouten; een fout kan als blijvende diskwalificatie worden gezien."
+        },
+        {
+          "id": "c",
+          "text": "Fouten toegeven raakt aan professionele identiteit en reputatie."
+        },
+        {
+          "id": "d",
+          "text": "Ingenieurs maken zelden fouten, dus hebben ze geen oefening."
+        },
+        {
+          "id": "e",
+          "text": "Deugdethiek verbiedt fouten."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "Mensen maken onvermijdelijk fouten, ook ingenieurs; het probleem is ze erkennen.",
+        "e": "Deugdethiek ziet fouten erkennen en bijsturen net als essentieel."
+      },
+      "explanation": "Investering in eigen standpunten, een cultuur met weinig fouttolerantie en de impact op reputatie maken het moeilijk. Toch ondergraaft dat leren en bijsturen.",
+      "difficulty": 2,
+      "tags": [
+        "nederigheid",
+        "fouten"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q050",
+      "type": "single",
+      "question": "Een junior ingenieur wijst tijdens een vergadering op een mogelijke fout in het ontwerp van de projectleider. Welke reactie toont de deugd van nederigheid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De projectleider trekt zich volledig terug en laat de junior alles beslissen."
+        },
+        {
+          "id": "b",
+          "text": "De projectleider wijst de opmerking af omdat hij meer ervaring heeft."
+        },
+        {
+          "id": "c",
+          "text": "De projectleider neemt de opmerking ernstig, laat ze nagaan en past het ontwerp aan als ze klopt."
+        },
+        {
+          "id": "d",
+          "text": "De projectleider erkent de fout privé, maar verandert niets om zijn reputatie te beschermen."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Dat is zelfvermindering of onderdanigheid, wat nederigheid niet is.",
+        "b": "Dat is epistemische hoogmoed: afsluiten voor correctie op basis van status.",
+        "d": "Wie zijn reputatie laat primeren op correctie, laat externe goederen winnen en mist de openheid voor bijsturing."
+      },
+      "explanation": "Nederigheid vraagt ook binnen hiërarchieën openheid voor kritiek van meer junior teamleden; waardevolle inzichten kunnen uit onverwachte hoek komen.",
+      "difficulty": 3,
+      "tags": [
+        "nederigheid",
+        "casus"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q051",
+      "type": "truefalse",
+      "question": "Nederigheid is volgens de les een noodzakelijke voorwaarde voor verstandigheid.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Zonder bereidheid om de eigen kennis en overtuigingen ter discussie te stellen, kan men moeilijk tot een juist oordeel komen.",
+      "difficulty": 1,
+      "tags": [
+        "nederigheid",
+        "prudentia"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q052",
+      "type": "single",
+      "question": "Waarom is nederigheid volgens de les bijzonder belangrijk voor ingenieurs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ze onder onzekerheid moeten handelen en hun oordeel dus feilbaar is; ze moeten fouten kunnen erkennen en corrigeren."
+        },
+        {
+          "id": "b",
+          "text": "Omdat ingenieurs zich moeten schikken naar de wensen van het management."
+        },
+        {
+          "id": "c",
+          "text": "Omdat nederige ingenieurs minder verantwoordelijkheid dragen."
+        },
+        {
+          "id": "d",
+          "text": "Omdat nederigheid het gebruik van regels overbodig maakt."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Dat is onderdanigheid, geen nederigheid.",
+        "c": "Nederigheid vermindert de verantwoordelijkheid niet; ze helpt die waar te maken.",
+        "d": "Nederigheid gaat over de houding tegenover eigen kennis, niet over het afschaffen van regels."
+      },
+      "explanation": "In onzekere processen is het vermogen om fouten te erkennen en bij te sturen een cruciale professionele kwaliteit.",
+      "difficulty": 2,
+      "tags": [
+        "nederigheid",
+        "engineering"
+      ],
+      "source": "Les 9, dia 9; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q053",
+      "type": "multiple",
+      "question": "Welke uitspraken over caritas (liefde) bij Thomas van Aquino kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Caritas is in de eerste plaats een gevoel van empathie."
+        },
+        {
+          "id": "b",
+          "text": "Caritas behoort tot de wil: ze is gerichtheid op het goede."
+        },
+        {
+          "id": "c",
+          "text": "Caritas bepaalt wat er concreet in een situatie moet gebeuren."
+        },
+        {
+          "id": "d",
+          "text": "Caritas bepaalt waarom en waartoe het goede wordt gedaan."
+        },
+        {
+          "id": "e",
+          "text": "Caritas is de vorm van alle deugden (*forma virtutum*)."
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "optionFeedback": {
+        "a": "Caritas is uitdrukkelijk geen gevoel van empathie of voorkeur.",
+        "c": "Dat is de rol van prudentia; caritas bepaalt het waarom en waartoe."
+      },
+      "explanation": "'Caritas est forma virtutum': caritas is een gerichtheid van de wil op het goede en bepaalt het ultieme doel en criterium van het morele leven.",
+      "difficulty": 1,
+      "tags": [
+        "caritas",
+        "thomas"
+      ],
+      "source": "Les 9, dia 10"
+    },
+    {
+      "id": "h10-q054",
+      "type": "single",
+      "question": "Hoe verhouden prudentia en caritas zich tot elkaar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Caritas is een onderdeel van prudentia, naast docilitas en memoria."
+        },
+        {
+          "id": "b",
+          "text": "Beide zijn emoties die elkaar versterken."
+        },
+        {
+          "id": "c",
+          "text": "Caritas bepaalt wat er concreet moet gebeuren; prudentia waarom."
+        },
+        {
+          "id": "d",
+          "text": "Prudentia bepaalt wát er concreet moet gebeuren; caritas bepaalt waarom en waartoe het goede gedaan wordt."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "De bestanddelen van prudentia zijn docilitas, memoria en nederigheid; caritas is de vorm van alle deugden.",
+        "b": "Geen van beide is een emotie: prudentia is een intellectuele deugd, caritas behoort tot de wil.",
+        "c": "Dat is net omgekeerd."
+      },
+      "explanation": "Prudentia gaat over het concrete wat; caritas over het waarom en waartoe, het ultieme doel en criterium.",
+      "difficulty": 1,
+      "tags": [
+        "caritas",
+        "prudentia"
+      ],
+      "source": "Les 9, dia 10"
+    },
+    {
+      "id": "h10-q055",
+      "type": "single",
+      "question": "Wat bedoelt Thomas met 'caritas est forma virtutum'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Liefde is de enige deugd; de andere deugden zijn overbodig."
+        },
+        {
+          "id": "b",
+          "text": "Liefde is de belangrijkste emotie die ons tot deugd aanzet."
+        },
+        {
+          "id": "c",
+          "text": "Liefde is het juiste oordeel over wat gedaan moet worden."
+        },
+        {
+          "id": "d",
+          "text": "Liefde geeft alle andere deugden hun richting en bepaalt waartoe men het goede nastreeft."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Caritas vervangt de andere deugden niet, maar geeft ze vorm en richting.",
+        "b": "Caritas is geen emotie, maar een gerichtheid van de wil.",
+        "c": "Dat is de definitie van prudentia (recta ratio agibilium)."
+      },
+      "explanation": "Als vorm van de deugden oriënteert caritas alle andere deugden inhoudelijk: ze bepaalt het waarom van het morele handelen.",
+      "difficulty": 2,
+      "tags": [
+        "caritas",
+        "forma-virtutum"
+      ],
+      "source": "Les 9, dia 10"
+    },
+    {
+      "id": "h10-q056",
+      "type": "truefalse",
+      "question": "Caritas, zoals Thomas het bedoelt, is een gevoel van sympathie of voorkeur voor bepaalde mensen.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Caritas is geen gevoel of voorkeur, maar een fundamentele gerichtheid van de wil op het goede, ook voor anderen.",
+      "difficulty": 1,
+      "tags": [
+        "caritas",
+        "misvatting"
+      ],
+      "source": "Les 9, dia 10"
+    },
+    {
+      "id": "h10-q057",
+      "type": "multiple",
+      "question": "Welke kenmerken van caritas noemt dia 11? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze is onlosmakelijk verbonden met liefde tot (alle) mensen."
+        },
+        {
+          "id": "b",
+          "text": "Ze beperkt zich tot familie en vrienden."
+        },
+        {
+          "id": "c",
+          "text": "Ze ontstaat vanuit de relatie met God (transcendentie van liefde)."
+        },
+        {
+          "id": "d",
+          "text": "Ze is universeel in bereik, maar niet egalitair."
+        },
+        {
+          "id": "e",
+          "text": "Ze moet zich uiten in daden, zoals zorg voor wie in nood is."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d",
+        "e"
+      ],
+      "optionFeedback": {
+        "b": "Caritas is universeel in bereik: niemand valt principieel buiten de horizon."
+      },
+      "explanation": "Caritas ontstaat vanuit gegevenheid en de relatie met God, is relationeel, universeel maar niet egalitair, en moet zich uiten in daden.",
+      "difficulty": 2,
+      "tags": [
+        "caritas"
+      ],
+      "source": "Les 9, dia 11"
+    },
+    {
+      "id": "h10-q058",
+      "type": "single",
+      "question": "Wat betekent het dat caritas 'universeel in bereik, maar niet egalitair' is?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Niemand valt principieel buiten de zorg, maar het is normaal dat men in de eerste plaats zorgt voor wie dichterbij staat."
+        },
+        {
+          "id": "b",
+          "text": "Caritas geldt voor iedereen, behalve voor toekomstige generaties."
+        },
+        {
+          "id": "c",
+          "text": "Men moet iedereen op precies dezelfde manier liefhebben."
+        },
+        {
+          "id": "d",
+          "text": "Caritas geldt alleen voor gelovigen."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Ook toekomstige generaties vallen er uitdrukkelijk onder.",
+        "c": "Dat zou egalitair zijn; de les zegt net dat caritas niet egalitair is.",
+        "d": "Caritas is universeel in bereik en sluit in principe niemand uit."
+      },
+      "explanation": "Caritas sluit in principe niemand uit, maar men kan niet op dezelfde manier betrokken zijn op iedereen; men zorgt eerst voor wie nabij is.",
+      "difficulty": 2,
+      "tags": [
+        "caritas",
+        "universeel"
+      ],
+      "source": "Les 9, dia 11; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q059",
+      "type": "multiple",
+      "question": "Voor wie moet caritas zich volgens de les in het bijzonder uiten in daden van zorg? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kwetsbare groepen"
+        },
+        {
+          "id": "b",
+          "text": "Toekomstige generaties"
+        },
+        {
+          "id": "c",
+          "text": "Stemlozen"
+        },
+        {
+          "id": "d",
+          "text": "Alleen wie de liefde kan beantwoorden"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "Caritas is niet beperkt tot wie iets terug kan doen; net de stemlozen en toekomstigen vallen eronder."
+      },
+      "explanation": "Caritas uit zich in zorg voor wie in nood is: kwetsbare groepen, stemlozen en toekomstigen.",
+      "difficulty": 1,
+      "tags": [
+        "caritas",
+        "zorg"
+      ],
+      "source": "Les 9, dia 11"
+    },
+    {
+      "id": "h10-q060",
+      "type": "single",
+      "question": "Hoe verbindt de les caritas met milieuzorg?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Milieuzorg kan begrepen worden als liefde voor toekomstige generaties, die er nog niet zijn maar de gevolgen van onze keuzes zullen dragen."
+        },
+        {
+          "id": "b",
+          "text": "Milieuzorg hoort enkel bij matigheid, niet bij liefde."
+        },
+        {
+          "id": "c",
+          "text": "Milieuzorg is een vorm van astutia: slim omgaan met grondstoffen."
+        },
+        {
+          "id": "d",
+          "text": "Caritas heeft niets met milieuzorg te maken, want ze gaat alleen over mensen die nu leven."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "De les legt uitdrukkelijk een brug tussen caritas en milieuzorg.",
+        "c": "Astutia is louter instrumenteel; de les verbindt milieuzorg met caritas.",
+        "d": "Ook toekomstigen vallen binnen de horizon van caritas."
+      },
+      "explanation": "Omdat caritas ook mensen zonder stem in huidige beslissingen omvat, kan men milieuzorg zien als liefde voor wie er nog niet is.",
+      "difficulty": 2,
+      "tags": [
+        "caritas",
+        "milieu"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q061",
+      "type": "single",
+      "question": "Waar komt caritas volgens Thomas vandaan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze is een aangeboren emotie die bij iedereen even sterk is."
+        },
+        {
+          "id": "b",
+          "text": "Ze wordt opgelegd door de kerkelijke wet."
+        },
+        {
+          "id": "c",
+          "text": "Ze is het resultaat van een rationele redenering over het nut van samenwerking."
+        },
+        {
+          "id": "d",
+          "text": "Ze wordt ontvangen: ze antwoordt op de ervaring van gegevenheid, het besef dat het bestaan ons als iets goeds gegeven wordt (in christelijke termen: bemind zijn door God)."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Caritas is geen emotie, en ze wordt ontvangen in relatie, niet louter aangeboren.",
+        "b": "De les verbindt caritas met gegevenheid en relatie, niet met opgelegde regels.",
+        "c": "Thomas stelt dat men niet tot caritas komt door rationeel te redeneren; men moet ze ontvangen."
+      },
+      "explanation": "Omdat we onszelf ervaren als ontvangers van iets goeds, kunnen we het goede willen. 'Het is omdat we fundamenteel bemind worden, dat we kunnen beminnen.'",
+      "difficulty": 2,
+      "tags": [
+        "caritas",
+        "gegevenheid"
+      ],
+      "source": "Les 9, dia 11; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q062",
+      "type": "truefalse",
+      "question": "Volgens de les kan de ervaring van gegevenheid waarop caritas antwoordt ook op een niet-religieuze manier verwoord worden: de werkelijkheid verschijnt als een gave.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Theologisch heet het dat God de mens liefheeft, maar men kan ook niet-religieus zeggen dat de werkelijkheid als een gave verschijnt die ons voorafgaat en ons laat bestaan en handelen.",
+      "difficulty": 2,
+      "tags": [
+        "caritas",
+        "gegevenheid"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q063",
+      "type": "multiple",
+      "question": "Welke dimensies vallen volgens de les onder het brede begrip caritas? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strategisch eigenbelang"
+        },
+        {
+          "id": "b",
+          "text": "Zorg"
+        },
+        {
+          "id": "c",
+          "text": "Vriendschap en solidariteit"
+        },
+        {
+          "id": "d",
+          "text": "Romantische verliefdheid"
+        },
+        {
+          "id": "e",
+          "text": "Verantwoordelijkheid"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "optionFeedback": {
+        "a": "Eigenbelang is net niet de gerichtheid op het goede van de ander.",
+        "d": "Caritas verwijst niet naar een emotionele toestand maar naar een gerichtheid op het goede van de ander."
+      },
+      "explanation": "Caritas omvat zorg, verantwoordelijkheid, betrokkenheid, vriendschap en solidariteit: een fundamentele gerichtheid op het goede van de ander.",
+      "difficulty": 1,
+      "tags": [
+        "caritas"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q064",
+      "type": "single",
+      "question": "De docent zei dat zijn diepste motivatie om les te geven 'liefde voor zijn studenten' is. Welk punt uit de les illustreert dat?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Caritas is de uiteindelijke motivatie (het waarom) achter menselijk handelen."
+        },
+        {
+          "id": "b",
+          "text": "Caritas is een gevoel van sympathie voor wie men graag ziet."
+        },
+        {
+          "id": "c",
+          "text": "Prudentia bepaalt wat de docent concreet moet doceren."
+        },
+        {
+          "id": "d",
+          "text": "Lesgeven is een vorm van astutia."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "De les benadrukt net dat caritas geen gevoel van voorkeur is.",
+        "c": "Dat klopt wel voor prudentia, maar het voorbeeld gaat over het waarom van het handelen.",
+        "d": "Astutia is louter resultaatgericht en niet op het goede gericht."
+      },
+      "explanation": "Caritas beantwoordt het waarom en waartoe: ze is de motivatie voor alle menselijk handelen.",
+      "difficulty": 2,
+      "tags": [
+        "caritas",
+        "motivatie"
+      ],
+      "source": "Les 9, dia 11 (lesvoorbeeld, samenvatting Van Hecke)"
+    },
+    {
+      "id": "h10-q065",
+      "type": "multiple",
+      "question": "Een ingenieur ontwerpt een waterzuiveringsinstallatie voor een afgelegen dorp. Welke elementen tonen hoe de drie deugden van deze les samenwerken? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Caritas: ze wil het goede voor de dorpelingen, ook voor wie geen stem heeft in het project."
+        },
+        {
+          "id": "b",
+          "text": "Astutia: ze kiest de goedkoopste oplossing, ongeacht de gevolgen voor de bewoners."
+        },
+        {
+          "id": "c",
+          "text": "Prudentia: ze beslist concreet welk ontwerp in deze context het beste werkt."
+        },
+        {
+          "id": "d",
+          "text": "Nederigheid: ze luistert naar de lokale bewoners, die de omstandigheden beter kennen dan zij."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "b": "Louter resultaat- of kostgericht handelen is astutia, geen deugd."
+      },
+      "explanation": "Caritas geeft het waarom (het goede van de ander), prudentia het concrete wat, en nederigheid de openheid die een juiste waarneming mogelijk maakt.",
+      "difficulty": 3,
+      "tags": [
+        "caritas",
+        "prudentia",
+        "nederigheid",
+        "casus"
+      ],
+      "source": "Les 9, dia 7-11"
+    },
+    {
+      "id": "h10-q066",
+      "type": "truefalse",
+      "question": "Bij Thomas gaat caritas uiteindelijk, en zelfs op de eerste plaats, ook over het goede doen voor God (liefde tot God).",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Voor Thomas gaat het niet alleen om het goede voor een ander of voor zichzelf, maar uiteindelijk en op de eerste plaats ook om liefde tot God.",
+      "difficulty": 2,
+      "tags": [
+        "caritas",
+        "thomas"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q067",
+      "type": "single",
+      "question": "Welke rol speelt elke deugd in de structuur van deze les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prudentia: het ultieme waarom; nederigheid: het concrete wat; caritas: een bestanddeel van prudentia."
+        },
+        {
+          "id": "b",
+          "text": "Alle drie zijn emoties die samen motivatie vormen."
+        },
+        {
+          "id": "c",
+          "text": "Nederigheid is het tegendeel van prudentia; caritas staat los van beide."
+        },
+        {
+          "id": "d",
+          "text": "Prudentia: het juiste oordeel over wat te doen; nederigheid: voorwaarde voor dat oordeel; caritas: het ultieme waarom."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "De rollen zijn verwisseld: caritas geeft het waarom, prudentia het wat.",
+        "b": "Geen van de drie is een emotie.",
+        "c": "Nederigheid is een voorwaarde voor prudentia, en caritas oriënteert alle deugden."
+      },
+      "explanation": "Prudentia oordeelt over het concrete handelen, nederigheid maakt een goed oordeel mogelijk, en caritas bepaalt het doel en criterium van het geheel.",
+      "difficulty": 2,
+      "tags": [
+        "overzicht"
+      ],
+      "source": "Les 9, dia 7-11"
+    },
+    {
+      "id": "h10-q068",
+      "type": "multiple",
+      "question": "Welke begrippen zijn correct gekoppeld? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Astutia: epistemische nederigheid"
+        },
+        {
+          "id": "b",
+          "text": "Memoria: liefde tot God"
+        },
+        {
+          "id": "c",
+          "text": "Forma virtutum: caritas"
+        },
+        {
+          "id": "d",
+          "text": "Recta ratio agibilium: prudentia"
+        },
+        {
+          "id": "e",
+          "text": "Docilitas: leerbaarheid"
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "optionFeedback": {
+        "a": "Astutia is sluwheid, louter resultaatgericht; ze heeft niets met nederigheid te maken.",
+        "b": "Memoria is de erkenning van ervaring."
+      },
+      "explanation": "Recta ratio agibilium definieert prudentia, forma virtutum typeert caritas, docilitas is leerbaarheid en memoria de erkenning van ervaring.",
+      "difficulty": 1,
+      "tags": [
+        "begrippen"
+      ],
+      "source": "Les 9, dia 7-10"
+    },
+    {
+      "id": "h10-q069",
+      "type": "single",
+      "question": "Welke universele vraag staat centraal in het Boek Job zoals besproken in de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoe bewijs je het bestaan van God?"
+        },
+        {
+          "id": "b",
+          "text": "Welke regels moet een gelovige volgen om gered te worden?"
+        },
+        {
+          "id": "c",
+          "text": "Wat als goed doen niet leidt tot een goed leven: hoe ga je om met onverdiend lijden?"
+        },
+        {
+          "id": "d",
+          "text": "Hoe ontstond de wereld?"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Het boek gaat niet over godsbewijzen, maar over onverdiend lijden.",
+        "b": "Het boek stelt net het transactionele denken in vraag.",
+        "d": "God spreekt wel over de schepping, maar de centrale vraag is die van het onverdiende lijden."
+      },
+      "explanation": "Job is uitzonderlijk rechtvaardig én lijdt. Het boek stelt de vraag wat er gebeurt wanneer een deugdzaam leven geen geluk garandeert.",
+      "difficulty": 1,
+      "tags": [
+        "job",
+        "lijden"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q070",
+      "type": "multiple",
+      "question": "Welke uitspraken over het Boek Job kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het boek bevestigt dat wie rechtvaardig leeft, uiteindelijk voorspoed krijgt."
+        },
+        {
+          "id": "b",
+          "text": "Het boek is een frontale uitdaging aan het daden-gevolgenprincipe (goed doen levert goed op)."
+        },
+        {
+          "id": "c",
+          "text": "Jobs vrienden schuiven op van troost naar de beschuldiging dat Job wel gezondigd moet hebben."
+        },
+        {
+          "id": "d",
+          "text": "Job lijdt omdat hij gezondigd heeft, zoals zijn vrienden terecht stellen."
+        },
+        {
+          "id": "e",
+          "text": "God antwoordt niet rechtstreeks op de waarom-vraag, maar stelt tegenvragen over de schepping."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "optionFeedback": {
+        "a": "Het boek stelt dat principe net fundamenteel in vraag.",
+        "d": "Job is uitzonderlijk rechtvaardig; de beschuldigingen van de vrienden zijn onterecht en God berispt hen."
+      },
+      "explanation": "Job is rechtvaardig en lijdt toch. De vrienden houden vast aan het daden-gevolgenprincipe, terwijl God antwoordt met tegenvragen over de schepping.",
+      "difficulty": 2,
+      "tags": [
+        "job",
+        "daden-gevolgen"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q071",
+      "type": "single",
+      "question": "Waarom prijst God aan het einde van het boek Job, en niet zijn vrienden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat Job zijn lijden van bij het begin tot het einde zwijgend aanvaardde."
+        },
+        {
+          "id": "b",
+          "text": "Omdat Job uiteindelijk toegaf dat hij gezondigd had."
+        },
+        {
+          "id": "c",
+          "text": "Omdat Job eerlijk gesproken heeft en zich tot God bleef wenden, ook in zijn protest, terwijl de vrienden over God spraken met theologische clichés."
+        },
+        {
+          "id": "d",
+          "text": "Omdat de vrienden te weinig geloofden in het daden-gevolgenprincipe."
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "optionFeedback": {
+        "a": "Job protesteert in het middendeel uitdrukkelijk; het beeld van de altijd geduldige Job miskent dat.",
+        "b": "Job houdt vol dat hij onschuldig is.",
+        "d": "Net omgekeerd: de vrienden hielden er star aan vast."
+      },
+      "explanation": "Job blijft tot God spreken in plaats van over Hem, en durft onrecht te benoemen. Daarvoor wordt hij geprezen, niet de vrienden met hun clichés.",
+      "difficulty": 2,
+      "tags": [
+        "job"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q072",
+      "type": "truefalse",
+      "question": "Het traditionele beeld van de 'geduldige Job' (vir admirandae patientiae) doet volgens de les recht aan het hele boek.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Dat etiket ontstond doordat men vooral begin en einde las; het miskent het rebellerende middendeel waarin Job protesteert en God ter verantwoording roept.",
+      "difficulty": 2,
+      "tags": [
+        "job",
+        "receptie"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q073",
+      "type": "truefalse",
+      "question": "Jobs slotwoorden zijn in het Hebreeuws dubbelzinnig, en dat open einde lijkt bewust: de lezer moet zelf nadenken over hoe om te gaan met onrecht en lijden.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Vertalingen verschillen sterk (onderwerping, troost vinden, 'er genoeg van hebben'). Het open einde laat de lezer zelf met de vraag achter.",
+      "difficulty": 2,
+      "tags": [
+        "job",
+        "open-einde"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q074",
+      "type": "single",
+      "question": "Welke rol speelt Satan in de proloog van het boek Job zoals besproken in de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De verteller van het verhaal."
+        },
+        {
+          "id": "b",
+          "text": "Een soort aanklager die God uitdaagt: Job zou alleen goed zijn omdat hij rijk en gezegend is."
+        },
+        {
+          "id": "c",
+          "text": "Een van de vier vrienden van Job."
+        },
+        {
+          "id": "d",
+          "text": "De duivel die Job verleidt om te zondigen."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Satan is een personage in de proloog, niet de verteller.",
+        "c": "De vrienden zijn Jobs drie vrienden en later Elihu, niet Satan.",
+        "d": "In de proloog is Satan geen duivel in de latere betekenis, maar een aanklager aan Gods hof."
+      },
+      "explanation": "Satan treedt op als aanklager die de onbaatzuchtigheid van Job in vraag stelt; zo wordt het daden-gevolgenprincipe op de proef gesteld.",
+      "difficulty": 2,
+      "tags": [
+        "job",
+        "proloog"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q075",
+      "type": "single",
+      "question": "Hoe wordt vergeving in de les omschreven?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afzien van wraak en de wrok matigen en uiteindelijk willen elimineren."
+        },
+        {
+          "id": "b",
+          "text": "De dader juridisch vrijspreken."
+        },
+        {
+          "id": "c",
+          "text": "Het onrecht vergeten alsof het nooit gebeurd is."
+        },
+        {
+          "id": "d",
+          "text": "De daad goedkeuren omdat de dader het niet zo bedoelde."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Vergeving is geen juridische vrijspraak.",
+        "c": "Vergeving is uitdrukkelijk geen vergeten.",
+        "d": "Vergeving is geen goedkeuren of verontschuldigen."
+      },
+      "explanation": "Vergeving betekent afzien van wraak en de wrok matigen, met het doel die uiteindelijk te elimineren.",
+      "difficulty": 1,
+      "tags": [
+        "vergeving"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q076",
+      "type": "multiple",
+      "question": "Wat is vergeving volgens de les *niet*? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verontschuldigen of de verantwoordelijkheid ontkennen"
+        },
+        {
+          "id": "b",
+          "text": "Goedkeuren van de daad"
+        },
+        {
+          "id": "c",
+          "text": "Vergeten"
+        },
+        {
+          "id": "d",
+          "text": "Juridische vrijspraak"
+        },
+        {
+          "id": "e",
+          "text": "Afzien van wraak"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "e": "Afzien van wraak hoort net bij wat vergeving wél is."
+      },
+      "explanation": "Vergeving is geen goedkeuren, verontschuldigen, vergeten, juridische vrijspraak of terugbetaling. Ze is wel afzien van wraak en de wrok willen overwinnen.",
+      "difficulty": 1,
+      "tags": [
+        "vergeving"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q077",
+      "type": "truefalse",
+      "question": "Morele verontwaardiging of wrok als eerste reactie op onrecht is volgens de les normaal en gepast.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Wrok is een gezonde eerste reactie, een protest tegen onrecht. Ze mag alleen niet de laatste stap zijn, anders ontstaat een spiraal van wraak.",
+      "difficulty": 2,
+      "tags": [
+        "vergeving",
+        "wrok"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q078",
+      "type": "multiple",
+      "question": "Welke voorwaarden voor vergeving liggen volgens de les bij de dader? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verantwoordelijkheid aanvaarden en het onrecht verwerpen."
+        },
+        {
+          "id": "b",
+          "text": "De dader herkaderen als meer dan zijn daad."
+        },
+        {
+          "id": "c",
+          "text": "Het leed begrijpen vanuit het slachtoffer en een verhaal geven."
+        },
+        {
+          "id": "d",
+          "text": "Het volledige bedrag terugbetalen; anders is vergeving onmogelijk."
+        },
+        {
+          "id": "e",
+          "text": "Zich engageren tot verandering."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "optionFeedback": {
+        "b": "Dat is een voorwaarde aan de kant van het slachtoffer.",
+        "d": "Vergeving is geen terugbetaling; herstel is wel belangrijk, maar vergeving valt er niet mee samen."
+      },
+      "explanation": "Bij de dader: verantwoordelijkheid aanvaarden, het onrecht verwerpen, zich engageren tot verandering, het leed begrijpen en een verhaal geven.",
+      "difficulty": 2,
+      "tags": [
+        "vergeving",
+        "voorwaarden"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q079",
+      "type": "multiple",
+      "question": "Welke voorwaarden voor vergeving liggen volgens de les bij het slachtoffer? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eisen dat de dader eerst zelf gestraft wordt."
+        },
+        {
+          "id": "b",
+          "text": "Het onrecht vergeten."
+        },
+        {
+          "id": "c",
+          "text": "Afzien van wraak en de wrok verminderen."
+        },
+        {
+          "id": "d",
+          "text": "De dader herkaderen: hij is meer dan zijn daad."
+        },
+        {
+          "id": "e",
+          "text": "Gedeelde menselijkheid erkennen en de vergeving communiceren."
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "optionFeedback": {
+        "a": "Dat staat niet bij de voorwaarden; afzien van wraak hoort er net bij.",
+        "b": "Vergeving is geen vergeten."
+      },
+      "explanation": "Bij het slachtoffer: afzien van wraak, wrok verminderen, de dader herkaderen, gedeelde menselijkheid erkennen en vergeving communiceren.",
+      "difficulty": 2,
+      "tags": [
+        "vergeving",
+        "voorwaarden"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q080",
+      "type": "single",
+      "question": "Welke stelling over vergeving sluit het best aan bij de les?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vergeving is een absolute plicht: wie niet vergeeft, is moreel slecht."
+        },
+        {
+          "id": "b",
+          "text": "Vergeving is een privékwestie van het slachtoffer, los van de dader."
+        },
+        {
+          "id": "c",
+          "text": "Vergeving maakt herstel van het onrecht overbodig."
+        },
+        {
+          "id": "d",
+          "text": "Niet in staat zijn om te vergeven maakt je niet noodzakelijk een slecht mens: vergeving is moeilijk, niet onvoorwaardelijk en geen klassieke deugd."
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "De les stelt dat vergeving niet onvoorwaardelijk is en voorwaarden kent bij dader én slachtoffer.",
+        "b": "Vergeving is inherent relationeel.",
+        "c": "Vergeving komt niet in de plaats van het herstel van het onrecht."
+      },
+      "explanation": "Vergeving is een moeilijke ethische reactie met voorwaarden; ze is geen klassieke deugd en geen onvoorwaardelijke plicht. Een vergelijkbare stelling kwam voor op een vorig examen.",
+      "difficulty": 2,
+      "tags": [
+        "vergeving",
+        "examen"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten); Examen 2024"
+    },
+    {
+      "id": "h10-q081",
+      "type": "truefalse",
+      "question": "Vergeving komt volgens de les niet in de plaats van het herstel van het onrecht en is inherent relationeel.",
+      "correct": [
+        true
+      ],
+      "explanation": "Juist. Het onrecht moet nog altijd hersteld worden; vergeving gaat over de relatie tussen dader en slachtoffer.",
+      "difficulty": 2,
+      "tags": [
+        "vergeving"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q082",
+      "type": "single",
+      "question": "Waarom is vergeving volgens de les in de ingenieurswereld vaak extra moeilijk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat ingenieurs nooit verantwoordelijk zijn voor schade."
+        },
+        {
+          "id": "b",
+          "text": "Omdat schuld erkennen of 'sorry' zeggen juridische en financiële claims kan uitlokken."
+        },
+        {
+          "id": "c",
+          "text": "Omdat vergeving alleen in religieuze contexten bestaat."
+        },
+        {
+          "id": "d",
+          "text": "Omdat bedrijven geen wrok kunnen voelen."
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "optionFeedback": {
+        "a": "Ingenieurs kunnen wel verantwoordelijk zijn; het probleem is dat erkennen juridische gevolgen kan hebben.",
+        "c": "Vergeving is een algemene ethische reactie, al staat ze centraal in de christelijke ethiek.",
+        "d": "Dat is niet het punt uit de les."
+      },
+      "explanation": "Een voorwaarde bij de dader is verantwoordelijkheid aanvaarden, maar in een claimcultuur kan dat juridische gevolgen hebben.",
+      "difficulty": 2,
+      "tags": [
+        "vergeving",
+        "engineering"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q083",
+      "type": "multiple",
+      "question": "Welke elementen gebruikt de les om te tonen dat vergeving centraal staat in de christelijke ethiek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het principe 'haat de zonde, niet de zondaar'."
+        },
+        {
+          "id": "b",
+          "text": "Het daden-gevolgenprincipe uit het boek Job."
+        },
+        {
+          "id": "c",
+          "text": "Het Onze Vader: 'vergeef ons onze schulden, zoals ook wij vergeven aan onze schuldenaren'."
+        },
+        {
+          "id": "d",
+          "text": "De gulden regel: 'heb je naaste lief als jezelf'."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "b": "Het boek Job stelt dat principe net in vraag; het is geen illustratie van vergeving."
+      },
+      "explanation": "Het Onze Vader, de gulden regel en 'haat de zonde, niet de zondaar' tonen hoe vergeving en de herkadering van de dader centraal staan.",
+      "difficulty": 2,
+      "tags": [
+        "vergeving",
+        "christelijke-ethiek"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q084",
+      "type": "single",
+      "question": "Een collega heeft door slordigheid een fout gemaakt waardoor jouw project vertraging oploopt. Hij erkent zijn fout, legt uit wat er gebeurde en belooft zijn werkwijze aan te passen. Welke reactie sluit het best aan bij de les over vergeving?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je bent eerst terecht verontwaardigd, maar ziet af van wraak, ziet hem als meer dan zijn fout en zorgt samen dat de schade hersteld wordt."
+        },
+        {
+          "id": "b",
+          "text": "Je blijft hem wantrouwen en laat bij elke gelegenheid merken dat hij gefaald heeft."
+        },
+        {
+          "id": "c",
+          "text": "Je vergeeft hem, dus hoeft de vertraging niet meer opgelost te worden."
+        },
+        {
+          "id": "d",
+          "text": "Je doet alsof er niets gebeurd is en vergeet het voorval."
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "optionFeedback": {
+        "b": "Blijven hangen in wrok leidt tot een spiraal van wraak; vergeving vraagt de wrok te matigen.",
+        "c": "Vergeving komt niet in de plaats van het herstel van het onrecht.",
+        "d": "Vergeving is geen vergeten, en het herstel van de schade blijft nodig."
+      },
+      "explanation": "De dader vervult de voorwaarden (verantwoordelijkheid, verhaal, engagement). Het slachtoffer kan dan afzien van wraak, de dader herkaderen en tegelijk herstel blijven vragen.",
+      "difficulty": 3,
+      "tags": [
+        "vergeving",
+        "casus"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q085",
+      "type": "truefalse",
+      "question": "Volgens de les is vergeving een klassieke aristotelische deugd, net zoals moed en matigheid.",
+      "correct": [
+        false
+      ],
+      "explanation": "Fout. Vergeving is géén klassieke deugd, wel een moeilijke ethische reactie op onrecht.",
+      "difficulty": 2,
+      "tags": [
+        "vergeving"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q086",
+      "type": "multiple",
+      "question": "Een energiebedrijf ontwikkelt een nieuw type batterijopslag voor het stroomnet. Welke elementen van deze situatie zijn voorbeelden van de handelingsonzekerheid die Bergen en Robaey beschrijven? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er kunnen effecten optreden waar vandaag nog niemand aan denkt."
+        },
+        {
+          "id": "b",
+          "text": "Niemand weet hoe netbeheerders en gebruikers de opslag over twintig jaar zullen inzetten."
+        },
+        {
+          "id": "c",
+          "text": "Het is onduidelijk of betaalbaarheid of maximale veiligheid voorrang moet krijgen."
+        },
+        {
+          "id": "d",
+          "text": "De ingenieurs kennen de wet van Ohm niet."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "Gebrek aan basiskennis is geen fundamentele handelingsonzekerheid; het gaat om wat principieel nog niet gekend kan worden."
+      },
+      "explanation": "Onbepaaldheid van actoren, onbekende onbekenden en onduidelijke voorrang tussen waarden zijn drie bronnen van handelingsonzekerheid.",
+      "difficulty": 3,
+      "tags": [
+        "onzekerheid",
+        "casus"
+      ],
+      "source": "Les 9, dia 3"
+    },
+    {
+      "id": "h10-q087",
+      "type": "multiple",
+      "question": "Een ingenieursbureau weigert een lucratief contract omdat het ontwerp alleen haalbaar is door de veiligheidsmarges te verkleinen. Welke uitspraken interpreteren dit correct vanuit de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het bureau handelt onverstandig, want prudentia kiest altijd de winstgevendste optie."
+        },
+        {
+          "id": "b",
+          "text": "Het bureau beschermt een intern goed (veiligheid) tegen externe goederen (winst)."
+        },
+        {
+          "id": "c",
+          "text": "Het bureau toont dat instituties nooit externe goederen mogen nastreven."
+        },
+        {
+          "id": "d",
+          "text": "Dit is een voorbeeld van deugd die kolonisatie door externe goederen tegengaat."
+        }
+      ],
+      "correct": [
+        "b",
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Prudentia is gericht op het moreel goede; louter winstgericht kiezen is astutia.",
+        "c": "Instituties hebben externe goederen nodig om te overleven; het gaat erom dat die de interne goederen niet verdringen."
+      },
+      "explanation": "Ondernemingen die bewust voordelige keuzes niet maken omdat ze strijdig zijn met hun kernwaarden, tonen hoe deugden de interne goederen beschermen.",
+      "difficulty": 3,
+      "tags": [
+        "kolonisatie",
+        "interne-goederen",
+        "casus"
+      ],
+      "source": "Les 9, dia 4; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q088",
+      "type": "multiple",
+      "question": "Welke reacties van een projectleider tonen een gebrek aan epistemische nederigheid? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hij vraagt een externe expert om zijn ontwerp na te kijken."
+        },
+        {
+          "id": "b",
+          "text": "Hij past zijn ontwerp aan na een mislukte test."
+        },
+        {
+          "id": "c",
+          "text": "Hij wuift kritiek van een stagiair weg zonder ze te bekijken."
+        },
+        {
+          "id": "d",
+          "text": "Hij weigert een fout publiek toe te geven uit vrees voor zijn reputatie, hoewel het bewijs duidelijk is."
+        },
+        {
+          "id": "e",
+          "text": "Hij negeert nieuwe meetgegevens omdat ze zijn eerdere berekening tegenspreken."
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "optionFeedback": {
+        "a": "Een externe controle vragen toont net openheid voor correctie: dat is nederigheid.",
+        "b": "Bijsturen na nieuwe ervaring is een teken van nederigheid en docilitas."
+      },
+      "explanation": "Epistemische hoogmoed is zich afsluiten voor correctie: nieuwe gegevens negeren, fouten niet toegeven, kritiek van ondergeschikten afwijzen.",
+      "difficulty": 3,
+      "tags": [
+        "hoogmoed",
+        "casus"
+      ],
+      "source": "Les 9, dia 9; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q089",
+      "type": "multiple",
+      "question": "Een softwarebedrijf moet beslissen of het een AI-systeem voor medische diagnose al vrijgeeft. Er zijn geen langetermijnstudies, er is geen regelgeving voor dit soort systemen en de risico's zijn moeilijk te kwantificeren. Welke uitspraken passen bij de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het bedrijf moet wachten tot alle onzekerheid weg is, want verstandigheid betekent voorzichtig niets doen."
+        },
+        {
+          "id": "b",
+          "text": "Een zuiver utilitaristische berekening is moeilijk omdat de gevolgen slecht voorspelbaar zijn."
+        },
+        {
+          "id": "c",
+          "text": "Bestaande regels bieden onvoldoende houvast, dus het oordeel van experten wordt doorslaggevend."
+        },
+        {
+          "id": "d",
+          "text": "Sluwheid volstaat: wie de markt het snelst bereikt, handelt het verstandigst."
+        },
+        {
+          "id": "e",
+          "text": "Ook de systemen niet vrijgeven is een morele keuze met gevolgen."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "optionFeedback": {
+        "a": "Prudentia is geen passiviteit; ze ligt tussen roekeloosheid en verlamming.",
+        "d": "Dat is astutia, louter resultaatgericht, en geen prudentia."
+      },
+      "explanation": "De situatie lijkt op de vaccincasus: geen regels, geen calculus, niet handelen is ook een keuze, dus is phronesis van experten nodig.",
+      "difficulty": 3,
+      "tags": [
+        "covid",
+        "phronesis",
+        "casus"
+      ],
+      "source": "Les 9, dia 6; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q090",
+      "type": "multiple",
+      "question": "Welke uitspraken over het verband tussen deze les en eerdere lessen kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Caritas wordt verbonden met de ervaring van gegevenheid uit de les over godsgeloof."
+        },
+        {
+          "id": "b",
+          "text": "De zorg voor toekomstige generaties vanuit caritas sluit aan bij milieuzorg."
+        },
+        {
+          "id": "c",
+          "text": "De les verwerpt deugdethiek ten voordele van het utilitarisme."
+        },
+        {
+          "id": "d",
+          "text": "Prudentia is een klassieke deugd uit de deugdethiek, net als rechtvaardigheid, moed en matigheid."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "optionFeedback": {
+        "c": "Net omgekeerd: de les toont waarom deugdethiek past bij handelen in onzekerheid, waar een utilitaire calculus tekortschiet."
+      },
+      "explanation": "De les verbindt caritas met gegevenheid (les 7) en milieuzorg (les 8), en plaatst prudentia naast de andere klassieke deugden.",
+      "difficulty": 2,
+      "tags": [
+        "overzicht",
+        "verbanden"
+      ],
+      "source": "Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q091",
+      "type": "multiple",
+      "question": "Welke uitspraken over het verschil tussen prudentia en de deugden van de wil kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prudentia bepaalt hoe men concreet handelt; de deugden van de wil bepalen wat het morele doel is."
+        },
+        {
+          "id": "b",
+          "text": "Prudentia is een intellectuele deugd; rechtvaardigheid, matigheid en moed richten de wil op het goede."
+        },
+        {
+          "id": "c",
+          "text": "De deugden van de wil kunnen zonder prudentia volledig gerealiseerd worden."
+        },
+        {
+          "id": "d",
+          "text": "Zonder de deugden van de wil is prudentia 'blind'."
+        },
+        {
+          "id": "e",
+          "text": "Caritas is een intellectuele deugd, net als prudentia."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "optionFeedback": {
+        "c": "Zonder prudentia blijven de andere deugden op het niveau van intenties.",
+        "e": "Caritas behoort tot de wil, niet tot het verstand."
+      },
+      "explanation": "Prudentia hoort bij het verstand maar staat in dienst van het handelen; de deugden van de wil (en uiteindelijk caritas) geven haar richting.",
+      "difficulty": 2,
+      "tags": [
+        "prudentia",
+        "deugden-van-de-wil"
+      ],
+      "source": "Les 9, dia 8; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q092",
+      "type": "multiple",
+      "question": "Iemand zegt: 'Nederigheid is voor ingenieurs gevaarlijk, want wie twijfelt aan zichzelf, durft geen beslissingen te nemen.' Welke tegenargumenten haal je uit de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nederigheid is geen zelfvermindering of laag zelfbeeld, maar correcte zelfkennis."
+        },
+        {
+          "id": "b",
+          "text": "Nederigheid is een voorwaarde voor verstandigheid, en verstandigheid is net het vermogen om onder onzekerheid te beslissen."
+        },
+        {
+          "id": "c",
+          "text": "Wie open staat voor correctie, neemt betere beslissingen omdat hij fouten kan bijsturen."
+        },
+        {
+          "id": "d",
+          "text": "Nederigheid betekent dat men beslissingen beter aan anderen overlaat."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "optionFeedback": {
+        "d": "Dat is onderdanigheid, wat nederigheid uitdrukkelijk niet is."
+      },
+      "explanation": "Nederigheid verlamt niet: ze is realistische zelfkennis die een goed oordeel en bijsturing mogelijk maakt.",
+      "difficulty": 3,
+      "tags": [
+        "nederigheid",
+        "casus"
+      ],
+      "source": "Les 9, dia 9; Les 9, cursusnota's"
+    },
+    {
+      "id": "h10-q093",
+      "type": "multiple",
+      "question": "Welke uitspraken over het einde van het boek Job kloppen volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "God legt Job uitgebreid uit waarom hij moest lijden."
+        },
+        {
+          "id": "b",
+          "text": "Job krijgt uiteindelijk alles in tweevoud terug."
+        },
+        {
+          "id": "c",
+          "text": "God berispt de vrienden omdat zij theologische clichés verkondigden."
+        },
+        {
+          "id": "d",
+          "text": "Het boek eindigt met een eenduidig antwoord op het probleem van het lijden."
+        },
+        {
+          "id": "e",
+          "text": "Volgens de docent toont Gods antwoord mogelijk dat er geen automatische link is tussen rechtvaardigheid en voorspoed."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "optionFeedback": {
+        "a": "God gaat niet in op de waarom-vraag, maar stelt tegenvragen over de schepping.",
+        "d": "Het boek geeft meer vragen dan antwoorden; het open einde is bewust."
+      },
+      "explanation": "God prijst Job, berispt de vrienden en geeft geen verklaring voor het lijden; de les leest dat als: de premisse van het daden-gevolgendenken klopt niet.",
+      "difficulty": 2,
+      "tags": [
+        "job"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q094",
+      "type": "multiple",
+      "question": "Een bedrijf heeft door een ontwerpfout schade veroorzaakt bij omwonenden. Welke stappen van het bedrijf passen bij de voorwaarden voor vergeving aan de kant van de dader? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eisen dat de omwonenden het voorval vergeten."
+        },
+        {
+          "id": "b",
+          "text": "Duidelijk maken dat de fout onaanvaardbaar was en concreet beloven de werkwijze te veranderen."
+        },
+        {
+          "id": "c",
+          "text": "Benadrukken dat een leverancier eigenlijk schuld had."
+        },
+        {
+          "id": "d",
+          "text": "Met de omwonenden praten om hun leed te begrijpen en uit te leggen wat er gebeurde."
+        },
+        {
+          "id": "e",
+          "text": "Publiek verantwoordelijkheid nemen voor de fout."
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "optionFeedback": {
+        "a": "Vergeving is geen vergeten, en het slachtoffer kan niet tot vergeving gedwongen worden.",
+        "c": "Verantwoordelijkheid afschuiven is net het omgekeerde van wat vergeving vraagt."
+      },
+      "explanation": "Bij de dader: verantwoordelijkheid aanvaarden, het onrecht verwerpen, zich engageren tot verandering, het leed begrijpen en een verhaal geven.",
+      "difficulty": 3,
+      "tags": [
+        "vergeving",
+        "casus"
+      ],
+      "source": "Les 10 (samenvattingen medestudenten)"
+    },
+    {
+      "id": "h10-q095",
+      "type": "multiple",
+      "question": "Welke uitspraken over phronesis in engineering kloppen volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze kan volledig vervangen worden door een goede beslissingssoftware."
+        },
+        {
+          "id": "b",
+          "text": "Ze is niet louter technisch, maar ook moreel gevormd."
+        },
+        {
+          "id": "c",
+          "text": "Ze berust op kennis, ervaring, reflectie en karaktervorming."
+        },
+        {
+          "id": "d",
+          "text": "Ze is nodig omdat regels en berekeningen niet altijd houvast bieden."
+        },
+        {
+          "id": "e",
+          "text": "Ze is alleen nodig in uitzonderlijke crisissen zoals een pandemie."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "optionFeedback": {
+        "a": "Phronesis kan niet gereduceerd worden tot het toepassen van regels of het uitvoeren van berekeningen.",
+        "e": "Onzekerheid is inherent aan technologische ontwikkeling; ook in alledaagse contexten is verstandigheid nodig."
+      },
+      "explanation": "Het oordeelsvermogen van de ingenieur is technisch én moreel gevormd en kan niet herleid worden tot regels of rekenwerk.",
+      "difficulty": 2,
+      "tags": [
+        "phronesis",
+        "engineering"
+      ],
+      "source": "Les 9, cursusnota's"
+    }
+  ]
+}

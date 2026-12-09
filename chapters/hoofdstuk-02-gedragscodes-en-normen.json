@@ -1,0 +1,3446 @@
+{
+  "format": "rzl-oefenplatform",
+  "version": 1,
+  "chapter": {
+    "id": "h02",
+    "number": 2,
+    "title": "Gedragscodes en normen",
+    "description": "Professionele en corporate gedragscodes, de drie types codes, de ACM-code, industrienormen en de mogelijkheden en grenzen van codes (Stint, Volkswagen).",
+    "language": "nl"
+  },
+  "questions": [
+    {
+      "id": "h02-q001",
+      "type": "multiple",
+      "question": "Welke elementen worden in de les genoemd bij de casus van de **Stint/BSO-bus** (2018)? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er ontbrak een noodstop"
+        },
+        {
+          "id": "b",
+          "text": "De bestuurder reed bewust door de gesloten overweg"
+        },
+        {
+          "id": "c",
+          "text": "Er was geen aanwezigheidsdetectie op de bestuurdersplaats"
+        },
+        {
+          "id": "d",
+          "text": "Het precieze technische defect werd achteraf exact vastgesteld"
+        },
+        {
+          "id": "e",
+          "text": "Er werd valsheid in geschrifte gepleegd over de conformiteit"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explanation": "De dia somt drie problemen op: geen noodstop, geen aanwezigheidsdetectie en valsheid in geschrifte over de conformiteit. Het precieze defect bleef onduidelijk en het was geen bestuurdersfout.",
+      "optionFeedback": {
+        "b": "Camerabeelden toonden net dat het géén bestuurdersfout was: de bestuurder probeerde de kar te stoppen.",
+        "d": "Het precieze defect is nooit achterhaald; dat staat ook op de dia ('precies defect onduidelijk')."
+      },
+      "difficulty": 1,
+      "tags": [
+        "stint",
+        "casus"
+      ],
+      "source": "Les 2, dia 3"
+    },
+    {
+      "id": "h02-q002",
+      "type": "single",
+      "question": "Welke vraag wil de docent met de casus van de Stint/BSO-bus vooral scherpstellen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het verschil tussen een aspirational en een disciplinaire code"
+        },
+        {
+          "id": "b",
+          "text": "Het verschil tussen wettelijke en morele verantwoordelijkheid"
+        },
+        {
+          "id": "c",
+          "text": "Of de overheid de enige verantwoordelijke is voor certificatie"
+        },
+        {
+          "id": "d",
+          "text": "Of elektrische voertuigen veiliger zijn dan bolderkarren"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De dia eindigt met 'wettelijke/morele verantwoordelijkheid?'. De makers kregen geen straf voor het ontwerp, maar voelden zich wel moreel verantwoordelijk omdat ze wisten dat niet alles in orde was.",
+      "optionFeedback": {
+        "a": "De types codes komen pas daarna aan bod; de casus zelf draait om aansprakelijkheid versus moreel verantwoordelijk zijn.",
+        "c": "De minister nam wel verantwoordelijkheid op, maar de kernvraag op de dia is 'wettelijke/morele verantwoordelijkheid?'.",
+        "d": "De casus gaat niet over een technologievergelijking maar over verantwoordelijkheid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "stint",
+        "verantwoordelijkheid"
+      ],
+      "source": "Les 2, dia 3"
+    },
+    {
+      "id": "h02-q003",
+      "type": "truefalse",
+      "question": "Omdat de rechter de makers van de Stint geen straf oplegde voor het ontwerp, kun je besluiten dat zij ook geen morele verantwoordelijkheid dragen.",
+      "correct": [
+        false
+      ],
+      "explanation": "Wettelijke en morele verantwoordelijkheid vallen niet samen. De makers wisten dat het product niet volledig in orde was en erkenden zelf dat ze zich schuldig voelden.",
+      "difficulty": 2,
+      "tags": [
+        "stint",
+        "verantwoordelijkheid"
+      ],
+      "source": "Les 2, dia 3; les 2 transcriptie"
+    },
+    {
+      "id": "h02-q004",
+      "type": "single",
+      "question": "Wat bedoelt de docent met **aanwezigheidsdetectie** in de Stint-casus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een oranje knop waarmee je alles in één keer stillegt"
+        },
+        {
+          "id": "b",
+          "text": "Een beveiliging die verhindert dat het voertuig rijdt als er niemand op de bestuurdersplaats staat"
+        },
+        {
+          "id": "c",
+          "text": "Een systeem dat telt hoeveel kinderen er in de kar zitten"
+        },
+        {
+          "id": "d",
+          "text": "Een sensor die obstakels zoals een slagboom detecteert en automatisch remt"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Aanwezigheidsdetectie zorgt dat het voertuig niet start of doorrijdt als niemand aan het stuur staat, zoals bij speedpedelecs. De noodstop is een apart ontbrekend element.",
+      "optionFeedback": {
+        "a": "Dat is de noodstop, het andere ontbrekende veiligheidselement.",
+        "c": "Het gaat om de aanwezigheid van de bestuurder, niet om het aantal passagiers.",
+        "d": "Dat is een vorm van obstakeldetectie; de docent bedoelt detectie van de bestuurder zelf."
+      },
+      "difficulty": 1,
+      "tags": [
+        "stint",
+        "casus"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 3"
+    },
+    {
+      "id": "h02-q005",
+      "type": "single",
+      "question": "Wat is volgens de les de algemene functie van gedragscodes (codes of conduct)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bepalen welke ethische theorie de juiste is"
+        },
+        {
+          "id": "b",
+          "text": "Wettelijke aansprakelijkheid vervangen door zelfregulering"
+        },
+        {
+          "id": "c",
+          "text": "De professionele verantwoordelijkheid van ingenieurs en bedrijven sturen"
+        },
+        {
+          "id": "d",
+          "text": "De technische en operationele vereisten van producten vastleggen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Gedragscodes dienen om de professionele verantwoordelijkheid te sturen. Ze worden opgesteld door vakverenigingen (professionele codes) en door bedrijven (corporate codes).",
+      "optionFeedback": {
+        "a": "Welke criteria bepalen wat goed is, is net de open vraag waarmee de les eindigt (overgang naar ethische theorieën).",
+        "b": "Codes komen bovenop de wet; ze vervangen de wettelijke aansprakelijkheid niet.",
+        "d": "Dat is de functie van een industrienorm, niet van een gedragscode."
+      },
+      "difficulty": 1,
+      "tags": [
+        "gedragscodes"
+      ],
+      "source": "Les 2, dia 5"
+    },
+    {
+      "id": "h02-q006",
+      "type": "multiple",
+      "question": "Welke redenen noemt de docent om een gedragscode op te stellen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De technische specificaties van producten vastleggen"
+        },
+        {
+          "id": "b",
+          "text": "Wettelijke regels overbodig maken"
+        },
+        {
+          "id": "c",
+          "text": "Intern moreel bewustzijn creëren en het gesprek stimuleren"
+        },
+        {
+          "id": "d",
+          "text": "Extern tonen dat men verantwoordelijkheid neemt"
+        },
+        {
+          "id": "e",
+          "text": "De normen en waarden van een beroep of bedrijf identificeren"
+        }
+      ],
+      "correct": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Op de dia staan drie redenen: moreel bewustzijn en gesprek (intern), normen en waarden identificeren, en verantwoordelijkheid tonen (extern).",
+      "optionFeedback": {
+        "a": "Technische vereisten horen bij de industrienorm, niet bij de redenen voor een gedragscode.",
+        "b": "Codes vullen de wet aan, ze maken haar niet overbodig."
+      },
+      "difficulty": 1,
+      "tags": [
+        "gedragscodes",
+        "redenen"
+      ],
+      "source": "Les 2, dia 5"
+    },
+    {
+      "id": "h02-q007",
+      "type": "single",
+      "question": "Een chemisch bedrijf publiceert een code om het brede publiek te laten zien dat het zich bewust is van zijn milieu-impact en die wil beperken. Welke reden voor een gedragscode staat hier centraal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Werknemers disciplinair kunnen sanctioneren"
+        },
+        {
+          "id": "b",
+          "text": "De technische veiligheid van processen certificeren"
+        },
+        {
+          "id": "c",
+          "text": "Intern het morele gesprek op gang brengen"
+        },
+        {
+          "id": "d",
+          "text": "Verantwoordelijkheid tonen naar buiten"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Wanneer de code bedoeld is om aan de samenleving te tonen 'wij zijn een verantwoordelijk bedrijf', gaat het om de externe reden. De docent wijst erop dat precies daar het gevaar van window-dressing zit.",
+      "optionFeedback": {
+        "a": "Sanctioneren is een kenmerk van een disciplinaire code, geen van de drie redenen op de dia.",
+        "b": "Certificatie van technische vereisten hoort bij normen en audits, niet bij de redenen voor een code.",
+        "c": "Dat is de interne reden; hier is het publiek de doelgroep."
+      },
+      "difficulty": 2,
+      "tags": [
+        "gedragscodes",
+        "redenen",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 5; les 2 transcriptie"
+    },
+    {
+      "id": "h02-q008",
+      "type": "truefalse",
+      "question": "De docent vindt het op zich een positief signaal dat bedrijven extern willen tonen dat ze verantwoordelijk handelen, omdat dat laat zien dat de samenleving dit belangrijker is gaan vinden.",
+      "correct": [
+        true
+      ],
+      "explanation": "Hij waarschuwt voor window-dressing, maar noemt het feit dat bedrijven dit extern doen 'een heel goed teken': consumenten en samenleving vinden verantwoord ondernemen belangrijker dan vroeger.",
+      "difficulty": 2,
+      "tags": [
+        "gedragscodes",
+        "redenen"
+      ],
+      "source": "Les 2 transcriptie"
+    },
+    {
+      "id": "h02-q009",
+      "type": "single",
+      "question": "Welke rangschikking van de drie types gedragscodes volgt de **stijgende afdwingbaarheid** zoals de docent ze voorstelt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aspirational → adviserend → disciplinair"
+        },
+        {
+          "id": "b",
+          "text": "Disciplinair → adviserend → aspirational"
+        },
+        {
+          "id": "c",
+          "text": "Adviserend → aspirational → disciplinair"
+        },
+        {
+          "id": "d",
+          "text": "Aspirational → disciplinair → adviserend"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De docent stelt de types voor in stijgende volgorde van afdwingbaarheid: aspirational (streefdoelen), adviserend (hoe toepassen) en disciplinair (wat verwachten we, en wat als het niet gebeurt).",
+      "optionFeedback": {
+        "b": "Dit is de omgekeerde volgorde.",
+        "c": "Aspirational is het minst concreet en het minst afdwingbaar; adviserend is al concreter.",
+        "d": "Disciplinair is het meest afdwingbaar en komt dus als laatste."
+      },
+      "difficulty": 1,
+      "tags": [
+        "types codes"
+      ],
+      "source": "Les 2, dia 5; les 2 transcriptie"
+    },
+    {
+      "id": "h02-q010",
+      "type": "single",
+      "question": "Wat is kenmerkend voor een **aspirational** code?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze legt de technische minimumvereisten van producten vast"
+        },
+        {
+          "id": "b",
+          "text": "Ze helpt met casestudies om waarden om te zetten in een concreet ethisch oordeel"
+        },
+        {
+          "id": "c",
+          "text": "Ze drukt uit naar welke waarden en doelen een beroep of bedrijf streeft, vaak in een mission statement"
+        },
+        {
+          "id": "d",
+          "text": "Ze omschrijft het gedrag van werknemers en voorziet sancties bij overtreding"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Aspirational codes gaan over aspiraties: waar staan we voor, waar streven we naar? Je vindt ze vaak in mission statements van bedrijven.",
+      "optionFeedback": {
+        "a": "Dat is een industrienorm, geen gedragscode.",
+        "b": "Dat is een adviserende code.",
+        "d": "Dat is een disciplinaire code."
+      },
+      "difficulty": 1,
+      "tags": [
+        "types codes"
+      ],
+      "source": "Les 2, dia 5; Ethics ch. 2, p. 34"
+    },
+    {
+      "id": "h02-q011",
+      "type": "single",
+      "question": "Wat is het doel van een **adviserende** (advisory) code?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ervoor zorgen dat het gedrag van alle werknemers aan bepaalde normen voldoet, met sancties"
+        },
+        {
+          "id": "b",
+          "text": "Professionals helpen om in concrete situaties een moreel oordeel te vormen op basis van algemene waarden en normen"
+        },
+        {
+          "id": "c",
+          "text": "De wettelijke aansprakelijkheid van de werkgever beperken"
+        },
+        {
+          "id": "d",
+          "text": "Naar buiten tonen voor welke waarden een organisatie staat"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Een adviserende code toont hoe je waarden en normen omzet in een ethisch oordeel, vaak met casestudies en handboeken.",
+      "optionFeedback": {
+        "a": "Dat is het doel van een disciplinaire code.",
+        "c": "Dat is geen van de types die de les onderscheidt.",
+        "d": "Dat is het doel van een aspirational code."
+      },
+      "difficulty": 1,
+      "tags": [
+        "types codes"
+      ],
+      "source": "Les 2, dia 5; Ethics ch. 2, p. 34"
+    },
+    {
+      "id": "h02-q012",
+      "type": "single",
+      "question": "Een code bevat de regel: \"Wie geschenken van leveranciers aanvaardt boven 50 euro zonder melding, krijgt een formele waarschuwing; bij herhaling volgt ontslag.\" Welk type code is dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adviserend"
+        },
+        {
+          "id": "b",
+          "text": "Aspirational"
+        },
+        {
+          "id": "c",
+          "text": "Industrienorm"
+        },
+        {
+          "id": "d",
+          "text": "Disciplinair"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Een disciplinaire code omschrijft wat van werknemers verwacht wordt en wat er gebeurt bij overtreding. De sanctie maakt het hier duidelijk.",
+      "optionFeedback": {
+        "a": "Er wordt niet geholpen bij het vormen van een oordeel; er wordt een regel opgelegd met sanctie.",
+        "b": "Er wordt geen streefdoel of waarde uitgedrukt, maar concreet gedrag voorgeschreven en gesanctioneerd.",
+        "c": "Een industrienorm regelt technische vereisten, geen gedrag tegenover leveranciers."
+      },
+      "difficulty": 2,
+      "tags": [
+        "types codes",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 5"
+    },
+    {
+      "id": "h02-q013",
+      "type": "single",
+      "question": "Een vakvereniging publiceert een handboek met uitgewerkte casussen die tonen hoe een bouwkundig ingenieur duurzaamheid kan afwegen tegen kosten in concrete projecten. Welk type code is dit vooral?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aspirational"
+        },
+        {
+          "id": "b",
+          "text": "Corporate"
+        },
+        {
+          "id": "c",
+          "text": "Adviserend"
+        },
+        {
+          "id": "d",
+          "text": "Disciplinair"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Casestudies die tonen hoe je waarden in een concreet oordeel omzet, zijn typisch voor een adviserende code.",
+      "optionFeedback": {
+        "a": "Het blijft niet bij een streefdoel: het handboek helpt concreet bij het oordelen.",
+        "b": "Corporate versus professioneel gaat over wie de code opstelt, niet over het type. Hier is het bovendien een vakvereniging.",
+        "d": "Er is geen sprake van verplicht gedrag of sancties."
+      },
+      "difficulty": 2,
+      "tags": [
+        "types codes",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 5; les 2 transcriptie"
+    },
+    {
+      "id": "h02-q014",
+      "type": "single",
+      "question": "Een ingenieur leest in de code van zijn bedrijf: \"Wij streven naar duurzaamheid en respect voor alle stakeholders.\" Er staan geen verdere richtlijnen in en er worden geen verwachtingen of sancties aan gekoppeld. Hoe functioneert deze code het best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als een industrienorm: ze legt minimumvereisten vast"
+        },
+        {
+          "id": "b",
+          "text": "Als een disciplinaire code: elke waarde is automatisch een afdwingbare regel"
+        },
+        {
+          "id": "c",
+          "text": "Als een aspirational code: ze drukt waarden uit zonder concrete handvatten"
+        },
+        {
+          "id": "d",
+          "text": "Als een adviserende code: algemene principes volstaan om zelf concrete beslissingen af te leiden"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Zonder concrete richtlijnen en zonder verwachtingen of sancties blijft dit een uitdrukking van waarden: een aspirational code. Volgens het handboek is het gevaar van window-dressing net bij zulke vage codes het grootst.",
+      "optionFeedback": {
+        "a": "Een industrienorm gaat over technische vereisten.",
+        "b": "Er worden geen verwachtingen of sancties gekoppeld, dus er is niets om af te dwingen.",
+        "d": "Een adviserende code reikt net concrete hulp aan, bv. met casussen; die ontbreekt hier."
+      },
+      "difficulty": 2,
+      "tags": [
+        "types codes",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 5; Ethics ch. 2, p. 34, 44"
+    },
+    {
+      "id": "h02-q015",
+      "type": "single",
+      "question": "De code van een multinational bevat enkel algemene waarden zoals \"integriteit\" en \"maatschappelijk welzijn\", maar vermeldt ook: \"Van elke medewerker wordt verwacht dat hij deze waarden in alle situaties naleeft; inbreuken worden beoordeeld door de compliance-afdeling.\" Hoe functioneert deze code het best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als een disciplinaire code, omdat ze naleving in alle situaties verwacht en daaraan gevolgen koppelt"
+        },
+        {
+          "id": "b",
+          "text": "Als een hybride code, omdat elke code per definitie waarden én regels bevat"
+        },
+        {
+          "id": "c",
+          "text": "Als een adviserende code, omdat waarden volstaan om zelf een oordeel te vormen"
+        },
+        {
+          "id": "d",
+          "text": "Als een louter aspirational code, omdat ze alleen waarden noemt"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Het type van een code hangt af van haar functie. Een code met mooie waarden die naleving in alle situaties verwacht en inbreuken beoordeelt, werkt disciplinair. Een voorbeeldvraag van de docent (2025-2026) speelt op precies dit onderscheid.",
+      "optionFeedback": {
+        "b": "Codes kunnen overlappen, maar dat geldt niet 'per definitie'. Hier is de disciplinaire functie doorslaggevend.",
+        "c": "Er worden geen hulpmiddelen voor het oordeel aangereikt; er wordt naleving geëist.",
+        "d": "Kijk naar de functie, niet naar de bewoording: de code schept afdwingbare verwachtingen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "types codes",
+        "toepassing",
+        "examenvraag"
+      ],
+      "source": "Les 2, dia 5; Voorbeeldvragen 2026, vraag 2"
+    },
+    {
+      "id": "h02-q016",
+      "type": "multiple",
+      "question": "Welke uitspraken over de verhouding tussen **professioneel/corporate** en **aspirational/adviserend/disciplinair** zijn juist? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Binnen één code kunnen aspirational, adviserende en disciplinaire elementen overlappen"
+        },
+        {
+          "id": "b",
+          "text": "Het zijn twee verschillende assen"
+        },
+        {
+          "id": "c",
+          "text": "Professionele codes zijn per definitie aspirational, corporate codes per definitie disciplinair"
+        },
+        {
+          "id": "d",
+          "text": "Alle drie de types kunnen zowel in professionele als in corporate codes voorkomen"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "In de les legde de docent uit dat het om twee assen gaat: wie de code opstelt (vakvereniging of bedrijf) en welk type ze is. De types komen bij beide voor en lopen in één code vaak door elkaar.",
+      "optionFeedback": {
+        "c": "Er zijn tendensen (professioneel vaak adviserend, corporate vaker disciplinair), maar geen definities: het zijn aparte assen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "types codes",
+        "professionele codes",
+        "corporate codes"
+      ],
+      "source": "Les 2 transcriptie"
+    },
+    {
+      "id": "h02-q017",
+      "type": "multiple",
+      "question": "Welke uitspraken komen overeen met het handboek van Van de Poel en Royakkers? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De meeste professionele codes voor ingenieurs zijn adviserend"
+        },
+        {
+          "id": "b",
+          "text": "Corporate codes zijn vaker disciplinair"
+        },
+        {
+          "id": "c",
+          "text": "Professionele codes zijn meestal disciplinair omdat ze een wettelijk statuut hebben"
+        },
+        {
+          "id": "d",
+          "text": "Een gedragscode opstellen is maar één van de manieren om verantwoord gedrag te stimuleren"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Het handboek stelt dat professionele codes voor ingenieurs meestal adviserend zijn en corporate codes vaker disciplinair. Daarnaast noemt het andere middelen, zoals een vertrouwenspersoon of trainingen rond morele dilemma's.",
+      "optionFeedback": {
+        "c": "Het omgekeerde: professionele codes hebben meestal géén wettelijk statuut, wat mee verklaart waarom ze adviserend zijn."
+      },
+      "difficulty": 2,
+      "tags": [
+        "types codes",
+        "professionele codes",
+        "corporate codes"
+      ],
+      "source": "Ethics ch. 2, p. 34, 52"
+    },
+    {
+      "id": "h02-q018",
+      "type": "multiple",
+      "question": "Welke thema's staan typisch in een **professionele** code volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Integriteit en eerlijkheid"
+        },
+        {
+          "id": "b",
+          "text": "Sociale verantwoordelijkheid: veiligheid, gezondheid, welzijn en de SDG's"
+        },
+        {
+          "id": "c",
+          "text": "Omgaan met conflicts of interest"
+        },
+        {
+          "id": "d",
+          "text": "Winstmaximalisatie voor de aandeelhouders"
+        },
+        {
+          "id": "e",
+          "text": "Competentie, inclusief levenslang leren"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "De dia over professionele codes noemt integriteit en eerlijkheid, competentie (+ levenslang leren), conflicts of interest, vertrouwelijkheid, onpartijdige analyse en sociale verantwoordelijkheid.",
+      "optionFeedback": {
+        "d": "Dat is de shareholder-visie op bedrijven, geen inhoud van een professionele code."
+      },
+      "difficulty": 1,
+      "tags": [
+        "professionele codes"
+      ],
+      "source": "Les 2, dia 6"
+    },
+    {
+      "id": "h02-q019",
+      "type": "single",
+      "question": "Waarom vindt de docent het onderdeel **competentie** in professionele codes minder vanzelfsprekend dan het lijkt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat competentie niet te meten is en dus niet in een code thuishoort"
+        },
+        {
+          "id": "b",
+          "text": "Omdat het moeilijk is toe te geven dat iets je competentie te boven gaat, zeker voor wie hoger in de hiërarchie staat"
+        },
+        {
+          "id": "c",
+          "text": "Omdat competentie enkel een juridische verplichting is"
+        },
+        {
+          "id": "d",
+          "text": "Omdat jonge ingenieurs per definitie minder competent zijn dan senioren"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Competent zijn betekent ook weten waar je competentie stopt. Door beroepseer is het moeilijk te zeggen 'dit weet ik niet'. Dat vraagt nederigheid en de bereidheid om te blijven bijleren.",
+      "optionFeedback": {
+        "a": "De docent stelt niet dat het niet in een code hoort; hij benadrukt net het belang ervan.",
+        "c": "Het gaat om een professionele norm en een houding, niet louter om een juridische plicht.",
+        "d": "Hij geeft net het voorbeeld dat een jonge collega soms meer recente kennis heeft dan een senior."
+      },
+      "difficulty": 2,
+      "tags": [
+        "professionele codes",
+        "competentie"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 6"
+    },
+    {
+      "id": "h02-q020",
+      "type": "single",
+      "question": "Wat is een **conflict of interest** volgens het handboek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een situatie waarin je een (persoonlijk of professioneel) belang hebt dat, als je het nastreeft, kan botsen met je professionele verplichtingen tegenover werkgever of klanten"
+        },
+        {
+          "id": "b",
+          "text": "Een botsing tussen twee wettelijke regels"
+        },
+        {
+          "id": "c",
+          "text": "Elke situatie waarin een ingenieur onethisch handelt"
+        },
+        {
+          "id": "d",
+          "text": "Een meningsverschil tussen twee ingenieurs over de beste technische oplossing"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Het handboek definieert een conflict of interest als een belang dat bij nastreven kan botsen met je verplichtingen tegenover werkgever of klanten, zoals aandelen hebben in een bedrijf waarvan je de producten moet beoordelen.",
+      "optionFeedback": {
+        "b": "Dat is een juridisch conflict, geen belangenconflict van de professional.",
+        "c": "Een conflict of interest leidt niet noodzakelijk tot onethisch gedrag, maar kan je oordeel wel aantasten.",
+        "d": "Een meningsverschil is geen belangenconflict; het gaat om een eigen belang dat je oordeel kan beïnvloeden."
+      },
+      "difficulty": 1,
+      "tags": [
+        "professionele codes",
+        "conflict of interest"
+      ],
+      "source": "Ethics ch. 2, p. 38-39"
+    },
+    {
+      "id": "h02-q021",
+      "type": "single",
+      "question": "Hoe gaan grote bedrijven volgens de docent vaak om met een conflict of interest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disclose – Decide – Dismiss: melden, zelf beslissen en het afsluiten"
+        },
+        {
+          "id": "b",
+          "text": "Disclose – Discuss – Document: het melden, het bespreken en het schriftelijk vastleggen"
+        },
+        {
+          "id": "c",
+          "text": "Decline – Delegate – Defend: de opdracht weigeren, doorgeven en verdedigen"
+        },
+        {
+          "id": "d",
+          "text": "Detect – Delete – Deny: het opsporen, de sporen wissen en ontkennen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De drie D's zijn disclose (maak het conflict bekend), discuss (bespreek of het een rol speelt) en document (leg het gesprek en de beslissing vast).",
+      "optionFeedback": {
+        "a": "Je beslist niet alleen: het conflict wordt besproken met het team en vastgelegd.",
+        "c": "Weigeren kan een uitkomst zijn, maar de drie D's draaien om transparantie: melden, bespreken, documenteren.",
+        "d": "Dit is een verzonnen reeks; het tegendeel van transparantie."
+      },
+      "difficulty": 1,
+      "tags": [
+        "professionele codes",
+        "conflict of interest"
+      ],
+      "source": "Les 2 transcriptie"
+    },
+    {
+      "id": "h02-q022",
+      "type": "single",
+      "question": "Ingenieur Sara moet een leverancier kiezen. Een van de kandidaten is het bedrijf van haar neef. Ze meldt dit aan haar team en het team bespreekt of dit haar oordeel kan beïnvloeden. Welke stap uit de aanpak van de docent ontbreekt nog?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het gesprek en de genomen beslissing schriftelijk vastleggen (document)"
+        },
+        {
+          "id": "b",
+          "text": "Het conflict bespreken (discuss)"
+        },
+        {
+          "id": "c",
+          "text": "De opdracht onmiddellijk weigeren"
+        },
+        {
+          "id": "d",
+          "text": "Het conflict bekendmaken (disclose)"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Na disclose en discuss volgt document: noteer dat het besproken is en wat er beslist werd (bv. dat Sara de kamer verlaat bij de beslissing). Zo is er een spoor.",
+      "optionFeedback": {
+        "b": "Dat gebeurt al: het team bespreekt de mogelijke invloed.",
+        "c": "Weigeren is geen vaste stap. Het kan wel een uitkomst zijn, bv. dat Sara niet mee beslist, maar dan moet dat gedocumenteerd worden.",
+        "d": "Dat heeft ze al gedaan door het aan haar team te melden."
+      },
+      "difficulty": 3,
+      "tags": [
+        "conflict of interest",
+        "toepassing"
+      ],
+      "source": "Les 2 transcriptie"
+    },
+    {
+      "id": "h02-q023",
+      "type": "truefalse",
+      "question": "Volgens het handboek leidt een conflict of interest altijd tot immoreel gedrag en moet het daarom in alle gevallen leiden tot het weigeren van de opdracht.",
+      "correct": [
+        false
+      ],
+      "explanation": "Het handboek zegt dat een conflict of interest niet noodzakelijk tot immoreel gedrag leidt. Het is beter het te vermijden omdat het je oordeel en betrouwbaarheid kan aantasten; is het onvermijdelijk, dan moet het minstens bekendgemaakt worden.",
+      "difficulty": 2,
+      "tags": [
+        "conflict of interest"
+      ],
+      "source": "Ethics ch. 2, p. 39"
+    },
+    {
+      "id": "h02-q024",
+      "type": "multiple",
+      "question": "Welke situaties zijn een **conflict of interest**? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een goede vriend wil dat je zijn bedrijf voordraagt als leverancier van je werkgever"
+        },
+        {
+          "id": "b",
+          "text": "Je adviseert tegelijk twee concurrerende bedrijven"
+        },
+        {
+          "id": "c",
+          "text": "Je adviseert een klant over meetapparatuur terwijl je aandelen hebt in een producent van zulke apparatuur"
+        },
+        {
+          "id": "d",
+          "text": "Je collega heeft een andere technische voorkeur dan jij voor een ontwerp"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Een conflict of interest kan een persoonlijk belang zijn (aandelen, familie, vrienden) of voortkomen uit een andere professionele rol (twee concurrenten adviseren).",
+      "optionFeedback": {
+        "d": "Een verschil van mening is geen eigen belang dat je professionele verplichtingen kan corrumperen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "conflict of interest",
+        "toepassing"
+      ],
+      "source": "Ethics ch. 2, p. 38-39; les 2 transcriptie"
+    },
+    {
+      "id": "h02-q025",
+      "type": "single",
+      "question": "Een ingenieur stapt over naar een concurrent. Welke afspraak vloeit volgens de docent voort uit de norm van **vertrouwelijkheid**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Geen bedrijfsgegevens meenemen, en soms een periode niet in de sector mogen werken of klanten contacteren"
+        },
+        {
+          "id": "b",
+          "text": "Het nieuwe bedrijf mag de ingenieur alleen inzetten op projecten zonder ethische dimensie"
+        },
+        {
+          "id": "c",
+          "text": "De ingenieur moet zijn contacten publiek maken zodat iedereen gelijke kansen heeft"
+        },
+        {
+          "id": "d",
+          "text": "Een overstap naar een concurrent is altijd verboden"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Vertrouwelijkheid tegenover klanten en werkgevers betekent dat je vertrouwelijke gegevens niet meeneemt. Bedrijven spreken soms ook af dat iemand drie maanden tot een jaar niet actief mag zijn in de sector.",
+      "optionFeedback": {
+        "b": "Dat is geen afspraak die de docent noemt.",
+        "c": "Dat zou net in strijd zijn met vertrouwelijkheid.",
+        "d": "In een vrije markt kan niemand je dat verbieden; wel worden er afspraken gemaakt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "professionele codes",
+        "vertrouwelijkheid"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 6"
+    },
+    {
+      "id": "h02-q026",
+      "type": "single",
+      "question": "Wat bedoelt de docent met **onpartijdige analyse** in een professionele code?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Altijd het tegenovergestelde zeggen van wie hiërarchisch hoger staat"
+        },
+        {
+          "id": "b",
+          "text": "Een situatie zo objectief mogelijk beoordelen met je kennis, ook als dat ongunstig uitvalt voor een collega of vriend"
+        },
+        {
+          "id": "c",
+          "text": "Je eigen mening nooit laten meetellen in een advies"
+        },
+        {
+          "id": "d",
+          "text": "Altijd het standpunt van de werkgever overnemen"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Onpartijdig analyseren betekent oordelen op basis van je deskundigheid, niet omdat persoon A iets zegt. Het hangt samen met integriteit.",
+      "optionFeedback": {
+        "a": "De docent noemt dit net als 'politiek' die helaas in bedrijven gebeurt.",
+        "c": "Je moet wel oordelen, maar op basis van kennis en niet uit partijdigheid.",
+        "d": "Dat is eerder onkritische loyaliteit, het tegendeel van onpartijdigheid."
+      },
+      "difficulty": 1,
+      "tags": [
+        "professionele codes"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 6"
+    },
+    {
+      "id": "h02-q027",
+      "type": "single",
+      "question": "Welke drie domeinen bestrijken de meeste moderne professionele codes volgens het handboek?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aspirational, adviserend en disciplinair"
+        },
+        {
+          "id": "b",
+          "text": "Winst, markt en wetgeving"
+        },
+        {
+          "id": "c",
+          "text": "Integer en competent het beroep uitoefenen; verplichtingen tegenover werkgevers en klanten; verantwoordelijkheid tegenover publiek en samenleving"
+        },
+        {
+          "id": "d",
+          "text": "Mission statement, kernwaarden en regels"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Het handboek onderscheidt drie domeinen: integriteit en competentie, verplichtingen tegenover werkgevers en klanten, en verantwoordelijkheid tegenover publiek en samenleving.",
+      "optionFeedback": {
+        "a": "Dat zijn de types codes, geen inhoudelijke domeinen.",
+        "b": "Dat zijn geen domeinen van professionele codes.",
+        "d": "Dat zijn elementen van corporate codes."
+      },
+      "difficulty": 2,
+      "tags": [
+        "professionele codes"
+      ],
+      "source": "Ethics ch. 2, p. 38"
+    },
+    {
+      "id": "h02-q028",
+      "type": "truefalse",
+      "question": "Na de Tweede Wereldoorlog werden veel professionele codes voor ingenieurs herschreven, met meer nadruk op de plicht om het publieke belang te dienen.",
+      "correct": [
+        true
+      ],
+      "explanation": "De gaskamers, de experimenten op mensen en de atoombom gaven wetenschap en techniek een slecht imago. Codes zoals die van NSPE, ASCE en ASME stelden daarna dat ingenieurs 'the safety, health and welfare of the public' voorop moeten stellen.",
+      "difficulty": 2,
+      "tags": [
+        "professionele codes",
+        "geschiedenis"
+      ],
+      "source": "Ethics ch. 2, p. 35-38"
+    },
+    {
+      "id": "h02-q029",
+      "type": "single",
+      "question": "Wat houdt de **shareholder-visie** (de klassieke visie, verdedigd door Milton Friedman) in?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bedrijven hebben een brede verantwoordelijkheid tegenover alle stakeholders, ook buiten de wet"
+        },
+        {
+          "id": "b",
+          "text": "De overheid mag geen regels opleggen aan bedrijven"
+        },
+        {
+          "id": "c",
+          "text": "Bedrijven mogen onethisch handelen zolang het winst oplevert"
+        },
+        {
+          "id": "d",
+          "text": "De enige verantwoordelijkheid van een bedrijf is winst maken voor de aandeelhouders, binnen de wet; wat maatschappelijk wenselijk is, bepalen overheid en samenleving"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Volgens de shareholder-visie is winst maken binnen de wet de enige verantwoordelijkheid van een bedrijf. Al de rest is niet democratisch gelegitimeerd en dus de taak van de overheid.",
+      "optionFeedback": {
+        "a": "Dat is de visie van maatschappelijk verantwoord ondernemen, die Friedman net verwerpt.",
+        "b": "Integendeel: volgens deze visie moet net de overheid de grenzen vastleggen.",
+        "c": "De visie zegt niet dat onethisch handelen mag; ze zegt dat waarden bepalen niet de taak van het bedrijf is en dat de wet gerespecteerd moet worden."
+      },
+      "difficulty": 1,
+      "tags": [
+        "corporate codes",
+        "shareholder-visie"
+      ],
+      "source": "Les 2, dia 7; Ethics ch. 2, p. 40-41"
+    },
+    {
+      "id": "h02-q030",
+      "type": "multiple",
+      "question": "Welke argumenten geeft Friedman volgens het handboek voor de stelling dat bedrijven enkel verantwoordelijkheid hebben tegenover hun aandeelhouders? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wetten lopen achter op technologische ontwikkelingen"
+        },
+        {
+          "id": "b",
+          "text": "Ethisch ondernemen levert op lange termijn altijd verlies op"
+        },
+        {
+          "id": "c",
+          "text": "Geld dat aan maatschappelijke verantwoordelijkheid wordt besteed, is uiteindelijk geld van de aandeelhouders"
+        },
+        {
+          "id": "d",
+          "text": "Bedrijven zijn niet democratisch verkozen en mogen hun morele opvattingen dus niet opleggen"
+        }
+      ],
+      "correct": [
+        "c",
+        "d"
+      ],
+      "explanation": "Friedmans twee argumenten: het geld is van de aandeelhouders, en bedrijven zijn niet democratisch gelegitimeerd. Grenzen moeten dus door de overheid gesteld worden.",
+      "optionFeedback": {
+        "a": "Dat is een tegenargument tegen Friedman, geen argument van hem.",
+        "b": "Dat zegt Friedman niet; de tegenwerping 'ethics pays' gaat er net van uit dat ethiek kan lonen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "shareholder-visie",
+        "corporate codes"
+      ],
+      "source": "Ethics ch. 2, p. 40-41"
+    },
+    {
+      "id": "h02-q031",
+      "type": "multiple",
+      "question": "Welke tegenargumenten tegen de shareholder-visie noemt het handboek? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Niet alles wat moreel wenselijk is, kan in de wet worden vastgelegd"
+        },
+        {
+          "id": "b",
+          "text": "Wetten lopen vaak achter op de technologische ontwikkeling"
+        },
+        {
+          "id": "c",
+          "text": "Verantwoordelijkheid tegenover stakeholders botst niet altijd met het belang van aandeelhouders: 'ethics pays'"
+        },
+        {
+          "id": "d",
+          "text": "Bedrijven zijn wel democratisch verkozen door hun klanten"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Het handboek antwoordt dat ethiek kan lonen ('ethics pays'), dat de wet niet alles moreel wenselijke kan vatten en dat wetten achterlopen op nieuwe technologie. Bedrijven zien morele vragen soms eerder dan de overheid.",
+      "optionFeedback": {
+        "d": "Dat beweert het handboek niet."
+      },
+      "difficulty": 2,
+      "tags": [
+        "shareholder-visie",
+        "corporate codes"
+      ],
+      "source": "Ethics ch. 2, p. 41"
+    },
+    {
+      "id": "h02-q032",
+      "type": "single",
+      "question": "Een CEO zegt: \"Het is niet aan ons om te beslissen dat iedereen voortaan een dure elektrische auto moet kopen. Als de samenleving dat wil, moet de politiek dat in wetten gieten. Wij maken binnen die regels het best mogelijke product.\" Welke visie verwoordt hij?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ethisch ondernemen loont ('ethics pays')"
+        },
+        {
+          "id": "b",
+          "text": "Window-dressing"
+        },
+        {
+          "id": "c",
+          "text": "De shareholder-visie"
+        },
+        {
+          "id": "d",
+          "text": "Kritische loyaliteit"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De docent illustreerde de shareholder-visie met dit voorbeeld: een bedrijf dat zelf beslist wat goed is, gedraagt zich paternalistisch. Dat moet de samenleving via politiek en wetgeving beslissen.",
+      "optionFeedback": {
+        "a": "De CEO zegt niet dat ethiek loont, maar dat ethische keuzes aan de samenleving toekomen.",
+        "b": "Window-dressing is zich ethisch voordoen zonder het te menen; deze CEO doet zich net niet ethisch voor.",
+        "d": "Kritische loyaliteit gaat over de houding van een werknemer tegenover zijn werkgever."
+      },
+      "difficulty": 3,
+      "tags": [
+        "shareholder-visie",
+        "toepassing"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 7"
+    },
+    {
+      "id": "h02-q033",
+      "type": "truefalse",
+      "question": "Wie de shareholder-visie correct beschrijft, keurt daarmee automatisch onethisch gedrag van bedrijven goed.",
+      "correct": [
+        false
+      ],
+      "explanation": "Een visie beschrijven is ze niet goedkeuren. Bovendien zegt de visie niet dat een bedrijf onethisch mag zijn: ze zegt dat waarden bepalen de taak van de samenleving is en dat de wet moet gevolgd worden.",
+      "difficulty": 2,
+      "tags": [
+        "shareholder-visie"
+      ],
+      "source": "Les 2, dia 7"
+    },
+    {
+      "id": "h02-q034",
+      "type": "single",
+      "question": "Wat bedoelt men met **'ethics pays'**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bedrijven moeten betalen om een ethisch keurmerk te krijgen"
+        },
+        {
+          "id": "b",
+          "text": "Wie onethisch handelt, krijgt altijd een boete"
+        },
+        {
+          "id": "c",
+          "text": "Ethisch ondernemen kan ook commercieel lonen, omdat (een deel van) de klanten en de samenleving het verwachten"
+        },
+        {
+          "id": "d",
+          "text": "Zich ethisch voordoen zonder het te menen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "'Ethics pays' vervangt het idee dat ethiek een luxe is: voor bepaalde klantengroepen loont ethisch ondernemen. Het gevaar daarvan is window-dressing.",
+      "optionFeedback": {
+        "a": "Het gaat niet over keurmerken maar over het idee dat ethiek geen luxe is die geld kost.",
+        "b": "Dat is een andere bewering; 'ethics pays' gaat over het voordeel van ethisch handelen.",
+        "d": "Dat is window-dressing, het gevaar dat bij 'ethics pays' om de hoek loert."
+      },
+      "difficulty": 1,
+      "tags": [
+        "corporate codes",
+        "ethics pays"
+      ],
+      "source": "Les 2, dia 7; Ethics ch. 2, p. 41"
+    },
+    {
+      "id": "h02-q035",
+      "type": "multiple",
+      "question": "Welke elementen vind je volgens de les en het handboek vaak in een **corporate** code? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een mission statement"
+        },
+        {
+          "id": "b",
+          "text": "Een wettelijk statuut dat ze bindend maakt voor iedereen in de sector"
+        },
+        {
+          "id": "c",
+          "text": "Concrete normen en regels, bv. over geschenken of omkoping"
+        },
+        {
+          "id": "d",
+          "text": "Kernwaarden"
+        },
+        {
+          "id": "e",
+          "text": "Verantwoordelijkheden tegenover stakeholders"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Op de dia staat: mission statement, kernwaarden, verantwoordelijkheden, normen en regels. Het handboek werkt die vier elementen uit.",
+      "optionFeedback": {
+        "b": "Corporate codes hebben meestal geen wettelijk statuut; het zijn vrijwillige engagementen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "corporate codes"
+      ],
+      "source": "Les 2, dia 7; Ethics ch. 2, p. 40-43"
+    },
+    {
+      "id": "h02-q036",
+      "type": "single",
+      "question": "Waarom zijn er volgens het handboek corporate codes ontstaan, vooral sinds de jaren 1960-1970?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Om technische normen te harmoniseren"
+        },
+        {
+          "id": "b",
+          "text": "Omdat de wet bedrijven daartoe verplichtte"
+        },
+        {
+          "id": "c",
+          "text": "Omdat vakverenigingen hun professionele codes afschaften"
+        },
+        {
+          "id": "d",
+          "text": "Vaak als reactie op bedrijfsschandalen"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Corporate codes zijn jonger dan professionele codes en ontstonden vooral als reactie op bedrijfsschandalen.",
+      "optionFeedback": {
+        "a": "Technische normen zijn industrienormen.",
+        "b": "Corporate codes zijn vrijwillige engagementen.",
+        "c": "Professionele codes bestaan nog steeds; ze zijn ouder dan corporate codes."
+      },
+      "difficulty": 2,
+      "tags": [
+        "corporate codes",
+        "geschiedenis"
+      ],
+      "source": "Ethics ch. 2, p. 40"
+    },
+    {
+      "id": "h02-q037",
+      "type": "truefalse",
+      "question": "Volgens de docent beperken corporate codes zich in de praktijk vaak tot een mission statement met waarden, zonder veel verdere concrete afwegingen.",
+      "correct": [
+        true
+      ],
+      "explanation": "De docent merkt op dat corporate codes vaak vooral mission statements zijn: wat zijn onze waarden, wat willen we uitdragen. Ook bij de afdwingbaarheid zegt hij dat ze vaak eerder naar buiten gericht zijn dan om intern te sanctioneren.",
+      "difficulty": 2,
+      "tags": [
+        "corporate codes"
+      ],
+      "source": "Les 2 transcriptie; les 3 transcriptie"
+    },
+    {
+      "id": "h02-q038",
+      "type": "single",
+      "question": "Wat is het verschil tussen een **gedragscode** en een **industrienorm**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een gedragscode regelt het ethisch handelen; een industrienorm regelt de technische en operationele vereisten van producten en handelingen"
+        },
+        {
+          "id": "b",
+          "text": "Een gedragscode geldt enkel voor bedrijven, een industrienorm enkel voor vakverenigingen"
+        },
+        {
+          "id": "c",
+          "text": "Een industrienorm is ethisch, een gedragscode technisch"
+        },
+        {
+          "id": "d",
+          "text": "Ze zijn synoniemen voor dezelfde soort regels"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Een gedragscode gaat over menselijk handelen: verantwoordelijkheidszin, gedrag tegenover anderen en oordelen in ambigue situaties. Een industrienorm gaat over technische en operationele vereisten.",
+      "optionFeedback": {
+        "b": "Gedragscodes bestaan bij beide; het onderscheid gaat over ethisch versus technisch.",
+        "c": "Het is net omgekeerd.",
+        "d": "De dia stelt ze uitdrukkelijk tegenover elkaar."
+      },
+      "difficulty": 1,
+      "tags": [
+        "industrienorm"
+      ],
+      "source": "Les 2, dia 8"
+    },
+    {
+      "id": "h02-q039",
+      "type": "multiple",
+      "question": "Welke uitspraken over de relatie tussen gedragscodes en industrienormen zijn juist? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gedragscodes gaan ook over oordelen in ambigue situaties"
+        },
+        {
+          "id": "b",
+          "text": "Een industrienorm verschilt naargelang de levensbeschouwing van de ingenieur"
+        },
+        {
+          "id": "c",
+          "text": "Gedragscodes vragen om industrienormen te volgen, als onderdeel van professioneel handelen"
+        },
+        {
+          "id": "d",
+          "text": "Gedragscodes hangen af van culturele en levensbeschouwelijke waarden"
+        },
+        {
+          "id": "e",
+          "text": "Wie de industrienorm volgt, handelt automatisch ethisch"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "De dia: gedragscodes vragen industrienormen te volgen, gaan over menselijk handelen (verantwoordelijkheidszin, gedrag naar anderen, oordeel in ambigue situaties) en hangen af van culturele en levensbeschouwelijke waarden.",
+      "optionFeedback": {
+        "b": "De industrienorm is net onafhankelijk van cultuur of levensbeschouwing.",
+        "e": "De norm volgen is een minimum. Je kunt technisch perfect produceren en toch onethisch handelen, bv. met kinderarbeid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "industrienorm"
+      ],
+      "source": "Les 2, dia 8"
+    },
+    {
+      "id": "h02-q040",
+      "type": "single",
+      "question": "Een fabrikant bouwt een product volledig volgens de geldende technische normen, maar laat onderdelen maken door kinderen in een land met weinig toezicht. Wat leert deze situatie over gedragscodes en industrienormen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gedragscodes zijn overbodig zolang er strenge industrienormen zijn"
+        },
+        {
+          "id": "b",
+          "text": "Zolang de industrienorm gevolgd wordt, is er ethisch geen probleem"
+        },
+        {
+          "id": "c",
+          "text": "De industrienorm had kinderarbeid moeten verbieden"
+        },
+        {
+          "id": "d",
+          "text": "Het volgen van de industrienorm garandeert geen ethisch handelen; een gedragscode gaat verder"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Een gedragscode regelt het menselijk oordeel: 'we bouwen dit technisch correct, maar weigeren het door kinderarbeid te laten maken'. De industrienorm is enkel het technische minimum.",
+      "optionFeedback": {
+        "a": "Net dit voorbeeld toont waarom gedragscodes nodig blijven.",
+        "b": "De norm regelt alleen technische vereisten, niet de manier waarop je met mensen omgaat.",
+        "c": "Dat is geen technische of operationele vereiste; zoiets hoort in een gedragscode."
+      },
+      "difficulty": 3,
+      "tags": [
+        "industrienorm",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 8"
+    },
+    {
+      "id": "h02-q041",
+      "type": "truefalse",
+      "question": "Een industrienorm is in principe dezelfde voor een boeddhistische, een agnostische en een moslimingenieur, terwijl een gedragscode wel kan verschillen naargelang cultuur en levensbeschouwing.",
+      "correct": [
+        true
+      ],
+      "explanation": "Industrienormen gaan over technische vereisten en zijn onafhankelijk van levensbeschouwing. Gedragscodes hangen volgens de dia af van culturele en levensbeschouwelijke waarden.",
+      "difficulty": 2,
+      "tags": [
+        "industrienorm"
+      ],
+      "source": "Les 2, dia 8"
+    },
+    {
+      "id": "h02-q042",
+      "type": "multiple",
+      "question": "Welke uitspraken over de **ACM** (Association for Computing Machinery) kloppen volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lidmaatschap is wettelijk verplicht om als software-ingenieur te werken"
+        },
+        {
+          "id": "b",
+          "text": "Ze heeft ook afdelingen voor studenten"
+        },
+        {
+          "id": "c",
+          "text": "Ze telt ongeveer 100 000 leden, van wie meer dan de helft buiten de VS"
+        },
+        {
+          "id": "d",
+          "text": "Ze stelde in 2018 haar Code of Ethics and Professional Conduct op"
+        },
+        {
+          "id": "e",
+          "text": "Het is de grootste professionele organisatie voor computing"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "De dia vermeldt: grootste professionele organisatie voor computing, 100 000 leden (meer dan de helft buiten de VS), 860 afdelingen wereldwijd, ook voor studenten, en de code uit 2018.",
+      "optionFeedback": {
+        "a": "Lidmaatschap is vrijwillig; dat maakt de code net moeilijk afdwingbaar."
+      },
+      "difficulty": 1,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2, dia 9"
+    },
+    {
+      "id": "h02-q043",
+      "type": "single",
+      "question": "Is de ACM-code een **professionele** of een **corporate** code?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een corporate code, want ze wordt door grote IT-bedrijven gebruikt"
+        },
+        {
+          "id": "b",
+          "text": "Geen van beide, want ze is wettelijk opgelegd"
+        },
+        {
+          "id": "c",
+          "text": "Een professionele code, want ze is opgesteld door een vakvereniging"
+        },
+        {
+          "id": "d",
+          "text": "Een industrienorm, want ze gaat over computersystemen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De ACM is een vakvereniging van computing professionals. Haar code is dus een professionele code; de docent gebruikte haar als voorbeeld daarvan.",
+      "optionFeedback": {
+        "a": "Wie de code opstelt bepaalt dit: de ACM is een vakvereniging, geen bedrijf.",
+        "b": "De code is niet van buitenaf opgelegd; het is een contract tussen de leden zelf.",
+        "d": "De ACM-code gaat over ethisch en professioneel gedrag, niet over technische vereisten."
+      },
+      "difficulty": 1,
+      "tags": [
+        "ACM",
+        "professionele codes"
+      ],
+      "source": "Les 2, dia 9; les 2 transcriptie"
+    },
+    {
+      "id": "h02-q044",
+      "type": "multiple",
+      "question": "Welke ideeën haalt de docent uit de **brief** bij de ACM-code? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ethiek is de verantwoordelijkheid van een aparte ethiekcommissie, niet van de individuele professional"
+        },
+        {
+          "id": "b",
+          "text": "Wie we zijn, wordt bepaald door wat we belangrijk vinden"
+        },
+        {
+          "id": "c",
+          "text": "De code is zowel een intern contract als een publiek statement"
+        },
+        {
+          "id": "d",
+          "text": "Computing heeft een grote impact op het publieke en private leven"
+        },
+        {
+          "id": "e",
+          "text": "Het doel is de wereld te verbeteren"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "De brief vertrekt van de grote impact, stelt als doel de wereld te verbeteren ('who we are is what we value') en ziet de code als intern contract én extern statement. Ethiek is de persoonlijke verantwoordelijkheid van elke professional.",
+      "optionFeedback": {
+        "a": "De brief zegt net dat ethiek de persoonlijke verantwoordelijkheid van elke professional is."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2, dia 11-12"
+    },
+    {
+      "id": "h02-q045",
+      "type": "single",
+      "question": "De ACM-brief stelt dat computing professionals 'the first line of defense against the misuse of technology' zijn. Welk doel van de code drukt dit uit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het negatieve doel: mensen beschermen tegen misbruik"
+        },
+        {
+          "id": "b",
+          "text": "Het disciplinaire doel: leden kunnen uitsluiten"
+        },
+        {
+          "id": "c",
+          "text": "Het commerciële doel: de reputatie van de sector beschermen"
+        },
+        {
+          "id": "d",
+          "text": "Het positieve doel: het leven van mensen verbeteren"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De dia onderscheidt een positief doel (het leven van mensen verbeteren) en een negatief doel (beschermen tegen misbruik), onder meer door informatie te beschermen.",
+      "optionFeedback": {
+        "b": "Sancties komen pas bij de enforcement-procedures aan bod.",
+        "c": "Dat staat niet in de brief zoals de docent ze bespreekt.",
+        "d": "Dat is het andere doel; 'line of defense against misuse' gaat over beschermen tegen misbruik."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2, dia 12"
+    },
+    {
+      "id": "h02-q046",
+      "type": "single",
+      "question": "Wat zegt de ACM-brief over de periode rond de vorige versie van de code (1992)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toen bestond er al een volledig uitgewerkte AI-ethiek"
+        },
+        {
+          "id": "b",
+          "text": "Toen was ethiek de enige bekommernis van de ACM"
+        },
+        {
+          "id": "c",
+          "text": "Veel professionals zagen computing toen nog als puur technisch werk"
+        },
+        {
+          "id": "d",
+          "text": "Toen was de code al disciplinair met zware sancties"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "In 1992 zag men computing als louter technisch werk; het web stond in de kinderschoenen. Nu heeft het werk effecten die niet bedoeld en zelfs niet voorzien waren. De docent legt hier de link met het Collingridge-dilemma.",
+      "optionFeedback": {
+        "a": "De docent benadrukt dat de impact van AI toen nog lang niet zichtbaar was.",
+        "b": "De brief zegt het tegendeel: men zag het werk als louter technisch.",
+        "d": "Dat zegt de brief niet."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2 transcriptie; ACM-code, brief"
+    },
+    {
+      "id": "h02-q047",
+      "type": "truefalse",
+      "question": "Volgens de ACM-brief moeten computing professionals naast hun technische vaardigheden ook hun vaardigheden in ethische analyse ontwikkelen.",
+      "correct": [
+        true
+      ],
+      "explanation": "De brief zegt dat ethische beslissingen niet altijd makkelijk zijn en roept professionals op om ook 'skills in ethical analysis' te ontwikkelen. De docent onderstreept dat dit ook de ambitie van de faculteit is.",
+      "difficulty": 1,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2 transcriptie; ACM-code, brief"
+    },
+    {
+      "id": "h02-q048",
+      "type": "single",
+      "question": "De ACM-code beschrijft zichzelf als ontworpen 'to guide the aspirations of all computing professionals'. Wat merkt de docent daarbij op?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Het betekent dat de code niet voor studenten geldt"
+        },
+        {
+          "id": "b",
+          "text": "Het bewijst dat de ACM-code een disciplinaire code met zware sancties is"
+        },
+        {
+          "id": "c",
+          "text": "Het toont dat de code een industrienorm voor software is"
+        },
+        {
+          "id": "d",
+          "text": "Het woord 'aspirations' maakt duidelijk dat de brief sterk aspirational is"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Bij het lezen van de brief wees de docent erop dat 'better the world' en 'aspirations' duidelijk aspirational taal is. Het boek zelf bevat daarnaast ook concretere delen en casestudies.",
+      "optionFeedback": {
+        "a": "Dat volgt er niet uit; de ACM heeft ook studentenafdelingen.",
+        "b": "De docent vindt de sancties van de ACM net zwak; de brief is vooral aspirational.",
+        "c": "De code gaat niet over technische vereisten."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ACM",
+        "types codes"
+      ],
+      "source": "Les 2 transcriptie"
+    },
+    {
+      "id": "h02-q049",
+      "type": "multiple",
+      "question": "Welke onderdelen heeft de ACM Code of Ethics and Professional Conduct? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Professionele leiderschapsprincipes"
+        },
+        {
+          "id": "b",
+          "text": "Naleving van de code"
+        },
+        {
+          "id": "c",
+          "text": "Professionele verantwoordelijkheden"
+        },
+        {
+          "id": "d",
+          "text": "Algemene ethische principes"
+        },
+        {
+          "id": "e",
+          "text": "Een technische norm voor programmeertalen"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De code heeft vier secties (algemene ethische principes, professionele verantwoordelijkheden, leiderschapsprincipes, naleving), aangevuld met grotendeels fictieve casestudies en uitleg over het gebruik van de code.",
+      "optionFeedback": {
+        "e": "De code bevat geen technische normen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2, dia 16"
+    },
+    {
+      "id": "h02-q050",
+      "type": "single",
+      "question": "Waarom zijn de casestudies in de ACM-code volgens de docent grotendeels **fictief**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat er nog nooit echte ethische problemen waren in computing"
+        },
+        {
+          "id": "b",
+          "text": "Omdat fictieve casussen juridisch bindend zijn"
+        },
+        {
+          "id": "c",
+          "text": "Omdat de ACM geen leden heeft die in bedrijven werken"
+        },
+        {
+          "id": "d",
+          "text": "Omdat je vanwege vertrouwelijkheid geen concrete gevallen van bedrijven online mag zetten"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De docent legt uit dat de casestudies grotendeels fictief zijn omdat je concrete gevallen van een bedrijf om redenen van vertrouwelijkheid niet zomaar publiek maakt.",
+      "optionFeedback": {
+        "a": "De docent geeft net heel wat echte voorbeelden.",
+        "b": "Fictie maakt een casus niet bindend.",
+        "c": "Integendeel, de leden zijn professionals uit het vak."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 16"
+    },
+    {
+      "id": "h02-q051",
+      "type": "multiple",
+      "question": "Welke van deze principes staan bij de **algemene ethische principes** van de ACM? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bijdragen tot samenleving en welzijn: iedereen is stakeholder"
+        },
+        {
+          "id": "b",
+          "text": "Niet discrimineren"
+        },
+        {
+          "id": "c",
+          "text": "Schade vermijden"
+        },
+        {
+          "id": "d",
+          "text": "Alleen binnen je eigen competenties werken"
+        },
+        {
+          "id": "e",
+          "text": "Privacy respecteren"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "De algemene ethische principes zijn: bijdragen tot samenleving en welzijn, schade vermijden, eerlijk en betrouwbaar zijn, niet discrimineren, het werk van anderen respecteren, privacy respecteren en vertrouwelijkheid respecteren.",
+      "optionFeedback": {
+        "d": "Dat staat bij de professionele verantwoordelijkheden, niet bij de algemene principes."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2, dia 17"
+    },
+    {
+      "id": "h02-q052",
+      "type": "multiple",
+      "question": "Welke van deze punten horen bij de **professionele verantwoordelijkheden** in de ACM-code? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Geen toegang tot gegevens en systemen nemen tenzij toegelaten of noodzakelijk"
+        },
+        {
+          "id": "b",
+          "text": "Evaluaties geven, inclusief risico's"
+        },
+        {
+          "id": "c",
+          "text": "Hoge kwaliteit nastreven"
+        },
+        {
+          "id": "d",
+          "text": "Alleen binnen je eigen competenties werken"
+        },
+        {
+          "id": "e",
+          "text": "Mogelijkheden tot groei creëren voor je team"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Bij de professionele verantwoordelijkheden staan onder meer: hoge kwaliteit, standaarden en regels naleven, beoordelingen geven en aanvaarden, evaluaties inclusief risico's, binnen je competenties blijven, publiek bewustzijn bevorderen, geen ongeoorloofde toegang en duurzame, veilige systemen.",
+      "optionFeedback": {
+        "e": "Dat is een leiderschapsprincipe."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2, dia 18"
+    },
+    {
+      "id": "h02-q053",
+      "type": "multiple",
+      "question": "Welke van deze punten zijn **leiderschapsprincipes** in de ACM-code? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Privacy respecteren"
+        },
+        {
+          "id": "b",
+          "text": "De levenskwaliteit van je team bevorderen"
+        },
+        {
+          "id": "c",
+          "text": "Hoge kwaliteit nastreven"
+        },
+        {
+          "id": "d",
+          "text": "Steeds het algemene goed nastreven"
+        },
+        {
+          "id": "e",
+          "text": "Rekening houden met de gevolgen van het wijzigen of stopzetten van systemen"
+        }
+      ],
+      "correct": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Leiderschapsprincipes gaan over wie leiding geeft: het algemene goed nastreven, sociale verantwoordelijkheid en levenskwaliteit in je team, de code implementeren, groeikansen creëren, gevolgen van wijziging of stopzetting van systemen en extra zorg voor systemen in de sociale infrastructuur.",
+      "optionFeedback": {
+        "a": "Dat is een algemeen ethisch principe.",
+        "c": "Dat is een professionele verantwoordelijkheid."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2, dia 19"
+    },
+    {
+      "id": "h02-q054",
+      "type": "single",
+      "question": "Een stagiair in een ziekenhuis bekijkt uit nieuwsgierigheid het medisch dossier van een kotgenoot, hoewel hij technisch toegang heeft tot het systeem. Welk ACM-principe overtreedt hij het meest direct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Publiek bewustzijn en kennis bevorderen"
+        },
+        {
+          "id": "b",
+          "text": "Rekening houden met de gevolgen van de stopzetting van systemen"
+        },
+        {
+          "id": "c",
+          "text": "Geen toegang tot gegevens en systemen nemen, tenzij toegelaten of noodzakelijk"
+        },
+        {
+          "id": "d",
+          "text": "Hoge kwaliteit nastreven"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Technisch toegang hebben betekent niet dat je die toegang mag gebruiken. De docent gaf dit voorbeeld bij het principe dat je geen toegang neemt tot gegevens, tenzij toegelaten of noodzakelijk. Het raakt ook aan privacy.",
+      "optionFeedback": {
+        "a": "Hij deelt niets met het publiek; hij schendt privacy door zelf toegang te nemen.",
+        "b": "Dat leiderschapsprincipe heeft hier niets mee te maken.",
+        "d": "Kwaliteit is hier niet het probleem; het probleem is ongeoorloofde toegang tot gegevens."
+      },
+      "difficulty": 3,
+      "tags": [
+        "ACM",
+        "toepassing"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 18"
+    },
+    {
+      "id": "h02-q055",
+      "type": "single",
+      "question": "Waarom benadrukt de docent bij de ACM-verantwoordelijkheid \"beoordelingen accepteren en geven, evaluaties geven inclusief risico's\" de **cultuur** binnen een organisatie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat jonge ingenieurs beter zwijgen tot ze voldoende ervaring hebben"
+        },
+        {
+          "id": "b",
+          "text": "Omdat kritiek geven in strijd is met loyaliteit aan de werkgever"
+        },
+        {
+          "id": "c",
+          "text": "Omdat evaluaties enkel door het management mogen worden gegeven"
+        },
+        {
+          "id": "d",
+          "text": "Omdat ethische beslissingen contextueel zijn en in dialoog tot stand komen; risico's melden helpt alleen als er ook naar geluisterd wordt"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Ethische beslissingen zijn contextueel en komen tot stand in gesprek. Bij de Challenger kenden ingenieurs de risico's, maar heerste een cultuur waarin niet meer geluisterd werd. Een gezonde cultuur laat kritiek en evaluaties toe.",
+      "optionFeedback": {
+        "a": "Hij moedigt jonge ingenieurs net aan om hun nieuwe blik te laten horen.",
+        "b": "Kritiek kunnen geven en aanvaarden is net een professionele verantwoordelijkheid.",
+        "c": "Hij wijst er net op dat ingenieurs lager in de organisatie vaak de problemen kennen, zoals bij de Challenger."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ACM",
+        "organisatiecultuur"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 18"
+    },
+    {
+      "id": "h02-q056",
+      "type": "truefalse",
+      "question": "Volgens de ACM geldt het principe 'niet discrimineren' ook voor het ontwerp van systemen, bv. door apps en websites bruikbaar te maken voor mensen met een visuele beperking.",
+      "correct": [
+        true
+      ],
+      "explanation": "Niet discrimineren gaat ook over design: software mag gebruikers niet uitsluiten. In de les kwamen voorbeelden aan bod van digitale toegang die bepaalde groepen benadeelde.",
+      "difficulty": 2,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2, dia 17; les 2 transcriptie"
+    },
+    {
+      "id": "h02-q057",
+      "type": "multiple",
+      "question": "Welke **beperkingen** van gedragscodes staan op de dia 'Mogelijkheden en beperkingen'? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Codes zijn altijd te gedetailleerd en technisch"
+        },
+        {
+          "id": "b",
+          "text": "De vraag of medewerkers (on)kritisch loyaal moeten zijn"
+        },
+        {
+          "id": "c",
+          "text": "Vaagheid (mooie woorden) en contradicties"
+        },
+        {
+          "id": "d",
+          "text": "Het gevaar van eigenbelang en window-dressing"
+        },
+        {
+          "id": "e",
+          "text": "De vraag of ethiek wel in codes gegoten kan worden"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "De dia noemt: eigenbelang en window-dressing, vaagheid en contradicties, de vraag naar (on)kritische loyaliteit en de vraag of ethiek wel te codificeren is.",
+      "optionFeedback": {
+        "a": "De kritiek is net eerder dat codes vaag zijn."
+      },
+      "difficulty": 1,
+      "tags": [
+        "beperkingen"
+      ],
+      "source": "Les 2, dia 20"
+    },
+    {
+      "id": "h02-q058",
+      "type": "single",
+      "question": "Wat is **window-dressing**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een gunstige indruk wekken van wat een bedrijf doet, terwijl die indruk niet overeenkomt met hoe het bedrijf werkelijk handelt"
+        },
+        {
+          "id": "b",
+          "text": "Oprecht ethisch ondernemen dat toevallig ook winst oplevert"
+        },
+        {
+          "id": "c",
+          "text": "Een disciplinaire procedure tegen klokkenluiders"
+        },
+        {
+          "id": "d",
+          "text": "Een wettelijk verplichte vermelding van de bedrijfswaarden"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Bij window-dressing dient de code enkel voor de façade: men weet dat het goed klinkt, maar het bedrijf meent het niet. Het handboek noemt het gevaar het grootst bij vage aspirational codes.",
+      "optionFeedback": {
+        "b": "Dat is eerder 'ethics pays'; bij window-dressing is het engagement niet gemeend.",
+        "c": "Dat is iets anders, al kan een code wel misbruikt worden om kritiek de mond te snoeren.",
+        "d": "Window-dressing is geen wettelijke verplichting maar schijnvertoning."
+      },
+      "difficulty": 1,
+      "tags": [
+        "beperkingen",
+        "window-dressing"
+      ],
+      "source": "Les 2, dia 20; Ethics ch. 2, p. 44"
+    },
+    {
+      "id": "h02-q059",
+      "type": "single",
+      "question": "Een plasticproducent pakt groots uit met enkele kleine recyclingprojecten in zijn reclame, maar die projecten spelen in zijn bedrijfsvoering nauwelijks een rol. Welke beperking van gedragscodes illustreert dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Contradicties binnen de code"
+        },
+        {
+          "id": "b",
+          "text": "Onkritische loyaliteit"
+        },
+        {
+          "id": "c",
+          "text": "Gebrek aan afdwingbaarheid bij professionele codes"
+        },
+        {
+          "id": "d",
+          "text": "Window-dressing"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Dit voorbeeld gaf de docent zelf: projecten die goed klinken maar niet gemeend zijn, zijn window-dressing.",
+      "optionFeedback": {
+        "a": "Er is geen tegenstrijdigheid tussen twee regels; er is een kloof tussen imago en praktijk.",
+        "b": "Dat gaat over werknemers die het belang van de werkgever boven alles plaatsen.",
+        "c": "Het gaat hier om een bedrijf en om schijn, niet om een vakvereniging."
+      },
+      "difficulty": 2,
+      "tags": [
+        "window-dressing",
+        "toepassing"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 20"
+    },
+    {
+      "id": "h02-q060",
+      "type": "single",
+      "question": "Een code schrijft voor dat je informatie van klanten vertrouwelijk behandelt, maar ook dat je altijd open en transparant communiceert. Welke beperking illustreert dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Industrienorm versus gedragscode"
+        },
+        {
+          "id": "b",
+          "text": "Afdwingbaarheid"
+        },
+        {
+          "id": "c",
+          "text": "Window-dressing"
+        },
+        {
+          "id": "d",
+          "text": "Contradicties in codes"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De docent gaf precies dit voorbeeld: vertrouwelijkheid en transparantie kunnen botsen, en de code zegt niet hoe je ze samenbrengt.",
+      "optionFeedback": {
+        "a": "Beide voorschriften zijn ethisch, niet technisch.",
+        "b": "Het probleem is niet de sanctie, maar dat de code zelf tegenstrijdige richtingen geeft.",
+        "c": "Er is geen sprake van een vals imago, wel van twee voorschriften die botsen."
+      },
+      "difficulty": 2,
+      "tags": [
+        "beperkingen",
+        "toepassing"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 20"
+    },
+    {
+      "id": "h02-q061",
+      "type": "multiple",
+      "question": "Welke argumenten noemt de dia **tegen** het idee dat ethiek in codes gegoten kan worden? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Codes zijn te duur om op te stellen"
+        },
+        {
+          "id": "b",
+          "text": "Codes zijn niet moreel bindend, al zijn ze wel goede reminders"
+        },
+        {
+          "id": "c",
+          "text": "Ethiek gaat over individueel oordeel"
+        },
+        {
+          "id": "d",
+          "text": "Contexten zijn altijd complexer dan de codes"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De drie contra-argumenten op de dia: ethiek is individueel oordeel, codes zijn niet moreel bindend (wel nuttige reminders), en contexten zijn altijd complexer dan codes.",
+      "optionFeedback": {
+        "a": "Kostprijs is geen argument dat in de les genoemd wordt."
+      },
+      "difficulty": 1,
+      "tags": [
+        "beperkingen",
+        "codificatie"
+      ],
+      "source": "Les 2, dia 20"
+    },
+    {
+      "id": "h02-q062",
+      "type": "multiple",
+      "question": "De dia stelt dat codes 'niet moreel bindend' zijn. Welke redenen noemt de docent (in de notities bij die dia) waarom codes **toch bindend** kunnen zijn? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze beschrijven morele verantwoordelijkheden die er al zijn"
+        },
+        {
+          "id": "b",
+          "text": "Ze zijn een contract tussen de beroepsgroep en de samenleving"
+        },
+        {
+          "id": "c",
+          "text": "Ze hebben altijd een wettelijk statuut"
+        },
+        {
+          "id": "d",
+          "text": "Ze zijn een contract tussen de leden van een beroepsgroep, waartoe je vrijwillig toetreedt"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Bij de dia staan drie verklaringen: een contract met de samenleving, een contract tussen collega's die vrijwillig lid worden, en de code als uitdrukking van al bestaande morele verantwoordelijkheden. Het handboek koppelt die aan Harris e.a., Davis en Pritchard.",
+      "optionFeedback": {
+        "c": "Professionele codes hebben vaak net géén wettelijk statuut."
+      },
+      "difficulty": 3,
+      "tags": [
+        "codificatie",
+        "bindend"
+      ],
+      "source": "Les 2, dia 20 (notities); Ethics ch. 2, p. 49"
+    },
+    {
+      "id": "h02-q063",
+      "type": "single",
+      "question": "Een ingenieur zegt: \"Ik doe alles wat in onze code staat, dus ik ben ethisch in orde. Nadenken over een situatie hoeft niet meer.\" Welke kritiek uit de les past hier het best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Codes zijn altijd window-dressing en dus waardeloos"
+        },
+        {
+          "id": "b",
+          "text": "Ethiek vraagt een individueel oordeel en de context is altijd complexer dan wat een code kan vatten"
+        },
+        {
+          "id": "c",
+          "text": "Codes moeten nog gedetailleerder worden zodat elk geval geregeld is"
+        },
+        {
+          "id": "d",
+          "text": "De code heeft geen wettelijk statuut en is dus irrelevant"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Codes zijn reminders, geen vervanging van persoonlijk oordeel. Ethische oordelen zijn individueel en worden telkens opnieuw gemaakt; de context is altijd complexer dan de code.",
+      "optionFeedback": {
+        "a": "De les verwerpt codes niet; ze zijn nuttige reminders. Het probleem is de idee dat een code het oordeel vervangt.",
+        "c": "Volgens de docent kan dat net niet: je kunt niet elke beslissing (zoals het wegwerpflesje) in een code gieten.",
+        "d": "Ook zonder wettelijk statuut kan een code betekenis hebben."
+      },
+      "difficulty": 3,
+      "tags": [
+        "codificatie",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 20; les 2 transcriptie"
+    },
+    {
+      "id": "h02-q064",
+      "type": "single",
+      "question": "Wat illustreert de docent met zijn eigen voorbeeld van het **plastic wegwerpflesje** dat hij tijdens de pauze kocht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat individuele keuzes ethisch irrelevant zijn"
+        },
+        {
+          "id": "b",
+          "text": "Dat elke kleine ethische keuze in een disciplinaire code moet staan"
+        },
+        {
+          "id": "c",
+          "text": "Dat bedrijven verplicht moeten worden om herbruikbare flessen te verkopen"
+        },
+        {
+          "id": "d",
+          "text": "Dat ethische oordelen individueel zijn en telkens opnieuw gemaakt worden, en dat je zulke keuzes niet zinvol in een code kunt gieten"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Een regel als 'werknemers drinken bij voorkeur niet uit wegwerpflesjes' zou niets oplossen. Ethische keuzes worden voortdurend individueel gemaakt; codes gaan daarvoor niet ver genoeg.",
+      "optionFeedback": {
+        "a": "Hij noemt het net een concrete ethische beslissing.",
+        "b": "Hij zegt net dat je daar niet aan begint: het zou niets oplossen.",
+        "c": "Het voorbeeld gaat over de grenzen van codes, niet over een wetsvoorstel."
+      },
+      "difficulty": 2,
+      "tags": [
+        "codificatie"
+      ],
+      "source": "Les 2 transcriptie"
+    },
+    {
+      "id": "h02-q065",
+      "type": "single",
+      "question": "Wat is volgens het handboek het verschil tussen **onkritische** en **kritische loyaliteit**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Onkritisch: het belang van de werkgever, zoals die het zelf definieert, boven alles plaatsen; kritisch: dat belang respecteren voor zover het kan binnen je persoonlijke en professionele ethiek"
+        },
+        {
+          "id": "b",
+          "text": "Onkritisch: trouw aan de vakvereniging; kritisch: trouw aan het bedrijf"
+        },
+        {
+          "id": "c",
+          "text": "Onkritisch: nooit kritiek geven; kritisch: altijd tegen de werkgever ingaan"
+        },
+        {
+          "id": "d",
+          "text": "Er is geen verschil; beide zijn synoniemen"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "Harris, Pritchard en Rabins definiëren onkritische loyaliteit als het belang van de werkgever boven alles plaatsen, en kritische loyaliteit als dat belang respecteren binnen de grenzen van je persoonlijke en professionele ethiek.",
+      "optionFeedback": {
+        "b": "Beide begrippen gaan over loyaliteit tegenover de werkgever.",
+        "c": "Kritische loyaliteit betekent niet altijd tegengaan, maar het belang van de werkgever afwegen binnen ethische grenzen.",
+        "d": "Het handboek definieert ze uitdrukkelijk verschillend."
+      },
+      "difficulty": 2,
+      "tags": [
+        "loyaliteit",
+        "beperkingen"
+      ],
+      "source": "Ethics ch. 2, p. 47; Les 2, dia 20"
+    },
+    {
+      "id": "h02-q066",
+      "type": "single",
+      "question": "De ingenieurs van het BART-project (1972) uitten intern zorgen over de veiligheid en stapten daarna naar het bestuur. Wanneer kun je hun gedrag volgens het handboek toch **loyaal** noemen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als je uitgaat van onkritische loyaliteit"
+        },
+        {
+          "id": "b",
+          "text": "Enkel als ze eerst naar de pers waren gestapt"
+        },
+        {
+          "id": "c",
+          "text": "Als je uitgaat van kritische loyaliteit: zwijgen over technische problemen was niet in het werkelijke belang van de organisatie"
+        },
+        {
+          "id": "d",
+          "text": "Nooit, want elke kritiek op de werkgever is disloyaal"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Onder onkritische loyaliteit waren de BART-ingenieurs disloyaal. Maar je kunt argumenteren dat ze net het werkelijke belang van de organisatie dienden; dat sluit aan bij kritische loyaliteit.",
+      "optionFeedback": {
+        "a": "Onder onkritische loyaliteit waren ze net disloyaal, omdat ze ingingen tegen wat de werkgever als zijn belang zag.",
+        "b": "Naar de pers stappen maakt gedrag niet loyaler.",
+        "d": "Het handboek stelt dat die interpretatie van loyaliteit misleidend kan zijn."
+      },
+      "difficulty": 3,
+      "tags": [
+        "loyaliteit",
+        "casus"
+      ],
+      "source": "Ethics ch. 2, p. 32-33, 47"
+    },
+    {
+      "id": "h02-q067",
+      "type": "truefalse",
+      "question": "Volgens het handboek zijn de argumenten dat ethiek niet te codificeren is vooral gericht tegen **disciplinaire** codes en minder overtuigend tegen adviserende en aspirational codes.",
+      "correct": [
+        true
+      ],
+      "explanation": "Disciplinaire codes zijn strikt voorschrijvend en worden afgedwongen, wat weinig ruimte laat voor interpretatie en eigen oordeel. Een adviserende code laat de morele autonomie van de professional intact.",
+      "difficulty": 3,
+      "tags": [
+        "codificatie",
+        "types codes"
+      ],
+      "source": "Ethics ch. 2, p. 48-50"
+    },
+    {
+      "id": "h02-q068",
+      "type": "multiple",
+      "question": "Welke uitspraken over **Volkswagen Dieselgate** kloppen volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De software verminderde de uitstoot vooral tijdens het gewone rijden op de weg"
+        },
+        {
+          "id": "b",
+          "text": "VW wilde geen dure katalysatoren met AdBlue installeren"
+        },
+        {
+          "id": "c",
+          "text": "De motorsoftware herkende testcondities en verminderde enkel dan de NOx-uitstoot"
+        },
+        {
+          "id": "d",
+          "text": "VW had geen echte gedragscode, enkel het doel de meest succesvolle, fascinerende en duurzame autobouwer te worden tegen 2018"
+        },
+        {
+          "id": "e",
+          "text": "Het ging om ongeveer 11 miljoen wagens tussen 2009 en 2015"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "VW had enkel een ambitieuze doelstelling, geen code. Om dure AdBlue-katalysatoren te vermijden, herkende de software testcondities en verlaagde dan de uitstoot (2009-2015, 11 miljoen wagens).",
+      "optionFeedback": {
+        "a": "Het omgekeerde: enkel op de testbank werd de uitstoot verminderd; op de weg lag die veel hoger."
+      },
+      "difficulty": 1,
+      "tags": [
+        "volkswagen",
+        "casus"
+      ],
+      "source": "Les 2, dia 21-22"
+    },
+    {
+      "id": "h02-q069",
+      "type": "multiple",
+      "question": "Welke **gevolgen** had Dieselgate volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een snellere inzet op elektrificatie"
+        },
+        {
+          "id": "b",
+          "text": "Miljardenboetes"
+        },
+        {
+          "id": "c",
+          "text": "Een sterke beursval, zo'n 25 miljard waardeverlies"
+        },
+        {
+          "id": "d",
+          "text": "De oprichting van een Sustainability Council in 2016"
+        },
+        {
+          "id": "e",
+          "text": "De afschaffing van emissietests in de VS"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Dieselgate leidde tot miljardenboetes, 25 miljard waardeverlies, bewustzijn van de noodzaak van echte ethische codes, de Sustainability Council (2016) en een snellere overstap naar elektrische wagens.",
+      "optionFeedback": {
+        "e": "Dat was geen gevolg; de fraude werd net aan het licht gebracht door metingen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "volkswagen",
+        "casus"
+      ],
+      "source": "Les 2, dia 22"
+    },
+    {
+      "id": "h02-q070",
+      "type": "single",
+      "question": "Wat wil de docent vooral duidelijk maken met de Dieselgate-casus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat software-ingenieurs nooit verantwoordelijk zijn voor motorbeheer"
+        },
+        {
+          "id": "b",
+          "text": "Dat window-dressing een effectieve strategie op lange termijn is"
+        },
+        {
+          "id": "c",
+          "text": "Dat industrienormen overbodig zijn"
+        },
+        {
+          "id": "d",
+          "text": "Dat ethiek geen luxe is: zonder echte ethische codes kan technisch knap werk ethisch rampzalig zijn"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "De ingenieurs hadden technisch slim gewerkt, maar ethisch was het een ramp. De casus toont waarom codes, niet louter als window-dressing, toch belangrijk zijn.",
+      "optionFeedback": {
+        "a": "De software werd net door ingenieurs ontwikkeld; de vraag naar hun verantwoordelijkheid is reëel.",
+        "b": "De casus toont het tegendeel: de schade was enorm.",
+        "c": "De casus gaat over het omzeilen van normen, wat ze net belangrijk maakt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "volkswagen",
+        "casus"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 22"
+    },
+    {
+      "id": "h02-q071",
+      "type": "truefalse",
+      "question": "Volkswagen had vóór Dieselgate een uitgebreide gedragscode, maar die werd simpelweg niet gevolgd.",
+      "correct": [
+        false
+      ],
+      "explanation": "Volgens de dia had VW geen mission statement of code of conduct, enkel de doelstelling 'the most successful, fascinating and sustainable automaker in the world by 2018'.",
+      "difficulty": 1,
+      "tags": [
+        "volkswagen"
+      ],
+      "source": "Les 2, dia 21"
+    },
+    {
+      "id": "h02-q072",
+      "type": "single",
+      "question": "Dieselgate gebeurde in een bedrijf dat zei 'the most sustainable automaker' te willen worden. Welk begrip uit de les verbindt die ambitie met de fraude het best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Window-dressing: een duurzaam imago dat niet overeenkomt met het werkelijke handelen"
+        },
+        {
+          "id": "b",
+          "text": "De adviserende functie van een code"
+        },
+        {
+          "id": "c",
+          "text": "Industrienorm"
+        },
+        {
+          "id": "d",
+          "text": "Kritische loyaliteit van de ingenieurs"
+        }
+      ],
+      "correct": [
+        "a"
+      ],
+      "explanation": "De docent gaf Dieselgate als voorbeeld van window-dressing: je voordoen als milieubewust terwijl dat in werkelijkheid geen prioriteit is.",
+      "optionFeedback": {
+        "b": "Er was geen code die bij oordelen hielp.",
+        "c": "De normen werden net omzeild; het begrip verklaart de kloof tussen imago en praktijk niet.",
+        "d": "Kritische loyaliteit zou betekend hebben dat ingenieurs de fraude weigerden of aankaartten."
+      },
+      "difficulty": 2,
+      "tags": [
+        "volkswagen",
+        "window-dressing"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 20-22"
+    },
+    {
+      "id": "h02-q073",
+      "type": "multiple",
+      "question": "Met welke zaken kan het volgen van een gedragscode volgens de les in **spanning** komen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De belangen van de werkgever"
+        },
+        {
+          "id": "b",
+          "text": "De technische specificaties van de industrienorm"
+        },
+        {
+          "id": "c",
+          "text": "De plicht tot confidentialiteit"
+        },
+        {
+          "id": "d",
+          "text": "De vrijheid van spreken, wettelijke bepalingen, professionele verplichtingen en het maatschappelijk belang om toch te spreken"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "De dia 'Kunnen gedragscodes gevolgd worden?' noemt het conflict met de belangen van de werkgever en confidentialiteit, tegenover vrijheid van spreken, wettelijke bepalingen, professionele plicht en maatschappelijk belang.",
+      "optionFeedback": {
+        "b": "Gedragscodes vragen net om industrienormen te volgen; dat is geen spanning die de dia noemt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "naleving",
+        "klokkenluiden"
+      ],
+      "source": "Les 2, dia 23; les 3 transcriptie"
+    },
+    {
+      "id": "h02-q074",
+      "type": "single",
+      "question": "Waarom is **vrijheid van spreken** voor een werknemer volgens de docent in de praktijk minder vanzelfsprekend dan in theorie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat vrijheid van spreken wettelijk niet bestaat voor werknemers"
+        },
+        {
+          "id": "b",
+          "text": "Omdat er in organisaties machtsverhoudingen zijn, waardoor niet iedereen even vrij kan spreken zonder gevolgen"
+        },
+        {
+          "id": "c",
+          "text": "Omdat werknemers nooit iets weten wat het publiek aanbelangt"
+        },
+        {
+          "id": "d",
+          "text": "Omdat gedragscodes kritiek altijd verbieden"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De docent illustreerde dat wie iets aankaart vaak herkend wordt en daar gevolgen van kan dragen. Daarom zijn anonieme kanalen belangrijk.",
+      "optionFeedback": {
+        "a": "Ze bestaat wel, maar moet afgewogen worden tegen confidentialiteit en wordt beperkt door machtsverhoudingen.",
+        "c": "Klokkenluiders weten net vaak iets wat het publiek aanbelangt.",
+        "d": "Codes moedigen soms net aan om risico's te melden."
+      },
+      "difficulty": 2,
+      "tags": [
+        "naleving",
+        "klokkenluiden"
+      ],
+      "source": "Les 3 transcriptie"
+    },
+    {
+      "id": "h02-q075",
+      "type": "multiple",
+      "question": "Waarom zijn **professionele** codes volgens de les moeilijk af te dwingen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze hebben vaak geen wettelijk statuut"
+        },
+        {
+          "id": "b",
+          "text": "Ze worden altijd door externe auditors gecontroleerd"
+        },
+        {
+          "id": "c",
+          "text": "Vakverenigingen hebben weinig middelen om ze af te dwingen"
+        },
+        {
+          "id": "d",
+          "text": "Lidmaatschap van de vakvereniging is geen verplichting"
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Professionele codes hebben vaak geen wettelijk statuut, vakverenigingen hebben weinig drukkingsmiddelen en lidmaatschap is vrijwillig. Een uitzondering zijn beschermde beroepen zoals artsen (Orde) of advocaten (balie).",
+      "optionFeedback": {
+        "b": "Externe audits zijn net een mogelijkheid bij corporate codes."
+      },
+      "difficulty": 1,
+      "tags": [
+        "afdwingbaarheid",
+        "professionele codes"
+      ],
+      "source": "Les 2, dia 24"
+    },
+    {
+      "id": "h02-q076",
+      "type": "multiple",
+      "question": "Welke uitspraken over het afdwingen van **corporate** codes kloppen? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bedrijven hebben veel meer sanctiemogelijkheden, tot ontslag toe"
+        },
+        {
+          "id": "b",
+          "text": "Externe audits zijn mogelijk"
+        },
+        {
+          "id": "c",
+          "text": "Corporate codes hebben altijd een wettelijk statuut"
+        },
+        {
+          "id": "d",
+          "text": "Ook publieke opinie, markt en consumenten oefenen druk uit"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Een bedrijf heeft drukkingsmiddelen zoals loon en contract en kan externe audits laten uitvoeren. Daarnaast spelen publieke opinie, markt en consument een rol.",
+      "optionFeedback": {
+        "c": "Ook corporate codes hebben meestal geen wettelijk statuut; hun afdwingbaarheid komt uit contract en loon."
+      },
+      "difficulty": 2,
+      "tags": [
+        "afdwingbaarheid",
+        "corporate codes"
+      ],
+      "source": "Les 2, dia 24; les 3 transcriptie"
+    },
+    {
+      "id": "h02-q077",
+      "type": "single",
+      "question": "Wat vindt de docent van de sancties in de **enforcement procedures** van de ACM (bv. een waarschuwingsbrief, uitsluiting van conferenties, royement)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze maken het onmogelijk om nog als software-ingenieur te werken"
+        },
+        {
+          "id": "b",
+          "text": "Het zijn eerder zachte middelen, al kunnen ze symbolisch wel belangrijk zijn"
+        },
+        {
+          "id": "c",
+          "text": "Ze zijn identiek aan de sancties die een bedrijf kan opleggen"
+        },
+        {
+          "id": "d",
+          "text": "Het zijn zware straffen die vergelijkbaar zijn met een gevangenisstraf"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "De docent noemt de ACM-sancties heel zacht: wie zich echt niet aan de code wil houden, ligt er weinig van wakker. Toch kunnen ze in de symbolische orde belangrijk zijn.",
+      "optionFeedback": {
+        "a": "Lidmaatschap is niet vereist om het beroep uit te oefenen.",
+        "c": "Een bedrijf kan veel harder optreden, tot ontslag toe.",
+        "d": "De docent was er naar eigen zeggen 'niet erg onder de indruk' van."
+      },
+      "difficulty": 2,
+      "tags": [
+        "afdwingbaarheid",
+        "ACM"
+      ],
+      "source": "Les 2, dia 25; les 3 transcriptie"
+    },
+    {
+      "id": "h02-q078",
+      "type": "single",
+      "question": "Een ingenieur wordt uit een vrijwillige vakvereniging gezet omdat hij de code schond, maar kan gewoon verder werken bij zijn werkgever. Wat illustreert dit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dat professionele codes een wettelijk statuut hebben"
+        },
+        {
+          "id": "b",
+          "text": "Dat corporate codes overbodig zijn"
+        },
+        {
+          "id": "c",
+          "text": "Dat professionele codes weinig afdwingbaar zijn, omdat lidmaatschap niet vereist is om het beroep uit te oefenen"
+        },
+        {
+          "id": "d",
+          "text": "Dat de ingenieur geen morele verantwoordelijkheid had"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Het zwaarste middel van een vakvereniging is meestal uitsluiting. Omdat lidmaatschap meestal vrijwillig is, heeft dat weinig gevolg. Anders is het bij beroepen met verplichte inschrijving.",
+      "optionFeedback": {
+        "a": "Had de code een wettelijk statuut of was registratie verplicht, dan zou hij niet zomaar verder kunnen werken.",
+        "b": "Integendeel: het bedrijf heeft net meer middelen om gedrag af te dwingen.",
+        "d": "De zwakke sanctie zegt niets over zijn morele verantwoordelijkheid."
+      },
+      "difficulty": 3,
+      "tags": [
+        "afdwingbaarheid",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 24; Ethics ch. 2, p. 52"
+    },
+    {
+      "id": "h02-q079",
+      "type": "single",
+      "question": "Wat is volgens het handboek een voordeel van **externe audits** van corporate codes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze maken klokkenluiders overbodig"
+        },
+        {
+          "id": "b",
+          "text": "Ze verhinderen dat de code naar believen wordt geïnterpreteerd, bv. streng voor de werkvloer en mild voor de top"
+        },
+        {
+          "id": "c",
+          "text": "Ze maken de code wettelijk bindend"
+        },
+        {
+          "id": "d",
+          "text": "Ze vervangen de nood aan een gedragscode"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Zonder externe audit kan een code naar believen worden geïnterpreteerd en afgedwongen. Een audit verhoogt ook de geloofwaardigheid en het imago van het bedrijf.",
+      "optionFeedback": {
+        "a": "Dat beweert het handboek niet.",
+        "c": "Een audit verandert niets aan het wettelijk statuut.",
+        "d": "Een audit toetst het bedrijf net aan zijn code."
+      },
+      "difficulty": 3,
+      "tags": [
+        "afdwingbaarheid",
+        "corporate codes"
+      ],
+      "source": "Ethics ch. 2, p. 53"
+    },
+    {
+      "id": "h02-q080",
+      "type": "truefalse",
+      "question": "Ook consumenten dragen volgens de docent verantwoordelijkheid voor het ethisch gedrag van bedrijven, omdat bedrijven de markt volgen.",
+      "correct": [
+        true
+      ],
+      "explanation": "De dia noemt 'verantwoordelijkheid van de consument'. Als consumenten massaal duurzame producten of beleggingen kiezen, passen bedrijven zich aan.",
+      "difficulty": 1,
+      "tags": [
+        "afdwingbaarheid"
+      ],
+      "source": "Les 2, dia 24; les 3 transcriptie"
+    },
+    {
+      "id": "h02-q081",
+      "type": "multiple",
+      "question": "Welke vragen laat de docent op het einde van les 2 open als vervolg? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wat met de individuele verantwoordelijkheid en ethische beslissingen?"
+        },
+        {
+          "id": "b",
+          "text": "Hoe gaat dat samen met wat zin en motivatie geeft aan werk en leven?"
+        },
+        {
+          "id": "c",
+          "text": "Hoe en door wie wordt bepaald wat goed is?"
+        },
+        {
+          "id": "d",
+          "text": "Hoe gaat dat samen met de eigen levensbeschouwing, waaronder religie?"
+        },
+        {
+          "id": "e",
+          "text": "Hoe kunnen codes volledig de wet vervangen?"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De vervolgdia stelt vier vragen: wie bepaalt wat goed is, wat met individuele verantwoordelijkheid, hoe past de levensbeschouwing erin, en hoe hangt dit samen met zin en motivatie. Daarmee begint les 3 over ethische theorieën.",
+      "optionFeedback": {
+        "e": "Dat is geen vraag op de vervolgdia; codes vullen de wet aan."
+      },
+      "difficulty": 2,
+      "tags": [
+        "overgang",
+        "gedragscodes"
+      ],
+      "source": "Les 2, dia 26"
+    },
+    {
+      "id": "h02-q082",
+      "type": "single",
+      "question": "Waarom volstaan gedragscodes volgens de docent niet om een casus zoals OpenAI en de verdachte ChatGPT-gebruiker (Tumbler Ridge) op te lossen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat privacy wettelijk altijd voorrang heeft op veiligheid"
+        },
+        {
+          "id": "b",
+          "text": "Omdat OpenAI geen gedragscode heeft"
+        },
+        {
+          "id": "c",
+          "text": "Omdat waarden als privacy en veiligheid botsen en een code niet zegt hoe je ze afweegt; daarvoor is reflectie over wat goed is nodig"
+        },
+        {
+          "id": "d",
+          "text": "Omdat AI-bedrijven niet onder professionele codes vallen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Niet alles kan in een code gegoten worden. Bij botsende waarden zoals privacy en publieke veiligheid heb je reflectie nodig over wat goed is, over persoonlijke verantwoordelijkheid en over levensbeschouwing.",
+      "optionFeedback": {
+        "a": "De docent stelt het net als een open afweging voor.",
+        "b": "Dat is niet het argument; ook met een code blijft de afweging open.",
+        "d": "Dat is niet de reden die hij geeft."
+      },
+      "difficulty": 3,
+      "tags": [
+        "overgang",
+        "codificatie"
+      ],
+      "source": "Les 3 transcriptie"
+    },
+    {
+      "id": "h02-q083",
+      "type": "truefalse",
+      "question": "Een gedragscode volgen en alle wettelijke regels respecteren betekent dat je als professional geen eigen ethisch oordeel meer moet vellen.",
+      "correct": [
+        false
+      ],
+      "explanation": "De docent vraagt net of je 'goed bezig' bent als je alle codes volgt, en antwoordt dat het individu verantwoordelijk blijft. Contexten zijn complexer dan codes, dus eigen oordeel blijft nodig.",
+      "difficulty": 2,
+      "tags": [
+        "codificatie",
+        "overgang"
+      ],
+      "source": "Les 2, dia 20, 26; les 3 transcriptie"
+    },
+    {
+      "id": "h02-q084",
+      "type": "single",
+      "question": "Waarom is een gedragscode volgens het handboek een vorm van **zelfregulering**, en welk risico brengt dat mee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elke werknemer schrijft zijn eigen code; het risico is willekeur"
+        },
+        {
+          "id": "b",
+          "text": "De overheid stelt de code op; het risico is bureaucratie"
+        },
+        {
+          "id": "c",
+          "text": "De organisatie stelt zelf haar regels op; het risico is dat de code vooral uit eigenbelang wordt opgesteld, bv. voor het imago of om overheidsregels te vermijden"
+        },
+        {
+          "id": "d",
+          "text": "De code wordt door klanten opgesteld; het risico is dat ze te streng is"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Codes zijn zelfregulering. Ze kunnen uit eigenbelang ontstaan: om het imago te verbeteren, overheidsregulering te vermijden of kritiek de mond te snoeren. Stakeholders betrekken bij het opstellen helpt om eenzijdigheid te vermijden.",
+      "optionFeedback": {
+        "a": "Codes worden door de organisatie opgesteld, niet door elke werknemer afzonderlijk.",
+        "b": "Gedragscodes worden net door de organisatie zelf opgesteld.",
+        "d": "Klanten stellen de code niet op."
+      },
+      "difficulty": 2,
+      "tags": [
+        "beperkingen",
+        "window-dressing"
+      ],
+      "source": "Ethics ch. 2, p. 44"
+    },
+    {
+      "id": "h02-q085",
+      "type": "multiple",
+      "question": "Een bedrijf twijfelt of zijn gedragscode meer is dan window-dressing. Welke signalen wijzen er volgens de les en het handboek op dat de code **wel** gemeend is? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De code bevat zo algemeen mogelijke formuleringen"
+        },
+        {
+          "id": "b",
+          "text": "Werknemers kennen de code en ze wordt intern gebruikt, niet alleen in externe communicatie"
+        },
+        {
+          "id": "c",
+          "text": "Er worden structurele maatregelen genomen, zoals een raad die toezicht houdt op duurzaamheid"
+        },
+        {
+          "id": "d",
+          "text": "Het bedrijf laat zich extern auditen op zijn code"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Bij window-dressing is de code vaak onbekend bij de medewerkers maar wel gebruikt naar buiten. Externe audits en concrete structurele stappen, zoals VW's Sustainability Council na Dieselgate, wijzen op meer echt engagement.",
+      "optionFeedback": {
+        "a": "Vage, algemene formuleringen verhogen net het risico op window-dressing."
+      },
+      "difficulty": 3,
+      "tags": [
+        "window-dressing",
+        "toepassing"
+      ],
+      "source": "Ethics ch. 2, p. 44, 53; Les 2, dia 22"
+    },
+    {
+      "id": "h02-q086",
+      "type": "single",
+      "question": "Wat is volgens de les het belangrijkste verschil tussen een **professionele** en een **corporate** code?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een corporate code is ouder dan een professionele code"
+        },
+        {
+          "id": "b",
+          "text": "Wie de code opstelt: een vakvereniging van professionals over bedrijven heen, of een bedrijf voor zijn eigen werknemers"
+        },
+        {
+          "id": "c",
+          "text": "Een professionele code is altijd adviserend, een corporate code altijd aspirational"
+        },
+        {
+          "id": "d",
+          "text": "Een professionele code gaat over technische normen, een corporate code over ethiek"
+        }
+      ],
+      "correct": [
+        "b"
+      ],
+      "explanation": "Het onderscheid gaat over de organisatie die de code opstelt: een vakvereniging (bv. ACM) of een bedrijf (bv. Volkswagen).",
+      "optionFeedback": {
+        "a": "Het omgekeerde: professionele codes zijn ouder (vanaf 1771 in Engeland); corporate codes dateren vooral van na de jaren 1960.",
+        "c": "Het type staat los van wie de code opstelt.",
+        "d": "Beide zijn gedragscodes over ethisch handelen."
+      },
+      "difficulty": 1,
+      "tags": [
+        "professionele codes",
+        "corporate codes"
+      ],
+      "source": "Les 2, dia 5; Ethics ch. 2, p. 34"
+    },
+    {
+      "id": "h02-q087",
+      "type": "truefalse",
+      "question": "Volgens de docent zijn ethische beslissingen altijd contextueel en komen ze tot stand in gesprek en dialoog, waarbij verschillende meningen bestaan.",
+      "correct": [
+        true
+      ],
+      "explanation": "Bij de ACM-verantwoordelijkheid om beoordelingen te geven en te aanvaarden benadrukte hij: je kunt alle regels van de wereld maken, maar in een concreet geval moet je toch in dialoog beslissen.",
+      "difficulty": 1,
+      "tags": [
+        "organisatiecultuur",
+        "codificatie"
+      ],
+      "source": "Les 2 transcriptie"
+    },
+    {
+      "id": "h02-q088",
+      "type": "single",
+      "question": "Wat betekent volgens het handboek de **heteronomie**-kritiek op het volgen van gedragscodes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Codes beschermen klokkenluiders onvoldoende"
+        },
+        {
+          "id": "b",
+          "text": "Codes zijn te verschillend tussen landen om toe te passen"
+        },
+        {
+          "id": "c",
+          "text": "Wie een code volgt uit angst voor sancties, handelt vanuit motieven die van buitenaf komen, terwijl moreel handelen autonomie vraagt"
+        },
+        {
+          "id": "d",
+          "text": "Codes zijn te vaag om concreet gedrag te sturen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Met Kant: wie een code blind volgt uit angst voor sancties, handelt heteronoom. Volgens het handboek treft dat vooral disciplinaire codes; een adviserende code laat de morele autonomie intact.",
+      "optionFeedback": {
+        "a": "Dat gaat over de leefbaarheid van codes, niet over heteronomie.",
+        "b": "Dat is een ander bezwaar, over internationale codes.",
+        "d": "Dat is de kritiek van vaagheid, niet die van heteronomie."
+      },
+      "difficulty": 3,
+      "tags": [
+        "codificatie",
+        "types codes"
+      ],
+      "source": "Ethics ch. 2, p. 48-49"
+    },
+    {
+      "id": "h02-q089",
+      "type": "multiple",
+      "question": "Welke uitspraken over de **ACM-code als contract** kloppen volgens de les? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ze is een arbeidscontract tussen de ACM en de werkgevers van haar leden"
+        },
+        {
+          "id": "b",
+          "text": "Ze is niet van buitenaf, bv. door de overheid, opgelegd"
+        },
+        {
+          "id": "c",
+          "text": "Ze is tegelijk bedoeld als publiek statement naar de samenleving"
+        },
+        {
+          "id": "d",
+          "text": "Ze is een afspraak tussen de professionals onderling"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De docent benadrukt dat de ACM-code niet opgelegd wordt maar een contract 'among ourselves' is, en tegelijk een 'public statement' naar de bredere samenleving.",
+      "optionFeedback": {
+        "a": "Het is geen arbeidscontract; het gaat om een afspraak tussen professionals onderling."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ACM",
+        "bindend"
+      ],
+      "source": "Les 2, dia 11; les 2 transcriptie"
+    },
+    {
+      "id": "h02-q090",
+      "type": "single",
+      "question": "Welke situatie is het duidelijkste voorbeeld van een spanning tussen **confidentialiteit** en **maatschappelijk belang**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een ingenieur kiest voor een duurzamer materiaal binnen het budget"
+        },
+        {
+          "id": "b",
+          "text": "Een ingenieur twijfelt tussen twee even goede leveranciers"
+        },
+        {
+          "id": "c",
+          "text": "Een ingenieur volgt een cursus om bij te leren"
+        },
+        {
+          "id": "d",
+          "text": "Een ingenieur weet dat zijn bedrijf de omgeving vervuilt, maar zijn contract verplicht hem tot geheimhouding"
+        }
+      ],
+      "correct": [
+        "d"
+      ],
+      "explanation": "Klokkenluiders zeggen vaak dat het maatschappelijk belang zo groot werd dat ze niet langer konden zwijgen. Dat botst met de confidentialiteitsplicht en de loyaliteit tegenover de werkgever.",
+      "optionFeedback": {
+        "a": "Er is geen conflict met geheimhouding.",
+        "b": "Daar is geen sprake van geheimhouding versus publiek belang.",
+        "c": "Dat gaat over competentie, niet over confidentialiteit."
+      },
+      "difficulty": 2,
+      "tags": [
+        "naleving",
+        "klokkenluiden",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 23; les 3 transcriptie"
+    },
+    {
+      "id": "h02-q091",
+      "type": "single",
+      "question": "Waarom vindt de docent het opmerkelijk dat technische vakverenigingen zoals de ACM zelf ethische codes schrijven?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omdat de ACM vooral uit juristen bestaat"
+        },
+        {
+          "id": "b",
+          "text": "Omdat de overheid hen daartoe verplicht"
+        },
+        {
+          "id": "c",
+          "text": "Omdat het geen filosofen of ethici zijn, maar mensen uit het vak die zelf erkennen dat hun werk een enorme ethische impact heeft"
+        },
+        {
+          "id": "d",
+          "text": "Omdat ethiek volgens hem niet thuishoort in technische beroepen"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "De docent onderstreept dat de oproep tot ethische reflectie uit het vak zelf komt: 'de wereldverbeteraars zitten nu in de technische faculteiten'.",
+      "optionFeedback": {
+        "a": "De ACM bestaat uit computing professionals.",
+        "b": "De code is niet opgelegd; dat maakt het net opmerkelijk.",
+        "d": "Hij vindt het net een belangrijke en positieve evolutie."
+      },
+      "difficulty": 2,
+      "tags": [
+        "ACM"
+      ],
+      "source": "Les 2 transcriptie"
+    },
+    {
+      "id": "h02-q092",
+      "type": "truefalse",
+      "question": "Volgens de les zijn gedragscodes vandaag minder belangrijk binnen bedrijven en vakverenigingen dan twintig jaar geleden.",
+      "correct": [
+        false
+      ],
+      "explanation": "De docent zegt het omgekeerde: gedragscodes worden steeds belangrijker en er wordt veel meer verwacht van ingenieurs dan vroeger.",
+      "difficulty": 1,
+      "tags": [
+        "gedragscodes"
+      ],
+      "source": "Les 2 transcriptie"
+    },
+    {
+      "id": "h02-q093",
+      "type": "single",
+      "question": "Een bedrijfscode bevat de zin: \"Wie zich niet aan deze code houdt, kan worden ontslagen.\" Een vakvereniging kan bij een inbreuk hoogstens het lidmaatschap intrekken. Wat verklaart dit verschil in afdwingbaarheid het best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vakverenigingen zijn niet geïnteresseerd in ethiek"
+        },
+        {
+          "id": "b",
+          "text": "Corporate codes hebben altijd een wettelijk statuut, professionele codes nooit"
+        },
+        {
+          "id": "c",
+          "text": "Een bedrijf beïnvloedt de dagelijkse praktijk van de ingenieur veel sterker, onder meer via contract en loon"
+        },
+        {
+          "id": "d",
+          "text": "Ingenieurs zijn verplicht lid van hun vakvereniging"
+        }
+      ],
+      "correct": [
+        "c"
+      ],
+      "explanation": "Bedrijven hebben veel meer middelen om gedrag te stimuleren of te ontmoedigen, tot ontslag toe. Het zwaarste middel van een vakvereniging is meestal het lidmaatschap intrekken.",
+      "optionFeedback": {
+        "a": "Vakverenigingen schrijven net uitgebreide codes; ze missen vooral drukkingsmiddelen.",
+        "b": "Ook corporate codes hebben meestal geen wettelijk statuut.",
+        "d": "Lidmaatschap is meestal vrijwillig, wat de afdwingbaarheid net beperkt."
+      },
+      "difficulty": 2,
+      "tags": [
+        "afdwingbaarheid",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 24; Ethics ch. 2, p. 52-53"
+    },
+    {
+      "id": "h02-q094",
+      "type": "multiple",
+      "question": "Een bedrijfscode bevat de volgende zinnen. Welke zinnen hebben vooral een **disciplinaire** functie? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"Medewerkers die een vermoeden van omkoping niet melden, riskeren een sanctie tot en met ontslag.\""
+        },
+        {
+          "id": "b",
+          "text": "\"Elke inbreuk op de regels rond vertrouwelijke klantgegevens wordt onderzocht door de compliance-afdeling en kan tot ontslag leiden.\""
+        },
+        {
+          "id": "c",
+          "text": "\"Wij willen bijdragen aan een duurzamere wereld.\""
+        },
+        {
+          "id": "d",
+          "text": "\"In bijlage vind je tien uitgewerkte casussen die tonen hoe je klantbelang en veiligheid kunt afwegen.\""
+        }
+      ],
+      "correct": [
+        "a",
+        "b"
+      ],
+      "explanation": "Disciplinaire elementen omschrijven verplicht gedrag en koppelen er gevolgen aan. Eén code kan aspirational, adviserende en disciplinaire elementen combineren; je kijkt naar de functie van elke passage.",
+      "optionFeedback": {
+        "c": "Dit is een streefdoel zonder concrete verplichting: aspirational.",
+        "d": "Casussen die helpen oordelen zijn typisch adviserend."
+      },
+      "difficulty": 3,
+      "tags": [
+        "types codes",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 5; les 2 transcriptie"
+    },
+    {
+      "id": "h02-q095",
+      "type": "multiple",
+      "question": "Welke uitspraken over de Stint-casus zijn juist? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De verantwoordelijke minister erkende dat haar diensten hadden moeten doorvragen over de conformiteit"
+        },
+        {
+          "id": "b",
+          "text": "De makers wisten dat hun product niet volledig in orde was"
+        },
+        {
+          "id": "c",
+          "text": "De makers kregen geen straf voor het ontwerp, maar voelden zich wel moreel verantwoordelijk"
+        },
+        {
+          "id": "d",
+          "text": "Het bedrijf bestaat niet meer en het ontwerp werd volledig van de markt gehaald"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "De casus toont dat verantwoordelijkheid op meerdere niveaus ligt: de makers (moreel, en wettelijk voor de valsheid in geschrifte), maar ook de overheid die niet doorvroeg. Het bedrijf herstartte als BSO-bus.",
+      "optionFeedback": {
+        "d": "Het oude bedrijf ging failliet, maar dezelfde mensen startten opnieuw onder de naam BSO-bus, met aanpassingen."
+      },
+      "difficulty": 3,
+      "tags": [
+        "stint",
+        "verantwoordelijkheid"
+      ],
+      "source": "Les 2 transcriptie; Les 2, dia 3"
+    },
+    {
+      "id": "h02-q096",
+      "type": "multiple",
+      "question": "Welke uitspraken passen bij de **shareholder-visie**? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Als de samenleving iets belangrijk vindt, moet ze dat via politiek en wetten vastleggen"
+        },
+        {
+          "id": "b",
+          "text": "Binnen de wettelijke regels mag een bedrijf zich richten op winst voor de aandeelhouders"
+        },
+        {
+          "id": "c",
+          "text": "Ethiek is de persoonlijke verantwoordelijkheid van elke werknemer, los van wat de wet vraagt"
+        },
+        {
+          "id": "d",
+          "text": "Een bedrijf moet altijd verder gaan dan de wet om het algemeen belang te dienen"
+        },
+        {
+          "id": "e",
+          "text": "Een bedrijf hoort niet zelf te bepalen wat maatschappelijk belangrijk is; dat zou paternalistisch zijn"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "De shareholder-visie legt de verantwoordelijkheid voor waarden bij de samenleving en de wetgever. Het bedrijf maakt winst binnen die regels.",
+      "optionFeedback": {
+        "c": "Dit sluit eerder aan bij de ACM-brief, die het tegendeel van de zuivere shareholder-visie verwoordt.",
+        "d": "Dat is net de visie van maatschappelijk verantwoord ondernemen die de shareholder-visie afwijst."
+      },
+      "difficulty": 3,
+      "tags": [
+        "shareholder-visie",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 7; les 2 transcriptie"
+    },
+    {
+      "id": "h02-q097",
+      "type": "multiple",
+      "question": "In welke situaties wordt ethisch gedrag van bedrijven afgedwongen via **markt, publieke opinie of consumenten** in plaats van via formele sancties? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Een werknemer wordt ontslagen omdat hij de interne code schond"
+        },
+        {
+          "id": "b",
+          "text": "Beleggers kiezen bewust voor duurzame fondsen, waardoor banken die meer aanbieden"
+        },
+        {
+          "id": "c",
+          "text": "Een milieuorganisatie mobiliseert het publiek tegen een bedrijfsbeslissing, waarna het bedrijf terugkrabbelt"
+        },
+        {
+          "id": "d",
+          "text": "Klanten kopen massaal geen kleding meer van een merk dat kinderarbeid toelaat"
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "De dia noemt het belang van publieke opinie en markt, en de verantwoordelijkheid van samenleving en consument. Het handboek geeft het voorbeeld van Shell en de Brent Spar, waar publieke druk een beslissing omkeerde.",
+      "optionFeedback": {
+        "a": "Dat is een formele sanctie van het bedrijf zelf, geen druk van markt of publiek."
+      },
+      "difficulty": 3,
+      "tags": [
+        "afdwingbaarheid",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 24; Ethics ch. 2, p. 53"
+    },
+    {
+      "id": "h02-q098",
+      "type": "multiple",
+      "question": "Een teamleider in een IT-bedrijf wil een oud systeem dat door ziekenhuizen gebruikt wordt plots stopzetten om kosten te besparen, zonder overleg en zonder overgangsregeling. Welke **ACM-leiderschapsprincipes** komen hierdoor onder druk? Duid alle juiste antwoorden aan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Extra zorg voor systemen die geïntegreerd zijn in de sociale infrastructuur"
+        },
+        {
+          "id": "b",
+          "text": "Houd rekening met de gevolgen van wijziging of stopzetting van systemen"
+        },
+        {
+          "id": "c",
+          "text": "Steeds het algemene goed nastreven"
+        },
+        {
+          "id": "d",
+          "text": "Het werk van anderen respecteren"
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Leiders moeten de gevolgen van het stopzetten van systemen inschatten, extra zorg dragen voor systemen in de sociale infrastructuur (zoals zorg) en het algemene goed nastreven, niet alleen de bedrijfswinst.",
+      "optionFeedback": {
+        "d": "Dat is een algemeen ethisch principe en staat hier niet centraal."
+      },
+      "difficulty": 3,
+      "tags": [
+        "ACM",
+        "toepassing"
+      ],
+      "source": "Les 2, dia 19"
+    }
+  ]
+}
